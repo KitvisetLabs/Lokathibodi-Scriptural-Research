@@ -1,22 +1,24 @@
 # Research Status — 2026-12-28
 
-## Initial corpus
-- Repository purpose and research framework.
-- Five canonical books and chapter totals 16, 18, 18, 20, 22 (94 total).
-- Book index, five outline files and 94-slot register.
-- Central themes: human essence beyond AI, non-attachment, non-harm, Four Immeasurables and final movement toward emptiness.
-- Research lanes, evidence labels, questions, provenance and contribution guidance.
-- Apache License 2.0.
+## Corpus and infrastructure
+- Five canonical books and 94 chapters preserved.
+- Five outline files, 94-slot register, philosophy, contemplative practice, ethics, provenance and contribution guide.
+- Bilingual Thai–English glossary added as a working vocabulary; provisional translations are explicitly marked.
+- Initial source register added for Ānāpānasati, Abhidhamma, Buddhist cosmology, Cantillon and Kardashev.
+
+## Source quality
+The bibliography deliberately distinguishes primary texts from modern translations, interpretive guides and scholarly reference works. Inclusion means “research lead identified”, not that every claim has been independently validated. Reuse rights of translations and hosted materials have not been audited.
 
 ## Not completed
 - Exact individual titles and full synopsis for all 94 chapters.
-- External primary-source verification for Buddhist doctrine, local culture, economics, history, science and technology.
-- Full academic literature review or empirical research.
+- Complete Thai-language canonical references and school-specific doctrinal comparison.
+- Scholarly literature review on Isan regional beliefs and history.
+- Full empirical reviews for technology, economics and policy themes.
 - Any empirical test validating paranormal/supernatural mechanisms.
 
 ## Next priorities
-1. Expand bilingual glossary.
-2. Verify Buddhist primary and scholarly sources.
-3. Create source notes for economics, politics and technology.
-4. Expand structured datasets with record-level provenance.
-5. Continue chapter development only from owner-provided canon or labelled proposals.
+1. Owner review of provisional glossary translations.
+2. Add exact Pāli/Thai canonical references for key doctrines.
+3. Expand Isan cultural research with local primary sources.
+4. Add scholarly sources on mind, AI, political economy and technology.
+5. Expand structured research records with per-claim provenance.

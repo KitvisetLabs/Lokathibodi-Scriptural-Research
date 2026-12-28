@@ -40,6 +40,8 @@ Do not rename, merge, reorder, or change this architecture without explicit owne
 - [Epistemic framework](RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md)
 - [Research questions](RESEARCH_METHOD/RESEARCH_QUESTIONS.md)
 - [Provenance](PROVENANCE.md)
+- [Bilingual Thai–English glossary](GLOSSARY.md)
+- [Initial research bibliography](SOURCES/README.md)
 - [Contributing](CONTRIBUTING.md)
 
 “อาถรรพ์คอนโทรล”, “กระจกกรรม”, “สายญาณบารมี” and “Quantum Entangled Telepathy” are project vocabulary or literary constructs, not scientific validation of paranormal mechanisms or quantum telepathy. Peaceful protest, scrutiny of authority and lawful dissent are not inherently malicious and must not be framed as targets for coercive control.
