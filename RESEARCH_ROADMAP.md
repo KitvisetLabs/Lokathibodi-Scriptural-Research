@@ -1,0 +1,97 @@
+# Research Roadmap and Work Breakdown
+
+This file converts the 12-lane programme into an actionable sequence for contributors. It is a living backlog: researchers may work in parallel, but dependencies and review gates must remain visible.
+
+## Work package register
+
+| ID | Work package | Primary lane(s) | Priority | Required outputs / completion evidence |
+|---|---|---|---|---|
+| WP-00 | Canon and repository audit | 1 / C5 | Critical | Versioned 5-book/94-chapter register; file inventory; unresolved canon questions |
+| WP-01 | Source and claim infrastructure | C1 / C2 / C5 | Critical | Stable IDs, source records, claim records, templates and provenance rules |
+| WP-02 | Ānāpānasati primary-source study | 2 / 6 | Critical | Pāli passages, Thai/English translation comparison, sixteen-step table, interpretive disagreements |
+| WP-03 | Mind-moment doctrinal comparison | 2 / 4 | High | Early-discourse vs Abhidhamma/commentarial comparison, terms, historical context |
+| WP-04 | Non-clinging and Four Immeasurables | 2 / 6 / 8 | High | Primary-source map, terminology, practice context, ethical interpretation |
+| WP-05 | Buddhist cosmology and Tāvatiṃsa | 3 / 2 | High | Tradition-labelled cosmology map and source register |
+| WP-06 | Ketskaew literary/physical boundary | 1 / 3 / 11 | High | Two-column distinction: narrative cosmology vs independently testable engineering |
+| WP-07 | Isan oral history and cultural studies | 7 | High | Ethical protocol, local-source map, consented records, community review |
+| WP-08 | Philosophy of mind and AI consciousness | 4 / 5 | High | Balanced argument map, definitions, unresolved questions |
+| WP-09 | Psychology, memory, fear and social influence | 6 / 5 | High | Peer-reviewed evidence review, methodological limits, non-diagnostic language |
+| WP-10 | Ethics, peace and governance safeguards | 8 | High | Non-harm framework, dissent/due-process/privacy safeguards, case analysis |
+| WP-11 | Religion, institutions and social conflict | 7 / 8 / 9 | Medium | Historical and sociological studies; no stereotyping or unsupported attribution |
+| WP-12 | Cantillon and political economy | 9 | High | Original-text analysis, modern literature review, competing explanations |
+| WP-13 | Debt, assets, supply chains and systemic risk | 9 / 12 | Medium | Data-backed system map, scenario assumptions, uncertainty register |
+| WP-14 | Pangola, biomass and bioenergy | 11 / 12 | High | Feedstock, conversion routes, lifecycle and techno-economic review |
+| WP-15 | Graphene-like materials from biomass | 11 | Medium | Process evidence, characterization standards, yield/cost/environment comparison |
+| WP-16 | Digital identity, wallets and UBI | 10 / 9 / 8 | Medium | Policy and system comparison; privacy, exclusion, access and governance risks |
+| WP-17 | Climate, water, energy and future civilization | 12 / 11 | Medium | Feasibility ladder, systems map, source-backed scenarios |
+| WP-18 | Five-book synthesis and editorial review | 1 / C6 | Final integration | Chapter-to-lane matrix, continuity map, contradiction log, reviewed research edition |
+
+## Chapter-to-lane mapping rule
+
+The chapter register is canonical. This roadmap must not invent missing chapter titles. For every chapter slot, contributors should add:
+- chapter ID (Book 1 = B1-C01 … Book 5 = B5-C22);
+- existing title exactly as recorded, or “ยังไม่กำหนด”;
+- primary lane and supporting lanes;
+- research questions and source IDs;
+- evidence labels;
+- dependencies and unresolved decisions.
+
+A chapter can connect to multiple lanes. The primary lane indicates coordination responsibility only, not ownership of the idea.
+
+## Suggested order and dependencies
+
+1. WP-00 and WP-01 establish the canon and research infrastructure.
+2. WP-02 to WP-06 establish the main doctrinal, contemplative and cosmological foundations for Books I–II.
+3. WP-07 to WP-11 can proceed concurrently, supporting Books II–III and ethical continuity.
+4. WP-12 and WP-13 support Book IV and the economic/systemic elements of Book V.
+5. WP-14 to WP-17 support Book V and cross-book future scenarios.
+6. WP-18 integrates the evidence and checks that the literary arc remains coherent.
+
+Parallel work is encouraged; this sequence identifies dependencies, not a rigid waterfall schedule.
+
+## Standard research task template
+
+### Task ID and title
+- ID:
+- Lane / subfield:
+- Book / chapter IDs:
+- Lead and contributors:
+- Created / updated:
+
+### Research question
+- Main question:
+- Why it matters:
+- Scope and exclusions:
+
+### Method
+- Search terms, languages and databases:
+- Inclusion / exclusion criteria:
+- Date searched:
+- Primary sources sought:
+
+### Evidence and findings
+- Claim IDs:
+- Source IDs and exact page/section:
+- Evidence label(s):
+- Findings:
+- Counter-evidence / competing interpretations:
+- Limitations / confidence:
+
+### Integration and review
+- Relevance to the book/chapter:
+- Ethical, privacy and cultural review:
+- License / quotation status:
+- Independent reviewer:
+- Open questions / next actions:
+- Files and change-log entries updated:
+
+## Milestone gates
+
+- **G0 — Canon safe:** chapter count, order and known titles match the register.
+- **G1 — Traceable:** all substantive claims have source IDs or are explicitly labelled OPEN / creator canon / literary premise.
+- **G2 — Method visible:** search and inclusion methods are documented.
+- **G3 — Balanced:** alternative views, negative evidence and limitations are recorded.
+- **G4 — Ethical:** privacy, consent, cultural context, non-harm and licensing are reviewed.
+- **G5 — Integrated:** chapter mapping, cross-lane links and change log are updated.
+
+A task can be published as preliminary before all gates pass, but its status must say which gates remain incomplete.

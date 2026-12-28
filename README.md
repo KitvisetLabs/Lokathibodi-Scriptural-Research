@@ -29,7 +29,8 @@ Do not rename, merge, reorder, or change this architecture without explicit owne
 - **Epistemic honesty:** separate creator canon, literary cosmology, doctrine, interpretation, personal report, hypothesis and empirical evidence.
 
 ## Research documents
-- [Master Research Plan](MASTER_RESEARCH_PLAN.md)
+- [Master Research Plan — 12 lanes / 36 subfields](MASTER_RESEARCH_PLAN.md)
+- [Research Roadmap and Work Breakdown](RESEARCH_ROADMAP.md)
 - [Research Status](RESEARCH_STATUS.md)
 - [Book index](BOOKS/README.md)
 - [94-chapter register](BOOKS/CHAPTER_REGISTER.md)
