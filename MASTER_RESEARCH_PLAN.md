@@ -36,11 +36,14 @@ Principles:
 **Main books:** I–II, V. **Outputs:** passage-level source notes, doctrinal comparison tables, glossary corrections.
 
 ### Lane 3 — อภิธรรมจักรวาลวิทยาและศาสนา (Abhidhamma, Cosmology and Religion)
-3.1 Buddhist cosmological models: realms, Tāvatiṃsa, Sumeru and differences across traditions.  
-3.2 Comparative religion and mythology: celestial architecture, sacred geography and cross-cultural motifs.  
-3.3 History of religious ideas: how cosmological concepts develop, circulate and are interpreted.
 
-**Main books:** I–II, V. **Outputs:** cosmology atlas, tradition comparison, historical source map. Treat religious cosmology as religious/cultural material, not astronomy.
+**Creator's conceptual sequence for this lane:** อภิธรรมเป็นฐานความเข้าใจสภาวธรรมและหลักการ → จักรวาลวิทยา/การอธิบายกำเนิดและโครงสร้างจักรวาล → การมีจักรวาลและสังคมมนุษย์ → การเกิดขึ้นและพัฒนาของศาสนาในสังคมมนุษย์. งานวิจัยต้องรักษาลำดับความคิดนี้ไว้ ไม่กลับลำดับให้ศาสนาเป็นจุดเริ่มต้นของจักรวาลหรือสังคมมนุษย์
+
+3.1 **Abhidhamma foundations:** concepts, dhamma categories, conditions and analytical principles used as the conceptual foundation for investigating reality.  
+3.2 **Cosmology and worlds:** models of the universe, realms, Tāvatiṃsa, Sumeru, world systems and differences across traditions.  
+3.3 **Human society and the emergence of religion:** human communities, social organization, sacred practices, religious institutions, mythology and the historical development of religious ideas.
+
+**Main books:** I–II, V. **Outputs:** Abhidhamma concept map, cosmology atlas, human-society/religion development map and source comparisons. Treat doctrinal and religious cosmology as religious/philosophical/cultural material, not as established astronomy or a universally settled historical chronology. The sequence above is the creator-defined research framework; investigate and label its doctrinal, historical and empirical dimensions separately.
 
 ### Lane 4 — Philosophy of mind, knowledge and selfhood
 4.1 Philosophy of mind: consciousness, first-person experience, identity and embodiment.  
