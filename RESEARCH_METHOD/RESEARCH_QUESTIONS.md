@@ -1,36 +1,30 @@
-# Research Questions Backlog
+# Research Questions
 
-## Literary architecture
-- What are the central questions and turning points of each of the 94 chapters?
-- Which recurring symbols connect breath, cosmology, power, systemic crisis, and emptiness?
-- How can the five-book arc preserve continuity while allowing each book a distinct genre and voice?
+## Literature
+- What are the turning points of each of the 94 chapters?
+- Which symbols connect breath, cosmology, power, systemic crisis and emptiness?
+- How can the five-book arc retain continuity and distinct voices?
 
-## Buddhist studies and contemplative practice
+## Buddhist studies
 - Which primary sources and commentarial traditions inform the sixteen steps of Ānāpānasati?
-- How is momentariness treated in different Buddhist philosophical traditions?
-- How should the work distinguish doctrinal cosmology from modern scientific cosmology?
-- What is the most accurate way to contextualize the Four Immeasurables and equanimity?
+- How do Buddhist traditions treat momentariness?
+- How should doctrinal cosmology be distinguished from scientific cosmology?
+- How should the Four Immeasurables and equanimity be contextualized?
 
-## Mind, self, and AI
-- Which philosophical accounts distinguish functional intelligence from first-person experience?
-- What are the strongest arguments on multiple sides of machine consciousness?
-- How can AI assist study without replacing human contemplative responsibility?
+## Mind and AI
+- Which accounts distinguish functional intelligence from first-person experience?
+- What are arguments on multiple sides of machine consciousness?
+- How can AI support study without replacing human contemplative responsibility?
 
 ## Ethics and governance
 - How can inner strength be portrayed without legitimizing coercion?
-- What institutional safeguards protect dissent, due process, and minority rights?
-- How can a real-world contemplative center be open, accountable, and evidence-informed?
+- What safeguards protect dissent, due process and minority rights?
+- How can a contemplative center be open, accountable and evidence-informed?
 
-## Society and economics
+## Economics and civilization
 - What evidence and competing interpretations exist around the Cantillon Effect?
-- How do debt, asset ownership, supply chains, and institutional trust interact during crises?
-- Which proposals in Book V are literary visions and which can be converted into testable policy options?
-
-## Technology and future civilization
+- How do debt, asset ownership, supply chains and institutional trust interact?
+- Which Book V proposals are literary visions and which can become testable policy options?
 - What lifecycle and energy analyses are needed for biomass fuels and graphene-like materials?
-- What technical and governance constraints apply to digital identity, UBI and digital wallets?
-- What does Kardashev Type I mean in scientific literature, and how should it be used as a narrative horizon?
-
-## Regional culture
-- Which Isan concepts of khwan, phi, spirit, and elements vary by locality and community?
-- How can regional knowledge be documented with consent and without flattening diverse traditions?
+- What constraints apply to digital identity, UBI and digital wallets?
+- How should Kardashev Type I be used as a narrative horizon?
