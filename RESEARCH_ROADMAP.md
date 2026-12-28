@@ -11,7 +11,7 @@ This file converts the 12-lane programme into an actionable sequence for contrib
 | WP-02 | Ānāpānasati primary-source study | 2 / 6 | Critical | Pāli passages, Thai/English translation comparison, sixteen-step table, interpretive disagreements |
 | WP-03 | Mind-moment doctrinal comparison | 2 / 4 | High | Early-discourse vs Abhidhamma/commentarial comparison, terms, historical context |
 | WP-04 | Non-clinging and Four Immeasurables | 2 / 6 / 8 | High | Primary-source map, terminology, practice context, ethical interpretation |
-| WP-05 | Buddhist cosmology and Tāvatiṃsa | 3 / 2 | High | Tradition-labelled cosmology map and source register |
+| WP-05 | อภิธรรมจักรวาลวิทยาและศาสนา: cosmology and Tāvatiṃsa | 3 / 2 | High | Tradition-labelled cosmology map and source register |
 | WP-06 | Ketskaew literary/physical boundary | 1 / 3 / 11 | High | Two-column distinction: narrative cosmology vs independently testable engineering |
 | WP-07 | Isan oral history and cultural studies | 7 | High | Ethical protocol, local-source map, consented records, community review |
 | WP-08 | Philosophy of mind and AI consciousness | 4 / 5 | High | Balanced argument map, definitions, unresolved questions |

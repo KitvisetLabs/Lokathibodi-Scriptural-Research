@@ -35,7 +35,7 @@ Principles:
 
 **Main books:** I–II, V. **Outputs:** passage-level source notes, doctrinal comparison tables, glossary corrections.
 
-### Lane 3 — Buddhist cosmology, religion and mythology
+### Lane 3 — อภิธรรมจักรวาลวิทยาและศาสนา (Abhidhamma, Cosmology and Religion)
 3.1 Buddhist cosmological models: realms, Tāvatiṃsa, Sumeru and differences across traditions.  
 3.2 Comparative religion and mythology: celestial architecture, sacred geography and cross-cultural motifs.  
 3.3 History of religious ideas: how cosmological concepts develop, circulate and are interpreted.

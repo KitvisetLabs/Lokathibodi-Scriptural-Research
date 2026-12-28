@@ -9,7 +9,7 @@
 - Added a phased roadmap and 20 work packages (WP-00 to WP-19), with dependencies, deliverables and milestone gates.\n- Added an explicit Ketskaew Chulamani real-world architecture/construction research bridge, linked to the dedicated technical repository.
 
 ## Recommended research architecture
-The 12 lanes are: (1) canon/literature, (2) Pāli texts/Buddhist doctrine, (3) Buddhist cosmology/religion, (4) philosophy of mind/knowledge, (5) AI/computation/human–AI relations, (6) contemplative practice/psychology/neuroscience, (7) Isan knowledge/language/anthropology, (8) ethics/peace/law/governance, (9) economics/political economy, (10) digital society/identity/information, (11) biomass/energy/materials/technology, and (12) Earth systems/futures/civilization.
+The 12 lanes are: (1) canon/literature, (2) Pāli texts/Buddhist doctrine, (3) อภิธรรมจักรวาลวิทยาและศาสนา (Abhidhamma/cosmology/religion), (4) philosophy of mind/knowledge, (5) AI/computation/human–AI relations, (6) contemplative practice/psychology/neuroscience, (7) Isan knowledge/language/anthropology, (8) ethics/peace/law/governance, (9) economics/political economy, (10) digital society/identity/information, (11) biomass/energy/materials/technology, and (12) Earth systems/futures/civilization.
 
 This is a recommended operational baseline, not a claim that 12/36 is a uniquely correct or permanent classification. New subfields may be added when documented research questions require them.
 
