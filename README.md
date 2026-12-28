@@ -1,2 +1,50 @@
-# Lokathibodi-Scriptural-Research
-Lokathibodi-Scriptural-Research
+# Lokathibodi Scripture — Research Repository
+
+คัมภีร์โลกาธิบดี | Thai-first, open research corpus | Canonical structure: **5 books, 94 chapters**.
+
+## Purpose
+A durable, source-traceable knowledge base preserving creator-defined concepts and literary architecture so future human researchers and AI collaborators can continue learning without depending on private chat history.
+
+## Narrative arc
+**จิต → จักรวาล → มายาและด้านมืดของมนุษย์ → วิกฤตอารยธรรม → การสร้างอารยธรรมใหม่ → การวางทุกสิ่งลงสู่สุญญตา.**
+The ending is not victory through technology, wealth, power, or knowledge; it culminates in relinquishing attachment even to the identity of knower or creator.
+
+## Canonical five books
+| Book | Title | Chapters |
+|---|---|---:|
+| I | ปฐมกลศาสตร์แห่งจิตและสภาวธรรม | 16 |
+| II | บัญชาสวรรค์และกำเนิดอาถรรพ์คอนโทรล | 18 |
+| III | มายาการสัทธรรมปฏิรูปและระบบสร้างพญามาร | 18 |
+| IV | เปลวเพลิงกลียุคและสงครามชิงโลกธรรม | 20 |
+| V | รุ่งอรุณสุวรรณภูมิและยุคศิวิไลซ์ | 22 |
+| **Total** | | **94** |
+
+Do not rename, merge, reorder, or change this architecture without explicit owner approval. Missing chapter titles must remain “ยังไม่กำหนด”; do not invent them.
+
+## Core principles
+- **The Human Essence Beyond AI:** AI assists humanity; lived human experience, contemplative practice, moral responsibility and self-discovery remain central themes.
+- **ไม่ข้อง:** mindfulness of breathing, awareness of momentary arising and ceasing, reduced grasping/reactivity, and the Four Immeasurables.
+- **Non-harm:** “ผู้มีกำลังภายในสูง ต้องมีความสามารถในการไม่ใช้กำลังนั้นเบียดเบียนผู้อื่นสูงยิ่งกว่า.”
+- **Open learning:** preserve provenance and permit broad reuse of rights-cleared project materials under Apache-2.0.
+- **Epistemic honesty:** separate creator canon, literary cosmology, doctrine, interpretation, personal report, hypothesis and empirical evidence.
+
+## Research documents
+- [Master Research Plan](MASTER_RESEARCH_PLAN.md)
+- [Research Status](RESEARCH_STATUS.md)
+- [Book index](BOOKS/README.md)
+- [94-chapter register](BOOKS/CHAPTER_REGISTER.md)
+- [Core philosophy](PHILOSOPHY/CORE_PRINCIPLES.md)
+- [Human Essence Beyond AI](PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md)
+- [Non-attachment and practice](BUDDHIST_STUDIES/NON_ATTACHMENT_AND_PRACTICE.md)
+- [Ethics, peace and power](PHILOSOPHY/ETHICS_PEACE_AND_POWER.md)
+- [Epistemic framework](RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md)
+- [Research questions](RESEARCH_METHOD/RESEARCH_QUESTIONS.md)
+- [Provenance](PROVENANCE.md)
+- [Contributing](CONTRIBUTING.md)
+
+“อาถรรพ์คอนโทรล”, “กระจกกรรม”, “สายญาณบารมี” and “Quantum Entangled Telepathy” are project vocabulary or literary constructs, not scientific validation of paranormal mechanisms or quantum telepathy. Peaceful protest, scrutiny of authority and lawful dissent are not inherently malicious and must not be framed as targets for coercive control.
+
+Physical engineering of a real-world Ketskaew Chulamani facility belongs in [Ketskaew Chulamani Research](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research).
+
+## License
+Original materials that the relevant rights holder is authorized to license are under [Apache License 2.0](LICENSE), SPDX Apache-2.0. Third-party texts, translations, quotations, images and datasets retain their own rights; see [NOTICE](NOTICE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

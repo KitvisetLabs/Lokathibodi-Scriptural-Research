@@ -1,28 +1,21 @@
 # Ethics, Peace, Inner Strength, and Power
 
-## Central ethical proposition
-“ผู้มีกำลังภายในสูง ต้องมีความสามารถในการไม่ใช้กำลังนั้นเบียดเบียนผู้อื่นสูงยิ่งกว่า”
+> “ผู้มีกำลังภายในสูง ต้องมีความสามารถในการไม่ใช้กำลังนั้นเบียดเบียนผู้อื่นสูงยิ่งกว่า”
 
-Inner strength is ethically meaningful only when paired with restraint, compassion, accountability, and respect for others.
+Inner strength is meaningful only when paired with restraint, compassion, accountability and respect.
 
-## The Four Immeasurables
-The project's ethical frame includes:
+## Four Immeasurables
 - เมตตา — loving-kindness
 - กรุณา — compassion
 - มุทิตา — appreciative joy
 - อุเบกขา — equanimity
 
-Equanimity must not be confused with indifference, impunity, or silence in the face of injustice.
+Equanimity is not indifference, impunity or silence before injustice.
 
 ## Peace is not coercive control
-The literary concept of “อาถรรพ์คอนโทรล” can symbolize self-regulation, karmic consequence, and the wish that harmful intentions not proliferate. It must not be used to justify controlling people, punishing dissent, or treating criticism of rulers as malicious intent.
-
-Peaceful protest, scrutiny of authority, disagreement, and lawful criticism are not inherently harmful acts. A peaceful society protects these rights.
+“อาถรรพ์คอนโทรล” may symbolize self-regulation, karmic consequence and the wish that harmful intentions not proliferate. It must not justify controlling people, punishing dissent, or treating criticism of rulers as malicious intent. Peaceful protest, scrutiny of authority, disagreement and lawful criticism are not inherently harmful; a peaceful society protects them.
 
 ## Ketskaew Chulamani as a humane institution
-Within the story, the celestial Ketskaew Chulamani is a powerful symbolic center. A real-world counterpart can be framed as an open center for meditation, rest, philosophical and Abhidhamma study, peacebuilding, mediation, and evidence-based wellbeing research. Access should be fair and not restricted to wealthy patrons or rulers.
+In the story it is a symbolic celestial center. A real-world counterpart could be an open center for meditation, rest, philosophy and Abhidhamma study, peacebuilding, mediation and evidence-based wellbeing research. Access should be fair and not limited to wealthy patrons or rulers.
 
-No supernatural ability, karmic retaliation, healing, or control over others should be promised as a real-world outcome. Any measurable benefits should be evaluated using transparent, ethical research.
-
-## Non-retaliation
-The practitioner does not need to create hostile intent in response to others. The phrase “เราเป็นแค่เพียงผู้มีสติเป็นปกติเฉย ๆ” captures the desired stance: remain mindful, ordinary, and non-reactive.
+Do not promise supernatural powers, karmic retaliation, healing or control over others as real-world outcomes. “เราเป็นแค่เพียงผู้มีสติเป็นปกติเฉย ๆ” captures the desired stance.
