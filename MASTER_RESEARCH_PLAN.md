@@ -207,6 +207,14 @@ A task is ready for integration when it has:
 9. Add a source/claim database with stable IDs and provenance.
 10. Conduct a cross-book synthesis and ethics audit.
 
-## 9. How to expand the programme
+## 9. Cross-project applied architecture programme — Ketskaew Chulamani
+
+The real-world design and construction research for Ketskaew Chulamani is an explicit applied programme connected to Lanes 1, 3, 8, 11 and 12. It does not replace or inflate the 12-lane knowledge architecture. Its detailed technical source of truth is the separate [Ketskaew Chulamani Research repository](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research).
+
+The Scripture project preserves the creator-defined architectural meaning; the technical project develops the terrestrial building through requirements capture, site due diligence, architecture, structural/geotechnical engineering, materials, fire and life safety, accessibility, MEP, AWH, water management, construction methods, cost, permits, commissioning and operations.
+
+See [Ketskaew Chulamani — Real-World Architecture and Construction Research Bridge](KETSKAEW_CHULAMANI/REAL_WORLD_DESIGN_RESEARCH.md) and work package WP-19 in the roadmap. This is a research programme, not a construction-ready design or evidence of completed site work.
+
+## 10. How to expand the programme
 
 Add a new subfield or temporary task group only when a documented question cannot be adequately handled by the current 36 subfields. Record the reason, scope, lead, interfaces, sources and exit criteria. Review lane boundaries periodically. The number 12/36 is a recommended operational baseline, not a doctrinal or scientific truth.

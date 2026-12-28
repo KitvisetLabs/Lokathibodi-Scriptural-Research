@@ -30,7 +30,7 @@ Do not rename, merge, reorder, or change this architecture without explicit owne
 
 ## Research documents
 - [Master Research Plan — 12 lanes / 36 subfields](MASTER_RESEARCH_PLAN.md)
-- [Research Roadmap and Work Breakdown](RESEARCH_ROADMAP.md)
+- [Research Roadmap and Work Breakdown](RESEARCH_ROADMAP.md)\n- [Ketskaew Chulamani — Real-World Architecture and Construction Research](KETSKAEW_CHULAMANI/REAL_WORLD_DESIGN_RESEARCH.md)
 - [Research Status](RESEARCH_STATUS.md)
 - [Book index](BOOKS/README.md)
 - [94-chapter register](BOOKS/CHAPTER_REGISTER.md)

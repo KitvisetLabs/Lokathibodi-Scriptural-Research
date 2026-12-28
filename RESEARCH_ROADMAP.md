@@ -24,7 +24,7 @@ This file converts the 12-lane programme into an actionable sequence for contrib
 | WP-15 | Graphene-like materials from biomass | 11 | Medium | Process evidence, characterization standards, yield/cost/environment comparison |
 | WP-16 | Digital identity, wallets and UBI | 10 / 9 / 8 | Medium | Policy and system comparison; privacy, exclusion, access and governance risks |
 | WP-17 | Climate, water, energy and future civilization | 12 / 11 | Medium | Feasibility ladder, systems map, source-backed scenarios |
-| WP-18 | Five-book synthesis and editorial review | 1 / C6 | Final integration | Chapter-to-lane matrix, continuity map, contradiction log, reviewed research edition |
+| WP-18 | Five-book synthesis and editorial review | 1 / C6 | Final integration | Chapter-to-lane matrix, continuity map, contradiction log, reviewed research edition |\n| WP-19 | Ketskaew Chulamani real-world architecture and construction research bridge | 1 / 3 / 8 / 11 / 12 | High / staged | Owner requirements, site due diligence, architectural/structural concepts, safety/code strategy, AWH/water research, construction/QA plan, cost/permit/O&M evidence; technical details maintained in the dedicated Ketskaew repo |
 
 ## Chapter-to-lane mapping rule
 
@@ -45,7 +45,7 @@ A chapter can connect to multiple lanes. The primary lane indicates coordination
 3. WP-07 to WP-11 can proceed concurrently, supporting Books II–III and ethical continuity.
 4. WP-12 and WP-13 support Book IV and the economic/systemic elements of Book V.
 5. WP-14 to WP-17 support Book V and cross-book future scenarios.
-6. WP-18 integrates the evidence and checks that the literary arc remains coherent.
+6. WP-19 runs as a coordinated applied programme with its own technical gates; it must not be treated as a prerequisite for completing the literary corpus.\n7. WP-18 integrates the evidence and checks that the literary arc remains coherent.
 
 Parallel work is encouraged; this sequence identifies dependencies, not a rigid waterfall schedule.
 
@@ -95,3 +95,17 @@ Parallel work is encouraged; this sequence identifies dependencies, not a rigid 
 - **G5 — Integrated:** chapter mapping, cross-lane links and change log are updated.
 
 A task can be published as preliminary before all gates pass, but its status must say which gates remain incomplete.
+
+## WP-19 — Ketskaew Chulamani real-world design and construction research
+
+**Purpose:** translate creator-defined architectural symbolism into a safe, maintainable, code-compliant terrestrial facility through a staged, evidence-backed design process.
+
+**Research scope:** owner requirements and space programming; site/land/topographic/geotechnical/climate/hydrology due diligence; architectural options; structural load paths and foundations; materials and durability; fire/life safety/accessibility; MEP and controls; decorative recirculating water versus atmospheric water harvesting; groundwater/MAR; construction methods, BOQ, procurement, QA/QC and HSE; environmental/social feasibility; permits; commissioning; operations and maintenance.
+
+**Technical source of truth:** [KitvisetLabs/Ketskaew-Chulamani-Research](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research). This Scripture repo stores the bridge and narrative relationship, not duplicate engineering calculations or drawings.
+
+**Stage gates:** S0 concept preservation → S1 approved project brief → S2 site due diligence → S3 feasibility concepts → S4 schematic design → S5 detailed licensed design and permits → S6 controlled construction → S7 commissioning → S8 operation and maintenance.
+
+**Required safeguards:** no construction from unreviewed AI output; no structural sizing without site and load data; no deep drilling or MAR without hydrogeological review; no public occupancy before statutory inspection; no AWH/MAR output claims without measured evidence. The current technical repository status says the concept is captured but there is no construction-ready design, confirmed site suitability, certified calculation, field prototype performance, final budget or permit approval.
+
+**Immediate tasks:** owner-approved requirements matrix; space schedule; candidate site and surveys; climate/hazard data; at least two concept options; structural design basis; materials tests; AWH bench prototype; hydrogeological screening; code/permit register; staged cost plan; independent review and O&M plan.

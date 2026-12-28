@@ -17,3 +17,8 @@
 - Expanded the research programme into 12 parallel lanes and 36 named subfields, plus six cross-cutting functions.
 - Added phased research priorities, repeatable methods, 19 work packages, dependencies, templates and milestone gates.
 - Updated contribution rules, repository navigation and status; the lane/subfield count is a revisable operational baseline, not a fixed truth.
+
+## 2026-12-28 — Ketskaew Chulamani real-world construction research bridge
+- Added a detailed research bridge covering owner requirements, site due diligence, architecture/structure, materials, life safety, accessibility, AWH, groundwater/MAR, MEP, construction QA, economics, permits and operations.
+- Linked the Scripture repository to the dedicated Ketskaew Chulamani technical repository as the source of truth for engineering artifacts.
+- Added WP-19 and updated the master plan, roadmap, status and README; explicitly recorded that construction-ready design and site validation remain incomplete.
