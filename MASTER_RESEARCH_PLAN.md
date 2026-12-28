@@ -37,6 +37,8 @@ Principles:
 
 ### Lane 3 — อภิธรรมจักรวาลวิทยาและศาสนา (Abhidhamma, Cosmology and Religion)
 
+The detailed, contributor-ready scope, starter questions, methods, safeguards and deliverable structure are maintained in the [Lane 3 Research Charter](RESEARCH_METHOD/LANE_03_RESEARCH_CHARTER.md). Researchers should use that charter as the operating guide for WP-05.
+
 **Creator's conceptual sequence for this lane:** อภิธรรมเป็นฐานความเข้าใจสภาวธรรมและหลักการ → จักรวาลวิทยา/การอธิบายกำเนิดและโครงสร้างจักรวาล → การมีจักรวาลและสังคมมนุษย์ → การเกิดขึ้นและพัฒนาของศาสนาในสังคมมนุษย์. งานวิจัยต้องรักษาลำดับความคิดนี้ไว้ ไม่กลับลำดับให้ศาสนาเป็นจุดเริ่มต้นของจักรวาลหรือสังคมมนุษย์
 
 3.1 **Abhidhamma foundations:** concepts, dhamma categories, conditions and analytical principles used as the conceptual foundation for investigating reality.  
@@ -145,6 +147,9 @@ Use the controlled labels in [RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md](RESEARCH_M
 - Set up contribution templates and a decision log.
 
 ### Phase 1 — Books I–II: mind, practice and cosmology
+- Run Lane 3/WP-05 as a multi-disciplinary programme following the creator-defined sequence: Abhidhamma foundations → cosmology/worlds → human society → emergence and development of religion.
+- Keep textual/doctrinal, historical/archaeological, anthropological/sociological and physical-science questions methodologically distinct; integrate only where evidence supports the connection.
+- Publish source-indexed dossiers, counter-evidence, limitations and open questions so other researchers can reproduce and extend each workstream.
 - Verify the sixteen Ānāpānasati steps against primary Pāli texts and multiple translations.
 - Compare early discourses, Abhidhamma and commentarial accounts of mind-moments; do not conflate them.
 - Research the Four Immeasurables, non-clinging and equanimity across relevant traditions.

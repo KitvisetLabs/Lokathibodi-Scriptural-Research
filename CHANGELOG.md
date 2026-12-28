@@ -22,3 +22,10 @@
 - Added a detailed research bridge covering owner requirements, site due diligence, architecture/structure, materials, life safety, accessibility, AWH, groundwater/MAR, MEP, construction QA, economics, permits and operations.
 - Linked the Scripture repository to the dedicated Ketskaew Chulamani technical repository as the source of truth for engineering artifacts.
 - Added WP-19 and updated the master plan, roadmap, status and README; explicitly recorded that construction-ready design and site validation remain incomplete.
+
+## 2026-12-28 — Lane 3 research charter and open collaboration framework
+- Added a dedicated, contributor-ready charter for Lane 3: อภิธรรมจักรวาลวิทยาและศาสนา.
+- Preserved the creator-defined direction: Abhidhamma → cosmology → worlds and human society → emergence and development of religion.
+- Specified three workstreams, cross-lane interfaces, textual/doctrinal, historical/archaeological, anthropological/sociological and natural-science methods, epistemic labels, ethics safeguards, ten starter questions, deliverables and completion criteria.
+- Expanded WP-05, contribution guidance, repository navigation and research status so future human and AI collaborators can begin independent research without relying on private chat context.
+- Explicitly distinguished the creator-defined research framework from conclusions that must be independently established by evidence; substantive research remains open.

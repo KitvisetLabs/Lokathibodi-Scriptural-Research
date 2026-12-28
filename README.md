@@ -39,6 +39,7 @@ Do not rename, merge, reorder, or change this architecture without explicit owne
 - [Non-attachment and practice](BUDDHIST_STUDIES/NON_ATTACHMENT_AND_PRACTICE.md)
 - [Ethics, peace and power](PHILOSOPHY/ETHICS_PEACE_AND_POWER.md)
 - [Epistemic framework](RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md)
+- [Lane 3 Research Charter — อภิธรรมจักรวาลวิทยาและศาสนา](RESEARCH_METHOD/LANE_03_RESEARCH_CHARTER.md)
 - [Research questions](RESEARCH_METHOD/RESEARCH_QUESTIONS.md)
 - [Provenance](PROVENANCE.md)
 - [Bilingual Thai–English glossary](GLOSSARY.md)

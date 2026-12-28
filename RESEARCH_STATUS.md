@@ -13,6 +13,12 @@ The 12 lanes are: (1) canon/literature, (2) Pāli texts/Buddhist doctrine, (3) �
 
 This is a recommended operational baseline, not a claim that 12/36 is a uniquely correct or permanent classification. New subfields may be added when documented research questions require them.
 
+## Lane 3 expansion — WP-05
+- Added a contributor-ready research charter for **อภิธรรมจักรวาลวิทยาและศาสนา**.
+- Recorded the creator-defined sequence: Abhidhamma foundations → cosmology/worlds → human society → emergence and development of religion.
+- Defined three workstreams, nine-plus starter research questions, cross-lane interfaces, methods, evidence labels, ethics safeguards, deliverables and completion criteria.
+- This establishes a research framework and backlog; it does not mean the substantive doctrinal, historical, archaeological, social or empirical research has already been completed.
+
 ## Source quality
 The bibliography distinguishes primary texts from translations, interpretive guides and scholarly reference works. Inclusion means “research lead identified”, not that every claim has been independently validated. Reuse rights of translations and hosted materials have not been audited.
 
@@ -26,6 +32,8 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - Any empirical test validating paranormal/supernatural mechanisms.\n- Real-world Ketskaew Chulamani construction design, site due diligence, licensed calculations, permits, prototype performance, final cost plan and commissioning; the technical repo currently records these as open research, not completed work.
 
 ## Immediate next actions
+1. Begin WP-05 with L03-Q001–Q003: define the project's Abhidhamma concepts, compare primary sources, and trace explicit source-based links to cosmological descriptions.
+2. Build separate source-indexed dossiers for cosmology, human-society history and religious emergence; record competing explanations and gaps.
 1. Audit the canonical chapter register and create chapter-to-lane mapping without inventing missing titles.
 2. Complete primary-source comparison for Ānāpānasati and related doctrines.
 3. Establish stable IDs and structured source/claim records.

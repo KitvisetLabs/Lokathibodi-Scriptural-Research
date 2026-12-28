@@ -11,7 +11,7 @@ This file converts the 12-lane programme into an actionable sequence for contrib
 | WP-02 | Ānāpānasati primary-source study | 2 / 6 | Critical | Pāli passages, Thai/English translation comparison, sixteen-step table, interpretive disagreements |
 | WP-03 | Mind-moment doctrinal comparison | 2 / 4 | High | Early-discourse vs Abhidhamma/commentarial comparison, terms, historical context |
 | WP-04 | Non-clinging and Four Immeasurables | 2 / 6 / 8 | High | Primary-source map, terminology, practice context, ethical interpretation |
-| WP-05 | อภิธรรมจักรวาลวิทยาและศาสนา: Abhidhamma foundations → cosmology → human society → religion | 3 / 2 / 7 | High | Tradition-labelled cosmology map and source register |
+| WP-05 | อภิธรรมจักรวาลวิทยาและศาสนา: Abhidhamma foundations → cosmology → human society → religion | 3 / 2 / 7 / 4 / 8 / 12 | High | Lane 3 charter; Abhidhamma concept map; tradition-labelled cosmology atlas; human-society/religion development dossiers; claim/source register; open-questions and disagreement log |
 | WP-06 | Ketskaew literary/physical boundary | 1 / 3 / 11 | High | Two-column distinction: narrative cosmology vs independently testable engineering |
 | WP-07 | Isan oral history and cultural studies | 7 | High | Ethical protocol, local-source map, consented records, community review |
 | WP-08 | Philosophy of mind and AI consciousness | 4 / 5 | High | Balanced argument map, definitions, unresolved questions |
@@ -96,7 +96,17 @@ Parallel work is encouraged; this sequence identifies dependencies, not a rigid 
 
 A task can be published as preliminary before all gates pass, but its status must say which gates remain incomplete.
 
-## WP-19 — Ketskaew Chulamani real-world design and construction research
+## WP-05 — อภิธรรมจักรวาลวิทยาและศาสนา
+
+**Owner-defined conceptual sequence:** อภิธรรม → จักรวาลวิทยา → จักรวาลและสังคมมนุษย์ → ศาสนา. This direction must be preserved in the project's framework. It is a creator-defined research architecture; it does not predetermine the empirical or historical conclusions of individual studies.
+
+**Research charter:** [Lane 3 Research Charter](RESEARCH_METHOD/LANE_03_RESEARCH_CHARTER.md). It defines three workstreams (Abhidhamma foundations; cosmology/worlds; human society and emergence/development of religion), cross-lane interfaces, methods, epistemic labels, ethical safeguards, starter questions, deliverables and completion criteria.
+
+**Parallel research tasks:** (1) primary-text and doctrinal comparison of Abhidhamma concepts; (2) source-indexed comparison of cosmological models and historical representations; (3) bounded historical/archaeological studies of human societies; (4) comparative historical and sociological studies of religious emergence and institutions; (5) Isan oral-history and lived-religion studies with consent; (6) claim-level separation of religious cosmology from testable physical-science questions. Each task must publish its own methods, source locators, counter-evidence, limitations and next steps.
+
+**Integration rule:** synthesize the four stages without forcing agreement across traditions or disciplines. Findings may challenge, refine or leave open particular explanatory claims, but contributors must not silently rewrite the creator-defined sequence or the five-book canon.
+
+## WP-19 — Ketskaew Chulamani real-world design and construction
 
 **Purpose:** translate creator-defined architectural symbolism into a safe, maintainable, code-compliant terrestrial facility through a staged, evidence-backed design process.
 

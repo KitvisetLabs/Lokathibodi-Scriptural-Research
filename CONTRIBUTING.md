@@ -8,6 +8,10 @@ Use the 12-lane / 36-subfield programme as the starting map. Select an existing 
 ## Protect the canon
 The five-book / 94-chapter structure is creator-defined. Do not rename, merge, reorder or change chapter counts without explicit owner approval. Unknown chapter titles remain “ยังไม่กำหนด”. Proposals must be clearly marked as proposals, not canon.
 
+## Lane 3 — อภิธรรมจักรวาลวิทยาและศาสนา
+
+Before contributing to Lane 3, read the [Lane 3 Research Charter](RESEARCH_METHOD/LANE_03_RESEARCH_CHARTER.md). Preserve its creator-defined sequence: **อภิธรรม → จักรวาลวิทยา → จักรวาลและสังคมมนุษย์ → ศาสนา**. The charter is an open research programme, not a pre-decided scientific conclusion. Workstreams may proceed in parallel, but every claim must be classified and supported by the appropriate textual, doctrinal, historical, archaeological, anthropological, sociological or natural-science method. Do not reverse the creator-defined project sequence or conflate religious cosmology with physical astronomy.
+
 ## Evidence and provenance
 For each substantive claim record:
 - stable claim and source IDs;
