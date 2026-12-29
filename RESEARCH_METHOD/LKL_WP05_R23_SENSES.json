@@ -1,0 +1,319 @@
+{
+  "packet": "LKL-WP05-R23",
+  "input": "e8b40825458c2d4ed38a1c28d518020531c5424c",
+  "primary": {
+    "id": "VB2",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb2_root-pli-ms.json",
+    "blob": "34f64a2f12c4d54964d8677760aaccf44d9c3ff8",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supported translations CC0, other rights separate; short terms and original paraphrase."
+  },
+  "lists": [
+    "vb2:1.2",
+    "vb2:4.2",
+    "vb2:35.2"
+  ],
+  "pinned_rows": [
+    {
+      "segment": "vb2:1.2",
+      "tokens": [
+        "cakkhāyatanaṁ",
+        "rūpāyatanaṁ",
+        "sotāyatanaṁ",
+        "saddāyatanaṁ",
+        "ghānāyatanaṁ",
+        "gandhāyatanaṁ",
+        "jivhāyatanaṁ",
+        "rasāyatanaṁ",
+        "kāyāyatanaṁ",
+        "phoṭṭhabbāyatanaṁ",
+        "manāyatanaṁ",
+        "dhammāyatanaṁ"
+      ]
+    },
+    {
+      "segment": "vb2:4.2",
+      "tokens": [
+        "cakkhāyatanaṁ",
+        "sotāyatanaṁ",
+        "ghānāyatanaṁ",
+        "jivhāyatanaṁ",
+        "kāyāyatanaṁ",
+        "manāyatanaṁ",
+        "rūpāyatanaṁ",
+        "saddāyatanaṁ",
+        "gandhāyatanaṁ",
+        "rasāyatanaṁ",
+        "phoṭṭhabbāyatanaṁ",
+        "dhammāyatanaṁ"
+      ]
+    },
+    {
+      "segment": "vb2:35.2",
+      "tokens": [
+        "cakkhāyatanaṁ",
+        "rūpāyatanaṁ",
+        "sotāyatanaṁ",
+        "saddāyatanaṁ",
+        "ghānāyatanaṁ",
+        "gandhāyatanaṁ",
+        "jivhāyatanaṁ",
+        "rasāyatanaṁ",
+        "kāyāyatanaṁ",
+        "phoṭṭhabbāyatanaṁ",
+        "manāyatanaṁ",
+        "dhammāyatanaṁ"
+      ]
+    },
+    {
+      "segment": "vb2:37.1",
+      "tokens": [
+        "Dasāyatanā",
+        "abyākatā"
+      ]
+    },
+    {
+      "segment": "vb2:37.2",
+      "tokens": [
+        "Dvāyatanā",
+        "siyā"
+      ]
+    },
+    {
+      "segment": "vb2:38.1",
+      "tokens": [
+        "Dasāyatanā",
+        "na vattabbā"
+      ]
+    },
+    {
+      "segment": "vb2:38.3",
+      "tokens": [
+        "Manāyatanaṁ",
+        "siyā"
+      ]
+    },
+    {
+      "segment": "vb2:38.4",
+      "tokens": [
+        "Dhammāyatanaṁ",
+        "na vattabbaṁ"
+      ]
+    },
+    {
+      "segment": "vb2:58.1",
+      "tokens": [
+        "Rūpāyatanaṁ",
+        "sanidassanasappaṭighaṁ"
+      ]
+    },
+    {
+      "segment": "vb2:58.2",
+      "tokens": [
+        "Navāyatanā",
+        "anidassanasappaṭighā"
+      ]
+    },
+    {
+      "segment": "vb2:58.3",
+      "tokens": [
+        "Dvāyatanā",
+        "anidassanaappaṭighā"
+      ]
+    },
+    {
+      "segment": "vb2:60.1",
+      "tokens": [
+        "Ekādasāyatanā",
+        "sappaccayā"
+      ]
+    },
+    {
+      "segment": "vb2:60.2",
+      "tokens": [
+        "Dhammāyatanaṁ",
+        "siyā appaccayaṁ"
+      ]
+    },
+    {
+      "segment": "vb2:60.3",
+      "tokens": [
+        "Ekādasāyatanā",
+        "saṅkhatā"
+      ]
+    },
+    {
+      "segment": "vb2:60.4",
+      "tokens": [
+        "Dhammāyatanaṁ",
+        "siyā asaṅkhataṁ"
+      ]
+    },
+    {
+      "segment": "vb2:60.9",
+      "tokens": [
+        "Dasāyatanā",
+        "rūpā"
+      ]
+    },
+    {
+      "segment": "vb2:60.10",
+      "tokens": [
+        "Manāyatanaṁ",
+        "arūpaṁ"
+      ]
+    },
+    {
+      "segment": "vb2:60.11",
+      "tokens": [
+        "Dhammāyatanaṁ",
+        "siyā rūpaṁ",
+        "siyā arūpaṁ"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e8b40825458c2d4ed38a1c28d518020531c5424c/RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md",
+      "blob": "cb88f3e611d9cdf26c4b59e41d51099a2e083d09",
+      "anchor": "relative"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e8b40825458c2d4ed38a1c28d518020531c5424c/RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.md",
+      "blob": "dce787a25510fa5ae51b5367e941dec335281f55",
+      "anchor": "different textual classification axes"
+    },
+    {
+      "id": "B3",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e8b40825458c2d4ed38a1c28d518020531c5424c/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B4",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e8b40825458c2d4ed38a1c28d518020531c5424c/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e8b40825458c2d4ed38a1c28d518020531c5424c/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B6",
+      "path": "research/LM-HIST-REL-R23.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/60f019b00dbf1037ce0f1702bb0e7d4505c5b431/research/LM-HIST-REL-R23.md",
+      "blob": "e904aab6c2870e82ccfeb0aed2585f93f80b94c2",
+      "anchor": "erased"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "vb2:38.1–4",
+      "observation": "Earlier aggregate relative classification extends to applicability: no attribution vs conditional feeling association must remain separate."
+    },
+    {
+      "base": "B2",
+      "locator": "vb2:58.1–3;60.9–11",
+      "observation": "Distinct partitions 1+9+2 versus 10+1+1 (last mixed). Do not collapse faculty count, sensory category or material classification."
+    },
+    {
+      "base": "B3",
+      "locator": "vb2:1.2;4.2;58.1–3",
+      "observation": "Two ordering schemes same membership, distinguishing eye and object from other channels; literary observer scenes can use a mistaken ordering for humane humor, not evidence of telepathy."
+    },
+    {
+      "base": "B4",
+      "locator": "vb2:37.1–2;38.1–4",
+      "observation": "Channel and condition are not assertions of first-person experience. Neither software input nor sensation classification proves AI consciousness."
+    },
+    {
+      "base": "B5",
+      "locator": "vb2:60.1–4",
+      "observation": "Doctrinal exceptions to conditioned category prevent claiming uniform category. No unconditioned physical event or supernatural mechanism inferred."
+    },
+    {
+      "base": "B6",
+      "locator": "vb2:38.1–4",
+      "observation": "As erased versus restored value in LM R23, not-applicable versus uncertain conditional value are separate evidence states; heuristic only, not Buddhist influence on Aramaic history."
+    }
+  ],
+  "negative_cases": [
+    "Same 12 terms differ in order across sections 1.2 and 4.2, so enumerate by membership before comparing.",
+    "Ten bases not predicated as associated with feeling, mind base conditionally so, dhamma base both conditional and not-predicable: do not treat unknown, false and not applicable as identical.",
+    "Eleven conditioned but dhamma base mixes conditioned and unconditioned in text: doctrinal category, not physics."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_PREDICATE_CLASSIFICATION",
+      "next": "Different Book I metaphors, noncanonical editorial review."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_PREDICATE_CLASSIFICATION",
+      "next": "Compare PTS/Thai relative terminology."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_PREDICATE_CLASSIFICATION",
+      "next": "Owner sequence; doctrinal/physical world boundaries."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_PREDICATE_CLASSIFICATION",
+      "next": "Clarify category logic and reference-dependent predicates."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_PREDICATE_CLASSIFICATION",
+      "next": "Separate AI consciousness research."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_PREDICATE_CLASSIFICATION",
+      "next": "No medical effect claims."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consented ethnography."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_PREDICATE_CLASSIFICATION",
+      "next": "No moral scoring or stigmatization."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_PREDICATE_CLASSIFICATION",
+      "next": "LM R23 restored and erased values, retain uncertain/not applicable distinction"
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_PREDICATE_CLASSIFICATION",
+      "next": "Source relationship and provenance, independent identity/privacy tests."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent physical materials."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent cosmology/earth data."
+    }
+  ],
+  "limits": "Canon 5 books/94 chapters unchanged; doctrine is not empirical, no medical claims, AI identity marking or spiritual efficacy."
+}

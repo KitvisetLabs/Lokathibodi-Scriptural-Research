@@ -116,3 +116,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R22 — aggregates and relative classification
 [Packet](RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md) · [register](RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.json). 43 exact terms, five parallel headings and five relative conclusions, seven base anchors and three counterexamples; 12 lanes, canon unchanged.
+
+- 2026-12-29 WP05 R23: [sense bases, list ordering and conditional predicate applicability](RESEARCH_METHOD/LKL_WP05_R23_SENSES.md); 67 pinned terms, 3 lists, 6 source/base anchors, checks and 12 lane handoff. Canon remains five books/94 chapters.

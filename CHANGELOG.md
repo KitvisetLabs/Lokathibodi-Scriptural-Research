@@ -95,3 +95,5 @@
 - 2026-12-29 WP05 R21: Vb12 four/five factors and exact alignment, contextual corpus synthesis and verifier.
 
 - 2026-12-29 WP05 R22: Vb1 reference-dependent classification and concrete corpus links, no physical/identity scale, verifier.
+
+- 2026-12-29 WP05 R23: [sense bases, list ordering and conditional predicate applicability](RESEARCH_METHOD/LKL_WP05_R23_SENSES.md); 67 pinned terms, 3 lists, 6 source/base anchors, checks and 12 lane handoff. Canon remains five books/94 chapters.
