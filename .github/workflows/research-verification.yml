@@ -276,3 +276,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R122_PTS_POSITIVE_PRINT_CONTROL.py
       - name: Verify R123 adjacent kamma collation metadata
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R123_ADJACENT_KAMMA_VARIANT_COLLATION.py
+      - name: Verify R124 commentary and resultant triad
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R124_COMMENTARY_SCOPE_AND_VIPAKATTIKA.py
