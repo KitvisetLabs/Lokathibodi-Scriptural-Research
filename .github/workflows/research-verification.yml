@@ -172,3 +172,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r70_decisive_arising_combinations.py
       - name: Verify R71 result nutriment faculty combinations
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r71_result_nutriment_faculty.py
+      - name: Verify R72 jhana path association combinations
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r72_jhana_path_association.py
