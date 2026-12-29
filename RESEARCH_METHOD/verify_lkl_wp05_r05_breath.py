@@ -4,12 +4,27 @@ import json
 import hashlib
 from pathlib import Path
 from urllib.request import urlopen
+from urllib.error import HTTPError, URLError
+from time import sleep
+def read_pinned_url(url):
+    """Retry only transient transport/server errors; callers still verify the exact blob."""
+    for attempt in range(5):
+        try:
+            with urlopen(url, timeout=30) as f:
+                return f.read()
+        except HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 4:
+                raise
+        except (URLError, TimeoutError):
+            if attempt == 4:
+                raise
+        sleep(2 ** attempt)
+
 p = json.loads(Path(__file__).with_name("LKL_WP05_R05_BREATH.json").read_text(encoding="utf-8"))
 docs = []
 for r in p["sources"]:
     url = r["url"].replace("https://github.com/", "https://raw.githubusercontent.com/").replace("/blob/", "/")
-    with urlopen(url, timeout=30) as res:
-        raw = res.read()
+    raw = read_pinned_url(url)
     assert hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest() == r["blob"]
     docs.append(json.loads(raw))
 mn, vb = docs
