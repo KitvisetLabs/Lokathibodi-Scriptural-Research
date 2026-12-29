@@ -260,3 +260,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R114_SIAM_RATH_2470_UPANISSAYA_WITNESS.py
       - name: Verify R115 feeling kamma modes and count scope
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R115_VEDANATTIKA_KAMMA_COUNTS.py
+      - name: Verify R116 grouped feeling counts and root contexts
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R116_VEDANATTIKA_GROUP_COUNTS.py

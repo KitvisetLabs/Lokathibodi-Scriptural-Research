@@ -281,3 +281,5 @@
 - 2026-12-30 WP05 R114 [2470 Siam Rath §867](RESEARCH_METHOD/LKL_WP05_R114_SIAM_RATH_2470_UPANISSAYA_WITNESS.md): direct printed root and online omission, edition differences retained.
 
 - 2026-12-30 WP05 R115 [Kamma modes and enumeration](RESEARCH_METHOD/LKL_WP05_R115_VEDANATTIKA_KAMMA_COUNTS.md): eight explicit cases, local count and doctrinal boundary.
+
+- 2026-12-30 WP05 R116 [Feeling grouped counts](RESEARCH_METHOD/LKL_WP05_R116_VEDANATTIKA_GROUP_COUNTS.md): parallel positive root differs from negative kusala context; no emendation.
