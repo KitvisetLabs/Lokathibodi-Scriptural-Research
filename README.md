@@ -285,3 +285,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - 2026-12-30 WP05 R113 [2470 Siam Rath printed witness](RESEARCH_METHOD/LKL_WP05_R113_SIAM_RATH_2470_REPETITION_WITNESS.md): p290 later print corroborates modern root/tail, lineage unresolved.
 
 - 2026-12-30 WP05 R114 [2470 Siam Rath §867](RESEARCH_METHOD/LKL_WP05_R114_SIAM_RATH_2470_UPANISSAYA_WITNESS.md): direct printed root and online omission, edition differences retained.
+
+- 2026-12-30 WP05 R115 [Kamma modes and enumeration](RESEARCH_METHOD/LKL_WP05_R115_VEDANATTIKA_KAMMA_COUNTS.md): eight explicit cases, local count and doctrinal boundary.
