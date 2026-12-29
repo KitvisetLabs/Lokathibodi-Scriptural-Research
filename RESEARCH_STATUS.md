@@ -95,3 +95,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R15 — analytic knowledge
 [Packet](RESEARCH_METHOD/LKL_WP05_R15_ANALYSIS.md) · [register](RESEARCH_METHOD/LKL_WP05_R15_ANALYSIS.json). 21 exact terms, six foundation anchors including pinned Love Money R15, four method cases; no canon or empirical change.
+
+## WP05 R16 — factors and association
+[Packet](RESEARCH_METHOD/LKL_WP05_R16_FACTORS.md) · [register](RESEARCH_METHOD/LKL_WP05_R16_FACTORS.json). 25 exact terms, six base anchors, seven method links, three textual counterexamples; all 12 lanes, canon unchanged.

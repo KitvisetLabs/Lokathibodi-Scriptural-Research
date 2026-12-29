@@ -1,0 +1,275 @@
+{
+  "packet": "LKL-WP05-R16",
+  "input": "26737bf25261e946326d4e7c13e6a3d92e9d9e04",
+  "primary": {
+    "id": "VB10",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb10_root-pli-ms.json",
+    "blob": "dc288c032e856b79d8f306627565b84706b5fdea",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supports CC0 translations only, separate source-specific rights; short terms and paraphrases."
+  },
+  "pinned_rows": [
+    {
+      "segment": "vb10:1.2",
+      "tokens": [
+        "satisambojjhaṅgo",
+        "dhammavicayasambojjhaṅgo",
+        "vīriyasambojjhaṅgo",
+        "pītisambojjhaṅgo",
+        "passaddhisambojjhaṅgo",
+        "samādhisambojjhaṅgo",
+        "upekkhāsambojjhaṅgo"
+      ]
+    },
+    {
+      "segment": "vb10:2.2",
+      "tokens": [
+        "saritā",
+        "anussaritā"
+      ]
+    },
+    {
+      "segment": "vb10:3.1",
+      "tokens": [
+        "pavicinati",
+        "pavicarati",
+        "parivīmaṁsamāpajjati"
+      ]
+    },
+    {
+      "segment": "vb10:8.1",
+      "tokens": [
+        "ajjhupekkhitā"
+      ]
+    },
+    {
+      "segment": "vb10:21.2",
+      "tokens": [
+        "lokuttaraṁ jhānaṁ",
+        "tasmiṁ samaye satta"
+      ]
+    },
+    {
+      "segment": "vb10:43.2",
+      "tokens": [
+        "cha bojjhaṅgā",
+        "adukkhamasukhāya"
+      ]
+    },
+    {
+      "segment": "vb10:64.1",
+      "tokens": [
+        "hetu",
+        "hetusampayuttā"
+      ]
+    },
+    {
+      "segment": "vb10:64.4",
+      "tokens": [
+        "na hetū sahetukā"
+      ]
+    },
+    {
+      "segment": "vb10:70.2",
+      "tokens": [
+        "na pītisahagato",
+        "siyā pītisahagatā",
+        "siyā na pītisahagatā"
+      ]
+    },
+    {
+      "segment": "vb10:28.2",
+      "tokens": [
+        "majjhattatā"
+      ]
+    },
+    {
+      "segment": "vb10:18.2",
+      "tokens": [
+        "vossaggapariṇāmiṁ"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R15_ANALYSIS.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/26737bf25261e946326d4e7c13e6a3d92e9d9e04/RESEARCH_METHOD/LKL_WP05_R15_ANALYSIS.md",
+      "blob": "0d62ce03dacca9ae8aa1f2d94344b14c94a1a840",
+      "anchor": "Neither attha nor dhamma"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R14_EFFORT.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/26737bf25261e946326d4e7c13e6a3d92e9d9e04/RESEARCH_METHOD/LKL_WP05_R14_EFFORT.md",
+      "blob": "0fda809f6ac07de9493b65954da07f725ec3bda1",
+      "anchor": "Actual counterexample"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/LKL_WP05_R05_BREATH.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/26737bf25261e946326d4e7c13e6a3d92e9d9e04/RESEARCH_METHOD/LKL_WP05_R05_BREATH.md",
+      "blob": "b3c45b2aa2c6c4016c9da5a88eac2b201efa3daf",
+      "anchor": "dark/light imagery remains creator literary language"
+    },
+    {
+      "id": "B4",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/26737bf25261e946326d4e7c13e6a3d92e9d9e04/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "แยกตัวละคร/สัญลักษณ์ออกจากข้อกล่าวหาในโลกจริง"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/26737bf25261e946326d4e7c13e6a3d92e9d9e04/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Record uncertainty and disagreement"
+    },
+    {
+      "id": "B6",
+      "path": "research/LM-HIST-REL-R16.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/ff12e4d93c8a6f3d35f1b777f7f2634041293f0e/research/LM-HIST-REL-R16.md",
+      "blob": "a5781ff7f68688889102ba8d3f845a3659ef3257",
+      "anchor": "Actual counterexamples and event-specific analysis"
+    }
+  ],
+  "cases": [
+    {
+      "id": "S1",
+      "factor": "sati",
+      "segment": "vb10:2.2",
+      "base": "B2",
+      "action": "Maintain exact source history before correction; R14 preserves actual variant.",
+      "limit": "Data provenance, not spiritual realization."
+    },
+    {
+      "id": "S2",
+      "factor": "dhammavicaya",
+      "segment": "vb10:3.1; 64.1",
+      "base": "B1",
+      "action": "Check cause versus associated factor; R15 contrasts cause/result and meaning.",
+      "limit": "Doctrinal category is not historical causality."
+    },
+    {
+      "id": "S3",
+      "factor": "vīriya",
+      "segment": "vb10:4.1",
+      "base": "B6",
+      "action": "Trace original/translation and draft/final pair without duplicate counts; R16 date variant.",
+      "limit": "No release confirmed."
+    },
+    {
+      "id": "S4",
+      "factor": "pīti",
+      "segment": "vb10:43.2; 70.2",
+      "base": "B3",
+      "action": "Do not impose pleasant feeling on all practice factors; Pāli classifications distinguish associated pleasure/neutrality.",
+      "limit": "No clinical/psychological efficacy inference."
+    },
+    {
+      "id": "S5",
+      "factor": "passaddhi",
+      "segment": "vb10:6.1",
+      "base": "B4",
+      "action": "Use deliberate review pace for literary disputes; avoid labeling real individuals from fictional roles.",
+      "limit": "Craft suggestion not measured outcome."
+    },
+    {
+      "id": "S6",
+      "factor": "samādhi",
+      "segment": "vb10:7.1",
+      "base": "B6",
+      "action": "Keep event and denomination fixed: R16 20 drachmas/deben conditional vs R15 drachmas/kite; equal number not equal unit.",
+      "limit": "No universal conversion."
+    },
+    {
+      "id": "S7",
+      "factor": "upekkhā",
+      "segment": "vb10:8.1;28.2",
+      "base": "B5",
+      "action": "Preserve disagreement, uncertainty and independent review; neutral is not ignoring contrary evidence.",
+      "limit": "Research analogy, no spiritual or mental-state inference."
+    }
+  ],
+  "negative_cases": [
+    {
+      "segment": "vb10:43.2",
+      "observation": "Six other factors may be associated with pleasant or neither-painful-nor-pleasant feeling.",
+      "reject": "All seven necessarily have pleasant feeling."
+    },
+    {
+      "segment": "vb10:64.1;64.4",
+      "observation": "Distinguishes root designation of dhammavicaya from six others associated with root.",
+      "reject": "All seven are roots in same literal sense."
+    },
+    {
+      "segment": "vb10:70.2",
+      "observation": "Pīti factor itself not accompanied by pīti while six others may or may not.",
+      "reject": "A factor label is automatically a relation to itself."
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_SOURCE_AND_COUNTEREXAMPLES",
+      "next": "Noncanonical narrative review and reader test."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_SOURCE_AND_COUNTEREXAMPLES",
+      "next": "Compare Thai and PTS Vb10 interrogative categories."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_SOURCE_AND_COUNTEREXAMPLES",
+      "next": "Keep owner sequence and separate historical/physical mechanisms."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_SOURCE_AND_COUNTEREXAMPLES",
+      "next": "Check scope of factors and relations."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Avoid AI mind inference; independent evaluation."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_SOURCE_AND_COUNTEREXAMPLES",
+      "next": "Compare primary contemplative texts and independently designed clinical studies."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consented local source review."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_SOURCE_AND_COUNTEREXAMPLES",
+      "next": "Review dissent, neutrality and non-harm in actual institutions."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_SOURCE_AND_COUNTEREXAMPLES",
+      "next": "Follow R16 source date and bank release gaps."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Maintain bilingual source IDs and dedup rules."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent material/energy experiments."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent physical cosmology and Earth system data."
+    }
+  ],
+  "limits": "No claim of actual psychological, clinical or spiritual effect. Seven factors doctrinal path context; seven actions are research analogy, not translation. Canon 5/94 unchanged."
+}

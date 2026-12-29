@@ -85,3 +85,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - [WP05 R14](RESEARCH_METHOD/LKL_WP05_R14_EFFORT.md): four right efforts and investigation, six actual corpus method cases and noncanonical craft note.
 
 - [WP05 R15](RESEARCH_METHOD/LKL_WP05_R15_ANALYSIS.md): Vb15 four analytic knowledges and actual Love Money historical case, doctrine and empirical source distinctions.
+
+- [WP05 R16](RESEARCH_METHOD/LKL_WP05_R16_FACTORS.md): Vb10 seven factors and three textual counterexamples, linked to actual method and historical source data.

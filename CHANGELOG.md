@@ -81,3 +81,5 @@
 - 2026-12-29 WP05 R14: Vb8/Vb9 direct textual context and six actual corpus links, noncanonical craft note, CI verifier. Five-book/94 canon unchanged.
 
 - 2026-12-29 WP05 R15: Vb15 contextual categories applied to actual historical oath/receipt source, independent evidence boundaries and pinned cross-repo handoff.
+
+- 2026-12-29 WP05 R16: Vb10 actual factor/association distinctions and historical cross-corpus method; noncanonical craft note, verifier added.
