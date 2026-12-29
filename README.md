@@ -209,3 +209,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R76 [Negative root family scope](RESEARCH_METHOD/LKL_WP05_R76_NEGATIVE_ROOT_SCOPE_COMPARISON.md): six 23-entry distributions and varying same-depth counts; all lanes fixed canon.
 
 - 2026-12-29 WP05 R77 [Negative nutriment/faculty/presence scope](RESEARCH_METHOD/LKL_WP05_R77_NEGATIVE_NUTRIMENT_FACULTY_PRESENCE_SCOPE.md): exact reciprocal rows, abbreviations and same-depth variation; fixed canon/all lanes.
+
+- 2026-12-29 WP05 R78 [Mixed root enumeration](RESEARCH_METHOD/LKL_WP05_R78_MIXED_ROOT_CONDITION_ENUMERATION.md): polarity boundary and nine paired tail scope changes; all lanes fixed canon.

@@ -1,0 +1,257 @@
+{
+  "primary_sources": [
+    {
+      "id": "T1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json",
+      "blob": "fcbd5710cbbf5b351dd450b5465639c12dc562dd",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1150.1",
+      "tokens": [
+        "Noatthipaccayasadisaṁ"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1151.1",
+      "tokens": [
+        "Pañhāvārassa paccanīyagaṇanā"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1153.1",
+      "tokens": [
+        "Hetu sahajāta nissaya atthi avigatanti",
+        "nasampayutte tīṇi"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1154.1",
+      "tokens": [
+        "nasampayutte ekaṁ"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1163.1",
+      "tokens": [
+        "nasampayutte ekaṁ"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1171.1",
+      "tokens": [
+        "Hetādhipati",
+        "naārammaṇe cattāri",
+        "naaññamaññe dve"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "start": 1153,
+      "end": 1161,
+      "counts": [
+        19,
+        18,
+        17,
+        18,
+        18,
+        17,
+        16,
+        17,
+        16
+      ]
+    },
+    {
+      "start": 1162,
+      "end": 1170,
+      "counts": [
+        17,
+        16,
+        15,
+        16,
+        16,
+        15,
+        14,
+        15,
+        14
+      ]
+    },
+    {
+      "start": 1171,
+      "end": 1176,
+      "counts": [
+        16,
+        14,
+        15,
+        15,
+        13,
+        14
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการตัดวงจร"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/565a637322833aafff51cec1ce4aad1c4a153b19/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57",
+      "anchor": "ภพภูมิ 31 ภพ"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "Equanimity is not indifference"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/72a25d5338fb82894e721f16c5402b17416b18f4/RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "blob": "1daa3942f6a61eaae55ead8d412c2d539676287f",
+      "anchor": "Actual conditional variants"
+    },
+    {
+      "id": "B8",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/4a85862139c43ab73ced8ad91e7d593e95fa8cd9/RESEARCH/ATHAN_CONTROL_PEACE_THEORY.md",
+      "blob": "2fbb2159e62281bd6972b2ac6054fa5909ddb9e5",
+      "anchor": "สันติภาพของโลกมาก่อนการก่อสร้าง"
+    },
+    {
+      "id": "B9",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/fadd7a22e9e2ef421b491c6529ba33de5b32abad/research/architecture/README.md",
+      "blob": "6097620bafe0e5d6818c480d5aaf746aeff34df8",
+      "anchor": "S=0 is undefined"
+    },
+    {
+      "id": "B10",
+      "url": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/2bdf3875bc82a049c3d6acd96565936cc3149fd7/research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md",
+      "blob": "872ff03a74c8c188df5337131a1425b626b7f72d",
+      "anchor": "classification does not authorize acceptance, credit or retry"
+    },
+    {
+      "id": "B11",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4993d27ce8cc7bf72de7588daff79083079498c1/research/integration/CROSS_PROJECT_INTEGRATION_R01.md",
+      "blob": "5288f55b92c322d7d174e030a05898401c4f2be2",
+      "anchor": "Research"
+    },
+    {
+      "id": "B15",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b18c2a99bfc42c6c5e5e06304de4d1bc46ef13d4/research/integration/CROSS_PROJECT_INTEGRATION_R02.md",
+      "blob": "b2a2497b69b3d600907069f1e0fe931c575d72b5",
+      "anchor": "Transfer only the"
+    },
+    {
+      "id": "B60",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/42b80984fd3ce6590d702f63ee00a040e377980e/research/LM-HIST-REL-R77.md",
+      "blob": "96bd7c20fc384297b5ef4acd57096f539a994818",
+      "anchor": "conditional differences"
+    },
+    {
+      "id": "B61",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/390d28b3539d2118e8143e0e049de05a33cf2656/RESEARCH_METHOD/LKL_WP05_R77_NEGATIVE_NUTRIMENT_FACULTY_PRESENCE_SCOPE.md",
+      "blob": "e8be66ae3272b4768facd06847373d13e9b969f0",
+      "anchor": "not merely number"
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Book I humor: a character mistakes applause for truth; show correction without humiliation.; LM027 excluded as default evidence in this lane.; next compare presence local summary and its explicit cross-references.; distinguish explicit and referenced cases before expanding condition combinations.; next compare actual immediate adjacency combinations and numerical scope.; inspect decisive support/earlier/later and repetition combination scopes in next block.; check resultant and nutriment/faculty compound local scope.; compare jhāna/path and terminal combinations with exact edition punctuation.; compare presence/non-disappearance complete group and immediate absence/disappearance.; distinguish affirmative vs negative section and count semantics.; trace negative multiple-condition reductions and explicit abbreviated cross-references.; continue negative co-arising root and remaining negative count lists.; continue remaining negative roots and abbreviation boundaries.; next inspect negative counting closure and mixed affirm/negative section.; next object/predominance mixed affirmative/negative root comparisons."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Thai/PTS variants of eight names and Vb17 definitions.; LM027 excluded as default evidence in this lane.; next compare presence local summary and its explicit cross-references.; distinguish explicit and referenced cases before expanding condition combinations.; next compare actual immediate adjacency combinations and numerical scope.; inspect decisive support/earlier/later and repetition combination scopes in next block.; check resultant and nutriment/faculty compound local scope.; compare jhāna/path and terminal combinations with exact edition punctuation.; compare presence/non-disappearance complete group and immediate absence/disappearance.; distinguish affirmative vs negative section and count semantics.; trace negative multiple-condition reductions and explicit abbreviated cross-references.; continue negative co-arising root and remaining negative count lists.; continue remaining negative roots and abbreviation boundaries.; next inspect negative counting closure and mixed affirm/negative section.; next object/predominance mixed affirmative/negative root comparisons."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Preserve Abhidhamma→cosmology→society→religion; no physical equivalence.; LM027 excluded as default evidence in this lane.; next compare presence local summary and its explicit cross-references.; distinguish explicit and referenced cases before expanding condition combinations.; next compare actual immediate adjacency combinations and numerical scope.; inspect decisive support/earlier/later and repetition combination scopes in next block.; check resultant and nutriment/faculty compound local scope.; compare jhāna/path and terminal combinations with exact edition punctuation.; compare presence/non-disappearance complete group and immediate absence/disappearance.; distinguish affirmative vs negative section and count semantics.; trace negative multiple-condition reductions and explicit abbreviated cross-references.; continue negative co-arising root and remaining negative count lists.; continue remaining negative roots and abbreviation boundaries.; next inspect negative counting closure and mixed affirm/negative section.; next object/predominance mixed affirmative/negative root comparisons."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Independent historical and physical evidence only.; LM027 excluded as default evidence in this lane.; next compare presence local summary and its explicit cross-references.; distinguish explicit and referenced cases before expanding condition combinations.; next compare actual immediate adjacency combinations and numerical scope.; inspect decisive support/earlier/later and repetition combination scopes in next block.; check resultant and nutriment/faculty compound local scope.; compare jhāna/path and terminal combinations with exact edition punctuation.; compare presence/non-disappearance complete group and immediate absence/disappearance.; distinguish affirmative vs negative section and count semantics.; trace negative multiple-condition reductions and explicit abbreviated cross-references.; continue negative co-arising root and remaining negative count lists.; continue remaining negative roots and abbreviation boundaries.; next inspect negative counting closure and mixed affirm/negative section.; next object/predominance mixed affirmative/negative root comparisons."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "No sentience or personality inference from the categories.; LM027 excluded as default evidence in this lane.; next compare presence local summary and its explicit cross-references.; distinguish explicit and referenced cases before expanding condition combinations.; next compare actual immediate adjacency combinations and numerical scope.; inspect decisive support/earlier/later and repetition combination scopes in next block.; check resultant and nutriment/faculty compound local scope.; compare jhāna/path and terminal combinations with exact edition punctuation.; compare presence/non-disappearance complete group and immediate absence/disappearance.; distinguish affirmative vs negative section and count semantics.; trace negative multiple-condition reductions and explicit abbreviated cross-references.; continue negative co-arising root and remaining negative count lists.; continue remaining negative roots and abbreviation boundaries.; next inspect negative counting closure and mixed affirm/negative section.; next object/predominance mixed affirmative/negative root comparisons."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Distinguish neutral feeling, equanimity and response; independent clinical evidence.; LM027 excluded as default evidence in this lane.; next compare presence local summary and its explicit cross-references.; distinguish explicit and referenced cases before expanding condition combinations.; next compare actual immediate adjacency combinations and numerical scope.; inspect decisive support/earlier/later and repetition combination scopes in next block.; check resultant and nutriment/faculty compound local scope.; compare jhāna/path and terminal combinations with exact edition punctuation.; compare presence/non-disappearance complete group and immediate absence/disappearance.; distinguish affirmative vs negative section and count semantics.; trace negative multiple-condition reductions and explicit abbreviated cross-references.; continue negative co-arising root and remaining negative count lists.; continue remaining negative roots and abbreviation boundaries.; next inspect negative counting closure and mixed affirm/negative section.; next object/predominance mixed affirmative/negative root comparisons."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary consent and no profile.; LM027 excluded as default evidence in this lane.; next compare presence local summary and its explicit cross-references.; distinguish explicit and referenced cases before expanding condition combinations.; next compare actual immediate adjacency combinations and numerical scope.; inspect decisive support/earlier/later and repetition combination scopes in next block.; check resultant and nutriment/faculty compound local scope.; compare jhāna/path and terminal combinations with exact edition punctuation.; compare presence/non-disappearance complete group and immediate absence/disappearance.; distinguish affirmative vs negative section and count semantics.; trace negative multiple-condition reductions and explicit abbreviated cross-references.; continue negative co-arising root and remaining negative count lists.; continue remaining negative roots and abbreviation boundaries.; next inspect negative counting closure and mixed affirm/negative section.; next object/predominance mixed affirmative/negative root comparisons."
+    },
+    {
+      "lane": 8,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Book III contextual power claims, alternative causes and sources.; LM027 excluded as default evidence in this lane.; next compare presence local summary and its explicit cross-references.; distinguish explicit and referenced cases before expanding condition combinations.; next compare actual immediate adjacency combinations and numerical scope.; inspect decisive support/earlier/later and repetition combination scopes in next block.; check resultant and nutriment/faculty compound local scope.; compare jhāna/path and terminal combinations with exact edition punctuation.; compare presence/non-disappearance complete group and immediate absence/disappearance.; distinguish affirmative vs negative section and count semantics.; trace negative multiple-condition reductions and explicit abbreviated cross-references.; continue negative co-arising root and remaining negative count lists.; continue remaining negative roots and abbreviation boundaries.; next inspect negative counting closure and mixed affirm/negative section.; next object/predominance mixed affirmative/negative root comparisons."
+    },
+    {
+      "lane": 9,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "LM R40 date/account direction before interpretation.; LM027 excluded as default evidence in this lane.; next compare presence local summary and its explicit cross-references.; distinguish explicit and referenced cases before expanding condition combinations.; next compare actual immediate adjacency combinations and numerical scope.; inspect decisive support/earlier/later and repetition combination scopes in next block.; check resultant and nutriment/faculty compound local scope.; compare jhāna/path and terminal combinations with exact edition punctuation.; compare presence/non-disappearance complete group and immediate absence/disappearance.; distinguish affirmative vs negative section and count semantics.; trace negative multiple-condition reductions and explicit abbreviated cross-references.; continue negative co-arising root and remaining negative count lists.; continue remaining negative roots and abbreviation boundaries.; next inspect negative counting closure and mixed affirm/negative section.; next object/predominance mixed affirmative/negative root comparisons."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Book IV symbolic ceiling, non-domination.; LM027 excluded as default evidence in this lane.; next compare presence local summary and its explicit cross-references.; distinguish explicit and referenced cases before expanding condition combinations.; next compare actual immediate adjacency combinations and numerical scope.; inspect decisive support/earlier/later and repetition combination scopes in next block.; check resultant and nutriment/faculty compound local scope.; compare jhāna/path and terminal combinations with exact edition punctuation.; compare presence/non-disappearance complete group and immediate absence/disappearance.; distinguish affirmative vs negative section and count semantics.; trace negative multiple-condition reductions and explicit abbreviated cross-references.; continue negative co-arising root and remaining negative count lists.; continue remaining negative roots and abbreviation boundaries.; next inspect negative counting closure and mixed affirm/negative section.; next object/predominance mixed affirmative/negative root comparisons."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent building materials/structure evidence.; LM027 excluded as default evidence in this lane.; next compare presence local summary and its explicit cross-references.; distinguish explicit and referenced cases before expanding condition combinations.; next compare actual immediate adjacency combinations and numerical scope.; inspect decisive support/earlier/later and repetition combination scopes in next block.; check resultant and nutriment/faculty compound local scope.; compare jhāna/path and terminal combinations with exact edition punctuation.; compare presence/non-disappearance complete group and immediate absence/disappearance.; distinguish affirmative vs negative section and count semantics.; trace negative multiple-condition reductions and explicit abbreviated cross-references.; continue negative co-arising root and remaining negative count lists.; continue remaining negative roots and abbreviation boundaries.; next inspect negative counting closure and mixed affirm/negative section.; next object/predominance mixed affirmative/negative root comparisons."
+    },
+    {
+      "lane": 12,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Realm accounts remain literary/doctrinal, not physical measurements.; LM027 excluded as default evidence in this lane.; next compare presence local summary and its explicit cross-references.; distinguish explicit and referenced cases before expanding condition combinations.; next compare actual immediate adjacency combinations and numerical scope.; inspect decisive support/earlier/later and repetition combination scopes in next block.; check resultant and nutriment/faculty compound local scope.; compare jhāna/path and terminal combinations with exact edition punctuation.; compare presence/non-disappearance complete group and immediate absence/disappearance.; distinguish affirmative vs negative section and count semantics.; trace negative multiple-condition reductions and explicit abbreviated cross-references.; continue negative co-arising root and remaining negative count lists.; continue remaining negative roots and abbreviation boundaries.; next inspect negative counting closure and mixed affirm/negative section.; next object/predominance mixed affirmative/negative root comparisons."
+    }
+  ],
+  "conditions": {
+    "actual_empirical_validation": null,
+    "negative_closure": true,
+    "removed_tail_labels": [
+      "naindriye",
+      "namagge"
+    ]
+  },
+  "limits": [
+    "Source rows enumerate cases with mixed conditions, not measured frequency or causal strength.",
+    "Literary use only as method, no spiritual classification."
+  ]
+}
