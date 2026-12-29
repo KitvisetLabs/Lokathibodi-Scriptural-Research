@@ -110,3 +110,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r39_athan_crosswalk.py
       - name: R40 faculty Yamaka membership and nonidentity
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r40_faculty_yamaka.py
+      - name: Verify R41 worldly-event and response distinctions
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r41_worldly_conditions.py

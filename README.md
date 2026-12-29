@@ -135,3 +135,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R39: [Athan Control, sacred ceiling and KC peace-first source crosswalk](RESEARCH_METHOD/LKL_WP05_R39_ATHAN_CROSSWALK.md); 12 clauses/30 checks, seven exact public anchors and 12 lanes; canon unchanged.
 
 - 2026-12-29 WP05 R40: [Indriyayamaka faculty membership and equanimity distinction](RESEARCH_METHOD/LKL_WP05_R40_FACULTY_YAMAKA.md); 70 clauses, 122 checks, 22 ordered labels, seven anchors and 12 lanes; canon unchanged.
+
+- 2026-12-29 WP05 R41 [Worldly events versus response](RESEARCH_METHOD/LKL_WP05_R41_WORLDLY_CONDITIONS.md): AN8.5/6 exact eight occurrences, Vb17 contextual definitions; seven corpus links, twelve lanes, no worldly outcome spiritual ranking; canon unchanged.

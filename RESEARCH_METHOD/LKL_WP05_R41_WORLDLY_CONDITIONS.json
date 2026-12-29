@@ -1,0 +1,368 @@
+{
+  "primary_sources": [
+    {
+      "id": "T1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an8/an8.5_root-pli-ms.json",
+      "blob": "819d0801e49920780dd760edc4e3958983a7923d",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an8/an8.6_root-pli-ms.json",
+      "blob": "0bba2cffdcb679fbb039e3af0d2602d8c4416be6",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T3",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb17_root-pli-ms.json",
+      "blob": "ee7453dbc37d9db8ad0bb82014ee9edca3f41ab5",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "T1",
+      "segment": "an8.5:1.3",
+      "tokens": [
+        "Lābho",
+        "alābho",
+        "yaso",
+        "ayaso",
+        "nindā",
+        "pasaṁsā",
+        "sukhañca",
+        "dukkhañca"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:1.3",
+      "tokens": [
+        "Lābho",
+        "alābho",
+        "yaso",
+        "ayaso",
+        "nindā",
+        "pasaṁsā",
+        "sukhañca",
+        "dukkhañca"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:2.1",
+      "tokens": [
+        "uppajjati",
+        "lābhopi",
+        "alābhopi",
+        "yasopi",
+        "ayasopi",
+        "nindāpi",
+        "pasaṁsāpi",
+        "sukhampi",
+        "dukkhampi"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:2.2",
+      "tokens": [
+        "uppajjati",
+        "lābhopi",
+        "alābhopi",
+        "yasopi",
+        "ayasopi",
+        "nindāpi",
+        "pasaṁsāpi",
+        "sukhampi",
+        "dukkhampi"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:4.1",
+      "tokens": [
+        "cittaṁ pariyādāya"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:6.1",
+      "tokens": [
+        "cittaṁ na pariyādāya"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:4.2",
+      "tokens": [
+        "anurujjhati",
+        "paṭivirujjhati"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:6.2",
+      "tokens": [
+        "nānurujjhati",
+        "nappaṭivirujjhati"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:4.3",
+      "tokens": [
+        "anurujjhati",
+        "paṭivirujjhati"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:6.3",
+      "tokens": [
+        "nānurujjhati",
+        "nappaṭivirujjhati"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:4.4",
+      "tokens": [
+        "anurujjhati",
+        "paṭivirujjhati"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:6.4",
+      "tokens": [
+        "nānurujjhati",
+        "nappaṭivirujjhati"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:4.5",
+      "tokens": [
+        "anurujjhati",
+        "paṭivirujjhati"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.6:6.5",
+      "tokens": [
+        "nānurujjhati",
+        "nappaṭivirujjhati"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb17:45.2",
+      "tokens": [
+        "Lābhasakkārasilokasannissito",
+        "pāpiccho",
+        "āmisaṁ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb17:69.2",
+      "tokens": [
+        "Lābhasakkārasilokaṁ",
+        "micchāsaṅkappo"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb17:76.2",
+      "tokens": [
+        "paralābhasakkāra",
+        "issā"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb17:77.3",
+      "tokens": [
+        "āvāsamacchariyaṁ",
+        "kulamacchariyaṁ",
+        "lābhamacchariyaṁ",
+        "vaṇṇamacchariyaṁ",
+        "dhammamacchariyaṁ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb17:166.3",
+      "tokens": [
+        "pubbe katahetū",
+        "sabbaṁ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb17:166.5",
+      "tokens": [
+        "issaranimmānahetū",
+        "sabbaṁ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb17:166.7",
+      "tokens": [
+        "ahetu appaccayā",
+        "sabbaṁ"
+      ]
+    }
+  ],
+  "ordered_count": 8,
+  "paired_responses": 4,
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการตัดวงจร"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "แยกตัวละคร/สัญลักษณ์ออกจากข้อกล่าวหาในโลกจริง"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/LKL_WP05_R39_ATHAN_CROSSWALK.md",
+      "blob": "e462a9d68b81b7da10179c59b711c1865520b132",
+      "anchor": "Peace is first priority"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "Equanimity is not indifference"
+    },
+    {
+      "id": "B6",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/61c7fe591246971cfa57317142f4bd464a6899a2/research/LM-COMMON-CORPUS-29-R01.md",
+      "blob": "d1585ed33028946d42816b54603a10a45fb12dca",
+      "anchor": "Owner designated"
+    },
+    {
+      "id": "B7",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/010aebbd558a695327b3e9e4d0bfab83ffc514ee/research/LM-HIST-REL-R40.md",
+      "blob": "6885a842c4e9f35a157de56f6b92217a81cfccc2",
+      "anchor": "Do not add as unique collection"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "analysis": "Worldly events same list, response differs (AN8.6); Book IV climax cannot demonstrate that an external loss indicates spiritual failure."
+    },
+    {
+      "base": "B2",
+      "analysis": "Vb17 envy at others' gain is a specific doctrinal definition; use fictional conflict rather than labeling real actors."
+    },
+    {
+      "base": "B3",
+      "analysis": "Both groups encounter praise and blame, so Athan ceiling cannot infer character or karmic status from favorable outcome."
+    },
+    {
+      "base": "B4",
+      "analysis": "Vb17:166 reports three totalizing positions, not a universal explanatory validation; keep alternative causes open."
+    },
+    {
+      "base": "B5",
+      "analysis": "AN8.6 distinguishes knowing change from assent/rejection; equanimity does not erase evidence or remedy duties."
+    },
+    {
+      "base": "B6",
+      "analysis": "Shared LM-029 sacred ceiling as symbolic creator model; examine conditional event and calculation boundaries, not prediction of spiritual worth."
+    },
+    {
+      "base": "B7",
+      "analysis": "PF272 actual receipt/withdrawal ambiguity is historical; revise inventory hypothesis instead of reading administrative gain or loss as a person's spiritual condition."
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_WORLDLY_EVENTS_RESPONSE_DISTINCTION",
+      "next": "Book I humor: a character mistakes applause for truth; show correction without humiliation."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_WORLDLY_EVENTS_RESPONSE_DISTINCTION",
+      "next": "Thai/PTS variants of eight names and Vb17 definitions."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_WORLDLY_EVENTS_RESPONSE_DISTINCTION",
+      "next": "Preserve Abhidhamma→cosmology→society→religion; no physical equivalence."
+    },
+    {
+      "lane": 4,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent historical and physical evidence only."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No sentience or personality inference from the categories."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_WORLDLY_EVENTS_RESPONSE_DISTINCTION",
+      "next": "Distinguish neutral feeling, equanimity and response; independent clinical evidence."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary consent and no profile."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_WORLDLY_EVENTS_RESPONSE_DISTINCTION",
+      "next": "Book III contextual power claims, alternative causes and sources."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_WORLDLY_EVENTS_RESPONSE_DISTINCTION",
+      "next": "LM R40 date/account direction before interpretation."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_WORLDLY_EVENTS_RESPONSE_DISTINCTION",
+      "next": "Book IV symbolic ceiling, non-domination."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent building materials/structure evidence."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Realm accounts remain literary/doctrinal, not physical measurements."
+    }
+  ],
+  "canon": "5 books/94 chapters unchanged",
+  "limits": [
+    "No event→person spiritual ranking",
+    "No doctrine as proof of sacred power",
+    "No assumption of unique cause or historical transfer",
+    "No new chapters"
+  ]
+}
