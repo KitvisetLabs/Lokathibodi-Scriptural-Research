@@ -299,3 +299,5 @@
 - 2026-12-30 WP05 R123 [Adjacent kamma variant](RESEARCH_METHOD/LKL_WP05_R123_ADJACENT_KAMMA_VARIANT_COLLATION.md): prior direct printed views collated with PTS adjacent reading and K count.
 
 - 2026-12-30 WP05 R124 [Commentary and Vipākattika](RESEARCH_METHOD/LKL_WP05_R124_COMMENTARY_SCOPE_AND_VIPAKATTIKA.md): actual CST commentary grouping and resultant triad source, not disputed count resolution.
+
+- 2026-12-30 WP05 R125 [Negative resultant scope](RESEARCH_METHOD/LKL_WP05_R125_VIPAKATTIKA_NEGATIVE_SCOPE.md): 23/20 displayed positive/negative count clauses and paired scope.

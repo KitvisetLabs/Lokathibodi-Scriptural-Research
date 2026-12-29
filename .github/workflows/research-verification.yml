@@ -278,3 +278,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R123_ADJACENT_KAMMA_VARIANT_COLLATION.py
       - name: Verify R124 commentary and resultant triad
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R124_COMMENTARY_SCOPE_AND_VIPAKATTIKA.py
+      - name: Verify R125 negative resultant triad
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R125_VIPAKATTIKA_NEGATIVE_SCOPE.py
