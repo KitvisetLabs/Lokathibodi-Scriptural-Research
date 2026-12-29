@@ -170,3 +170,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r69_adjacency_support_combinations.py
       - name: Verify R70 decisive support arising combinations
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r70_decisive_arising_combinations.py
+      - name: Verify R71 result nutriment faculty combinations
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r71_result_nutriment_faculty.py

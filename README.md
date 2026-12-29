@@ -195,3 +195,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R69 [Adjacency/co-arising support combinations](RESEARCH_METHOD/LKL_WP05_R69_ADJACENCY_COARISING_SUPPORT_COMBINATIONS.md): exact swapped label parallels and subset counts; all lanes, fixed canon.
 
 - 2026-12-29 WP05 R70 [Decisive support/arising combinations](RESEARCH_METHOD/LKL_WP05_R70_DECISIVE_SUPPORT_ARISING_COMBINATIONS.md): pair/compound scope and chronological distinctions; all lanes fixed canon.
+
+- 2026-12-29 WP05 R71 [Result/nutriment/faculty combinations](RESEARCH_METHOD/LKL_WP05_R71_RESULT_NUTRIMENT_FACULTY_COMBINATIONS.md): 14/11/14 pair scopes, exact parallels and textual spacing; all lanes fixed canon.
