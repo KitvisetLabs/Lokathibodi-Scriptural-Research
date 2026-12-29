@@ -44,3 +44,6 @@
 ## 2026-12-29 — WP05 primary-text packet R02
 - Added four pinned/source-version records, eight segment-located provisional doctrinal observations and 12 checked textual enumeration counts (Dhammasaṅgaṇī, Vibhaṅga 18 and DN 27; historical translation comparison for DN27 §20–21).
 - Added reproducible structural check, lane statuses and next source-comparison tasks; preserved canon, narrative purpose and doctrinal/empirical boundary.
+
+## 2026-12-29 — WP05 R03 / clarified creator scope
+- Creator clarified that Abhidhamma integrates with all existing foundation corpus, not a standalone topic. Added source-specific crosswalk and a provisional multi-segment 31-realm Pāli atlas plus six cross-text deva calendar/lifespan rows and aggregate arithmetic. Levels of textual doctrine, empirical evidence and literary interpretation remain distinct; canon unchanged.

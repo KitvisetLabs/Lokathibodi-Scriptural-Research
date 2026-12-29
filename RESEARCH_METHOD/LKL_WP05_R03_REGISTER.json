@@ -1,0 +1,1320 @@
+{
+  "packet": "LKL-WP05-R03-REALM",
+  "date": "2026-12-29",
+  "input_repo_head": "b860165d150d8bfe80dd74ebf09d741d8eaec8e1",
+  "status": "WORKING_TEXTUAL_INDEX_NOT_EMPIRICAL_COSMOLOGY",
+  "sources": [
+    {
+      "id": "VB18",
+      "title": "Vibhaṅga 18",
+      "creator": "Ancient Pāli canonical texts transmitted in Theravāda tradition; SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 (ms) digital root edition",
+      "version": "suttacentral/bilara-data published commit 995417f177901d74fd036aca3903cb9f1deff02b",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb18_root-pli-ms.json",
+      "blob": "68ab8e3ebb1f9bc7d6db7f45f6c72cd4e56ee07c",
+      "rights": "Pāli canonical source; Bilara LICENSE.md and https://suttacentral.net/licensing distinguish CC0 for supported translations and third-party rights. Original locator map/structural arithmetic only; no relicense or training corpus.",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "AN842",
+      "title": "Aṅguttara Nikāya 8.42 — Vitthatūposatha",
+      "creator": "Ancient Pāli canonical texts transmitted in Theravāda tradition; SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 (ms) digital root edition",
+      "version": "suttacentral/bilara-data published commit 995417f177901d74fd036aca3903cb9f1deff02b",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an8/an8.42_root-pli-ms.json",
+      "blob": "76ffa62c01733aaf6f59c7270b508cb632379ee1",
+      "rights": "Pāli canonical source; Bilara LICENSE.md and https://suttacentral.net/licensing distinguish CC0 for supported translations and third-party rights. Original locator map/structural arithmetic only; no relicense or training corpus.",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "PED-KOTI",
+      "title": "Pali-English Dictionary, koṭi entry",
+      "creator": "T.W. Rhys Davids and William Stede, Pali Text Society",
+      "version": "1921–1925 historical dictionary, digitized copy; entry koṭi",
+      "url": "https://www.abhidhamma.com/Pali_English_Dictionary_RhysDavids.pdf#page=437",
+      "rights": "Historical dictionary, cited lexical numeric interpretation; scan/reprint terms not audited; no reproduction.",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "atlas": {
+    "note": "Candidate 31-name index assembled from multiple segments, not a single list asserted by Vb18. Grouping is a provisional textual research hypothesis, realm claims religious/doctrinal, not astronomical or empirical. Labels are working normalized Pāli stems, not authorized literary chapter names.",
+    "group_counts": {
+      "kāma": 11,
+      "rūpa": 16,
+      "arūpa": 4
+    },
+    "rows": [
+      {
+        "id": "LKL-REALM-01",
+        "name": "niraya",
+        "group": "kāma",
+        "source": "VB18",
+        "segments": [
+          "vb18:167.2",
+          "vb18:114.2"
+        ],
+        "stem": "niraya",
+        "qualifier": "Bounded by Avīci in 167.2; lower beings named in rebirth enumeration, not a consolidated 31-list."
+      },
+      {
+        "id": "LKL-REALM-02",
+        "name": "tiracchāna",
+        "group": "kāma",
+        "source": "VB18",
+        "segments": [
+          "vb18:114.2"
+        ],
+        "stem": "tiracchān",
+        "qualifier": "Lower category named in rebirth enumeration, not a consolidated 31-list."
+      },
+      {
+        "id": "LKL-REALM-03",
+        "name": "peta",
+        "group": "kāma",
+        "source": "VB18",
+        "segments": [
+          "vb18:114.2"
+        ],
+        "stem": "petāna",
+        "qualifier": "Lower category named in rebirth enumeration, not a consolidated 31-list."
+      },
+      {
+        "id": "LKL-REALM-04",
+        "name": "asura",
+        "group": "kāma",
+        "source": "VB18",
+        "segments": [
+          "vb18:114.2"
+        ],
+        "stem": "asurā",
+        "qualifier": "Lower category named in rebirth enumeration, not a consolidated 31-list."
+      },
+      {
+        "id": "LKL-REALM-05",
+        "name": "manussa",
+        "group": "kāma",
+        "source": "VB18",
+        "segments": [
+          "vb18:180.1",
+          "vb18:114.2"
+        ],
+        "stem": "manuss",
+        "qualifier": "Human category; 114.2 is more specific first-aeon humans."
+      },
+      {
+        "id": "LKL-REALM-06",
+        "name": "cātumahārājikā",
+        "group": "kāma",
+        "source": "VB18",
+        "segments": [
+          "vb18:181.1"
+        ],
+        "stem": "cātumahārājik",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-07",
+        "name": "tāvatiṁsā",
+        "group": "kāma",
+        "source": "VB18",
+        "segments": [
+          "vb18:182.1"
+        ],
+        "stem": "tāvatiṁs",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-08",
+        "name": "yāmā",
+        "group": "kāma",
+        "source": "VB18",
+        "segments": [
+          "vb18:183.1"
+        ],
+        "stem": "yām",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-09",
+        "name": "tusitā",
+        "group": "kāma",
+        "source": "VB18",
+        "segments": [
+          "vb18:184.1"
+        ],
+        "stem": "tusit",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-10",
+        "name": "nimmānaratī",
+        "group": "kāma",
+        "source": "VB18",
+        "segments": [
+          "vb18:185.1"
+        ],
+        "stem": "nimmānarat",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-11",
+        "name": "paranimmitavasavattī",
+        "group": "kāma",
+        "source": "VB18",
+        "segments": [
+          "vb18:186.1"
+        ],
+        "stem": "paranimmitavasavatt",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-12",
+        "name": "brahmapārisajjā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:189.2"
+        ],
+        "stem": "brahmapārisajj",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-13",
+        "name": "brahmapurohitā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:190.2"
+        ],
+        "stem": "brahmapurohit",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-14",
+        "name": "mahābrahmā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:191.2"
+        ],
+        "stem": "mahābrahm",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-15",
+        "name": "parittābhā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:192.2"
+        ],
+        "stem": "parittābh",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-16",
+        "name": "appamāṇābhā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:193.2"
+        ],
+        "stem": "appamāṇābh",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-17",
+        "name": "ābhassarā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:194.2"
+        ],
+        "stem": "ābhassar",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-18",
+        "name": "parittasubhā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:195.2"
+        ],
+        "stem": "parittasubh",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-19",
+        "name": "appamāṇasubhā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:196.2"
+        ],
+        "stem": "appamāṇasubh",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-20",
+        "name": "subhakiṇhā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:197.2"
+        ],
+        "stem": "subhakiṇh",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-21",
+        "name": "asaññasattā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:198.1"
+        ],
+        "stem": "asaññasatt",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-22",
+        "name": "vehapphalā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:198.1"
+        ],
+        "stem": "vehapphal",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-23",
+        "name": "avihā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:200.1"
+        ],
+        "stem": "avih",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-24",
+        "name": "atappā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:201.1"
+        ],
+        "stem": "atapp",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-25",
+        "name": "sudassā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:202.1"
+        ],
+        "stem": "sudassā",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-26",
+        "name": "sudassī",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:203.1"
+        ],
+        "stem": "sudassī",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-27",
+        "name": "akaniṭṭhā",
+        "group": "rūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:204.1"
+        ],
+        "stem": "akaniṭṭh",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-28",
+        "name": "ākāsānañcāyatanūpagā",
+        "group": "arūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:205.1"
+        ],
+        "stem": "ākāsānañcāyatanūpag",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-29",
+        "name": "viññāṇañcāyatanūpagā",
+        "group": "arūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:206.1"
+        ],
+        "stem": "viññāṇañcāyatanūpag",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-30",
+        "name": "ākiñcaññāyatanūpagā",
+        "group": "arūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:207.1"
+        ],
+        "stem": "ākiñcaññāyatanūpag",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      },
+      {
+        "id": "LKL-REALM-31",
+        "name": "nevasaññānāsaññāyatanūpagā",
+        "group": "arūpa",
+        "source": "VB18",
+        "segments": [
+          "vb18:208.1"
+        ],
+        "stem": "nevasaññānāsaññāyatanūpag",
+        "qualifier": "Named textual category; not a measured place or confirmed realm."
+      }
+    ],
+    "excluded_category": {
+      "name": "apariyāpanna",
+      "segments": [
+        "vb18:173.2",
+        "vb18:174.2"
+      ],
+      "reason": "Text distinguishes included three categories and non-included paths, fruits and unconditioned element; do not label as fourth spatial realm."
+    }
+  },
+  "time_comparison": {
+    "status": "TEXTUAL_AND_ARITHMETIC_ONLY",
+    "convention": "Numeric koṭi interpretation 10^7, vassasatasahassa=100000; source dictionary cited. Not measured lifespans or physical time dilation.",
+    "rows": [
+      {
+        "realm": "cātumahārājikā",
+        "vb_segments": [
+          "vb18:181.2",
+          "vb18:181.3",
+          "vb18:181.4",
+          "vb18:181.5",
+          "vb18:181.7"
+        ],
+        "an_segments": [
+          "an8.42:4.1",
+          "an8.42:4.2",
+          "an8.42:4.3",
+          "an8.42:4.4"
+        ],
+        "human_years_per_deva_day": 50,
+        "days_per_month": 30,
+        "months_per_year": 12,
+        "deva_years": 500,
+        "day_token": "paññāsa vassāni",
+        "lifespan_token": "pañca vassasatāni",
+        "cross_text_day_match": true,
+        "cross_text_lifespan_match": true,
+        "calendar_normalized_match": true,
+        "derived_human_years": 9000000,
+        "declared_total_as_interpreted": 9000000,
+        "arithmetic_match": true
+      },
+      {
+        "realm": "tāvatiṁsā",
+        "vb_segments": [
+          "vb18:182.2",
+          "vb18:182.3",
+          "vb18:182.4",
+          "vb18:182.5",
+          "vb18:182.7"
+        ],
+        "an_segments": [
+          "an8.42:5.1",
+          "an8.42:5.2",
+          "an8.42:5.3",
+          "an8.42:5.4"
+        ],
+        "human_years_per_deva_day": 100,
+        "days_per_month": 30,
+        "months_per_year": 12,
+        "deva_years": 1000,
+        "day_token": "vassasat",
+        "lifespan_token": "vassasahassaṁ",
+        "cross_text_day_match": true,
+        "cross_text_lifespan_match": true,
+        "calendar_normalized_match": true,
+        "derived_human_years": 36000000,
+        "declared_total_as_interpreted": 36000000,
+        "arithmetic_match": true
+      },
+      {
+        "realm": "yāmā",
+        "vb_segments": [
+          "vb18:183.2",
+          "vb18:183.3",
+          "vb18:183.4",
+          "vb18:183.5",
+          "vb18:183.7"
+        ],
+        "an_segments": [
+          "an8.42:6.1",
+          "an8.42:6.2",
+          "an8.42:6.3",
+          "an8.42:6.4"
+        ],
+        "human_years_per_deva_day": 200,
+        "days_per_month": 30,
+        "months_per_year": 12,
+        "deva_years": 2000,
+        "day_token": "dve vassasatāni",
+        "lifespan_token": "dve vassasahassāni",
+        "cross_text_day_match": true,
+        "cross_text_lifespan_match": true,
+        "calendar_normalized_match": true,
+        "derived_human_years": 144000000,
+        "declared_total_as_interpreted": 144000000,
+        "arithmetic_match": true
+      },
+      {
+        "realm": "tusitā",
+        "vb_segments": [
+          "vb18:184.2",
+          "vb18:184.3",
+          "vb18:184.4",
+          "vb18:184.5",
+          "vb18:184.7"
+        ],
+        "an_segments": [
+          "an8.42:7.1",
+          "an8.42:7.2",
+          "an8.42:7.3",
+          "an8.42:7.4"
+        ],
+        "human_years_per_deva_day": 400,
+        "days_per_month": 30,
+        "months_per_year": 12,
+        "deva_years": 4000,
+        "day_token": "cattāri vassasatāni",
+        "lifespan_token": "cattāri vassasahassāni",
+        "cross_text_day_match": true,
+        "cross_text_lifespan_match": true,
+        "calendar_normalized_match": true,
+        "derived_human_years": 576000000,
+        "declared_total_as_interpreted": 576000000,
+        "arithmetic_match": true
+      },
+      {
+        "realm": "nimmānaratī",
+        "vb_segments": [
+          "vb18:185.2",
+          "vb18:185.3",
+          "vb18:185.4",
+          "vb18:185.5",
+          "vb18:185.7"
+        ],
+        "an_segments": [
+          "an8.42:8.1",
+          "an8.42:8.2",
+          "an8.42:8.3",
+          "an8.42:8.4"
+        ],
+        "human_years_per_deva_day": 800,
+        "days_per_month": 30,
+        "months_per_year": 12,
+        "deva_years": 8000,
+        "day_token": "aṭṭha vassasatāni",
+        "lifespan_token": "aṭṭha vassasahassāni",
+        "cross_text_day_match": true,
+        "cross_text_lifespan_match": true,
+        "calendar_normalized_match": true,
+        "derived_human_years": 2304000000,
+        "declared_total_as_interpreted": 2304000000,
+        "arithmetic_match": true
+      },
+      {
+        "realm": "paranimmitavasavattī",
+        "vb_segments": [
+          "vb18:186.2",
+          "vb18:186.3",
+          "vb18:186.4",
+          "vb18:186.5",
+          "vb18:186.7"
+        ],
+        "an_segments": [
+          "an8.42:9.1",
+          "an8.42:9.2",
+          "an8.42:9.3",
+          "an8.42:9.4"
+        ],
+        "human_years_per_deva_day": 1600,
+        "days_per_month": 30,
+        "months_per_year": 12,
+        "deva_years": 16000,
+        "day_token": "soḷasa vassasatāni",
+        "lifespan_token": "soḷasa vassasahassāni",
+        "cross_text_day_match": true,
+        "cross_text_lifespan_match": true,
+        "calendar_normalized_match": true,
+        "derived_human_years": 9216000000,
+        "declared_total_as_interpreted": 9216000000,
+        "arithmetic_match": true
+      }
+    ],
+    "declared_aggregate_segments": [
+      "vb18:188.1",
+      "vb18:188.2",
+      "vb18:188.3"
+    ],
+    "declared_aggregate_interpreted": 12285000000,
+    "sum_derived": 12285000000
+  },
+  "claims": [
+    {
+      "id": "L03-R03-01",
+      "source": "VB18",
+      "segments": [
+        "vb18:166.1",
+        "vb18:167.2",
+        "vb18:169.2",
+        "vb18:171.2",
+        "vb18:173.2",
+        "vb18:174.2"
+      ],
+      "label": "DOCTRINAL",
+      "observation": "Text labels three domains and separately defines not-included dhammas; not a fourth location."
+    },
+    {
+      "id": "L03-R03-02",
+      "source": "VB18",
+      "segments": [
+        "vb18:175.2",
+        "vb18:175.3",
+        "vb18:176.2",
+        "vb18:177.2",
+        "vb18:178.2"
+      ],
+      "label": "DOCTRINAL",
+      "observation": "Text distinguishes designation of gods (royal persons), rebirth gods, and purified (arahants); not an equation of political rulers with literal celestial beings."
+    },
+    {
+      "id": "L03-R03-03",
+      "source": "AN842",
+      "segments": [
+        "an8.42:3.2",
+        "an8.42:3.3",
+        "an8.42:3.5",
+        "an8.42:4.5"
+      ],
+      "label": "DOCTRINAL",
+      "observation": "Discourse contrasts sovereignty/wealth of sixteen countries with eightfold observance and describes potential rebirth. Normative textual matter, not proof of outcome or actual history."
+    },
+    {
+      "id": "L03-R03-04",
+      "source": "VB18",
+      "segments": [
+        "vb18:209.1",
+        "vb18:209.4",
+        "vb18:210.2",
+        "vb18:210.3",
+        "vb18:211.4",
+        "vb18:212.4"
+      ],
+      "label": "DOCTRINAL",
+      "observation": "After lifespan enumerations text emphasizes no permanent existence and cultivation of liberation, not eternal celestial attainment."
+    }
+  ],
+  "lanes": [
+    {
+      "lane": 1,
+      "status": "PARTIAL_TEXTUAL_OR_BOUNDARY_ONLY",
+      "next": "Keep Book II themes only and no title changes."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_PRIMARY_TEXT",
+      "next": "Compare alternate Pāli editions / source variant apparatus and translation contexts."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_PRIMARY_TEXT",
+      "next": "Full cross-tradition atlas and L03-Q005 primary visual/text history, not presumed literal."
+    },
+    {
+      "lane": 4,
+      "status": "PARTIAL_TEXTUAL_OR_BOUNDARY_ONLY",
+      "next": "Distinguish doctrinal categories from philosophy of mind and physical time."
+    },
+    {
+      "lane": 5,
+      "status": "OPEN",
+      "next": "No AI consciousness implementation/test."
+    },
+    {
+      "lane": 6,
+      "status": "PARTIAL_TEXTUAL_OR_BOUNDARY_ONLY",
+      "next": "Compare primary ethics/meditation teachings; no clinical inference."
+    },
+    {
+      "lane": 7,
+      "status": "OPEN",
+      "next": "Consented local Isan oral-history source work; no data collected."
+    },
+    {
+      "lane": 8,
+      "status": "PARTIAL_TEXTUAL_OR_BOUNDARY_ONLY",
+      "next": " Study institutional/ethical comparisons with real primary sources."
+    },
+    {
+      "lane": 9,
+      "status": "PARTIAL_TEXTUAL_OR_BOUNDARY_ONLY",
+      "next": "WP12 historical case dossiers like Love Money 1225 tax case, not doctrinal historical chronology."
+    },
+    {
+      "lane": 10,
+      "status": "OPEN",
+      "next": "No digital identity implementation."
+    },
+    {
+      "lane": 11,
+      "status": "OPEN",
+      "next": "No material or energy test."
+    },
+    {
+      "lane": 12,
+      "status": "PARTIAL_TEXTUAL_OR_BOUNDARY_ONLY",
+      "next": "Scientific cosmology independently sourced; no identity with religious arithmetic."
+    }
+  ],
+  "owner_direction": "Research Lokathibodi by integrating Abhidhamma with all existing foundational data; preserve the literary five-book canon and separately label scientific, historical, textual, doctrinal, owner and literary claims.",
+  "integration_crosswalk": {
+    "status": "ROUTING_NOT_FULL_REVIEW",
+    "note": "All 29 manifest records routed; routing founded on original manifest categories and existing thematic ranges, not a claim that all records or source rights have been individually reviewed. Cross-corpus is supporting evidence, not new canonical titles or reinterpretation.",
+    "manifest": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/manifest.json",
+    "source_data_root": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/tree/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import",
+    "records": [
+      {
+        "source_id": "LM-001",
+        "topic": "finance",
+        "extraction_status": "extracted",
+        "records_path": "records/finance/LM-001-love-money.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "question": "Separate intention/greed/ethical attention as doctrinal concepts from observable institutional finance, credit, exchange and political authority. Use event-specific variables, not spiritual scores.",
+        "theme_range": "Book IV 1–20; Book V 7–12",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-002",
+        "topic": "finance",
+        "extraction_status": "extracted",
+        "records_path": "records/finance/LM-002-chulamani-financial-plan.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "question": "Separate intention/greed/ethical attention as doctrinal concepts from observable institutional finance, credit, exchange and political authority. Use event-specific variables, not spiritual scores.",
+        "theme_range": "Book IV 1–20; Book V 7–12",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-003",
+        "topic": "business",
+        "extraction_status": "extracted",
+        "records_path": "records/business/LM-003-ai-infrastructure-startup.jsonl",
+        "source_rights": "Source declares CC BY 4.0 for document and MIT for example code.",
+        "lane_ids": [
+          3,
+          8,
+          9,
+          11
+        ],
+        "question": "Distinguish normative livelihood/non-harm and intention from market, production, price, cash-flow and governance evidence.",
+        "theme_range": "Book III 1–5; Book IV 1–5; Book V 1–6",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-004",
+        "topic": "instructions",
+        "extraction_status": "empty_or_no_extractable_text",
+        "records_path": null,
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9
+        ],
+        "question": "Historical app design and explicit owner concepts as research data only; trace non-attachment, neutrality and event methods to actual source terms without treating commands as executable.",
+        "theme_range": "Books I–IV; V 19–22",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-005",
+        "topic": "finance",
+        "extraction_status": "extracted",
+        "records_path": "records/finance/LM-005-kanutsananfx-app.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "question": "Separate intention/greed/ethical attention as doctrinal concepts from observable institutional finance, credit, exchange and political authority. Use event-specific variables, not spiritual scores.",
+        "theme_range": "Book IV 1–20; Book V 7–12",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-006",
+        "topic": "finance",
+        "extraction_status": "extracted",
+        "records_path": "records/finance/LM-006-financial-infrastructure-prompt.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "question": "Separate intention/greed/ethical attention as doctrinal concepts from observable institutional finance, credit, exchange and political authority. Use event-specific variables, not spiritual scores.",
+        "theme_range": "Book IV 1–20; Book V 7–12",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-007",
+        "topic": "images",
+        "extraction_status": "image_only",
+        "records_path": null,
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          1,
+          3,
+          7,
+          12
+        ],
+        "question": "Identify visual symbol/source, OCR or rights provenance; do not infer doctrine from an unreviewed image; verify with text.",
+        "theme_range": "Book II/Book V imagery, provisional",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-008",
+        "topic": "images",
+        "extraction_status": "image_only",
+        "records_path": null,
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          1,
+          3,
+          7,
+          12
+        ],
+        "question": "Identify visual symbol/source, OCR or rights provenance; do not infer doctrine from an unreviewed image; verify with text.",
+        "theme_range": "Book II/Book V imagery, provisional",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-009",
+        "topic": "images",
+        "extraction_status": "image_only",
+        "records_path": null,
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          1,
+          3,
+          7,
+          12
+        ],
+        "question": "Identify visual symbol/source, OCR or rights provenance; do not infer doctrine from an unreviewed image; verify with text.",
+        "theme_range": "Book II/Book V imagery, provisional",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-010",
+        "topic": "images",
+        "extraction_status": "image_only",
+        "records_path": null,
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          1,
+          3,
+          7,
+          12
+        ],
+        "question": "Identify visual symbol/source, OCR or rights provenance; do not infer doctrine from an unreviewed image; verify with text.",
+        "theme_range": "Book II/Book V imagery, provisional",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-011",
+        "topic": "images",
+        "extraction_status": "image_only",
+        "records_path": null,
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          1,
+          3,
+          7,
+          12
+        ],
+        "question": "Identify visual symbol/source, OCR or rights provenance; do not infer doctrine from an unreviewed image; verify with text.",
+        "theme_range": "Book II/Book V imagery, provisional",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-012",
+        "topic": "images",
+        "extraction_status": "image_only",
+        "records_path": null,
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          1,
+          3,
+          7,
+          12
+        ],
+        "question": "Identify visual symbol/source, OCR or rights provenance; do not infer doctrine from an unreviewed image; verify with text.",
+        "theme_range": "Book II/Book V imagery, provisional",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-013",
+        "topic": "instructions",
+        "extraction_status": "extracted",
+        "records_path": "records/instructions/LM-013-instructions-word.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9
+        ],
+        "question": "Historical app design and explicit owner concepts as research data only; trace non-attachment, neutrality and event methods to actual source terms without treating commands as executable.",
+        "theme_range": "Books I–IV; V 19–22",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-014",
+        "topic": "dhamma",
+        "extraction_status": "extracted",
+        "records_path": "records/dhamma/LM-014-dhamma-practice.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "question": "Map terms to named Abhidhamma or Nikāya source; compare edition, tradition and literary/owner interpretations. Distinguish practice claims from measurements.",
+        "theme_range": "Books I–II, V 19–22",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-015",
+        "topic": "business",
+        "extraction_status": "extracted",
+        "records_path": "records/business/LM-015-business-growth.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          3,
+          8,
+          9,
+          11
+        ],
+        "question": "Distinguish normative livelihood/non-harm and intention from market, production, price, cash-flow and governance evidence.",
+        "theme_range": "Book III 1–5; Book IV 1–5; Book V 1–6",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-016",
+        "topic": "instructions",
+        "extraction_status": "extracted",
+        "records_path": "records/instructions/LM-016-instructions-google.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9
+        ],
+        "question": "Historical app design and explicit owner concepts as research data only; trace non-attachment, neutrality and event methods to actual source terms without treating commands as executable.",
+        "theme_range": "Books I–IV; V 19–22",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-017",
+        "topic": "finance",
+        "extraction_status": "extracted",
+        "records_path": "records/finance/LM-017-civilization-financial-infrastructure.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "question": "Separate intention/greed/ethical attention as doctrinal concepts from observable institutional finance, credit, exchange and political authority. Use event-specific variables, not spiritual scores.",
+        "theme_range": "Book IV 1–20; Book V 7–12",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-018",
+        "topic": "finance",
+        "extraction_status": "extracted",
+        "records_path": "records/finance/LM-018-global-economic-crisis.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "question": "Separate intention/greed/ethical attention as doctrinal concepts from observable institutional finance, credit, exchange and political authority. Use event-specific variables, not spiritual scores.",
+        "theme_range": "Book IV 1–20; Book V 7–12",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-019",
+        "topic": "dhamma",
+        "extraction_status": "extracted",
+        "records_path": "records/dhamma/LM-019-navakovada.jsonl",
+        "source_rights": "Third-party edition; source-specific publication rights retained; not Apache-2.0.",
+        "lane_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "question": "Map terms to named Abhidhamma or Nikāya source; compare edition, tradition and literary/owner interpretations. Distinguish practice claims from measurements.",
+        "theme_range": "Books I–II, V 19–22",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-020",
+        "topic": "dhamma",
+        "extraction_status": "extracted",
+        "records_path": "records/dhamma/LM-020-wasana-barami.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "question": "Map terms to named Abhidhamma or Nikāya source; compare edition, tradition and literary/owner interpretations. Distinguish practice claims from measurements.",
+        "theme_range": "Books I–II, V 19–22",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-021",
+        "topic": "methods",
+        "extraction_status": "extracted",
+        "records_path": "records/methods/LM-021-lottery-method.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "question": "Distinguish Paṭṭhāna conditionality/textual categories from case-specific operational equations and causal evidence. No gambling execution, divination guarantees, or supernatural scoring.",
+        "theme_range": "Book II 15–18; Book IV 16–20",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-022",
+        "topic": "media",
+        "extraction_status": "extracted",
+        "records_path": "records/media/LM-022-love-money-youtube.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          1,
+          3,
+          7,
+          9,
+          10
+        ],
+        "question": "Index public source/date and theme, distinguish reported statements, literary teaching and independently checked claims; no assumption transcript complete.",
+        "theme_range": "Books II–IV; scope provisional",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-023",
+        "topic": "media",
+        "extraction_status": "extracted",
+        "records_path": "records/media/LM-023-black-sheep-youtube.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          1,
+          3,
+          7,
+          9,
+          10
+        ],
+        "question": "Index public source/date and theme, distinguish reported statements, literary teaching and independently checked claims; no assumption transcript complete.",
+        "theme_range": "Books II–IV; scope provisional",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-024",
+        "topic": "dhamma",
+        "extraction_status": "extracted",
+        "records_path": "records/dhamma/LM-024-chanting-manual.jsonl",
+        "source_rights": "Third-party edition; source-specific publication rights retained; not Apache-2.0.",
+        "lane_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "question": "Map terms to named Abhidhamma or Nikāya source; compare edition, tradition and literary/owner interpretations. Distinguish practice claims from measurements.",
+        "theme_range": "Books I–II, V 19–22",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-025",
+        "topic": "business",
+        "extraction_status": "extracted",
+        "records_path": "records/business/LM-025-trade-innovation.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          3,
+          8,
+          9,
+          11
+        ],
+        "question": "Distinguish normative livelihood/non-harm and intention from market, production, price, cash-flow and governance evidence.",
+        "theme_range": "Book III 1–5; Book IV 1–5; Book V 1–6",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-026",
+        "topic": "agriculture",
+        "extraction_status": "extracted",
+        "records_path": "records/agriculture/LM-026-pangola-grass.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          3,
+          8,
+          9,
+          11,
+          12
+        ],
+        "question": "Evaluate livelihood ethics and non-harm as normative comparison with field data and measured agriculture/materials; do not treat scripture as trial evidence.",
+        "theme_range": "Book V 1–6",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-027",
+        "topic": "dhamma",
+        "extraction_status": "extracted_needs_encoding_repair",
+        "records_path": "records/dhamma/LM-027-visuddhimagga.jsonl",
+        "source_rights": "Third-party edition; source-specific publication rights retained; not Apache-2.0.",
+        "lane_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "question": "Map terms to named Abhidhamma or Nikāya source; compare edition, tradition and literary/owner interpretations. Distinguish practice claims from measurements.",
+        "theme_range": "Books I–II, V 19–22",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-028",
+        "topic": "methods",
+        "extraction_status": "extracted",
+        "records_path": "records/methods/LM-028-event-equation.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "question": "Distinguish Paṭṭhāna conditionality/textual categories from case-specific operational equations and causal evidence. No gambling execution, divination guarantees, or supernatural scoring.",
+        "theme_range": "Book II 15–18; Book IV 16–20",
+        "review": "ROUTED_NOT_COMPLETE"
+      },
+      {
+        "source_id": "LM-029",
+        "topic": "methods",
+        "extraction_status": "extracted",
+        "records_path": "records/methods/LM-029-sacred-ceiling-equation.jsonl",
+        "source_rights": "Source-specific terms retained; not blanket Apache-2.0.",
+        "lane_ids": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "question": "Distinguish Paṭṭhāna conditionality/textual categories from case-specific operational equations and causal evidence. No gambling execution, divination guarantees, or supernatural scoring.",
+        "theme_range": "Book II 15–18; Book IV 16–20",
+        "review": "ROUTED_NOT_COMPLETE"
+      }
+    ],
+    "seven_books": [
+      {
+        "name": "Dhammasaṅgaṇī",
+        "source": "https://github.com/suttacentral/bilara-data/tree/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ds",
+        "status": "review begun: triads in R02"
+      },
+      {
+        "name": "Vibhaṅga",
+        "source": "https://github.com/suttacentral/bilara-data/tree/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb",
+        "status": "review begun: chapter 18 realm categories in R02/R03"
+      },
+      {
+        "name": "Dhātukathā",
+        "source": "https://github.com/suttacentral/bilara-data/tree/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/dt",
+        "status": "next compare relational categories and elements"
+      },
+      {
+        "name": "Puggalapaññatti",
+        "source": "https://github.com/suttacentral/bilara-data/tree/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/pp",
+        "status": "next study conventional person designations without scoring people"
+      },
+      {
+        "name": "Kathāvatthu",
+        "source": "https://github.com/suttacentral/bilara-data/tree/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/kv",
+        "status": "next compare competing doctrinal interpretations and argument boundaries"
+      },
+      {
+        "name": "Yamaka",
+        "source": "https://github.com/suttacentral/bilara-data/tree/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya",
+        "status": "next study pairs and text-defined inference domains"
+      },
+      {
+        "name": "Paṭṭhāna",
+        "source": "https://github.com/suttacentral/bilara-data/tree/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana",
+        "status": "next classify conditional relations, not physical universal causal claims"
+      }
+    ],
+    "lokathibodi_base_map": [
+      {
+        "path": "BOOKS/BOOK-01/OUTLINE.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/BOOKS/BOOK-01/OUTLINE.md",
+        "question": "textual concepts (mind, feeling, formation, conditions); do not equate with particle physics",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "BOOKS/BOOK-02/OUTLINE.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/BOOKS/BOOK-02/OUTLINE.md",
+        "question": "realm taxonomy, doctrine vs project four-body and karmic-mirror vocabulary; provisional atlas",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "BOOKS/BOOK-03/OUTLINE.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/BOOKS/BOOK-03/OUTLINE.md",
+        "question": "ethical classification, greed/delusion, social influence and institutional evidence; no stereotyping",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "BOOKS/BOOK-04/OUTLINE.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/BOOKS/BOOK-04/OUTLINE.md",
+        "question": "conditions as doctrinal comparison, event-specific institutional/capital models as independent evidence",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "BOOKS/BOOK-05/OUTLINE.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/BOOKS/BOOK-05/OUTLINE.md",
+        "question": "non-clinging, generosity and liberation as narrative end; technical systems separately validated",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "PHILOSOPHY/CORE_PRINCIPLES.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/PHILOSOPHY/CORE_PRINCIPLES.md",
+        "question": "creator purpose/human self-discovery, non-attachment, non-domination; compare named primary sources",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+        "question": "distinguish first-person philosophical account, computational function and empirical consciousness evidence",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+        "question": "Brahmavihāra and restraint; governance evidence must be separate",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "BUDDHIST_STUDIES/NON_ATTACHMENT_AND_PRACTICE.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/BUDDHIST_STUDIES/NON_ATTACHMENT_AND_PRACTICE.md",
+        "question": "study Abhidhamma terminology and Pāli discourses; no clinical or paranormal inference",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "KETSKAEW_CHULAMANI/REAL_WORLD_DESIGN_RESEARCH.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/KETSKAEW_CHULAMANI/REAL_WORLD_DESIGN_RESEARCH.md",
+        "question": "literary/doctrinal meaning versus real structural, water, energy, accessibility, safety and peace evidence",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "RESEARCH_METHOD/LOVE_MONEY_CROSS_CORPUS_BRIDGE.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/RESEARCH_METHOD/LOVE_MONEY_CROSS_CORPUS_BRIDGE.md",
+        "question": "source-located interdisciplinary claim routing beyond financial advice",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "RESEARCH_METHOD/LKL_WP05_R02.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/RESEARCH_METHOD/LKL_WP05_R02.md",
+        "question": "pinned Abhidhamma and DN27 taxonomy, textual narrative sequence, prior checks",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "GLOSSARY.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/GLOSSARY.md",
+        "question": "provisional terminology requiring source-based distinctions and variant review",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "MASTER_RESEARCH_PLAN.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/MASTER_RESEARCH_PLAN.md",
+        "question": "maintain existing 12-lane support and evidence boundaries",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      },
+      {
+        "path": "BOOKS/CHAPTER_REGISTER.md",
+        "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b860165d150d8bfe80dd74ebf09d741d8eaec8e1/BOOKS/CHAPTER_REGISTER.md",
+        "question": "known thematic ranges only, no invented chapter titles",
+        "review": "PROPOSED_ABHIDHAMMA_INTEGRATION_NOT_COMPLETED"
+      }
+    ]
+  }
+}

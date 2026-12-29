@@ -56,3 +56,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 5. Build balanced AI consciousness and mind-philosophy dossiers.
 6. Review Cantillon literature and Book V technology claims.
 7. Start WP-19 with an owner-approved architectural requirements matrix and technical/site due diligence in the dedicated Ketskaew repository.\n8. Integrate cross-lane findings and update the status at each milestone.
+
+## Latest — WP05 R03, corpus integration
+[Primary text packet and handoff](RESEARCH_METHOD/LKL_WP05_R03.md) · [register](RESEARCH_METHOD/LKL_WP05_R03_REGISTER.json). 31 candidate realm names and six textual calendar/lifespan comparisons; 25 textual/arithmetic checks are doctrine-only. All 29 Love Money manifest entries and 15 local foundation files now routed, seven Abhidhamma books staged and 12 lane next tasks identified. Corpus routing is not full review. Next execute source-by-source review and textual collation before making historical or empirical claims.

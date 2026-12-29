@@ -59,3 +59,6 @@ No source corpus is relicensed by this connection. For relevant external researc
 5. Record question ID, input/source/version/rights, method, result, limits, alternative findings, canon boundary and next independently executable task. Update [Research Status](../RESEARCH_STATUS.md) so new human or AI contributors can start without hidden chat history.
 
 **Acceptance:** a new researcher can reproduce the scope map from the cited original files, explain why literary purpose and human self-discovery are central, state the exact five-book structure and Lane 3 sequence, separate source doctrine/literary symbolism from testable claims, and identify an unfinished research task without changing canon.
+
+## Owner clarification — 2026-12-29 15:03 ICT
+The creator clarified the goal: research คัมภีร์โลกาธิบดี by integrating พระอภิธรรม with **all the existing foundation information in the project**, not studying it as a separate lane in isolation. [WP05 R03](LKL_WP05_R03.md) now maps 15 actual base files, seven Abhidhamma books, 29 Love Money source IDs, five canonical books and 12 research lanes. It routes further work, not completion of all underlying reviews. Distinguish textual canonical doctrine, literary interpretation, empirical observations and unverified claims. Preserve the fixed Lane 3 sequence and the five-book/94-chapter work.

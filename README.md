@@ -55,3 +55,6 @@ Physical engineering of a real-world Ketskaew Chulamani facility belongs in [Ket
 
 ## License
 Original materials that the relevant rights holder is authorized to license are under [Apache License 2.0](LICENSE), SPDX Apache-2.0. Third-party texts, translations, quotations, images and datasets retain their own rights; see [NOTICE](NOTICE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Latest creator-directed Abhidhamma integration
+[WP05 R03 primary textual collation and foundation-corpus crosswalk](RESEARCH_METHOD/LKL_WP05_R03.md) integratesพระอภิธรรม as the lens across all existing foundation data. It routes 29 Love Money source IDs, 15 local foundation files, seven Abhidhamma books and all 12 lanes. This is a research working index, not a replacement for the canonical five books/94 chapters.
