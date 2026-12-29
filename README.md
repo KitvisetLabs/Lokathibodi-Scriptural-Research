@@ -62,3 +62,6 @@ Original materials that the relevant rights holder is authorized to license are 
 - [WP05 R04 actual Abhidhamma passage-to-base mapping](RESEARCH_METHOD/LKL_WP05_R04.md): 16 doctrinal passage IDs and 11 verified base file anchors including all five outlines. Creator-directed integration across the portfolio; textual proof is not empirical evidence.
 
 - [WP05 R05: sixteen-step textual comparison](RESEARCH_METHOD/LKL_WP05_R05_BREATH.md), concrete Book I Abhidhamma integration; no canon modification.
+
+## Research verification workflow
+The read-only [research verification workflow](.github/workflows/research-verification.yml) parses JSON, compiles verifier syntax and executes R02–R05 against source blobs checked by the existing scripts. It uses immutable source commits and pinned checkout. A successful run establishes textual/structural checks only; it does not establish scientific claims or validate publication rights. See Actions for actual status.

@@ -1,0 +1,42 @@
+name: Research textual verification
+
+on:
+  push:
+    paths:
+      - 'RESEARCH_METHOD/**'
+      - '.github/workflows/research-verification.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  textual-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout exact run commit
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Validate JSON and Python syntax
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          for p in Path("RESEARCH_METHOD").glob("*.json"):
+              json.loads(p.read_text(encoding="utf-8"))
+          for p in Path("RESEARCH_METHOD").glob("verify_*.py"):
+              compile(p.read_text(encoding="utf-8"), str(p), "exec")
+          print("Research JSON parsed and verifier Python syntax compiled.")
+          PY
+      - name: R02 pinned Vibhaṅga enumeration checks
+        run: |
+          curl --fail --silent --show-error --max-time 30 --retry 2 "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb18_root-pli-ms.json" --output "$RUNNER_TEMP/vb18.json"
+          python3 RESEARCH_METHOD/verify_lkl_wp05_r02.py "$RUNNER_TEMP/vb18.json"
+      - name: R03 pinned realm text checks
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r03.py
+      - name: R04 pinned source and base anchors
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r04.py
+      - name: R05 breath textual checks
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r05_breath.py
