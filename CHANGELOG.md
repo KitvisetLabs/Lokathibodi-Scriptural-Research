@@ -231,3 +231,5 @@
 - 2026-12-29 WP05 R89 [Mixed faculty compound abbreviation](RESEARCH_METHOD/LKL_WP05_R89_MIXED_FACULTY_COMPOUND_ABBREVIATION.md): 23 printed matches, explicit variant and scope.
 
 - 2026-12-29 WP05 R90 [Mixed faculty root closure](RESEARCH_METHOD/LKL_WP05_R90_MIXED_FACULTY_ROOT_CLOSURE.md): six abbreviated vs six full exact counterparts.
+
+- 2026-12-29 WP05 R91 [Mixed jhāna root scope](RESEARCH_METHOD/LKL_WP05_R91_MIXED_JHANA_ROOT_SCOPE.md): 22 printed counterparts and one specific omission.
