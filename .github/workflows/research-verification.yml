@@ -160,3 +160,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r64_repetition_karma_result_timing.py
       - name: Verify R65 nutriment faculty factor scopes
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r65_nutriment_faculty_factor_scope.py
+      - name: Verify R66 association scope
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r66_association_scope.py
