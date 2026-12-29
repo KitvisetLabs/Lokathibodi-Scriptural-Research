@@ -1,0 +1,12 @@
+# WP05 R100 — electronic PTS edition root-label variant
+
+[PTS Tikapaṭṭhāna Part II electronic transcription](https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/3_abh/patti2pu.htm), C.A.F. Rhys Davids 1922 (reprint 1988), Dhammakaya Foundation input 1989–1996; GRETIL version 2016-03-29. Actual retrieved UTF-8 HTML bytes 624,246, SHA256 `f77187ac15306a22062135887ba584c961ec7a54b1a26ad238cbdfb6db2128dc`. Source notice copyright PTS and Dhammakaya Foundation 2015, CC BY-SA 4.0, scholarly-use notice and recommendation to compare print before quotation. Only short root labels and original comparative analysis here. [Bilara Mahāsaṅgīti Pāli](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json) and [VRI CST Roman XML](https://github.com/VipassanaTech/tipitaka-xml/blob/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m7.mul.xml), noncommercial research only; exact blob/retrieval from R98. No source XML redistributed or commercial permission inferred.
+
+| locus | Bilara | CST (zero-based p index) | PTS e-text printed-page marker |
+|---|---|---|---|
+| decisive support mixed sequence | 1274: atthi–vigata | 2173: atthi–vigata | 210: natthi–vigata |
+| repetition mixed sequence | 1291: natthi–vigata | 2196: natthi–vigata | 211: natthi–vigata |
+
+The PTS p210 reading is an actual competing **negative** root label, while p211 agrees. Both PTS passages show the initial abbreviated count Na-H 3 followed by ellipsis; the full negative tails are explicitly printed only in Bilara/CST and must not be imputed to PTS. R98 found exact full normalized matches between CST and Bilara but this third electronic edition supplies a real contrast. No original printed-page image or independent manuscript checked yet; no edition genealogy inferred; no majority-vote emendation. Preserve both labels and exact edition IDs, escalate genuine printed witness comparison as a tractable next research question.
+
+Book I literary direction: a diligent scholar accepts that three visible editions need not agree and resists the temptation to silently 'fix' the odd one; keep warm humor rather than ridicule. Book II doctrine and Book IV peace-first symbolism, never empirical evidence of spiritual authority or physics. Five books/94 chapters unchanged, 12 lanes and Lane3 Abhidhamma→cosmology→society→religion retained. Next print p210–211 comparison and continue inverse enumeration after1617.

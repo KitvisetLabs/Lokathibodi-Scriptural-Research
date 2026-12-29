@@ -228,3 +228,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r98_cst_alternate_collation.py
       - name: Verify R99 inverse support roots
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r99_inverse_support_roots.py
+      - name: Verify R100 PTS electronic root variant
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r100_pts_root_variant.py

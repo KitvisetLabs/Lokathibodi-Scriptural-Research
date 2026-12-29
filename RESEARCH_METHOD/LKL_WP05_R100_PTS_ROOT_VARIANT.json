@@ -1,0 +1,216 @@
+{
+  "primary_sources": [
+    {
+      "id": "T1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json",
+      "blob": "fcbd5710cbbf5b351dd450b5465639c12dc562dd",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "cst": {
+    "creator": "Vipassana Research Institute (CST/Tipitaka.org), VipassanaTech repository",
+    "version": "368198042ea8930862b72d6eff36d6df12444563",
+    "url": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m7.mul.xml",
+    "blob": "49222d5e4554a1ffc4399e4b38d51fb97e13bb65",
+    "bytes": 1850114,
+    "encoding": "UTF-16",
+    "rights_url": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/README.md",
+    "rights_blob": "aaf80bb4304b0f383e8e1ea5bd37868f8d0cd74a",
+    "rights": "Freely available non-commercial use, attribution to VRI; not open-source license or commercial reuse permission. Research-only live comparison; no copied XML, no commercial release.",
+    "independent_manuscript_witness": null
+  },
+  "pts": {
+    "creator": "C.A.F. Rhys Davids, Pali Text Society 1922 Part II; Dhammakaya Foundation input 1989–1996; GRETIL 2016-03-29",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/3_abh/patti2pu.htm",
+    "sha256": "f77187ac15306a22062135887ba584c961ec7a54b1a26ad238cbdfb6db2128dc",
+    "bytes": 624246,
+    "rights": "GRETIL notice PTS and Dhammakaya Foundation copyright 2015, CC BY-SA 4.0; scholarly purposes notice; recommends print comparison. Short textual root identifiers and original comparison, no text republication.",
+    "printed_page_verified": false
+  },
+  "comparisons": [
+    {
+      "bilara": 1274,
+      "cst_index": 2173,
+      "pts_page": 210,
+      "bilara_cst_label": "atthi",
+      "pts_label": "natthi",
+      "pts_visible_count": 3,
+      "full_tail_comparison": false
+    },
+    {
+      "bilara": 1291,
+      "cst_index": 2196,
+      "pts_page": 211,
+      "bilara_cst_label": "natthi",
+      "pts_label": "natthi",
+      "pts_visible_count": 3,
+      "full_tail_comparison": false
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการตัดวงจร"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/565a637322833aafff51cec1ce4aad1c4a153b19/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57",
+      "anchor": "ภพภูมิ 31 ภพ"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "Equanimity is not indifference"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/72a25d5338fb82894e721f16c5402b17416b18f4/RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "blob": "1daa3942f6a61eaae55ead8d412c2d539676287f",
+      "anchor": "Actual conditional variants"
+    },
+    {
+      "id": "B8",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/4a85862139c43ab73ced8ad91e7d593e95fa8cd9/RESEARCH/ATHAN_CONTROL_PEACE_THEORY.md",
+      "blob": "2fbb2159e62281bd6972b2ac6054fa5909ddb9e5",
+      "anchor": "สันติภาพของโลกมาก่อนการก่อสร้าง"
+    },
+    {
+      "id": "B9",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/fadd7a22e9e2ef421b491c6529ba33de5b32abad/research/architecture/README.md",
+      "blob": "6097620bafe0e5d6818c480d5aaf746aeff34df8",
+      "anchor": "S=0 is undefined"
+    },
+    {
+      "id": "B10",
+      "url": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/2bdf3875bc82a049c3d6acd96565936cc3149fd7/research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md",
+      "blob": "872ff03a74c8c188df5337131a1425b626b7f72d",
+      "anchor": "classification does not authorize acceptance, credit or retry"
+    },
+    {
+      "id": "B11",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4993d27ce8cc7bf72de7588daff79083079498c1/research/integration/CROSS_PROJECT_INTEGRATION_R01.md",
+      "blob": "5288f55b92c322d7d174e030a05898401c4f2be2",
+      "anchor": "Research"
+    },
+    {
+      "id": "B15",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b18c2a99bfc42c6c5e5e06304de4d1bc46ef13d4/research/integration/CROSS_PROJECT_INTEGRATION_R02.md",
+      "blob": "b2a2497b69b3d600907069f1e0fe931c575d72b5",
+      "anchor": "Transfer only the"
+    },
+    {
+      "id": "B99",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/40be610ebf8a753c422219399185f9f8e0be787a/RESEARCH_METHOD/LKL_WP05_R97_INVERSE_ROOT_COUNTS.md",
+      "blob": "fd3857e3c2b790be2ec42f2f21ca3798846e34ff",
+      "anchor": "explicit printed"
+    },
+    {
+      "id": "B100",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/433cfeb795ea5add3cb688b9bde055cbc378191e/research/LM-HIST-REL-R97.md",
+      "blob": "8703537685b7d22a204bc1e734ebb5e9f94a6515",
+      "anchor": "No per-aroura rent calculation"
+    },
+    {
+      "id": "B101",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/2214fa3ac71b22f0541e04a8adb5e86a5c245e64/RESEARCH_METHOD/LKL_WP05_R98_CST_ALTERNATE_COLLATION.md",
+      "blob": "3f8dbce8abf2ecf03d6465707788d421d2a11d09",
+      "anchor": "Shared irregularities"
+    },
+    {
+      "id": "B102",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/2214fa3ac71b22f0541e04a8adb5e86a5c245e64/RESEARCH_METHOD/LKL_WP05_R98_CST_ALTERNATE_COLLATION.md",
+      "blob": "3f8dbce8abf2ecf03d6465707788d421d2a11d09",
+      "anchor": "Shared irregularities"
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Retain competing readings in each edition; seek original 1922 print page 210/211 and any independent manuscript, not a majority vote. Previous inverse enumeration and lane purpose retained."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Retain competing readings in each edition; seek original 1922 print page 210/211 and any independent manuscript, not a majority vote. Previous inverse enumeration and lane purpose retained."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Retain competing readings in each edition; seek original 1922 print page 210/211 and any independent manuscript, not a majority vote. Previous inverse enumeration and lane purpose retained."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Retain competing readings in each edition; seek original 1922 print page 210/211 and any independent manuscript, not a majority vote. Previous inverse enumeration and lane purpose retained."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Retain competing readings in each edition; seek original 1922 print page 210/211 and any independent manuscript, not a majority vote. Previous inverse enumeration and lane purpose retained."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Retain competing readings in each edition; seek original 1922 print page 210/211 and any independent manuscript, not a majority vote. Previous inverse enumeration and lane purpose retained."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Retain competing readings in each edition; seek original 1922 print page 210/211 and any independent manuscript, not a majority vote. Previous inverse enumeration and lane purpose retained."
+    },
+    {
+      "lane": 8,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Retain competing readings in each edition; seek original 1922 print page 210/211 and any independent manuscript, not a majority vote. Previous inverse enumeration and lane purpose retained."
+    },
+    {
+      "lane": 9,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Retain competing readings in each edition; seek original 1922 print page 210/211 and any independent manuscript, not a majority vote. Previous inverse enumeration and lane purpose retained."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Retain competing readings in each edition; seek original 1922 print page 210/211 and any independent manuscript, not a majority vote. Previous inverse enumeration and lane purpose retained."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Retain competing readings in each edition; seek original 1922 print page 210/211 and any independent manuscript, not a majority vote. Previous inverse enumeration and lane purpose retained."
+    },
+    {
+      "lane": 12,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Retain competing readings in each edition; seek original 1922 print page 210/211 and any independent manuscript, not a majority vote. Previous inverse enumeration and lane purpose retained."
+    }
+  ],
+  "conditions": {
+    "actual_empirical_validation": null,
+    "independent_manuscript_witness": null,
+    "printed_edition_verified": false,
+    "source_emendation": false
+  },
+  "limits": [
+    "Electronic PTS transcription differs in one root token. PTS local shorthand Na-H 3 ellipsis does not print full negative tail; no reconstructed rows.",
+    "No conclusion about original reading or lineage independence. No doctrine as empirical evidence."
+  ]
+}
