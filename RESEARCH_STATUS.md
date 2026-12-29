@@ -65,3 +65,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R05 — concrete book I textual case
 [Sixteen-step breath collation](RESEARCH_METHOD/LKL_WP05_R05_BREATH.md) directly compares MN118 and Vb7 Abhidhamma and Sutta portions: 32 token/reprise, 12 category-link and four supramundane context checks. Canon unchanged; next compare translations/commentaries, not claim clinical/physical effects.
+
+## WP05 R06 — person designation and identity boundary
+[Packet](RESEARCH_METHOD/LKL_WP05_R06_PERSON.md) · [register](RESEARCH_METHOD/LKL_WP05_R06_PERSON.json). Three new Pāli files from Kathāvatthu and Puggalapaññatti, six enumeration counts, eight exact tokens and six foundation anchors; advances Lane 5 and 10 conceptually without asserting machine consciousness or assigning human status. Canon unchanged; all twelve lane status/handoffs preserved.

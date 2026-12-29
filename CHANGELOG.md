@@ -53,3 +53,6 @@
 
 ## 2026-12-29 — WP05 R05 breath case
 - Read the sixteen primary MN118 breath steps and repeated categorizations, linked Vb7 Sutta and Abhidhamma portions with explicit context differences; no literary or empirical equivalence claimed.
+
+## 2026-12-29 — WP05 R06
+- Three new primary Pāli source files from two further Abhidhamma books; person debate/classification, six named enumerations and six actual foundation anchors, including Book V identity framing. CI verifier included; no physical or ontological conclusion from text.

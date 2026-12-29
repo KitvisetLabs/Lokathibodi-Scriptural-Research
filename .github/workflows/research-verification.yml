@@ -40,3 +40,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r04.py
       - name: R05 breath textual checks
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r05_breath.py
+      - name: R06 person designation and base anchors
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r06_person.py

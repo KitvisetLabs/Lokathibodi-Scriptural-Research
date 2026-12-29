@@ -65,3 +65,5 @@ Original materials that the relevant rights holder is authorized to license are 
 
 ## Research verification workflow
 The read-only [research verification workflow](.github/workflows/research-verification.yml) parses JSON, compiles verifier syntax and executes R02–R05 against source blobs checked by the existing scripts. It uses immutable source commits and pinned checkout. A successful run establishes textual/structural checks only; it does not establish scientific claims or validate publication rights. See Actions for actual status.
+
+- [WP05 R06](RESEARCH_METHOD/LKL_WP05_R06_PERSON.md): person designation and canonical debate integrated with actual AI philosophy and digital identity base items. R06 added to read-only research CI.
