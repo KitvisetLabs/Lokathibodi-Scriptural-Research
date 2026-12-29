@@ -83,3 +83,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - [WP05 R13](RESEARCH_METHOD/LKL_WP05_R13_VARIANT.md): replicated Vb6 fourth-case variant comparison across actual MS, PTS/GRETIL, Thai digital root and distinct traditional commentary.
 
 - [WP05 R14](RESEARCH_METHOD/LKL_WP05_R14_EFFORT.md): four right efforts and investigation, six actual corpus method cases and noncanonical craft note.
+
+- [WP05 R15](RESEARCH_METHOD/LKL_WP05_R15_ANALYSIS.md): Vb15 four analytic knowledges and actual Love Money historical case, doctrine and empirical source distinctions.

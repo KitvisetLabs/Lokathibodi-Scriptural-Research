@@ -58,3 +58,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r13_variant.py
       - name: R14 right effort and actual corpus anchors
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r14_effort.py
+      - name: R15 analytic knowledge and historical cross-corpus anchors
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r15_analysis.py

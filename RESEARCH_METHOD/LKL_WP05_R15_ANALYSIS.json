@@ -1,0 +1,238 @@
+{
+  "packet": "LKL-WP05-R15",
+  "input": "466c6a5e7feaefd803c6545e0a6475dd76e669e2",
+  "primary": {
+    "id": "VB15",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb15_root-pli-ms.json",
+    "blob": "66eb536c83c8b63a625f04ed014f032e34248d48",
+    "creator": "Mahāsaṅgīti canonical Pāli; SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supported translations CC0, separate third-party rights; short terms and independent paraphrases only."
+  },
+  "pinned_rows": [
+    {
+      "segment": "vb15:1.2",
+      "tokens": [
+        "atthapaṭisambhidā",
+        "dhammapaṭisambhidā",
+        "niruttipaṭisambhidā",
+        "paṭibhānapaṭisambhidā"
+      ]
+    },
+    {
+      "segment": "vb15:1.3",
+      "tokens": [
+        "Atthe ñāṇaṁ",
+        "dhamme ñāṇaṁ",
+        "dhammaniruttābhilāpe",
+        "ñāṇesu ñāṇaṁ"
+      ]
+    },
+    {
+      "segment": "vb15:3.3",
+      "tokens": [
+        "Hetumhi",
+        "hetuphale",
+        "dhammapaṭisambhidā",
+        "atthapaṭisambhidā"
+      ]
+    },
+    {
+      "segment": "vb15:8.3",
+      "tokens": [
+        "suttaṁ",
+        "geyyaṁ",
+        "jātakaṁ",
+        "vedallaṁ"
+      ]
+    },
+    {
+      "segment": "vb15:8.5",
+      "tokens": [
+        "bhāsitassa atthaṁ jānāti"
+      ]
+    },
+    {
+      "segment": "vb15:11.6",
+      "tokens": [
+        "vipāke",
+        "atthapaṭisambhidā",
+        "niruttiyā"
+      ]
+    },
+    {
+      "segment": "vb15:11.8",
+      "tokens": [
+        "ñāṇesu ñāṇaṁ"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R14_EFFORT.md",
+      "anchor": "Actual counterexample",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/466c6a5e7feaefd803c6545e0a6475dd76e669e2/RESEARCH_METHOD/LKL_WP05_R14_EFFORT.md",
+      "blob": "0fda809f6ac07de9493b65954da07f725ec3bda1"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R12_KNOWLEDGE.md",
+      "anchor": "received sources",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/466c6a5e7feaefd803c6545e0a6475dd76e669e2/RESEARCH_METHOD/LKL_WP05_R12_KNOWLEDGE.md",
+      "blob": "89958dc1aedb278cd1e4090fea940db89ee71c1a"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/LKL_WP05_R13_VARIANT.md",
+      "anchor": "actual alternative editions",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/466c6a5e7feaefd803c6545e0a6475dd76e669e2/RESEARCH_METHOD/LKL_WP05_R13_VARIANT.md",
+      "blob": "cc14b5a25bf3209a8d3d2f9fe92412ad14ba1b44"
+    },
+    {
+      "id": "B4",
+      "path": "MASTER_RESEARCH_PLAN.md",
+      "anchor": "political economy and social systems",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/466c6a5e7feaefd803c6545e0a6475dd76e669e2/MASTER_RESEARCH_PLAN.md",
+      "blob": "8844a4583a9b8d552a707c3d53b78abcdd86d1c7"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "anchor": "Record uncertainty and disagreement",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/466c6a5e7feaefd803c6545e0a6475dd76e669e2/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83"
+    },
+    {
+      "id": "B6",
+      "path": "research/LM-HIST-REL-R15.md",
+      "anchor": "Document-local quantitative result",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/5764637127f21a747063ffa6d1eb27057620d6fd/research/LM-HIST-REL-R15.md",
+      "blob": "d1579798f8984210d4273bd66ec21cffe11379f2"
+    }
+  ],
+  "cases": [
+    {
+      "id": "C1",
+      "category": "dhamma",
+      "locator": "vb15:3.3; 8.3",
+      "base": [
+        "B2",
+        "B6"
+      ],
+      "case": "LM R15 oath is an obligation source, not fiscal implementation. Received source and alleged cause/condition distinct.",
+      "result": "No demonstrated causal connection."
+    },
+    {
+      "id": "C2",
+      "category": "attha",
+      "locator": "vb15:3.3; 8.5; 11.6",
+      "base": [
+        "B4",
+        "B6"
+      ],
+      "case": "Later receipt has same-document parallel denominations; documented assertion differs from oath outcome. 2000/100=20 local ratio only.",
+      "result": "Actual prior documentary arithmetic; no universal conversion."
+    },
+    {
+      "id": "C3",
+      "category": "nirutti",
+      "locator": "vb15:1.3; 11.6",
+      "base": [
+        "B3",
+        "B6"
+      ],
+      "case": "Oath Greek transcription displays 24 versus English 23; metadata 24, Demotic 23. Preserve independent word/numeral readings as in R13.",
+      "result": "Actual cross-corpus negative example."
+    },
+    {
+      "id": "C4",
+      "category": "paṭibhāna",
+      "locator": "vb15:1.3; 11.8",
+      "base": [
+        "B1",
+        "B5"
+      ],
+      "case": "Review knowledge about knowledge, not cleverness as evidence: record what changed, evidence class, uncertainty and counterexample.",
+      "result": "Operational interpretation."
+    }
+  ],
+  "history_sources": [
+    {
+      "id": "LINEN",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100143",
+      "creator": "Jan Moje (Demotic), BerlPap-Team, Ruth Duttenhöfer (Greek), ERC ELEPHANTINE",
+      "version": "data 100143 last change 2022-07-29; Ostr. Berlin P.12720, BGU VI 1376 (Schubart/Kühn 1922), TM4675; Bilabel BL2.1 (1929) p9",
+      "rights": "CC BY-NC-SA 4.0 dataset; facts/locators original paraphrase only, no translation or image redistribution."
+    },
+    {
+      "id": "OATH",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100285",
+      "creator": "Jan Moje; Emil Joubert (bibliography), ERC ELEPHANTINE",
+      "version": "data 100285 last change 2022-07-29; Pap. Berlin P.13529, P.Eleph.26 (Rubensohn/Schubart/Spiegelberg 1907), TM44567; DBL (2005) p202",
+      "rights": "CC BY-NC-SA 4.0 dataset; facts and locators only, independent wording."
+    }
+  ],
+  "limits": "Doctrinal knowledge categories are not empirical causality or proof of magic; history sources are independent and prior actual arithmetic, not fresh measurement; five-book/94 unchanged.",
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_TEXTUAL_AND_HISTORICAL_CROSSWALK",
+      "next": "Use scene dossier with source/reviewer distinction."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_TEXTUAL_AND_HISTORICAL_CROSSWALK",
+      "next": "Compare Thai/PTS definitions and translation senses."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_TEXTUAL_AND_HISTORICAL_CROSSWALK",
+      "next": "Maintain Abhidhamma→cosmology→society→religion; independent historical evidence."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_TEXTUAL_AND_HISTORICAL_CROSSWALK",
+      "next": "Compare philosophy of explanation vs doctrinal analysis."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "No AI self-knowledge claim; independent benchmark."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Contemplative doctrine and clinical evidence separate."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Consented ethnographic comparison."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_TEXTUAL_AND_HISTORICAL_CROSSWALK",
+      "next": "Distinguish recorded authority from actual coercion; non-harm."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_TEXTUAL_AND_HISTORICAL_CROSSWALK",
+      "next": "Continue LM R15 primary Milon archival dossier."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Audit multilingual provenance and independent identity risk."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "No energy/material inference; independently test."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Independent cosmology and ecological data."
+    }
+  ]
+}

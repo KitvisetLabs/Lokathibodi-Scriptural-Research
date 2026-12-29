@@ -92,3 +92,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R14 — effort and investigation
 [Packet](RESEARCH_METHOD/LKL_WP05_R14_EFFORT.md) · [register](RESEARCH_METHOD/LKL_WP05_R14_EFFORT.json). Vb8/Vb9 direct context, 23 pinned terms, six existing anchors and six practical method cases, including R13 counterexample. Twelve lanes retained, no canon/empirical change.
+
+## WP05 R15 — analytic knowledge
+[Packet](RESEARCH_METHOD/LKL_WP05_R15_ANALYSIS.md) · [register](RESEARCH_METHOD/LKL_WP05_R15_ANALYSIS.json). 21 exact terms, six foundation anchors including pinned Love Money R15, four method cases; no canon or empirical change.
