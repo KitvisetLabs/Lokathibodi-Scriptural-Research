@@ -246,3 +246,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r107_vedanattika_object_alternatives.py
       - name: Verify R108 feeling alternatives and predominance
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R108_FEELING_OBJECT_PREDOMINANCE.py
+      - name: Verify R109 Siamese print comparison metadata
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R109_SIAMESE_PRINT_ROOT_AND_TAIL.py

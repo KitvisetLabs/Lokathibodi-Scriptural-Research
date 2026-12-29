@@ -267,3 +267,5 @@
 - 2026-12-30 WP05 R107 [Vedanāttika object-condition alternatives](RESEARCH_METHOD/LKL_WP05_R107_VEDANATTIKA_OBJECT_ALTERNATIVES.md): actual scope closure and alternative feeling cases.
 
 - 2026-12-30 WP05 R108 [Feeling alternatives and predominance](RESEARCH_METHOD/LKL_WP05_R108_FEELING_OBJECT_PREDOMINANCE.md): distinct object and co-arising scope, no empirical claim.
+
+- 2026-12-30 WP05 R109 [Siamese print reading](RESEARCH_METHOD/LKL_WP05_R109_SIAMESE_PRINT_ROOT_AND_TAIL.md): direct 1893 p225 root matches modern atthi-vigata, last two tails diverge; no original reading claim.
