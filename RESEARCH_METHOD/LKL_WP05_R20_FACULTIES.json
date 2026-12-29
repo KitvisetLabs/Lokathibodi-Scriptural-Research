@@ -1,0 +1,298 @@
+{
+  "packet": "LKL-WP05-R20",
+  "input": "7fe668a2fa9ac6cdcc535311d347219b8fe5e1f3",
+  "primary": {
+    "id": "VB5",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb5_root-pli-ms.json",
+    "blob": "77c4717f2bb3a5583812f817cda419577a591b59",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supported translations CC0, source-specific other rights; only term identifiers and independent paraphrase."
+  },
+  "pinned_rows": [
+    {
+      "segment": "vb5:1.2",
+      "tokens": [
+        "cakkhundriyaṁ",
+        "manindriyaṁ",
+        "itthindriyaṁ",
+        "purisindriyaṁ",
+        "jīvitindriyaṁ",
+        "upekkhindriyaṁ",
+        "satindriyaṁ",
+        "paññindriyaṁ"
+      ]
+    },
+    {
+      "segment": "vb5:4.5",
+      "tokens": [
+        "sahetukaṁ",
+        "ahetukaṁ"
+      ]
+    },
+    {
+      "segment": "vb5:4.7",
+      "tokens": [
+        "kusalaṁ",
+        "akusalaṁ",
+        "abyākataṁ"
+      ]
+    },
+    {
+      "segment": "vb5:4.11",
+      "tokens": [
+        "sukhindriyasampayuttaṁ",
+        "dukkhindriyasampayuttaṁ",
+        "upekkhindriyasampayuttaṁ"
+      ]
+    },
+    {
+      "segment": "vb5:11.3",
+      "tokens": [
+        "rūpajīvitindriyaṁ",
+        "arūpajīvitindriyaṁ"
+      ]
+    },
+    {
+      "segment": "vb5:14.2",
+      "tokens": [
+        "kāyikaṁ",
+        "kāyasamphassajaṁ"
+      ]
+    },
+    {
+      "segment": "vb5:16.2",
+      "tokens": [
+        "cetasikaṁ",
+        "cetosamphassajaṁ"
+      ]
+    },
+    {
+      "segment": "vb5:18.2",
+      "tokens": [
+        "adukkhamasukhaṁ"
+      ]
+    },
+    {
+      "segment": "vb5:30.5",
+      "tokens": [
+        "siyā kusalā",
+        "siyā akusalā",
+        "siyā abyākatā"
+      ]
+    },
+    {
+      "segment": "vb5:31.1",
+      "tokens": [
+        "Dvādasindriyā na vattabbā"
+      ]
+    },
+    {
+      "segment": "vb5:70.3",
+      "tokens": [
+        "siyā cittasahabhū",
+        "siyā no cittasahabhū"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R06_PERSON.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7fe668a2fa9ac6cdcc535311d347219b8fe5e1f3/RESEARCH_METHOD/LKL_WP05_R06_PERSON.md",
+      "blob": "e97e0084b60a869678c33dc0aca4d9578c0f2391",
+      "anchor": "Neither is a scientific consciousness test"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R18_TRUTHS.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7fe668a2fa9ac6cdcc535311d347219b8fe5e1f3/RESEARCH_METHOD/LKL_WP05_R18_TRUTHS.md",
+      "blob": "eced7d0aa3919a83428f4802b99747cb4f62da6e",
+      "anchor": "Genuine textual counterexamples"
+    },
+    {
+      "id": "B3",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7fe668a2fa9ac6cdcc535311d347219b8fe5e1f3/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B4",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7fe668a2fa9ac6cdcc535311d347219b8fe5e1f3/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B5",
+      "path": "BOOKS/BOOK-05/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7fe668a2fa9ac6cdcc535311d347219b8fe5e1f3/BOOKS/BOOK-05/OUTLINE.md",
+      "blob": "1e4c5beba423888b10fe488da02036f015319232",
+      "anchor": "Proof of Humanity"
+    },
+    {
+      "id": "B6",
+      "path": "MASTER_RESEARCH_PLAN.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7fe668a2fa9ac6cdcc535311d347219b8fe5e1f3/MASTER_RESEARCH_PLAN.md",
+      "blob": "8844a4583a9b8d552a707c3d53b78abcdd86d1c7",
+      "anchor": "Lane 5 — AI, computation and human–AI relations"
+    },
+    {
+      "id": "B7",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7fe668a2fa9ac6cdcc535311d347219b8fe5e1f3/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Record uncertainty and disagreement"
+    },
+    {
+      "id": "B8",
+      "path": "research/LM-HIST-REL-R20.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/75c2aee9415a1726f62b6d1fc66ef80062873230/research/LM-HIST-REL-R20.md",
+      "blob": "6d23726d69568793307a8dab93829fc32b49791c",
+      "anchor": "Two database witnesses per original"
+    }
+  ],
+  "cases": [
+    {
+      "id": "C1",
+      "base": "B1",
+      "refs": "4.5/4.7",
+      "action": "Manindriya is analyzed under different criteria; don't identify a person with one label."
+    },
+    {
+      "id": "C2",
+      "base": "B2",
+      "refs": "14.2/16.2/18.2",
+      "action": "Body/mental pleasant and neutral feeling distinct, corroborate prior Vb4, not clinical measurement."
+    },
+    {
+      "id": "C3",
+      "base": "B3",
+      "refs": "11.3/70.3",
+      "action": "Life faculty material and immaterial contexts, cannot equate to physical particle, machine or quantum proof."
+    },
+    {
+      "id": "C4",
+      "base": "B4",
+      "refs": "4.5/4.7",
+      "action": "Machine consciousness remains separate argument, neither output nor doctrinal resemblance settles first-person experience."
+    },
+    {
+      "id": "C5",
+      "base": "B5",
+      "refs": "9.2/10.2",
+      "action": "Ancient sex faculty terms are tradition-specific; no use in identity scoring or access eligibility."
+    },
+    {
+      "id": "C6",
+      "base": "B6",
+      "refs": "30.1–5",
+      "action": "Classification counts not empirical behavioral cluster; no AI moral scoring."
+    },
+    {
+      "id": "C7",
+      "base": "B7",
+      "refs": "31.1–4",
+      "action": "Not applicable differs from false or unknown, retain all categories."
+    },
+    {
+      "id": "C8",
+      "base": "B8",
+      "refs": "4.5/4.7",
+      "action": "LM R20 two events/four editions illustrate axes of classification: receipt vs order and actual bank ledger vs claim. No Buddhist influence inferred."
+    }
+  ],
+  "counts": {
+    "lists": [
+      "vb5:1.2",
+      "vb5:28.2"
+    ],
+    "expected_faculties": 22,
+    "moral": [
+      10,
+      1,
+      1,
+      4,
+      6
+    ],
+    "feeling": [
+      12,
+      6,
+      3,
+      1
+    ],
+    "coarising": [
+      13,
+      8,
+      1
+    ]
+  },
+  "negative_cases": [
+    "Manindriya can be analyzed as root-associated or rootless, wholesome/unwholesome/indeterminate: one label not fixed universal classification.",
+    "12 faculties explicitly not applicable to feeling association: NA distinct from negative.",
+    "Life faculty can co-arise with citta or not: no universal mental-only claim."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_DOCTRINAL_CATEGORY_AND_BASE_LINKS",
+      "next": "Book I/V narrative differentiation."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_DOCTRINAL_CATEGORY_AND_BASE_LINKS",
+      "next": "Compare Thai/PTS faculty counts and terminology."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_DOCTRINAL_CATEGORY_AND_BASE_LINKS",
+      "next": "Keep owner sequence and separate science."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_DOCTRINAL_CATEGORY_AND_BASE_LINKS",
+      "next": "Further analyze person and faculty axes."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_DOCTRINAL_CATEGORY_AND_BASE_LINKS",
+      "next": "Review modern consciousness arguments separately."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_DOCTRINAL_CATEGORY_AND_BASE_LINKS",
+      "next": "Clinical measurement independent."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consented local source review."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_DOCTRINAL_CATEGORY_AND_BASE_LINKS",
+      "next": "No person scoring or stigmatization."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_DOCTRINAL_CATEGORY_AND_BASE_LINKS",
+      "next": "LM receipt/source classifier review."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_DOCTRINAL_CATEGORY_AND_BASE_LINKS",
+      "next": "Independent digital identity design, privacy/rights."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent engineering test."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent physical data."
+    }
+  ],
+  "limits": "22 doctrinal faculties are not physiological or computational measurements, gender criteria or moral profiles. Canon unchanged."
+}

@@ -107,3 +107,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R19 — path contexts
 [Packet](RESEARCH_METHOD/LKL_WP05_R19_PATH.md) · [register](RESEARCH_METHOD/LKL_WP05_R19_PATH.json). 37 exact tokens, seven ordered lists, three omitted terms as explicit contextual subset, six pinned corpus anchors; 12 lanes retained, canon unchanged.
+
+## WP05 R20 — faculties and classification axes
+[Packet](RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.md) · [register](RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.json). 29 exact terms, two identical lists of 22, three textual totals, eight base anchors, no profiling or empirical proof; 12 lanes, canon unchanged.

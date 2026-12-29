@@ -68,3 +68,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r18_truths.py
       - name: R19 replicated eight and five factor list checks
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r19_path.py
+      - name: R20 faculty counts and separate classification axes
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r20_faculties.py

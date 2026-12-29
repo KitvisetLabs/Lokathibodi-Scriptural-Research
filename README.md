@@ -93,3 +93,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - [WP05 R18](RESEARCH_METHOD/LKL_WP05_R18_TRUTHS.md): Vb4 four truths, scope/distinct feeling predicates and real historical method cases, noncanonical craft note.
 
 - [WP05 R19](RESEARCH_METHOD/LKL_WP05_R19_PATH.md): Vb11/Vb4 replicated exact eight/five factor list comparison in distinct contexts, corpus and historical revision links.
+
+- [WP05 R20](RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.md): Vb5 22 faculty lists, three independent classification totals and actual AI/identity/corpus anchors.
