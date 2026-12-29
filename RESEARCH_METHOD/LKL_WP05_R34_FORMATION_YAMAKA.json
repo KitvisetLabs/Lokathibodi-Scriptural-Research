@@ -1,0 +1,451 @@
+{
+  "packet": "LKL-WP05-R34",
+  "input": "e4249c1f8152cd296f444a0fe4d25dbc24178e9b",
+  "primary_sources": [
+    {
+      "id": "YA61",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya6/ya6.1.1_root-pli-ms.json",
+      "blob": "8f0b11e7e599672558cf1b7fdbb3782c95460e32",
+      "creator": "Mahāsaṅgīti canonical Pāli SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "YA62",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya6/ya6.1.2_root-pli-ms.json",
+      "blob": "9ab517bcea6c03e435da26aca72d89be61d7b313",
+      "creator": "Mahāsaṅgīti canonical Pāli SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "YA63",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya6/ya6.2.1_root-pli-ms.json",
+      "blob": "c13d4e8839883c1535ede393e7450bc359d66949",
+      "creator": "Mahāsaṅgīti canonical Pāli SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "YA61",
+      "segment": "ya6.1.1:2.1",
+      "tokens": [
+        "Assāsapassāsā",
+        "vitakkavicārā",
+        "saññā ca vedanā",
+        "Ṭhapetvā vitakkavicāre"
+      ],
+      "classification": "definition"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:1.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "identity_negative"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:2.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "identity_negative"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:3.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "identity_negative"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:4.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "identity_negative"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:5.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "identity_negative"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:6.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "identity_negative"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:55.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "identity_negative"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:56.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "identity_negative"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:57.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "identity_negative"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:58.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "identity_negative"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:59.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "identity_negative"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:60.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "identity_negative"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:8.1",
+      "tokens": [
+        "ṭhapetvā avasesā",
+        "na ceva"
+      ],
+      "classification": "remainder"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:10.1",
+      "tokens": [
+        "ṭhapetvā avasesā",
+        "na ceva"
+      ],
+      "classification": "remainder"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:12.1",
+      "tokens": [
+        "ṭhapetvā avasesā",
+        "na ceva"
+      ],
+      "classification": "remainder"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:14.1",
+      "tokens": [
+        "ṭhapetvā avasesā",
+        "na ceva"
+      ],
+      "classification": "remainder"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:16.1",
+      "tokens": [
+        "ṭhapetvā avasesā",
+        "na ceva"
+      ],
+      "classification": "remainder"
+    },
+    {
+      "source": "YA62",
+      "segment": "ya6.1.2:18.1",
+      "tokens": [
+        "ṭhapetvā avasesā",
+        "na ceva"
+      ],
+      "classification": "remainder"
+    },
+    {
+      "source": "YA63",
+      "segment": "ya6.2.1:5.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "coarising_affirmative"
+    },
+    {
+      "source": "YA63",
+      "segment": "ya6.2.1:8.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "coarising_affirmative"
+    },
+    {
+      "source": "YA63",
+      "segment": "ya6.2.1:15.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "coarising_affirmative"
+    },
+    {
+      "source": "YA63",
+      "segment": "ya6.2.1:18.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "coarising_affirmative"
+    },
+    {
+      "source": "YA63",
+      "segment": "ya6.2.1:2.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "coarising_qualified"
+    },
+    {
+      "source": "YA63",
+      "segment": "ya6.2.1:4.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "coarising_qualified"
+    },
+    {
+      "source": "YA63",
+      "segment": "ya6.2.1:7.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "coarising_qualified"
+    },
+    {
+      "source": "YA63",
+      "segment": "ya6.2.1:10.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "coarising_qualified"
+    },
+    {
+      "source": "YA63",
+      "segment": "ya6.2.1:12.1",
+      "tokens": [
+        "no ca",
+        "tattha"
+      ],
+      "classification": "coarising_qualified"
+    },
+    {
+      "source": "YA63",
+      "segment": "ya6.2.1:14.1",
+      "tokens": [
+        "no ca",
+        "tattha"
+      ],
+      "classification": "coarising_qualified"
+    },
+    {
+      "source": "YA63",
+      "segment": "ya6.2.1:17.1",
+      "tokens": [
+        "no ca",
+        "tattha"
+      ],
+      "classification": "coarising_qualified"
+    },
+    {
+      "source": "YA63",
+      "segment": "ya6.2.1:20.1",
+      "tokens": [
+        "no ca",
+        "tattha"
+      ],
+      "classification": "coarising_qualified"
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R31_YAMAKA_CONTEXT.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e4249c1f8152cd296f444a0fe4d25dbc24178e9b/RESEARCH_METHOD/LKL_WP05_R31_YAMAKA_CONTEXT.md",
+      "blob": "6624268d0285e3461b0c912abb67ca4aad34b260",
+      "anchor": "word/category relations"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R29_OBSERVATION_SCOPE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e4249c1f8152cd296f444a0fe4d25dbc24178e9b/RESEARCH_METHOD/LKL_WP05_R29_OBSERVATION_SCOPE.md",
+      "blob": "d788583c9fbc21bca497d24397bfefa8c5dbf19c",
+      "anchor": "not experimental evidence"
+    },
+    {
+      "id": "B3",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e4249c1f8152cd296f444a0fe4d25dbc24178e9b/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "อานาปานสติ 16 ขั้น"
+    },
+    {
+      "id": "B4",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e4249c1f8152cd296f444a0fe4d25dbc24178e9b/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e4249c1f8152cd296f444a0fe4d25dbc24178e9b/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B6",
+      "path": "RESEARCH_METHOD/LKL_WP05_R33_TRUTH_YAMAKA.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e4249c1f8152cd296f444a0fe4d25dbc24178e9b/RESEARCH_METHOD/LKL_WP05_R33_TRUTH_YAMAKA.md",
+      "blob": "2903884414391adeddfe4cc2e871d1c6d6053421",
+      "anchor": "co-arising for an individual moment"
+    },
+    {
+      "id": "B7",
+      "path": "research/LM-HIST-REL-R33.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1c3e206abc5d7836815985366c5b81ebe188899c/research/LM-HIST-REL-R33.md",
+      "blob": "77ba1f363423e991a0ff8cd5f548ee540743ec46",
+      "anchor": "Do not treat all possession as title"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "ya6.1.2:1.1–6.1;55.1–60.1",
+      "observation": "R31 word/category distinction extended: all 12 selected identity answers No."
+    },
+    {
+      "base": "B2",
+      "locator": "ya6.2.1:2.1;4.1;7.1;10.1",
+      "observation": "Breath/thought-related doctrinal contexts do not indicate a measured observation or physical practice effect."
+    },
+    {
+      "base": "B3",
+      "locator": "ya6.1.1:2.1;ya6.2.1:12.1–20.1",
+      "observation": "Book I 16 breath steps receive contextual foundation; not instructions to alter breathing or proof of realm states."
+    },
+    {
+      "base": "B4",
+      "locator": "ya6.1.2:5.1;6.1;ya6.2.1:5.1;7.1",
+      "observation": "Mind vs mental formation distinct; not a test of AI sentience."
+    },
+    {
+      "base": "B5",
+      "locator": "ya6.1.2:55.1–60.1;ya6.2.1:5.1;8.1",
+      "observation": "No identity does not mean no association; do not turn co-arising into causal/physical proof."
+    },
+    {
+      "base": "B6",
+      "locator": "ya6.2.1:2.1–20.1",
+      "observation": "R33 moment vs locus comparison: same direction patterns here but record contexts separately."
+    },
+    {
+      "base": "B7",
+      "locator": "ya6.1.2:8.1–18.1;ya6.2.1:5.1;8.1",
+      "observation": "LM R33 title vs use distinction and conditional amount fit illustrate not equating predicate roles; no historical influence."
+    }
+  ],
+  "negative_cases": [
+    "Body/speech/mind not identical to their formations in either direction (six No).",
+    "Three formation categories not identical to one another (six further No) yet four selected arising answers affirm.",
+    "Remainder clauses exclude both terms from the remainder; nonidentity not exhaustive binary.",
+    "Bodily/verbal forming both directions qualified; each to mental forming affirmed while converse qualified in both selected individual and locus sections."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_FORMATION_IDENTITY_VS_COARISING",
+      "next": "Book I humor about confusing companion conditions with identity, no clinical direction."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_FORMATION_IDENTITY_VS_COARISING",
+      "next": "Compare Thai/PTS definitions, especially exclusion clause."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_FORMATION_IDENTITY_VS_COARISING",
+      "next": "Maintain Abhidhamma→cosmology→society→religion."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_FORMATION_IDENTITY_VS_COARISING",
+      "next": "No physical equivalence from co-arising."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_FORMATION_IDENTITY_VS_COARISING",
+      "next": "No AI/human mental diagnosis."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent medical evidence and consent; no breath manipulation instruction."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary practice only, no promised effects."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_FORMATION_IDENTITY_VS_COARISING",
+      "next": "Narrative satire identifies category error, not person's rank."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_FORMATION_IDENTITY_VS_COARISING",
+      "next": "LM rights role distinctions independently historical."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_FORMATION_IDENTITY_VS_COARISING",
+      "next": "No status ranking or spiritual attainment diagnosis."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent embodied/physiological data."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No empirical observed realm claims."
+    }
+  ],
+  "limits": "Five books/94 unchanged. Doctrinal breath-related predicates not instructions, physiological proof, mind-reading, AI sentience test or clinical findings."
+}

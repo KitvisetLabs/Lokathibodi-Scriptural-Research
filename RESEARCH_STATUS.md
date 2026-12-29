@@ -138,3 +138,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R32: [Āyatanayamaka sense-pair and locus distinctions](RESEARCH_METHOD/LKL_WP05_R32_SENSE_YAMAKA.md); 26 clauses, 41 exact token checks, seven anchors and 12 lanes; canon unchanged.
 
 - 2026-12-29 WP05 R33: [Saccayamaka scope and negative answer distinctions](RESEARCH_METHOD/LKL_WP05_R33_TRUTH_YAMAKA.md); 26 clauses, 41 token checks, five answer classes, seven anchors, 12 lanes; canon unchanged.
+
+- 2026-12-29 WP05 R34: [Saṅkhārayamaka identity and co-arising distinctions](RESEARCH_METHOD/LKL_WP05_R34_FORMATION_YAMAKA.md); three pinned texts, 31 clauses, 48 checks, seven anchors and 12 lanes; canon unchanged.
