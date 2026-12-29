@@ -242,3 +242,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r105_vedanattika_negative_and_k_candidate.py
       - name: Verify R106 Vedanattika count scope
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r106_vedanattika_count_scope.py
+      - name: Verify R107 Vedanattika object alternatives
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r107_vedanattika_object_alternatives.py

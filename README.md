@@ -269,3 +269,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - 2026-12-29 WP05 R105 [Vedanāttika negative roots and K candidate](RESEARCH_METHOD/LKL_WP05_R105_VEDANATTIKA_NEGATIVE_AND_K_CANDIDATE.md): two exact tails and neutral extra clause; plausible edition, not direct witness.
 
 - 2026-12-29 WP05 R106 [Vedanāttika count scope](RESEARCH_METHOD/LKL_WP05_R106_VEDANATTIKA_COUNT_SCOPE.md): two equal tails and root-dependent omission contrast.
+
+- 2026-12-30 WP05 R107 [Vedanāttika object-condition alternatives](RESEARCH_METHOD/LKL_WP05_R107_VEDANATTIKA_OBJECT_ALTERNATIVES.md): actual scope closure and alternative feeling cases.
