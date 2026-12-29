@@ -251,3 +251,5 @@
 - 2026-12-29 WP05 R99 [Inverse support roots](RESEARCH_METHOD/LKL_WP05_R99_INVERSE_SUPPORT_ROOTS.md): 14 local scopes and seven exact pairs.
 
 - 2026-12-29 WP05 R100 [PTS root variant](RESEARCH_METHOD/LKL_WP05_R100_PTS_ROOT_VARIANT.md): explicit p210 disagreement, p211 match, no printed witness claim.
+
+- 2026-12-29 WP05 R101 [Inverse temporal karma scopes](RESEARCH_METHOD/LKL_WP05_R101_INVERSE_TEMPORAL_KARMA.md): ten explicit scopes and seven counterpart matches.
