@@ -301,3 +301,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - 2026-12-30 WP05 R121 [Vedanāttika inverse closure](RESEARCH_METHOD/LKL_WP05_R121_VEDANATTIKA_INVERSE_CLOSURE.md): source heading/body scope and terminal boundary.
 
 - 2026-12-30 WP05 R122 [PTS positive print control](RESEARCH_METHOD/LKL_WP05_R122_PTS_POSITIVE_PRINT_CONTROL.md): direct p183/184 matching roots and adjacent variant.
+
+- 2026-12-30 WP05 R123 [Adjacent kamma variant](RESEARCH_METHOD/LKL_WP05_R123_ADJACENT_KAMMA_VARIANT_COLLATION.md): prior direct printed views collated with PTS adjacent reading and K count.

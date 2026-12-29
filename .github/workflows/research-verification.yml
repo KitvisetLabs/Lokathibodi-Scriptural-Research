@@ -274,3 +274,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R121_VEDANATTIKA_INVERSE_CLOSURE.py
       - name: Verify R122 PTS positive print metadata
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R122_PTS_POSITIVE_PRINT_CONTROL.py
+      - name: Verify R123 adjacent kamma collation metadata
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R123_ADJACENT_KAMMA_VARIANT_COLLATION.py
