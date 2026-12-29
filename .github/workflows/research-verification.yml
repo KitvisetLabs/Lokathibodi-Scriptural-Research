@@ -82,3 +82,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r25_relational_definition.py
       - name: R26 comparison heading and source-body variant
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r26_conceit_variant.py
+      - name: R27 comparison clause and edition register
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r27_edition_collation.py

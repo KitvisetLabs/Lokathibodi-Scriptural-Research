@@ -1,0 +1,245 @@
+{
+  "packet": "LKL-WP05-R27",
+  "input": "ec1bfadec22b3bae7ecb381ceba9e8499ca92637",
+  "primary": {
+    "id": "MS",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb17_root-pli-ms.json",
+    "blob": "ee7453dbc37d9db8ad0bb82014ee9edca3f41ab5",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supported translations CC0, other rights separate; short terms and original paraphrase."
+  },
+  "pinned_rows": [
+    {
+      "segment": "vb17:56.1",
+      "tokens": [
+        "hīnassa sadisohamasmīti"
+      ]
+    },
+    {
+      "segment": "vb17:56.2",
+      "tokens": [
+        "sadisaṁ attānaṁ"
+      ]
+    },
+    {
+      "segment": "vb17:56.3",
+      "tokens": [
+        "mānaṁ jappeti"
+      ]
+    },
+    {
+      "segment": "vb17:56.4",
+      "tokens": [
+        "māno maññanā"
+      ]
+    },
+    {
+      "segment": "vb17:57.1",
+      "tokens": [
+        "hīnassa hīnohamasmīti"
+      ]
+    },
+    {
+      "segment": "vb17:57.2",
+      "tokens": [
+        "sadisaṁ attānaṁ"
+      ]
+    },
+    {
+      "segment": "vb17:57.3",
+      "tokens": [
+        "omānaṁ jappeti"
+      ]
+    },
+    {
+      "segment": "vb17:57.4",
+      "tokens": [
+        "omāno omaññanā",
+        "attaparibhavo"
+      ]
+    },
+    {
+      "segment": "vb17:57.5",
+      "tokens": [
+        "hīnassa hīnohamasmīti"
+      ]
+    }
+  ],
+  "witnesses": [
+    {
+      "id": "MS",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb17_root-pli-ms.json",
+      "locator": "vb17:57.1–5",
+      "version": "Pinned Bilara Mahāsaṅgīti root 995417f",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0, other rights separate; short terms and original paraphrase.",
+      "self": "equal",
+      "following": "omāna",
+      "family": "MS",
+      "scope": "Git blob verified."
+    },
+    {
+      "id": "PTS",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/3_abh/vibhanou.htm",
+      "locator": "PTS p.355 lines 15778–85, preceding p.354/355 equal comparison",
+      "version": "C.A.F. Rhys Davids PTS 1904 reprint 1978; Dhammakaya input 1989–96, GRETIL 2015-07-01",
+      "creator": "C.A.F. Rhys Davids; PTS; Dhammakaya Foundation and GRETIL",
+      "rights": "CC BY-SA 4.0 notice, reference-only, check print; short term classification, no extended reproduction.",
+      "self": "inferior",
+      "following": "māna",
+      "family": "PTS",
+      "scope": "Direct indexed page; not printed scan."
+    },
+    {
+      "id": "THAI",
+      "url": "https://84000.org/tipitaka/pali_item/pali_item_s.php?book=35&item=883&items=14",
+      "locator": "Vol.35 §§893–894, p.480; final heading §894",
+      "version": "Thai script Pāli digital root, accessed indexed excerpt 2026-12-29",
+      "creator": "84000.org digital Tipiṭaka; edition compiler not independently identified",
+      "rights": "Public readable; no open license presumed; only isolated critical terms/facts.",
+      "self": "inferior",
+      "following": "omāna",
+      "family": "Thai",
+      "scope": "Indexed excerpt verified; direct page fetch failed."
+    },
+    {
+      "id": "VRI",
+      "url": "https://epitaka.org/km/book/Vibh/60-h%C4%ABnassa-h%C4%ABnohamasm%C4%ABti-m%C4%81no-2614",
+      "locator": "Ekakaniddesa §877, (60); VRI 0.409, lines 439–450",
+      "version": "ePiṭaka VRI-linked Pāli root, accessed 2026-12-29",
+      "creator": "ePiṭaka digital library, VRI source marker; edition genealogy not independently established",
+      "rights": "Public readable, no open license presumed; critical identifiers/paraphrase only.",
+      "self": "equal",
+      "following": "omāna",
+      "family": "VRI-linked",
+      "scope": "Direct Pāli root plus Cambodian translation; source relationships uncertain."
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R26_CONCEIT_VARIANT.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/ec1bfadec22b3bae7ecb381ceba9e8499ca92637/RESEARCH_METHOD/LKL_WP05_R26_CONCEIT_VARIANT.md",
+      "blob": "4a6613e07ef79e53f3cacade59d2dcb5e1d691ae",
+      "anchor": "eight distinct observed body pairs"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R13_VARIANT.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/ec1bfadec22b3bae7ecb381ceba9e8499ca92637/RESEARCH_METHOD/LKL_WP05_R13_VARIANT.md",
+      "blob": "cc14b5a25bf3209a8d3d2f9fe92412ad14ba1b44",
+      "anchor": "Independent digital witness comparison"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/ec1bfadec22b3bae7ecb381ceba9e8499ca92637/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B4",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/ec1bfadec22b3bae7ecb381ceba9e8499ca92637/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "ให้พื้นที่แก่ความเห็นต่าง"
+    },
+    {
+      "id": "B5",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/ec1bfadec22b3bae7ecb381ceba9e8499ca92637/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "observation": "R26 source-body duplicate confirmed specifically at comparison clause, not whole definition; following term differs. Current edition remains unchanged."
+    },
+    {
+      "base": "B2",
+      "observation": "Apply prior Vb6 edition collation method, preserve both alternate readings and don't count duplicate digital mirrors as independent witnesses."
+    },
+    {
+      "base": "B3",
+      "observation": "Three observed textual tuples differ; evidence narrows a claim but does not establish historical original, causal mechanism or human traits."
+    },
+    {
+      "base": "B4",
+      "observation": "Satire can distinguish retelling and evidence, acknowledging alternative tradition without demeaning participants."
+    },
+    {
+      "base": "B5",
+      "observation": "Textual conceit is not a psychological or AI diagnostic, preserve normative dignity."
+    }
+  ],
+  "negative_cases": [
+    "One observed alternative authenticates original: not established; edited research must preserve both readings and edition relations.",
+    "R26 whole final body is duplicated: refine to comparison clause only, following omāna differs from preceding māna.",
+    "All texts that use inferior-self also use omāna: PTS reads māna following inferior comparison and then includes omāna in expanded definition."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_EDITION_COLLATION",
+      "next": "Narrative satire/edit review, no new canon."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_EDITION_COLLATION",
+      "next": "Inspect physical PTS 1904 p.355 and Thai digital root edition lineage; no silent correction."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_EDITION_COLLATION",
+      "next": "Abhidhamma→cosmology→society→religion; no ranking people."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_EDITION_COLLATION",
+      "next": "Separate relative label and textual variant."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No AI moral cognition inference."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No clinical scoring."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consent-based practice research."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_EDITION_COLLATION",
+      "next": "Book III social satire: verify deeds separately from reputation."
+    },
+    {
+      "lane": 9,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "LM R26 coercion not human worth."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_EDITION_COLLATION",
+      "next": "No profile ranking or spiritual identity gates."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent material data."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent cosmology."
+    }
+  ],
+  "limits": "Canon unchanged; no proof of psychological hierarchy, no religious or empirical conflation. Three distinct reading tuples, four digital presentations; ancestry independence unverified."
+}
