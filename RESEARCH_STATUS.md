@@ -74,3 +74,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R08 — narrative, wisdom and humane satire
 [Packet](RESEARCH_METHOD/LKL_WP05_R08_NARRATIVE.md) · [register](RESEARCH_METHOD/LKL_WP05_R08_NARRATIVE.json). DN11 narrative and Vb17 conceit primary textual comparison, 8+4 exact tokens and 19 headings, 7 pinned corpus anchors; original noncanonical craft sample; no reader test or sales promise. All twelve lanes retained, canon unchanged.
+
+## WP05 R09 — Lane 7 documentary source case
+[Packet](RESEARCH_METHOD/LKL_WP05_R09_ISAN.md) · [register](RESEARCH_METHOD/LKL_WP05_R09_ISAN.json). Three publicly documented local heritage sources and six observation rows, seven canonical primary token checks, five actual foundation anchors. Distinguish regional origin tradition, ritual description, canonical Jātaka and Abhidhamma category. No fieldwork/interviews or empirical claims; next consented local review, canon unchanged.

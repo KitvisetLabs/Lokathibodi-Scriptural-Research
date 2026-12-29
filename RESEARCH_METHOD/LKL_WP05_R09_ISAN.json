@@ -1,0 +1,247 @@
+{
+  "packet": "LKL-WP05-R09-ISAN",
+  "input": "0358d0ab884ba4a38cc09c425bba2227c91bd9e6",
+  "sources": [
+    {
+      "id": "JA547",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/sutta/kn/ja/ja547_root-pli-ms.json",
+      "blob": "28a50f2d568c999aedd70d2c8b1e7ad8e0571a0a",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/kn/ja/ja547_root-pli-ms.json",
+      "rights": "Short terms and paraphrases, supported Bilara translations CC0; see pinned LICENSE.md; separate rights retained."
+    },
+    {
+      "id": "VB18",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/vb/vb18_root-pli-ms.json",
+      "blob": "68ab8e3ebb1f9bc7d6db7f45f6c72cd4e56ee07c",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb18_root-pli-ms.json",
+      "rights": "Short terms and paraphrases, supported Bilara translations CC0; see pinned LICENSE.md; separate rights retained."
+    }
+  ],
+  "passages": [
+    {
+      "id": "J1",
+      "source": "JA547",
+      "segment": "ja547:753.1",
+      "token": "maddi",
+      "claim": "Reunion of mother and children in narrative."
+    },
+    {
+      "id": "J2",
+      "source": "JA547",
+      "segment": "ja547:758.6",
+      "token": "rajjaṁ kāretha",
+      "claim": "Country's people request joint return to rule within story."
+    },
+    {
+      "id": "J3",
+      "source": "JA547",
+      "segment": "ja547:797.1",
+      "token": "vittā",
+      "claim": "Joy of people at arrival within story."
+    },
+    {
+      "id": "J4",
+      "source": "JA547",
+      "segment": "ja547:798.3",
+      "token": "nandiṁ",
+      "claim": "Joy in the city, story motif."
+    },
+    {
+      "id": "J5",
+      "source": "JA547",
+      "segment": "ja547:800.2",
+      "token": "dānaṁ datvāna",
+      "claim": "Giving motif at close; not a modern child/household policy justification."
+    },
+    {
+      "id": "V1",
+      "source": "VB18",
+      "segment": "vb18:114.2",
+      "token": "petānaṁ",
+      "claim": "Canonical rebirth category, not every Isan use of word ผี."
+    },
+    {
+      "id": "V2",
+      "source": "VB18",
+      "segment": "vb18:114.2",
+      "token": "asurānaṁ",
+      "claim": "Distinct textual category, not classification of festival participant."
+    }
+  ],
+  "culture_sources": [
+    {
+      "id": "SAC72",
+      "creator": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน), ฐานข้อมูลประเพณีท้องถิ่น",
+      "url": "https://rituals.sac.or.th/detail.php?id=72&lang=th",
+      "locator": "description and ritual sequence; ID 72",
+      "version": "public record, accessed 2026-12-29",
+      "rights": "Publicly readable institutional documentation; rights not assumed, paraphrase only."
+    },
+    {
+      "id": "DCP",
+      "creator": "กรมส่งเสริมวัฒนธรรม, Thai ICH heritage record",
+      "url": "https://ich-thailand.org/heritage/detail/6291e5b8978f238e61f7834f/",
+      "locator": "สาระสำคัญโดยรวม",
+      "version": "public heritage record accessed 2026-12-29",
+      "rights": "Government heritage documentation, source rights retained; no image reproduction."
+    },
+    {
+      "id": "CULT1577",
+      "creator": "ปริยฉัตร เวทยนุกูล / SAC Culturio",
+      "url": "https://culturio.sac.or.th/content/1577",
+      "locator": "หน้ากากผีตาโขน; ต้นกำเนิด; หน้ากาก",
+      "version": "17 June 2567 (2024), accessed 2026-12-29",
+      "rights": "Author/source-specific; public reading only, attributed paraphrase; no copied photos."
+    }
+  ],
+  "observations": [
+    {
+      "id": "O1",
+      "source": "SAC72",
+      "classification": "documented_description",
+      "claim": "Bun Luang combines Buddhist sermon narrative, seasonal practices and community roles; described local practice, not full current field audit."
+    },
+    {
+      "id": "O2",
+      "source": "SAC72",
+      "classification": "documented_description",
+      "claim": "Skills and playful procession include local farming imagery; do not transfer local comic form to ridicule residents."
+    },
+    {
+      "id": "O3",
+      "source": "DCP",
+      "classification": "reported_origin_tradition",
+      "claim": "Record presents ancestral-origin story involving Pu Yoe/Ya Yoe; legend as narrated, not dated historical event."
+    },
+    {
+      "id": "O4",
+      "source": "CULT1577",
+      "classification": "reported_origin_tradition",
+      "claim": "Contrasting origin account connects forest beings and Vessantara return; not identical to selected canonical verses."
+    },
+    {
+      "id": "O5",
+      "source": "CULT1577",
+      "classification": "documented_description",
+      "claim": "Masks described as locally sourced rice-steamer and coconut components, colored decoration; cultural craft not engineering certification."
+    },
+    {
+      "id": "O6",
+      "source": "DCP",
+      "classification": "documented_description",
+      "claim": "Record describes religious and government roles and venues; no independent attendance/economic estimate."
+    }
+  ],
+  "maps": [
+    {
+      "id": "M1",
+      "path": "BOOKS/BOOK-02/OUTLINE.md",
+      "anchor": "บท 11–14",
+      "application": "Actual bounded Isan case for ritual, belief and terminology; separate local ancestral spirits from canonical peta/asura.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/0358d0ab884ba4a38cc09c425bba2227c91bd9e6/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57"
+    },
+    {
+      "id": "M2",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "anchor": "บท 6–10",
+      "application": "Public performance/folk rural imagery as cultural context, never stereotype an Isan community.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/0358d0ab884ba4a38cc09c425bba2227c91bd9e6/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981"
+    },
+    {
+      "id": "M3",
+      "path": "BOOKS/BOOK-05/OUTLINE.md",
+      "anchor": "บท 1–6",
+      "application": "Local material reuse and craft may inspire community enterprise theme; no measured ecological or economic benefit.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/0358d0ab884ba4a38cc09c425bba2227c91bd9e6/BOOKS/BOOK-05/OUTLINE.md",
+      "blob": "1e4c5beba423888b10fe488da02036f015319232"
+    },
+    {
+      "id": "M4",
+      "path": "PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "anchor": "Peace is not coercive control",
+      "application": "Respect voluntary belief and festival access; no claim of spiritual enforcement.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/0358d0ab884ba4a38cc09c425bba2227c91bd9e6/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4"
+    },
+    {
+      "id": "M5",
+      "path": "MASTER_RESEARCH_PLAN.md",
+      "anchor": "Lane 7",
+      "application": "Advance documented cultural source review; next consented local participant interpretation, not independent fieldwork yet.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/0358d0ab884ba4a38cc09c425bba2227c91bd9e6/MASTER_RESEARCH_PLAN.md",
+      "blob": "8844a4583a9b8d552a707c3d53b78abcdd86d1c7"
+    }
+  ],
+  "checks": {
+    "tokens": 7,
+    "base_anchors": 5,
+    "passed": true
+  },
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_DOCUMENTARY_OR_TEXTUAL",
+      "next": "Keep Book II themes only and no title changes."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_DOCUMENTARY_OR_TEXTUAL",
+      "next": "Compare alternate Pāli editions / source variant apparatus and translation contexts."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_DOCUMENTARY_OR_TEXTUAL",
+      "next": "Full cross-tradition atlas and L03-Q005 primary visual/text history, not presumed literal."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_TEXTUAL_NARRATIVE_OR_ETHICAL",
+      "next": "Distinguish doctrinal categories from philosophy of mind and physical time."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_TEXTUAL_OR_DESIGN_BOUNDARY",
+      "next": "No AI consciousness implementation/test."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_DOCUMENTARY_OR_TEXTUAL",
+      "next": "Compare primary ethics/meditation teachings; no clinical inference."
+    },
+    {
+      "lane": 7,
+      "status": "ADVANCED_DOCUMENTARY_OR_TEXTUAL",
+      "next": "Consented local Isan oral-history source work; no data collected."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_DOCUMENTARY_OR_TEXTUAL",
+      "next": " Study institutional/ethical comparisons with real primary sources."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_DOCUMENTARY_OR_TEXTUAL",
+      "next": "WP12 historical case dossiers like Love Money 1225 tax case, not doctrinal historical chronology."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_TEXTUAL_OR_DESIGN_BOUNDARY",
+      "next": "No digital identity implementation."
+    },
+    {
+      "lane": 11,
+      "status": "BOUNDARY_REVIEW_ONLY",
+      "next": "No material or energy test."
+    },
+    {
+      "lane": 12,
+      "status": "BOUNDARY_REVIEW_ONLY",
+      "next": "Scientific cosmology independently sourced; no identity with religious arithmetic."
+    }
+  ],
+  "limits": "Local community and ritual accounts are publicly documented descriptions/legends, not primary source interviews by this project; no actual supernatural effect, historical origin certainty, economic numbers or private data. No canon change."
+}

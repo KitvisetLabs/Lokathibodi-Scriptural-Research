@@ -71,3 +71,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - [WP05 R07](RESEARCH_METHOD/LKL_WP05_R07_SACRED_METHOD.md): sacred-place primary textual/historical case, Dhātukathā/Yamaka research-method integration, initial canonical passage contact across all seven books (not full review).
 
 - [WP05 R08](RESEARCH_METHOD/LKL_WP05_R08_NARRATIVE.md): primary narrative/Abhidhamma comparison for humane humor, original Thai noncanonical craft experiment, seven actual foundation anchors.
+
+- [WP05 R09](RESEARCH_METHOD/LKL_WP05_R09_ISAN.md): Dan Sai local documentary case, distinct origin traditions, Jātaka/Vibhaṅga contextual comparison, five exact foundation anchors; no fieldwork or canon change.
