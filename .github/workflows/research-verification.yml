@@ -232,3 +232,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r100_pts_root_variant.py
       - name: Verify R101 inverse temporal karma scopes
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r101_inverse_temporal_karma.py
+      - name: Verify R102 print apparatus and inverse scopes
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r102_pts_print_apparatus_and_inverse.py
