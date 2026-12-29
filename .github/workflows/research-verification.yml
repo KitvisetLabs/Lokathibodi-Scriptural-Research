@@ -92,3 +92,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r30_immeasurables_variant.py
       - name: R31 Yamaka direction and temporal/locus counterexamples
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r31_yamaka_context.py
+      - name: R32 sense Yamaka direction and locus checks
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r32_sense_yamaka.py

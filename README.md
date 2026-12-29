@@ -117,3 +117,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R30: [immeasurables contexts and compassion stage variant](RESEARCH_METHOD/LKL_WP05_R30_IMMEASURABLES_VARIANT.md); 47 terms, three four-term lists, two alternate edition witnesses, seven source anchors and 12 lanes; canon unchanged.
 
 - 2026-12-29 WP05 R31: [Khandhayamaka paired questions and temporal/locus context](RESEARCH_METHOD/LKL_WP05_R31_YAMAKA_CONTEXT.md); two canonical files, 53 terms, seven exact anchors and 12 lanes; canon unchanged.
+
+- 2026-12-29 WP05 R32: [Āyatanayamaka sense-pair and locus distinctions](RESEARCH_METHOD/LKL_WP05_R32_SENSE_YAMAKA.md); 26 clauses, 41 exact token checks, seven anchors and 12 lanes; canon unchanged.

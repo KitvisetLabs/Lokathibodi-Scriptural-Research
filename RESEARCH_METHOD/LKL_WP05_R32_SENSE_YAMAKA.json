@@ -1,0 +1,369 @@
+{
+  "packet": "LKL-WP05-R32",
+  "input": "a832454d441b03ecab22265946fc47dc03f2f5bb",
+  "primary_sources": [
+    {
+      "id": "YA3",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya3/ya3.2.1_root-pli-ms.json",
+      "blob": "6182b9a89da7cc7d18577a3a8dc6b6468da5ab55",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "segment": "ya3.2.1:9.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya3.2.1:12.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya3.2.1:15.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya3.2.1:18.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya3.2.1:21.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya3.2.1:24.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya3.2.1:31.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya3.2.1:34.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya3.2.1:37.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya3.2.1:38.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya3.2.1:41.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya3.2.1:2.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:4.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:11.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:14.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:17.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:20.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:23.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:26.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:28.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:30.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:33.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:36.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:40.1",
+      "tokens": [
+        "no ca",
+        "tattha"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:59.1",
+      "tokens": [
+        "no ca",
+        "tattha"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya3.2.1:61.1",
+      "tokens": [
+        "no ca",
+        "tattha"
+      ],
+      "classification": "qualified"
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R23_SENSES.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/a832454d441b03ecab22265946fc47dc03f2f5bb/RESEARCH_METHOD/LKL_WP05_R23_SENSES.md",
+      "blob": "47e13ac8d45cb7c49dfb6c8aac19d7eccb013bf7",
+      "anchor": "12-member sets"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R31_YAMAKA_CONTEXT.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/a832454d441b03ecab22265946fc47dc03f2f5bb/RESEARCH_METHOD/LKL_WP05_R31_YAMAKA_CONTEXT.md",
+      "blob": "6624268d0285e3461b0c912abb67ca4aad34b260",
+      "anchor": "Past personal"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/LKL_WP05_R24_DHATU.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/a832454d441b03ecab22265946fc47dc03f2f5bb/RESEARCH_METHOD/LKL_WP05_R24_DHATU.md",
+      "blob": "42945c816f873493784d32549877ba94f5beebcc",
+      "anchor": "organ and object"
+    },
+    {
+      "id": "B4",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/a832454d441b03ecab22265946fc47dc03f2f5bb/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B5",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/a832454d441b03ecab22265946fc47dc03f2f5bb/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B6",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/a832454d441b03ecab22265946fc47dc03f2f5bb/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B7",
+      "path": "research/LM-HIST-REL-R31.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/460f690e4719cfaf8f5aea0906810329599ba4bd/research/LM-HIST-REL-R31.md",
+      "blob": "313512aa0844a1a575ffac8f0ff16824ae82c849",
+      "anchor": "Omission in M does not logically entail prohibition"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "ya3.2.1:2.1–36.1",
+      "observation": "R23 lists 12 categories; this adds directional conditionality without changing category membership."
+    },
+    {
+      "base": "B2",
+      "locator": "ya3.2.1:2.1;4.1;37.1;38.1",
+      "observation": "R31 locus/person distinction independently recurs in sense questions."
+    },
+    {
+      "base": "B3",
+      "locator": "ya3.2.1:9.1–26.1",
+      "observation": "Sense and consciousness conditions are distinct classifications; no neurological mechanism."
+    },
+    {
+      "base": "B4",
+      "locator": "ya3.2.1:37.1–41.1",
+      "observation": "Book I observer scene can contrast realm scope and individual limits; humane humor at observer's mistaken assumption, not disability."
+    },
+    {
+      "base": "B5",
+      "locator": "ya3.2.1:9.1–17.1;28.1–36.1",
+      "observation": "No sensory category implies individual sentience or AI moral rank."
+    },
+    {
+      "base": "B6",
+      "locator": "ya3.2.1:2.1–41.1",
+      "observation": "Paired direction and scope are falsifiable textual distinctions, not observed causality."
+    },
+    {
+      "base": "B7",
+      "locator": "ya3.2.1:28.1;30.1;37.1;38.1",
+      "observation": "LM R31 omission vs restriction and scope change are parallel research logic only, not historical influence."
+    }
+  ],
+  "negative_cases": [
+    "Individual eye/hearing coexistence is qualified in both directions; location statements both affirmative.",
+    "Eye and smell to form/mind/dhamma affirmed, but converse qualified in all six pairs.",
+    "Form and mind both qualified; each to dhamma affirmed while reverse qualified.",
+    "Location eye-to-smell qualified, reverse affirmed; do not infer individual capability or rank."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_SENSE_PAIR_AND_LOCUS_LOGIC",
+      "next": "Observer humor through mistaken scope; never ridicule disability."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_SENSE_PAIR_AND_LOCUS_LOGIC",
+      "next": "Compare Thai and PTS paired directions."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_SENSE_PAIR_AND_LOCUS_LOGIC",
+      "next": "Preserve Abhidhamma→cosmology→society→religion and non-harm."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_SENSE_PAIR_AND_LOCUS_LOGIC",
+      "next": "Doctrinal scope not physical causation."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_SENSE_PAIR_AND_LOCUS_LOGIC",
+      "next": "No AI sentience inference."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent clinical evidence and consent."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary practice only."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_SENSE_PAIR_AND_LOCUS_LOGIC",
+      "next": "Social satire targets assumptions, not people."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_SENSE_PAIR_AND_LOCUS_LOGIC",
+      "next": "LM R31 modality and restoration independent historical reading."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_SENSE_PAIR_AND_LOCUS_LOGIC",
+      "next": "No individual spiritual or sensory ranking."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent material measures."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Doctrinal realms not observed cosmology."
+    }
+  ],
+  "limits": "Canon 5 books/94 unchanged. No medical, physiological, cosmological or AI consciousness inference; no person ranking."
+}
