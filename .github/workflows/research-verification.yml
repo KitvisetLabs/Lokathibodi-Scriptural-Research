@@ -198,3 +198,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r83_mixed_support_miscellany.py
       - name: Verify R84 mixed decisive pre-arising
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r84_mixed_decisive_prearising.py
+      - name: Verify R85 mixed kamma repetition
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r85_mixed_kamma_repetition.py

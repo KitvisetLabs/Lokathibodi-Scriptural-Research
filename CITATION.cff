@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "For the original Lokathibodi research framework and literary architecture, cite the creator-led repository and exact commit. Cite third-party texts and editions separately using their pinned locators and rights."
+title: "Lokathibodi Scripture — Research Repository"
+type: software
+authors:
+  - family-names: Pongpanna
+    given-names: Kanutsanan
+repository-code: "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research"
+abstract: "Original creator-defined literary and philosophical research architecture, with distinct source-traced study of canonical texts. Attribution does not extend to ancient Pali canon, translations, or third-party editions."
+references:
+  - type: software
+    title: "SuttaCentral Bilara Data — Mahāsaṅgīti Pāli edition and translations"
+    authors:
+      - name: "SuttaCentral Bilara contributors"
+    repository-code: "https://github.com/suttacentral/bilara-data/tree/995417f177901d74fd036aca3903cb9f1deff02b"
+    notes: "Pinned source edition. Ancient canonical text and translations have separate attribution and rights; see pinned LICENSE and source locators."
