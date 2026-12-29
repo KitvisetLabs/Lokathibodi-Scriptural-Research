@@ -208,3 +208,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r88_mixed_faculty_path_jhana.py
       - name: Verify R89 mixed faculty compound abbreviation
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r89_mixed_faculty_compound_abbreviation.py
+      - name: Verify R90 mixed faculty root closure
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r90_mixed_faculty_root_closure.py

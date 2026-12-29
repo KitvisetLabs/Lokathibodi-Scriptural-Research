@@ -229,3 +229,5 @@
 - 2026-12-29 WP05 R88 [Mixed faculty path jhāna](RESEARCH_METHOD/LKL_WP05_R88_MIXED_FACULTY_PATH_JHANA.md): three literal tails, nine filters and eight abbreviated counterparts.
 
 - 2026-12-29 WP05 R89 [Mixed faculty compound abbreviation](RESEARCH_METHOD/LKL_WP05_R89_MIXED_FACULTY_COMPOUND_ABBREVIATION.md): 23 printed matches, explicit variant and scope.
+
+- 2026-12-29 WP05 R90 [Mixed faculty root closure](RESEARCH_METHOD/LKL_WP05_R90_MIXED_FACULTY_ROOT_CLOSURE.md): six abbreviated vs six full exact counterparts.
