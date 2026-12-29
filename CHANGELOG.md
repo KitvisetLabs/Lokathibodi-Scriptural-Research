@@ -165,3 +165,5 @@
 - 2026-12-29 WP05 R56 [Seven dependence contexts](RESEARCH_METHOD/LKL_WP05_R56_SEVEN_DEPENDENCY_CONTEXTS.md): actual local 9/9/17/17/3/3/7 case counts, all 12 lanes, unchanged canon.
 
 - 2026-12-29 WP05 R57 [Negative root contexts](RESEARCH_METHOD/LKL_WP05_R57_NEGATIVE_ROOT_CONTEXTS.md): actual 2/2/4/4/2/2, distinct summary15 not reconstructed; all 12 lanes unchanged canon.
+
+- 2026-12-29 WP05 R58 [Object condition response grid](RESEARCH_METHOD/LKL_WP05_R58_OBJECT_CONDITION_RESPONSE_GRID.md): nine textual category pairs, shared activity and different response, all 12 lanes and fixed canon.

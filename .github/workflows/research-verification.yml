@@ -144,3 +144,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r56_seven_dependency_contexts.py
       - name: Verify R57 negative root contexts and summary
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r57_negative_root_contexts.py
+      - name: Verify R58 object condition response grid
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r58_object_condition_response_grid.py
