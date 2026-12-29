@@ -54,3 +54,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r11_conditions.py
       - name: R12 knowledge modes and epistemic anchors
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r12_knowledge.py
+      - name: R13 variant and prior foundation anchors
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r13_variant.py

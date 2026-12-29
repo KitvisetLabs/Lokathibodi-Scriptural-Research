@@ -74,3 +74,6 @@
 
 ## 2026-12-29 — WP05 R12
 - New Vb16 primary wisdom context; concrete received/reasoned/experience/case crosswalk, 10 tokens and 8 base anchors. Twelve lane handoffs, no empirical inference, no canon change.
+
+## 2026-12-29 — WP05 R13
+- Followed R11 variant to actual PTS/GRETIL and Thai digital root plus commentary, preserved root and alternate readings; revised uncertainty not source/canon. Five actual existing anchors and new CI verifier.

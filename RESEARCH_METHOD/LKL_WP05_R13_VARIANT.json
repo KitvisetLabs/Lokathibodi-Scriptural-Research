@@ -1,0 +1,216 @@
+{
+  "packet": "LKL-WP05-R13-VARIANT",
+  "input": "844b54780a18d24e72b7b0efc41b2633df64a7de",
+  "primary": {
+    "id": "MS",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "path": "root/pli/ms/abhidhamma/vb/vb6_root-pli-ms.json",
+    "blob": "54d471d16ee497ba24a2fdded2780b3f6f8ae3aa",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb6_root-pli-ms.json",
+    "rights": "Short terms and original paraphrases; supported translations CC0 per pinned LICENSE.md, other rights separate."
+  },
+  "external_witnesses": [
+    {
+      "id": "PTS",
+      "creator": "C.A.F. Rhys Davids, Vibhaṅga PTS 1904 reprint 1978; Dhammakaya Foundation input 1989–1996; GRETIL 1 July 2015",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/3_abh/vibhanou.htm",
+      "locator": "p.139 Mātikā iv (Paccayacatukka); pp.163–164 expanded aññamañña and apparatus note 1",
+      "rights": "GRETIL file notice CC BY-SA 4.0 PTS and Dhammakaya 2015; reference purposes; no full passage copied, terms and own paraphrase only; check printed edition before quoting.",
+      "access": "2026-12-29. Digital text read, not printed page image."
+    },
+    {
+      "id": "THAI84000",
+      "creator": "84000.org digital Thai Tipiṭaka roman Pāli, vol.35",
+      "url": "https://84000.org/tipitaka/pali/roman_item_s.php?book=35&item=276&items=19&mode=bracket",
+      "locator": "items 277, 281, 285, 289",
+      "rights": "Publicly readable text, exact digital edition/rights not asserted; short term identifiers and own paraphrase only.",
+      "access": "2026-12-29. Digital text read."
+    },
+    {
+      "id": "COMMENTARY",
+      "creator": "Vibhaṅga-aṭṭhakathā, Paccayacatukka commentary (traditional text), ePiṭaka digital source",
+      "url": "https://epitaka.org/lo/book/Vibh-a/1-paccayacatukka%E1%B9%83-1013",
+      "locator": "PTS commentary pp.204–205 displayed headings; explanation fourth case, especially line around 324",
+      "rights": "Publicly readable digital commentary; rights not assumed, no longer reproduction.",
+      "access": "2026-12-29. Digital commentary read; distinct from root canonical edition."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "id": "M30",
+      "segment": "vb6:30.1",
+      "tokens": [
+        "nāmarūpapaccayā saḷāyatanaṁ",
+        "chaṭṭhāyatanapaccayā phasso"
+      ],
+      "classification": "mixed_six_then_sixth"
+    },
+    {
+      "id": "M45A",
+      "segment": "vb6:45.4",
+      "tokens": [
+        "nāmarūpapaccayā saḷāyatanaṁ",
+        "chaṭṭhāyatanapaccayāpi nāmarūpaṁ"
+      ],
+      "classification": "mixed_six_then_sixth_reciprocal"
+    },
+    {
+      "id": "M45B",
+      "segment": "vb6:45.5",
+      "tokens": [
+        "chaṭṭhāyatanapaccayā phasso",
+        "phassapaccayāpi chaṭṭhāyatanaṁ"
+      ],
+      "classification": "sixth_pair"
+    }
+  ],
+  "other_witness_rows": [
+    {
+      "id": "E1",
+      "source": "PTS",
+      "locator": "p.139 Mātikā iv",
+      "reading": "six→six",
+      "observation": "Uses saḷāyatana in both neighboring clauses."
+    },
+    {
+      "id": "E2",
+      "source": "THAI84000",
+      "locator": "item 277",
+      "reading": "six→six",
+      "observation": "Same two six-sense terms in selected formulation."
+    },
+    {
+      "id": "E3",
+      "source": "THAI84000",
+      "locator": "item 289",
+      "reading": "six–six reciprocal",
+      "observation": "Reciprocal form consistently uses six-sense term at these two linked pairs."
+    },
+    {
+      "id": "E4",
+      "source": "PTS",
+      "locator": "pp.163–164 expanded formulation xvi and p.164 footnote 1",
+      "reading": "six-root text, alternative sixth noted",
+      "observation": "Printed-edition apparatus identifies Sd and B reading sixth from specified point. Not the same textual location as Mātikā iv."
+    },
+    {
+      "id": "E5",
+      "source": "COMMENTARY",
+      "locator": "PTS commentary 204–205, fourth case",
+      "reading": "mixed term explicitly explained",
+      "observation": "Commentary explicitly contrasts saḷāyatana preceding chaṭṭhāyatana contact in one-mind-moment doctrinal context; a plausible traditional explanation distinct from canonical proof or measurement."
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "anchor": "preserve exactly this pinned edition",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/844b54780a18d24e72b7b0efc41b2633df64a7de/RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "blob": "1daa3942f6a61eaae55ead8d412c2d539676287f"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R12_KNOWLEDGE.md",
+      "anchor": "received sources",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/844b54780a18d24e72b7b0efc41b2633df64a7de/RESEARCH_METHOD/LKL_WP05_R12_KNOWLEDGE.md",
+      "blob": "89958dc1aedb278cd1e4090fea940db89ee71c1a"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "anchor": "Record uncertainty and disagreement",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/844b54780a18d24e72b7b0efc41b2633df64a7de/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83"
+    },
+    {
+      "id": "B4",
+      "path": "BOOKS/BOOK-02/OUTLINE.md",
+      "anchor": "บท 15–18",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/844b54780a18d24e72b7b0efc41b2633df64a7de/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57"
+    },
+    {
+      "id": "B5",
+      "path": "BOOKS/BOOK-04/OUTLINE.md",
+      "anchor": "บท 16–20",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/844b54780a18d24e72b7b0efc41b2633df64a7de/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412"
+    }
+  ],
+  "revision": {
+    "prior": "R11 preserve Vb6:30.1 mixed reading, seek edition comparison.",
+    "updated": "Mixed and uniform-six readings are both attested in actual consulted digital witnesses; commentary offers explicit mixed-case interpretation. Earliest reading and manuscript genealogy unresolved; do not normalize or declare corruption.",
+    "empirical": null
+  },
+  "checks": {
+    "primary_tokens": 6,
+    "external_rows": 5,
+    "base_anchors": 5,
+    "passed": true,
+    "external_verification": "Manual digital-read, not remote CI automated fetch."
+  },
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_TEXTUAL_VARIANT_REVIEW",
+      "next": "Keep Book II themes only and no title changes."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_TEXTUAL_VARIANT_REVIEW",
+      "next": "Compare alternate Pāli editions / source variant apparatus and translation contexts."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_TEXTUAL_VARIANT_REVIEW",
+      "next": "Full cross-tradition atlas and L03-Q005 primary visual/text history, not presumed literal."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_TEXTUAL_VARIANT_REVIEW",
+      "next": "Distinguish doctrinal categories from philosophy of mind and physical time."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_EPISTEMIC_METHOD",
+      "next": "No AI consciousness implementation/test."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_TEXTUAL_VARIANT_REVIEW",
+      "next": "Compare primary ethics/meditation teachings; no clinical inference."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Consented local Isan oral-history source work; no data collected."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_TEXTUAL_VARIANT_REVIEW",
+      "next": " Study institutional/ethical comparisons with real primary sources."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_TEXTUAL_VARIANT_REVIEW",
+      "next": "WP12 historical case dossiers like Love Money 1225 tax case, not doctrinal historical chronology."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "No digital identity implementation."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "No material or energy test."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Scientific cosmology independently sourced; no identity with religious arithmetic."
+    }
+  ],
+  "limits": "Separate editions and commentary; not manuscript collation, no changes to canonical sources or literary canon, no empirical causal claims."
+}
