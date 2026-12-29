@@ -229,3 +229,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 For citation metadata of the original owner-led project, see [CITATION.cff](CITATION.cff). Cite canonical Pāli and third-party editions separately; no release version or publication date is implied.
 
 - 2026-12-29 WP05 R86 [Mixed resultant and nutriment](RESEARCH_METHOD/LKL_WP05_R86_MIXED_RESULTANT_NUTRIMENT.md): six counterpart pairs and punctuation scope.
+
+- 2026-12-29 WP05 R87 [Mixed nutriment kamma faculty](RESEARCH_METHOD/LKL_WP05_R87_MIXED_NUTRIMENT_KAMMA_FACULTY.md): eight exact reciprocal tails and absent mutuality countercase.

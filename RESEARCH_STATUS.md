@@ -244,3 +244,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R85 [Mixed kamma and repetition](RESEARCH_METHOD/LKL_WP05_R85_MIXED_KAMMA_REPETITION.md): five exact pairs and polarity preservation.
 
 - 2026-12-29 WP05 R86 [Mixed resultant and nutriment](RESEARCH_METHOD/LKL_WP05_R86_MIXED_RESULTANT_NUTRIMENT.md): six counterpart pairs and punctuation scope.
+
+- 2026-12-29 WP05 R87 [Mixed nutriment kamma faculty](RESEARCH_METHOD/LKL_WP05_R87_MIXED_NUTRIMENT_KAMMA_FACULTY.md): eight exact reciprocal tails and absent mutuality countercase.
