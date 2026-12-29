@@ -29,6 +29,7 @@ Do not rename, merge, reorder, or change this architecture without explicit owne
 - **Epistemic honesty:** separate creator canon, literary cosmology, doctrine, interpretation, personal report, hypothesis and empirical evidence.
 
 ## Research documents
+- [Owner scope and source-first handoff](RESEARCH_METHOD/OWNER_SCOPE_AND_READINESS.md) — read first; canon, purpose, original source locators, Lane 3 sequence and research boundaries.
 - [Master Research Plan — 12 lanes / 36 subfields](MASTER_RESEARCH_PLAN.md)
 - [Research Roadmap and Work Breakdown](RESEARCH_ROADMAP.md)\n- [Ketskaew Chulamani — Real-World Architecture and Construction Research](KETSKAEW_CHULAMANI/REAL_WORLD_DESIGN_RESEARCH.md)
 - [Research Status](RESEARCH_STATUS.md)

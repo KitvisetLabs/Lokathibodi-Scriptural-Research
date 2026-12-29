@@ -25,6 +25,11 @@ This is a recommended operational baseline, not a claim that 12/36 is a uniquely
 - Next packet LKL-WP12-LM-002: independently check original pages and edition/rights, build a historical political-economy claim register, then compare primary-text doctrinal sources in parallel. Preserve the five books/94 chapter slots and 12 lanes unchanged.
 - External open-source integration requires creator, source/DOI, exact version, license/scope, provenance and attribution; access alone is not a reuse license. No third-party source text was copied into the bridge.
 
+## Owner scope audit — LKL-SCOPE-2026-12-29
+- Added [owner scope and source-first handoff](RESEARCH_METHOD/OWNER_SCOPE_AND_READINESS.md) after reviewing existing owner purpose, all five outlines, 94-slot register, 12-lane master plan, glossary and cross-corpus methods. This is a source audit, not an experiment, new canon or empirical result.
+- Locked interpretation: five-book narrative and philosophical human self-discovery remain central; cross-corpus, financial and engineering research supports rather than replaces them. Lane 3 retains Abhidhamma → cosmology → worlds/human society → religion as the owner-defined research direction, not established scientific chronology.
+- Next: WP-05 L03-Q001–Q003 primary-source collation and WP-01 source/claim registration; continue LKL-WP12-LM-002/Love Money R02 using verified case-specific event methods, existing thematic ranges and no invented chapter titles. Review source-specific rights, historical uncertainty and doctrine/literary/empirical distinctions.
+
 ## Source quality
 The bibliography distinguishes primary texts from translations, interpretive guides and scholarly reference works. Inclusion means “research lead identified”, not that every claim has been independently validated. Reuse rights of translations and hosted materials have not been audited.
 

@@ -35,3 +35,8 @@
 - Completed 8 synthetic arithmetic checks of proposed formula domain boundaries; no empirical result or financial prediction is claimed.
 - Added a machine-readable register and reproducible continuation packet LKL-WP12-LM-002, with source-specific rights, attribution criteria and explicit limitations.
 - Updated README navigation and research status; preserved canonical five books, 94 chapters and 12 research lanes.
+
+## 2026-12-29 — Source-first owner scope audit
+- Added LKL-SCOPE-2026-12-29, linking original canonical outline/range, philosophy, glossary, Lane 3 sequence and Love Money exact-source locators.
+- Reaffirmed creator literary/philosophical purpose, non-harm and knowledge/self-discovery; research supports the narrative and does not modify canon.
+- Preserved the earlier cross-corpus evidence bridge and all canonical files; identified next WP-05 and LKL-WP12-LM-002 work. No new experiment or empirical result.

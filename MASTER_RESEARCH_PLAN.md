@@ -4,6 +4,8 @@
 **Canonical work:** 5 books / 94 chapters (fixed unless the creator explicitly approves a change)  
 **Recommended starting structure:** **12 parallel research lanes, 36 named subfields**, plus cross-cutting methods and review functions.
 
+Before starting a research package, read the [owner scope and source-first handoff](RESEARCH_METHOD/OWNER_SCOPE_AND_READINESS.md), which traces the existing literary/philosophical purpose, fixed canon, Lane 3 owner sequence and source distinctions. This is an interpretation/readiness aid, not a new canon.
+
 ## 1. Mission and operating principles
 
 Build a durable, multilingual, source-traceable research corpus for *คัมภีร์โลกาธิบดี (Lokathibodi Scripture)*. Human researchers and AI collaborators should be able to identify what to study, find the sources, reproduce the reasoning, record uncertainty, and continue the work without relying on private chat history.
