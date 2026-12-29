@@ -218,3 +218,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r93_mixed_path_compound_scope.py
       - name: Verify R94 mixed path association closure
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r94_mixed_path_association_closure.py
+      - name: Verify R95 mixed disassociation presence
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r95_mixed_disassociation_presence.py

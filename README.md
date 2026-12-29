@@ -245,3 +245,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - 2026-12-29 WP05 R93 [Mixed path compound scope](RESEARCH_METHOD/LKL_WP05_R93_MIXED_PATH_COMPOUND_SCOPE.md): 27 printed counterparts and one extra label.
 
 - 2026-12-29 WP05 R94 [Mixed path association closure](RESEARCH_METHOD/LKL_WP05_R94_MIXED_PATH_ASSOCIATION_CLOSURE.md): nine abbreviated and four full counterparts.
+
+- 2026-12-29 WP05 R95 [Mixed disassociation and presence](RESEARCH_METHOD/LKL_WP05_R95_MIXED_DISASSOCIATION_PRESENCE.md): 26 full counterparts and missing-comma comparison.
