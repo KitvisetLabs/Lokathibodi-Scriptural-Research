@@ -1,0 +1,284 @@
+{
+  "primary_sources": [
+    {
+      "id": "T1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an8/an8.31_root-pli-ms.json",
+      "blob": "ec4070f0022b14eaea331c5a9876b81d73d0d2b1",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an8/an8.33_root-pli-ms.json",
+      "blob": "a968c131781a1bb64a8cedda3401fec4c9824aac",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T3",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb16_root-pli-ms.json",
+      "blob": "8a4362356aeb50a2f62f5e2d9d497d5f1d8e77fd",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "T1",
+      "segment": "an8.31:1.3",
+      "tokens": [
+        "Āsajja",
+        "dānaṁ deti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an8.31:1.4",
+      "tokens": [
+        "bhayā",
+        "dānaṁ deti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an8.31:1.5",
+      "tokens": [
+        "adāsi me",
+        "dānaṁ deti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an8.31:1.6",
+      "tokens": [
+        "dassati me",
+        "dānaṁ deti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an8.31:1.7",
+      "tokens": [
+        "sāhu dānan",
+        "dānaṁ deti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an8.31:1.8",
+      "tokens": [
+        "ahaṁ pacāmi",
+        "dānaṁ deti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an8.31:1.9",
+      "tokens": [
+        "kalyāṇo kittisaddo",
+        "dānaṁ deti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an8.31:1.10",
+      "tokens": [
+        "cittālaṅkāracittaparikkhāratthaṁ",
+        "dānaṁ deti"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an8.33:1.3",
+      "tokens": [
+        "Chandā",
+        "dosā",
+        "mohā",
+        "bhayā",
+        "pitupitāmahehi",
+        "sugatiṁ saggaṁ",
+        "cittaṁ pasīdati",
+        "cittālaṅkāracittaparikkhāratthaṁ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb16:68.1",
+      "tokens": [
+        "Dānamayā paññā",
+        "sīlamayā paññā",
+        "bhāvanāmayā paññā"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb16:253.2",
+      "tokens": [
+        "Dānaṁ ārabbha",
+        "dānādhigaccha",
+        "amoho",
+        "dhammavicayo",
+        "sammādiṭṭhi"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb16:253.3",
+      "tokens": [
+        "dānamayā paññā"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการตัดวงจร"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "แยกตัวละคร/สัญลักษณ์ออกจากข้อกล่าวหาในโลกจริง"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/LKL_WP05_R39_ATHAN_CROSSWALK.md",
+      "blob": "e462a9d68b81b7da10179c59b711c1865520b132",
+      "anchor": "Peace is first priority"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "Equanimity is not indifference"
+    },
+    {
+      "id": "B6",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fb135c9e758e7fdd60e5b11ced1ba6a20c3cce16/research/LM-HIST-REL-R46.md",
+      "blob": "a406364999e0d8237e90d429bd9c8313ccea4d08",
+      "anchor": "Borrower's clerical title"
+    },
+    {
+      "id": "B7",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/191b3868f54c7e51846c95b1028a361669b7e5a8/RESEARCH_METHOD/LKL_WP05_R46_OBSERVATION_CONDITIONS.md",
+      "blob": "3d912e26a09c94b7e5557229c367eddddf102e1a",
+      "anchor": "does not know another's mind"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "analysis": "Book IV ceiling metaphor cannot use a financial transfer amount to infer the giver's motivation or cosmic result."
+    },
+    {
+      "base": "B2",
+      "analysis": "Book III charity/reciprocity/coercion distinctions may support plot consequences, source-specific evidence needed."
+    },
+    {
+      "base": "B3",
+      "analysis": "Non-domination: giving under fear is explicitly listed in both textual lists; no exploitative or coerced giving advice."
+    },
+    {
+      "base": "B4",
+      "analysis": "Canonical motives are doctrinal categories, not modern empirical dataset or predictor."
+    },
+    {
+      "base": "B5",
+      "analysis": "Non-harm: do not rank a person by amount or assume a spiritual return; preserve consent."
+    },
+    {
+      "base": "B6",
+      "analysis": "Cair deacon's personal loan differs from public order/church account; neither document establishes donation or motive. Distinguish liability, gift, revenue, payment."
+    },
+    {
+      "base": "B7",
+      "analysis": "Observer's lack of mind knowledge and multiple stated textual motives forbid inferring intention from one transfer."
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "Book I humor: a character mistakes applause for truth; show correction without humiliation.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "Thai/PTS variants of eight names and Vb17 definitions.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "Preserve Abhidhamma→cosmology→society→religion; no physical equivalence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 4,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent historical and physical evidence only.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No sentience or personality inference from the categories.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "Distinguish neutral feeling, equanimity and response; independent clinical evidence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary consent and no profile.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "Book III contextual power claims, alternative causes and sources.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "LM R40 date/account direction before interpretation.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "Book IV symbolic ceiling, non-domination.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent building materials/structure evidence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Realm accounts remain literary/doctrinal, not physical measurements.; LM027 excluded as default evidence in this lane."
+    }
+  ],
+  "canon": "5 books/94 chapters unchanged",
+  "counts": {
+    "an831_motives": 8,
+    "an833_motives": 8,
+    "shared_explicit_terms": [
+      "bhayā",
+      "cittālaṅkāracittaparikkhāratthaṁ"
+    ],
+    "dana_wisdom_list": 3
+  },
+  "limits": [
+    "No spiritual valuation of money",
+    "No gift solicitation, forced giving or person classification",
+    "No promise of metaphysical results",
+    "LM027 hold unchanged"
+  ]
+}

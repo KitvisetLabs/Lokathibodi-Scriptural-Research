@@ -164,3 +164,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R45 [Inversion versus non-inversion and attention](RESEARCH_METHOD/LKL_WP05_R45_INVERSION_CONTEXT.md): AN4.49/Vb17 four-by-three textual comparison, source context, LM027 hold; all 12 lanes and canon unchanged.
 
 - 2026-12-29 WP05 R46 [Observation domain and temporal conditions](RESEARCH_METHOD/LKL_WP05_R46_OBSERVATION_CONDITIONS.md): MN47/AN4.192/Vb16, four context conditions, seven corpus links, 12 lanes and canon fixed.
+
+- 2026-12-29 WP05 R47 [Giving motives and transfer roles](RESEARCH_METHOD/LKL_WP05_R47_GIVING_MOTIVE_SCOPE.md): AN8.31/33 and Vb16, two eightfold lists, LM R46 distinct private/public/church transfers, all twelve lanes and canon fixed.
