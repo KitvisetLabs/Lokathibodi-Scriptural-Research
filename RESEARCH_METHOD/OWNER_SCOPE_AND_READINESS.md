@@ -65,3 +65,6 @@ The creator clarified the goal: research คัมภีร์โลกาธิ
 
 ## Expanded creator scope — 2026-12-29
 The creator directed Abhidhamma integration across all research repositories, applying each repo's own evidence and existing foundation rather than replacing its methods. [WP05 R04](LKL_WP05_R04.md) performs the next concrete passage-to-base step across all five outlines, ethical/practice documents, facility bridge and Love Money cross-corpus bridge. Seven-book full review remains open.
+
+## Creator clarification — method, not citations only
+Abhidhamma is an actual research approach integrated with the entire portfolio. [R10](LKL_WP05_R10_METHOD.md) defines conditions/categories, counterexample/reverse-claim review, actual evidence and revision plus non-harm boundaries. No replacement of discipline-specific measurement, no canon change.

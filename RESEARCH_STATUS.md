@@ -77,3 +77,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R09 — Lane 7 documentary source case
 [Packet](RESEARCH_METHOD/LKL_WP05_R09_ISAN.md) · [register](RESEARCH_METHOD/LKL_WP05_R09_ISAN.json). Three publicly documented local heritage sources and six observation rows, seven canonical primary token checks, five actual foundation anchors. Distinguish regional origin tradition, ritual description, canonical Jātaka and Abhidhamma category. No fieldwork/interviews or empirical claims; next consented local review, canon unchanged.
+
+## WP05 R10 — owner-directed research method
+[Packet](RESEARCH_METHOD/LKL_WP05_R10_METHOD.md) · [register](RESEARCH_METHOD/LKL_WP05_R10_METHOD.json). Four primary sources, 14 exact tokens, six existing corpus anchors, five-step procedure and four actual negative-case reviews. All 12 lanes receive method integration, not twelve new domain results. Canon unchanged.

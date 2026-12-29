@@ -48,3 +48,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r08_narrative.py
       - name: R09 Isan ritual textual anchors
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r09_isan.py
+      - name: R10 methodology and actual counterexample anchors
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r10_method.py

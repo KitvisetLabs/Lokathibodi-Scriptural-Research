@@ -65,3 +65,6 @@
 
 ## 2026-12-29 — WP05 R09
 - Dan Sai local documentation and Vessantara/Vb18 primary context, two separate origin traditions and seven exact textual term checks. Lane 7 advanced from boundary-only to bounded documentary desk research. No real people scored, no local consent assumed. Canon unchanged.
+
+## 2026-12-29 — WP05 R10
+- Operationalized the creator's Abhidhamma methodology with explicit conditions, counterexamples, revised claim scope and non-harm; primary Yamaka answer passages, six base anchors and four scoped negative cases verified, no canon change.

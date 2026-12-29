@@ -12,3 +12,5 @@
 | OPEN | Unresolved | Missing evidence or decision |
 
 Do not upgrade a literary premise to empirical fact. Quantum terms do not prove telepathy. Specify Buddhist school/tradition. Distinguish correlation, causation, metaphor and analogy. Record uncertainty and disagreement. Cite primary sources and translations. Respect copyright and avoid unsupported claims about real people or groups.
+
+Operational review: see [WP05 R10](LKL_WP05_R10_METHOD.md) for category/condition separation, forward/reverse counterexamples, revise against evidence and non-harm. Each new assertion must specify limits and preserve negative results.

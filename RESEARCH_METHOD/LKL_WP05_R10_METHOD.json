@@ -1,0 +1,339 @@
+{
+  "packet": "LKL-WP05-R10-METHOD",
+  "input": "640c5d517d2b0f7ad3a74675a8e53b7d1f6ddc17",
+  "sources": [
+    {
+      "id": "YA121",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/ya/ya1/ya1.2.1_root-pli-ms.json",
+      "blob": "beb5613b7ca7e317ca547a5d3faf54067f54a529",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya1/ya1.2.1_root-pli-ms.json",
+      "rights": "Exact primary locator, short terms and paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; source-specific rights retained."
+    },
+    {
+      "id": "DT12",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/dt/dt1/dt1.2_root-pli-ms.json",
+      "blob": "45aeef8a0fee03629f503bfe94a838c294dc1bb9",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/dt/dt1/dt1.2_root-pli-ms.json",
+      "rights": "Exact primary locator, short terms and paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; source-specific rights retained."
+    },
+    {
+      "id": "PAT",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "rights": "Exact primary locator, short terms and paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; source-specific rights retained."
+    },
+    {
+      "id": "VB13",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "blob": "4462b2fa96dc3f9805bbdf5a55fe28fe72eff1db",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "rights": "Exact primary locator, short terms and paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; source-specific rights retained."
+    }
+  ],
+  "passages": [
+    {
+      "id": "Y1",
+      "source": "YA121",
+      "segment": "ya1.2.1:1.1",
+      "token": "tīṇeva kusalamūlāni",
+      "reading": "Text explicitly distinguishes three wholesome roots from remaining wholesome phenomena."
+    },
+    {
+      "id": "Y2",
+      "source": "YA121",
+      "segment": "ya1.2.1:1.1",
+      "token": "na kusalamūlā",
+      "reading": "Forward implication rejected for remainder; actual doctrinal counterexample."
+    },
+    {
+      "id": "Y3",
+      "source": "YA121",
+      "segment": "ya1.2.1:2.1",
+      "token": "āmantā",
+      "reading": "Converse receives affirmation; not the same as forward statement."
+    },
+    {
+      "id": "Y4",
+      "source": "YA121",
+      "segment": "ya1.2.1:3.1",
+      "token": "āmantā",
+      "reading": "A different forward root-associated question affirmative."
+    },
+    {
+      "id": "Y5",
+      "source": "YA121",
+      "segment": "ya1.2.1:5.1",
+      "token": "na kusalaṁ",
+      "reading": "Reverse qualified by material form arisen from wholesome state, which isn't itself wholesome."
+    },
+    {
+      "id": "Y6",
+      "source": "YA121",
+      "segment": "ya1.2.1:7.1",
+      "token": "na ca aññamaññamūlā",
+      "reading": "Another direction qualified by remaining associated phenomena."
+    },
+    {
+      "id": "Y7",
+      "source": "YA121",
+      "segment": "ya1.2.1:8.1",
+      "token": "āmantā",
+      "reading": "Reverse question receives affirmative answer."
+    },
+    {
+      "id": "D1",
+      "source": "DT12",
+      "segment": "dt1.2:6.1",
+      "token": "paṭiccasamuppādo",
+      "reading": "Dependent origination listed as its own doctrinal heading."
+    },
+    {
+      "id": "D2",
+      "source": "DT12",
+      "segment": "dt1.2:11.1",
+      "token": "appamaññāyo",
+      "reading": "Four immeasurables listed separately."
+    },
+    {
+      "id": "C1",
+      "source": "PAT",
+      "segment": "patthana1.1:2.1",
+      "token": "hetupaccayo",
+      "reading": "Condition type enumeration, not sole cause."
+    },
+    {
+      "id": "C2",
+      "source": "PAT",
+      "segment": "patthana1.1:28.1",
+      "token": "aññamaññapaccayo",
+      "reading": "Mutual conditionality doctrine; not empirically measured feedback."
+    },
+    {
+      "id": "C3",
+      "source": "PAT",
+      "segment": "patthana1.1:40.1",
+      "token": "cetanā",
+      "reading": "Intentional action condition in doctrine; no external mind-reading."
+    },
+    {
+      "id": "E1",
+      "source": "VB13",
+      "segment": "vb13:1.9",
+      "token": "averena",
+      "reading": "Non-hostility in equanimity passage."
+    },
+    {
+      "id": "E2",
+      "source": "VB13",
+      "segment": "vb13:1.9",
+      "token": "abyāpajjena",
+      "reading": "Non-affliction in equanimity passage."
+    }
+  ],
+  "method_steps": [
+    {
+      "id": "M1",
+      "name": "Define question and category",
+      "source_ids": [
+        "D1",
+        "D2"
+      ],
+      "check": "Define observable variables/units or explicitly doctrinal/literary category; no cross-type equivalence by naming."
+    },
+    {
+      "id": "M2",
+      "name": "Map conditions and alternatives",
+      "source_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "check": "List necessary/sufficient claims, directions, confounders and alternative conditions; unknowns stay null."
+    },
+    {
+      "id": "M3",
+      "name": "Seek counterexample and reversed question",
+      "source_ids": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Y4",
+        "Y5",
+        "Y6",
+        "Y7"
+      ],
+      "check": "Test both directions separately; contradictory/failed results retained."
+    },
+    {
+      "id": "M4",
+      "name": "Revise against actual evidence",
+      "source_ids": [
+        "Y2",
+        "Y5",
+        "C1"
+      ],
+      "check": "When checks conflict, record prior and revised scope; new evidence necessary for stronger assertion."
+    },
+    {
+      "id": "M5",
+      "name": "Non-harm and non-domination review",
+      "source_ids": [
+        "E1",
+        "E2"
+      ],
+      "check": "No mind diagnosis, coercion, spiritual score, guarantee or human exclusion; preserve voluntary participation and independent decision."
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "anchor": "Do not upgrade a literary premise to empirical fact.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/640c5d517d2b0f7ad3a74675a8e53b7d1f6ddc17/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "82a4596b280127f217c186da9a13c12dc62eafaa"
+    },
+    {
+      "id": "B2",
+      "path": "BOOKS/BOOK-04/OUTLINE.md",
+      "anchor": "บท 16–20",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/640c5d517d2b0f7ad3a74675a8e53b7d1f6ddc17/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/LKL_WP05_R03.md",
+      "anchor": "The 29-ID map is category-based routing",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/640c5d517d2b0f7ad3a74675a8e53b7d1f6ddc17/RESEARCH_METHOD/LKL_WP05_R03.md",
+      "blob": "d988187908ebaac4a585a23ca24d22739e6e8bfe"
+    },
+    {
+      "id": "B4",
+      "path": "RESEARCH_METHOD/LOVE_MONEY_CROSS_CORPUS_BRIDGE.md",
+      "anchor": "The extraction is a research index",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/640c5d517d2b0f7ad3a74675a8e53b7d1f6ddc17/RESEARCH_METHOD/LOVE_MONEY_CROSS_CORPUS_BRIDGE.md",
+      "blob": "6bd98df65bb0af108403dce02de24f27e0684713"
+    },
+    {
+      "id": "B5",
+      "path": "PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "anchor": "Peace is not coercive control",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/640c5d517d2b0f7ad3a74675a8e53b7d1f6ddc17/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4"
+    },
+    {
+      "id": "B6",
+      "path": "PHILOSOPHY/CORE_PRINCIPLES.md",
+      "anchor": "Knowledge is not possession",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/640c5d517d2b0f7ad3a74675a8e53b7d1f6ddc17/PHILOSOPHY/CORE_PRINCIPLES.md",
+      "blob": "78fef2e307c72fd4e3e9d33abdf1b875629ae38d"
+    }
+  ],
+  "cases": [
+    {
+      "id": "T1",
+      "claim": "A corpus route proves full review.",
+      "evidence": "R03 explicitly says routing is not individual full review.",
+      "base": "B3",
+      "result": "REJECTED",
+      "revision": "Routing supports next source review, not completion."
+    },
+    {
+      "id": "T2",
+      "claim": "Extracted index is equivalent to original source.",
+      "evidence": "Existing bridge states extraction is research index only.",
+      "base": "B4",
+      "result": "REJECTED",
+      "revision": "Check underlying document, locators and rights."
+    },
+    {
+      "id": "T3",
+      "claim": "Symbolic Sacred Ceiling expression gives empirical supernatural measurement.",
+      "evidence": "Book IV distinguishes symbolic expression, required variable/units/test; framework explicitly separates literary and empirical.",
+      "base": "B2",
+      "result": "REJECTED",
+      "revision": "Keep symbolic or hypotheses and independent measurement, no score."
+    },
+    {
+      "id": "T4",
+      "claim": "Non-domination is compatible with controlling critics.",
+      "evidence": "Ethics file rejects control/punishment of dissent.",
+      "base": "B5",
+      "result": "REJECTED",
+      "revision": "Study non-harm, autonomy and disagreement."
+    }
+  ],
+  "checks": {
+    "tokens": 14,
+    "base_anchors": 6,
+    "actual_negative_case_reviews": 4,
+    "passed": true
+  },
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "Keep Book II themes only and no title changes."
+    },
+    {
+      "lane": 2,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "Compare alternate Pāli editions / source variant apparatus and translation contexts."
+    },
+    {
+      "lane": 3,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "Full cross-tradition atlas and L03-Q005 primary visual/text history, not presumed literal."
+    },
+    {
+      "lane": 4,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "Distinguish doctrinal categories from philosophy of mind and physical time."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "No AI consciousness implementation/test."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "Compare primary ethics/meditation teachings; no clinical inference."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "Consented local Isan oral-history source work; no data collected."
+    },
+    {
+      "lane": 8,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": " Study institutional/ethical comparisons with real primary sources."
+    },
+    {
+      "lane": 9,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "WP12 historical case dossiers like Love Money 1225 tax case, not doctrinal historical chronology."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "No digital identity implementation."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "No material or energy test."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "Scientific cosmology independently sourced; no identity with religious arithmetic."
+    }
+  ],
+  "limits": "Primary doctrinal structures inspire operational research method; not proof of scientific models, universal causal law, or real person mind/behavior. Canon unchanged."
+}
