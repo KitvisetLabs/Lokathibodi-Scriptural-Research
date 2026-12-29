@@ -213,3 +213,5 @@
 - 2026-12-29 WP05 R80 [Mixed effort and investigation conditions](RESEARCH_METHOD/LKL_WP05_R80_MIXED_EFFORT_INVESTIGATION.md): six paired label sequences, changed counts, fixed canon.
 
 - 2026-12-29 WP05 R81 [Mixed immediate and coarising conditions](RESEARCH_METHOD/LKL_WP05_R81_MIXED_IMMEDIATE_COARISING.md): five literal pairs, abbreviation boundary, fixed canon.
+
+- 2026-12-29 WP05 R82 [Mixed mutuality and support](RESEARCH_METHOD/LKL_WP05_R82_MIXED_MUTUALITY_SUPPORT.md): seven paired tails and exact spacing variant.
