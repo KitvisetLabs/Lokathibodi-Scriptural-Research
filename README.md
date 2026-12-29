@@ -173,3 +173,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R58 [Object condition response grid](RESEARCH_METHOD/LKL_WP05_R58_OBJECT_CONDITION_RESPONSE_GRID.md): nine textual category pairs, shared activity and different response, all 12 lanes and fixed canon.
 
 - 2026-12-29 WP05 R59 [Predominance submode grid](RESEARCH_METHOD/LKL_WP05_R59_PREDOMINANCE_SUBMODE_GRID.md): ten pairs, 7/7 submodes and overlap4, no authority inference, 12 lanes/fixed canon.
+
+- 2026-12-29 WP05 R60 [Immediate contiguous local cases](RESEARCH_METHOD/LKL_WP05_R60_IMMEDIATE_CONTIGUOUS_CASE_COLLATION.md): seven exact local label-only pairs and definition context, all twelve lanes/fixed canon.

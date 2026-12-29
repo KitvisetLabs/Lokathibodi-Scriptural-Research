@@ -148,3 +148,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r58_object_condition_response_grid.py
       - name: Verify R59 predominance submode grid
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r59_predominance_submode_grid.py
+      - name: Verify R60 immediate contiguous cases
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r60_immediate_contiguous_case_collation.py
