@@ -165,3 +165,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R54 [Question versus answer grid](RESEARCH_METHOD/LKL_WP05_R54_QUESTION_ANSWER_GRID.md): 49 questions, 9 explicit root answers, no implied 40 global impossibilities; all 12 lanes and fixed canon.
 
 - 2026-12-29 WP05 R55 [Four modes and pair count exceptions](RESEARCH_METHOD/LKL_WP05_R55_PAIR_COUNT_MODE_EXCEPTIONS.md): 22 root pair entries, 21 each repetition/result reciprocal exclusions; all 12 lanes and fixed canon.
+
+- 2026-12-29 WP05 R56 [Seven dependence contexts](RESEARCH_METHOD/LKL_WP05_R56_SEVEN_DEPENDENCY_CONTEXTS.md): actual local 9/9/17/17/3/3/7 case counts, all 12 lanes, unchanged canon.

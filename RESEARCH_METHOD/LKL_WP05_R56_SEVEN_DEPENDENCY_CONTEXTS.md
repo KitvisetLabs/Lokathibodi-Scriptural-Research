@@ -1,0 +1,11 @@
+# WP05 R56 — seven root-condition dependence contexts
+
+Primary: [Paṭṭhāna 1.2](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), exact Mahāsaṅgīti canonical Pāli, Bilara contributors; ancient terms, original paraphrase; pinned LICENSE supported translations CC0, other rights separate. No translation copied.
+
+## Actual cross-section case comparison
+Root condition in seven local passages: paṭicca 1–5 (9 explicit affirmative pairs), sahajāto 284–288 (9), paccayā 303–311 (17), nissāya 550–558 (17), saṁsaṭṭho 576–578 (3), sampayutto 700–702 (3), pañha 714–716 (7). The last uses a different grammatical formula; only header before dash counts, not explanatory repetitions. The 9/9,17/17,3/3 sets exactly match within each pair of contexts. Explicit instructions at 289.1 and 559.1 refer to earlier expansion sections. Distinct sets are strictly nested 3 ⊂ 7 ⊂ 9 ⊂ 17 under local categories K/A/U and combinations. Eight additional cases between 9 and17 include U→K and U→A, with base context explicitly named at 306/307 and 553/554. These are textual cases only; no universal necessity or equivalence of relation names, and absence in one exact section is not proof of impossibility elsewhere.
+
+## Actual integration
+Book II realm category scope and Book IV conditional ethical frameworks must distinguish dependence relation and local domain before applying any analogy. LM R55 ordinary interest vs overdue default branches similarly need source-specific conditions, and actual outcome is unknown. KC peace-first remains non-domination author hypothesis; AISU/LMH evidence stages not inferred from category names. Book I humor: a clerk finds seven different rules called 'root', and learns to ask which context instead of telling people they are the wrong kind of person. No chapter drafting; 5 books/94 chapters preserved, lane3 Abhidhamma→cosmology→society→religion. All twelve lanes in dataset. Next compare negated root across seven contexts, including abbreviations, then parallel Thai/PTS edition. No spiritual profiling, physical proof or metaphysical control.
+
+Reproduce: run verifier to download exact primary/source blobs, extract each case pair and test set inclusion plus anchors.
