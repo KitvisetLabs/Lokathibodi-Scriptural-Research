@@ -71,3 +71,6 @@
 
 ## 2026-12-29 — WP05 R11
 - Compared actual Vb6 Sutta and Abhidhamma condition forms and reciprocal passage, preserving exact variant wording. Four counterexample scopes and seven exact base anchors, CI verifier and all-lane handoff. No canon change.
+
+## 2026-12-29 — WP05 R12
+- New Vb16 primary wisdom context; concrete received/reasoned/experience/case crosswalk, 10 tokens and 8 base anchors. Twelve lane handoffs, no empirical inference, no canon change.

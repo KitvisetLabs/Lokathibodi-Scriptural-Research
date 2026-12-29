@@ -1,0 +1,242 @@
+{
+  "packet": "LKL-WP05-R12-KNOWLEDGE",
+  "input": "5acc9da4b0b57aeadf0c94acb36d6ac52b4daffa",
+  "source": {
+    "id": "VB16",
+    "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+    "path": "root/pli/ms/abhidhamma/vb/vb16_root-pli-ms.json",
+    "blob": "8a4362356aeb50a2f62f5e2d9d497d5f1d8e77fd",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb16_root-pli-ms.json",
+    "rights": "Short terms and own paraphrase; supported Bilara translations CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; third-party rights retained."
+  },
+  "passages": [
+    {
+      "id": "P1",
+      "segment": "vb16:67.1",
+      "token": "cintāmayā paññā",
+      "claim": "Threefold taxonomy begins with reasoning-derived wisdom."
+    },
+    {
+      "id": "P2",
+      "segment": "vb16:67.1",
+      "token": "sutamayā paññā",
+      "claim": "Learned/heard wisdom named separately."
+    },
+    {
+      "id": "P3",
+      "segment": "vb16:67.1",
+      "token": "bhāvanāmayā paññā",
+      "claim": "Cultivation-derived wisdom separately named."
+    },
+    {
+      "id": "P4",
+      "segment": "vb16:250.3",
+      "token": "parato assutvā",
+      "claim": "Definition differentiates acquisition without hearing from others."
+    },
+    {
+      "id": "P5",
+      "segment": "vb16:251.3",
+      "token": "parato sutvā",
+      "claim": "Definition differentiates acquisition after hearing from another."
+    },
+    {
+      "id": "P6",
+      "segment": "vb16:252.1",
+      "token": "samāpannassa",
+      "claim": "Cultivation wisdom has specific contemplative attainment context; not synonym for empirical experiment."
+    },
+    {
+      "id": "P7",
+      "segment": "vb16:7.1",
+      "token": "gocaravisayaṁ",
+      "claim": "Five sensory consciousnesses have distinct domains in doctrinal formulation."
+    },
+    {
+      "id": "P8",
+      "segment": "vb16:14.1",
+      "token": "abhinipātamattā",
+      "claim": "Text differentiates sensory contact/limited knowing, not modern cognitive experiment."
+    },
+    {
+      "id": "P9",
+      "segment": "vb16:30.1",
+      "token": "lokuttarā paññā",
+      "claim": "Distinguishes mundane/supramundane wisdom; not a scientific rating."
+    },
+    {
+      "id": "P10",
+      "segment": "vb16:253.2",
+      "token": "dhammavicayo",
+      "claim": "Giving-associated wisdom context includes investigation; not proof of wealth returns."
+    }
+  ],
+  "maps": [
+    {
+      "id": "M1",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "anchor": "PERSONAL-REPORT",
+      "application": "Personal experience remains report with consent, not externally measured evidence.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/5acc9da4b0b57aeadf0c94acb36d6ac52b4daffa/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83"
+    },
+    {
+      "id": "M2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R08_NARRATIVE.md",
+      "anchor": "Reader testing not performed.",
+      "application": "Literary craft evaluation is author assessment until actual consented response data.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/5acc9da4b0b57aeadf0c94acb36d6ac52b4daffa/RESEARCH_METHOD/LKL_WP05_R08_NARRATIVE.md",
+      "blob": "2b3d0016522afa424dcf23b19dbe907ac49ef331"
+    },
+    {
+      "id": "M3",
+      "path": "RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "anchor": "Five clause counts",
+      "application": "Textual calculations are reasoning over source, not causal inference.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/5acc9da4b0b57aeadf0c94acb36d6ac52b4daffa/RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "blob": "1daa3942f6a61eaae55ead8d412c2d539676287f"
+    },
+    {
+      "id": "M4",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "anchor": "first-person experience",
+      "application": "AI processing versus lived experience: conceptually separate, empirical machine consciousness unresolved.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/5acc9da4b0b57aeadf0c94acb36d6ac52b4daffa/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6"
+    },
+    {
+      "id": "M5",
+      "path": "PHILOSOPHY/CORE_PRINCIPLES.md",
+      "anchor": "Knowledge is not possession",
+      "application": "Inquiry remains revisable and independent, no mental domination.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/5acc9da4b0b57aeadf0c94acb36d6ac52b4daffa/PHILOSOPHY/CORE_PRINCIPLES.md",
+      "blob": "78fef2e307c72fd4e3e9d33abdf1b875629ae38d"
+    },
+    {
+      "id": "M6",
+      "path": "BUDDHIST_STUDIES/NON_ATTACHMENT_AND_PRACTICE.md",
+      "anchor": "first-person reports",
+      "application": "Contemplative practice voluntary, distinguish testimony and independent physiological outcome.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/5acc9da4b0b57aeadf0c94acb36d6ac52b4daffa/BUDDHIST_STUDIES/NON_ATTACHMENT_AND_PRACTICE.md",
+      "blob": "c80b33947805b7f085b387489ec1a1b4755444c5"
+    },
+    {
+      "id": "M7",
+      "path": "MASTER_RESEARCH_PLAN.md",
+      "anchor": "Lane 5",
+      "application": "AI epistemic handoff: distinguish retrieved evidence, inferred conclusion and human experience.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/5acc9da4b0b57aeadf0c94acb36d6ac52b4daffa/MASTER_RESEARCH_PLAN.md",
+      "blob": "8844a4583a9b8d552a707c3d53b78abcdd86d1c7"
+    },
+    {
+      "id": "M8",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "anchor": "บท 4–7",
+      "application": "Source-based contemplative framing, no guaranteed experience.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/5acc9da4b0b57aeadf0c94acb36d6ac52b4daffa/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5"
+    }
+  ],
+  "cases": [
+    {
+      "id": "T1",
+      "received": "R11 exact Pāli source clauses",
+      "inferred": "Clause counts are calculated",
+      "experience": null,
+      "empirical": "Not an empirical physical result",
+      "revision": "Keep separate fields."
+    },
+    {
+      "id": "T2",
+      "received": "R08 primary narrative and conceit sources",
+      "inferred": "Original Thai humorous craft demonstration",
+      "experience": null,
+      "empirical": "No actual reader test",
+      "revision": "Do not present as popularity."
+    },
+    {
+      "id": "T3",
+      "received": "Owner contemplative account in foundation file",
+      "inferred": "Potential self-regulation question",
+      "experience": "Personal-report only",
+      "empirical": null,
+      "revision": "No diagnosis or physiological effect."
+    },
+    {
+      "id": "T4",
+      "received": "AI can process text as project premise",
+      "inferred": "Need separate ontology and empirical measurement",
+      "experience": null,
+      "empirical": "No tested machine consciousness",
+      "revision": "No categorical proof of absence/presence."
+    }
+  ],
+  "checks": {
+    "tokens": 10,
+    "base_anchors": 8,
+    "passed": true
+  },
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_EPISTEMIC_METHOD",
+      "next": "Keep Book II themes only and no title changes."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_EPISTEMIC_METHOD",
+      "next": "Compare alternate Pāli editions / source variant apparatus and translation contexts."
+    },
+    {
+      "lane": 3,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Full cross-tradition atlas and L03-Q005 primary visual/text history, not presumed literal."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_EPISTEMIC_METHOD",
+      "next": "Distinguish doctrinal categories from philosophy of mind and physical time."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_EPISTEMIC_METHOD",
+      "next": "No AI consciousness implementation/test."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_EPISTEMIC_METHOD",
+      "next": "Compare primary ethics/meditation teachings; no clinical inference."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Consented local Isan oral-history source work; no data collected."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_EPISTEMIC_METHOD",
+      "next": " Study institutional/ethical comparisons with real primary sources."
+    },
+    {
+      "lane": 9,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "WP12 historical case dossiers like Love Money 1225 tax case, not doctrinal historical chronology."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "No digital identity implementation."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "No material or energy test."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Scientific cosmology independently sourced; no identity with religious arithmetic."
+    }
+  ],
+  "limits": "Doctrine distinguishes modes of wisdom. Modern source/inference/personal-report/empirical workflow is analogous operational tool, not canonical equation or universal psychology. Canon unchanged."
+}

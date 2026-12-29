@@ -83,3 +83,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R11 — conditional structures, explicit variants
 [Packet](RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md) · [register](RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.json). Five clause counts, fourteen exact terms, eight reciprocal markers, explicit terminal boundary and seven source-grounded anchors; preserve source variant and counterexamples rather than normalize it. Method applied across lanes; 11/12 method boundary only, no science/engineering data. Canon unchanged.
+
+## WP05 R12 — modes of knowing
+[Packet](RESEARCH_METHOD/LKL_WP05_R12_KNOWLEDGE.md) · [register](RESEARCH_METHOD/LKL_WP05_R12_KNOWLEDGE.json). Ten primary Vb16 token checks, eight foundation anchors and four actual method cases; source, reflection, contemplative experience and scientific evidence distinct; AI mind, reader test and physical effects remain open. Canon unchanged.
