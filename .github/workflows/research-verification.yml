@@ -134,3 +134,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r51_condition_case_context.py
       - name: Verify R52 24 relation definition headings
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r52_relation_definition_pairs.py
+      - name: Verify R53 support and repetition scope
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r53_support_repetition_scope.py
