@@ -120,3 +120,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r44_source_quality_method.py
       - name: Verify R45 paired inversion and attention context
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r45_inversion_context.py
+      - name: Verify R46 documentary observation context
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r46_observation_conditions.py

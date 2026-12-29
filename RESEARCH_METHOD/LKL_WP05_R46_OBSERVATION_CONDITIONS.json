@@ -1,0 +1,345 @@
+{
+  "primary_sources": [
+    {
+      "id": "T1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/mn/mn47_root-pli-ms.json",
+      "blob": "59554b8bbb2d3f7ae4f34ff0573ef7031530b793",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.192_root-pli-ms.json",
+      "blob": "fdb300a857ef8c512f930f84485e617e088e544e",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T3",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb16_root-pli-ms.json",
+      "blob": "8a4362356aeb50a2f62f5e2d9d497d5f1d8e77fd",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "T1",
+      "segment": "mn47:2.1",
+      "tokens": [
+        "cetopariyāyaṁ ajānantena",
+        "samannesanā"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "mn47:4.1",
+      "tokens": [
+        "cetopariyāyaṁ ajānantena",
+        "cakkhusotaviññeyyesu"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "mn47:4.2",
+      "tokens": [
+        "saṅkiliṭṭhā",
+        "cakkhusotaviññeyyā",
+        "vā"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "mn47:5.3",
+      "tokens": [
+        "vītimissā",
+        "cakkhusotaviññeyyā",
+        "vā"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "mn47:6.3",
+      "tokens": [
+        "vodātā",
+        "cakkhusotaviññeyyā",
+        "vā"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "mn47:4.4",
+      "tokens": [
+        "saṅkiliṭṭhā",
+        "cakkhusotaviññeyyā"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "mn47:5.5",
+      "tokens": [
+        "vītimissā",
+        "cakkhusotaviññeyyā"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "mn47:6.5",
+      "tokens": [
+        "vodātā",
+        "cakkhusotaviññeyyā"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "mn47:7.3",
+      "tokens": [
+        "dīgharattaṁ",
+        "ittarasamāpanno"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "mn47:8.4",
+      "tokens": [
+        "ādīnavā",
+        "yasappatto"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "mn47:8.5",
+      "tokens": [
+        "yasappatto",
+        "ādīnavā"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "mn47:9.3",
+      "tokens": [
+        "abhayūparato",
+        "bhayūparato"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an4.192:1.3",
+      "tokens": [
+        "Saṁvāsena",
+        "dīghena addhunā",
+        "na ittaraṁ",
+        "manasikarotā",
+        "no amanasikarotā",
+        "paññavatā",
+        "no duppaññ"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an4.192:1.4",
+      "tokens": [
+        "Saṁvohārena",
+        "dīghena addhunā",
+        "na ittaraṁ",
+        "manasikarotā",
+        "no amanasikarotā",
+        "paññavatā",
+        "no duppaññ"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an4.192:1.5",
+      "tokens": [
+        "Āpadāsu",
+        "dīghena addhunā",
+        "na ittaraṁ",
+        "manasikarotā",
+        "no amanasikarotā",
+        "paññavatā",
+        "no duppaññ"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an4.192:1.6",
+      "tokens": [
+        "Sākacchāya",
+        "dīghena addhunā",
+        "na ittaraṁ",
+        "manasikarotā",
+        "no amanasikarotā",
+        "paññavatā",
+        "no duppaññ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb16:7.1",
+      "tokens": [
+        "Na aññamaññassa",
+        "gocaravisayaṁ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb16:14.1",
+      "tokens": [
+        "Pañcahi viññāṇehi",
+        "aññatra abhinipātamattā"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb16:15.1",
+      "tokens": [
+        "Pañcannaṁ viññāṇānaṁ",
+        "na kañci"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการตัดวงจร"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "แยกตัวละคร/สัญลักษณ์ออกจากข้อกล่าวหาในโลกจริง"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/LKL_WP05_R39_ATHAN_CROSSWALK.md",
+      "blob": "e462a9d68b81b7da10179c59b711c1865520b132",
+      "anchor": "Peace is first priority"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "Equanimity is not indifference"
+    },
+    {
+      "id": "B6",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/39bcc45b40e081416cc7a0627ecfa7faaa340c94/research/LM-HIST-REL-R45.md",
+      "blob": "172e0f7d0a99f01cfab63560b6fd58c51483ee21",
+      "anchor": "Gravedigger group appears"
+    },
+    {
+      "id": "B7",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e7d3948efc89ee1daeddb3a6c9565deaa68ba127/RESEARCH_METHOD/LKL_WP05_R45_INVERSION_CONTEXT.md",
+      "blob": "5fc326b2e6c3ce46f8078ed4a8c67912bad41ee8",
+      "anchor": "different predicate and context"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "analysis": "Do not infer a sacred ceiling outcome or underlying moral status from visible behavior."
+    },
+    {
+      "base": "B2",
+      "analysis": "Fictional political authority may display varying behavior before/after fame; historical evidence of institutions does not reveal mind."
+    },
+    {
+      "base": "B3",
+      "analysis": "Observe document changes without trying to assess persons or impose spiritual surveillance; consent and non-harm."
+    },
+    {
+      "base": "B4",
+      "analysis": "Vb16 limits sensory domain; distinguish an observed record, inferred condition and independent verification."
+    },
+    {
+      "base": "B5",
+      "analysis": "Nonindifference: distinguish correcting a claim from judging its holder, allow voluntary evidence only."
+    },
+    {
+      "base": "B6",
+      "analysis": "Aphrodito gravedigger public/canal entries show named occupational categories not persons' religion, intention or temple allocation."
+    },
+    {
+      "base": "B7",
+      "analysis": "Similar label under different predicate and time context cannot be treated as one verified fact."
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "Book I humor: a character mistakes applause for truth; show correction without humiliation.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "Thai/PTS variants of eight names and Vb17 definitions.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "Preserve Abhidhamma→cosmology→society→religion; no physical equivalence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 4,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent historical and physical evidence only.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No sentience or personality inference from the categories.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "Distinguish neutral feeling, equanimity and response; independent clinical evidence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary consent and no profile.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "Book III contextual power claims, alternative causes and sources.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "LM R40 date/account direction before interpretation.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT",
+      "next": "Book IV symbolic ceiling, non-domination.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent building materials/structure evidence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Realm accounts remain literary/doctrinal, not physical measurements.; LM027 excluded as default evidence in this lane."
+    }
+  ],
+  "canon": "5 books/94 chapters unchanged",
+  "limits": [
+    "No mind reading, surveillance, real-person spiritual profiling",
+    "No validation of paranormal ability",
+    "No new canon chapter",
+    "LM027 source hold retained"
+  ]
+}

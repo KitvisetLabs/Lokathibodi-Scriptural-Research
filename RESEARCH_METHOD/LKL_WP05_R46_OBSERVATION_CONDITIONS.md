@@ -1,0 +1,34 @@
+# WP05 R46 — Observation domain and change over time, not person scoring
+
+2026-12-29 · input `e7d3948efc89ee1daeddb3a6c9565deaa68ba127`. Canon five books/94 chapters unchanged. Source contexts are doctrinal, not modern forensic or surveillance procedure.
+- [T1](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/mn/mn47_root-pli-ms.json) · Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase.; blob 59554b8bbb2d3f7ae4f34ff0573ef7031530b793.
+- [T2](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.192_root-pli-ms.json) · Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase.; blob fdb300a857ef8c512f930f84485e617e088e544e.
+- [T3](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb16_root-pli-ms.json) · Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase.; blob 8a4362356aeb50a2f62f5e2d9d497d5f1d8e77fd.
+
+MN47:2.1/4.1 explicitly frames an investigator who does not know another's mind, and examination of visible/audible phenomena, in a specific teacher/student context. Questions about defiled, mixed, purified categories in 4.2/5.3/6.3 differ; textual answers 4.4/5.5/6.5 are role-specific. 7.3 asks long versus brief interval; 8.4–5 states that recognized fame can change which dangers arise. 9.3 distinguishes withdrawal from fear and without fear in the doctrinal question; do not pretend the reason is inferable from a photograph or one record. AN4.192:1.3–6 gives four contexts (living together, dealings, hardship, conversation) each repeating lengthy rather than short interval, attentive rather than inattentive, wise rather than foolish observer formula (last termination contracts in quoted speech). Vb16:7.1/14.1/15.1 gives limited sensory-domain statements in doctrinal taxonomy; no empirical neuroscience. Counterexample: absence of documentary evidence at one time or domain does not certify absence elsewhere. Compare scope, time, role and alternate evidence; no profiling of a person, no actual surveillance, no mind-reading or spiritual ranking. Use the principle for source/document quality, with consent and non-harm for any actual human study.
+
+- [B1](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md): Do not infer a sacred ceiling outcome or underlying moral status from visible behavior.
+- [B2](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-03/OUTLINE.md): Fictional political authority may display varying behavior before/after fame; historical evidence of institutions does not reveal mind.
+- [B3](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/LKL_WP05_R39_ATHAN_CROSSWALK.md): Observe document changes without trying to assess persons or impose spiritual surveillance; consent and non-harm.
+- [B4](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md): Vb16 limits sensory domain; distinguish an observed record, inferred condition and independent verification.
+- [B5](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md): Nonindifference: distinguish correcting a claim from judging its holder, allow voluntary evidence only.
+- [B6](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/39bcc45b40e081416cc7a0627ecfa7faaa340c94/research/LM-HIST-REL-R45.md): Aphrodito gravedigger public/canal entries show named occupational categories not persons' religion, intention or temple allocation.
+- [B7](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e7d3948efc89ee1daeddb3a6c9565deaa68ba127/RESEARCH_METHOD/LKL_WP05_R45_INVERSION_CONTEXT.md): Similar label under different predicate and time context cannot be treated as one verified fact.
+
+Literary candidate: a fictional chronicler declares a mayor flawless after reading a morning notice, only to learn the notice was for tomorrow. Gentle satire about date and scope; do not map to living officials. Existing Book III and IV content direction remains evidence-aware, humane, not allegations.
+
+## Twelve lanes
+- 1: ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT; Book I humor: a character mistakes applause for truth; show correction without humiliation.; LM027 excluded as default evidence in this lane.
+- 2: ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT; Thai/PTS variants of eight names and Vb17 definitions.; LM027 excluded as default evidence in this lane.
+- 3: ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT; Preserve Abhidhamma→cosmology→society→religion; no physical equivalence.; LM027 excluded as default evidence in this lane.
+- 4: METHOD_HANDOFF_ONLY; Independent historical and physical evidence only.; LM027 excluded as default evidence in this lane.
+- 5: METHOD_HANDOFF_ONLY; No sentience or personality inference from the categories.; LM027 excluded as default evidence in this lane.
+- 6: ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT; Distinguish neutral feeling, equanimity and response; independent clinical evidence.; LM027 excluded as default evidence in this lane.
+- 7: METHOD_HANDOFF_ONLY; Voluntary consent and no profile.; LM027 excluded as default evidence in this lane.
+- 8: ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT; Book III contextual power claims, alternative causes and sources.; LM027 excluded as default evidence in this lane.
+- 9: ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT; LM R40 date/account direction before interpretation.; LM027 excluded as default evidence in this lane.
+- 10: ADVANCED_EVIDENCE_DOMAIN_AND_TEMPORAL_CONTEXT; Book IV symbolic ceiling, non-domination.; LM027 excluded as default evidence in this lane.
+- 11: METHOD_HANDOFF_ONLY; Independent building materials/structure evidence.; LM027 excluded as default evidence in this lane.
+- 12: METHOD_HANDOFF_ONLY; Realm accounts remain literary/doctrinal, not physical measurements.; LM027 excluded as default evidence in this lane.
+
+Run `python3 RESEARCH_METHOD/verify_lkl_wp05_r46_observation_conditions.py`. Primary wording/hash and base context checks only; no proof of supernatural abilities or personal character measurement. Further source comparison with Thai/PTS editions and historical public documents. LM027 remains held.

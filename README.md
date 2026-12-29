@@ -145,3 +145,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R44 [Source-quality hold and research method](RESEARCH_METHOD/LKL_WP05_R44_SOURCE_QUALITY_METHOD.md): AN3.65/MN95/Vb16; all 12 lanes exclude LM027 raw defective text; 4,001 residual raw not verified; canon unchanged.
 
 - 2026-12-29 WP05 R45 [Inversion versus non-inversion and attention](RESEARCH_METHOD/LKL_WP05_R45_INVERSION_CONTEXT.md): AN4.49/Vb17 four-by-three textual comparison, source context, LM027 hold; all 12 lanes and canon unchanged.
+
+- 2026-12-29 WP05 R46 [Observation domain and temporal conditions](RESEARCH_METHOD/LKL_WP05_R46_OBSERVATION_CONDITIONS.md): MN47/AN4.192/Vb16, four context conditions, seven corpus links, 12 lanes and canon fixed.
