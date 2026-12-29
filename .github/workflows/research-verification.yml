@@ -70,3 +70,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r19_path.py
       - name: R20 faculty counts and separate classification axes
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r20_faculties.py
+      - name: R21 four/five jhana factor list collation
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r21_jhana.py

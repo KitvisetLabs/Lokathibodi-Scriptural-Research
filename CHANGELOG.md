@@ -91,3 +91,5 @@
 - 2026-12-29 WP05 R19: two-chapter eight/five contextual list collation, three omitted factors not ethical repeal, pinned historical revision and verifier.
 
 - 2026-12-29 WP05 R20: Vb5 faculty taxonomy and explicit classification axes, AI/identity/non-profiling corpus review, verifier.
+
+- 2026-12-29 WP05 R21: Vb12 four/five factors and exact alignment, contextual corpus synthesis and verifier.

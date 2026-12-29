@@ -110,3 +110,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R20 — faculties and classification axes
 [Packet](RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.md) · [register](RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.json). 29 exact terms, two identical lists of 22, three textual totals, eight base anchors, no profiling or empirical proof; 12 lanes, canon unchanged.
+
+## WP05 R21 — jhāna stages and factors
+[Packet](RESEARCH_METHOD/LKL_WP05_R21_JHANA.md) · [register](RESEARCH_METHOD/LKL_WP05_R21_JHANA.json). Nine exact factor lists, 35 terms, six actual base anchors and matched/inserted stage counterexample; canon unchanged, 12 lanes.

@@ -1,0 +1,303 @@
+{
+  "packet": "LKL-WP05-R21",
+  "input": "39ffc3ca7f42dcd2b7eeb993ae1f9cfccae5e67e",
+  "primary": {
+    "id": "VB12",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb12_root-pli-ms.json",
+    "blob": "d6327014f7fc0bcde9b9c7ca2c163d663d9c58de",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supports CC0 translations only; separate source rights; terms and independent paraphrase."
+  },
+  "pinned_rows": [
+    {
+      "segment": "vb12:171.3",
+      "tokens": [
+        "vitakko",
+        "vicāro",
+        "pīti",
+        "sukhaṁ",
+        "cittassekaggatā"
+      ]
+    },
+    {
+      "segment": "vb12:172.3",
+      "tokens": [
+        "pīti",
+        "sukhaṁ",
+        "cittassekaggatā"
+      ]
+    },
+    {
+      "segment": "vb12:173.4",
+      "tokens": [
+        "sukhaṁ",
+        "cittassekaggatā"
+      ]
+    },
+    {
+      "segment": "vb12:174.3",
+      "tokens": [
+        "upekkhā",
+        "cittassekaggatā"
+      ]
+    },
+    {
+      "segment": "vb12:176.2",
+      "tokens": [
+        "vitakko",
+        "vicāro",
+        "pīti",
+        "sukhaṁ",
+        "cittassekaggatā"
+      ]
+    },
+    {
+      "segment": "vb12:177.2",
+      "tokens": [
+        "vicāro",
+        "pīti",
+        "sukhaṁ",
+        "cittassekaggatā"
+      ]
+    },
+    {
+      "segment": "vb12:178.2",
+      "tokens": [
+        "pīti",
+        "sukhaṁ",
+        "cittassekaggatā"
+      ]
+    },
+    {
+      "segment": "vb12:179.2",
+      "tokens": [
+        "sukhaṁ",
+        "cittassekaggatā"
+      ]
+    },
+    {
+      "segment": "vb12:180.2",
+      "tokens": [
+        "upekkhā",
+        "cittassekaggatā"
+      ]
+    },
+    {
+      "segment": "vb12:177.1",
+      "tokens": [
+        "avitakkaṁ vicāramattaṁ",
+        "caturaṅgikaṁ"
+      ]
+    },
+    {
+      "segment": "vb12:5.4",
+      "tokens": [
+        "adukkhamasukhaṁ",
+        "catutthaṁ jhānaṁ"
+      ]
+    },
+    {
+      "segment": "vb12:180.1",
+      "tokens": [
+        "pañcamaṁ jhānaṁ",
+        "duvaṅgikaṁ"
+      ]
+    },
+    {
+      "segment": "vb12:5.5",
+      "tokens": [
+        "ākāsānañcāyatanaṁ"
+      ]
+    }
+  ],
+  "lists": {
+    "four": [
+      "vb12:171.3",
+      "vb12:172.3",
+      "vb12:173.4",
+      "vb12:174.3"
+    ],
+    "five": [
+      "vb12:176.2",
+      "vb12:177.2",
+      "vb12:178.2",
+      "vb12:179.2",
+      "vb12:180.2"
+    ],
+    "counts4": [
+      5,
+      3,
+      2,
+      2
+    ],
+    "counts5": [
+      5,
+      4,
+      3,
+      2,
+      2
+    ],
+    "alignment": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "inserted_factor_list": [
+      "vicāro",
+      "pīti",
+      "sukhaṁ",
+      "cittassekaggatā"
+    ]
+  },
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R19_PATH.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39ffc3ca7f42dcd2b7eeb993ae1f9cfccae5e67e/RESEARCH_METHOD/LKL_WP05_R19_PATH.md",
+      "blob": "747f04706aa88ca4ee326346fe7696c728466c41",
+      "anchor": "Direct Suttanta presentations"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39ffc3ca7f42dcd2b7eeb993ae1f9cfccae5e67e/RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.md",
+      "blob": "dce787a25510fa5ae51b5367e941dec335281f55",
+      "anchor": "different textual classification axes"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/LKL_WP05_R05_BREATH.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39ffc3ca7f42dcd2b7eeb993ae1f9cfccae5e67e/RESEARCH_METHOD/LKL_WP05_R05_BREATH.md",
+      "blob": "b3c45b2aa2c6c4016c9da5a88eac2b201efa3daf",
+      "anchor": "dark/light imagery remains creator literary language"
+    },
+    {
+      "id": "B4",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39ffc3ca7f42dcd2b7eeb993ae1f9cfccae5e67e/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39ffc3ca7f42dcd2b7eeb993ae1f9cfccae5e67e/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Record uncertainty and disagreement"
+    },
+    {
+      "id": "B6",
+      "path": "research/LM-HIST-REL-R21.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/f261401cc6d66fd645cf8e75dcb723502ed7a6db/research/LM-HIST-REL-R21.md",
+      "blob": "a1d0fa5bd7c666e8107d3d0074160dde858a9c5b",
+      "anchor": "distinct Darius-era archive"
+    }
+  ],
+  "cases": [
+    {
+      "id": "C1",
+      "base": "B1",
+      "locator": "171.3–180.2",
+      "case": "Prior eight/five path factor count has distinct analytic contexts; jhāna four/five stages now directly show distinct enumeration, not merged."
+    },
+    {
+      "id": "C2",
+      "base": "B2",
+      "locator": "177.1–2,174.3",
+      "case": "Classification axes: stage count and factor count differ, same two factors at final stage in both; not global scale."
+    },
+    {
+      "id": "C3",
+      "base": "B3",
+      "locator": "5.2–5.4",
+      "case": "R05 breath 16 steps and jhāna factors are distinct doctrinal schemes; no automatic progression assumption."
+    },
+    {
+      "id": "C4",
+      "base": "B4",
+      "locator": "5.4–5.5,180.1",
+      "case": "Book I dark/light or quantum metaphors not demonstrated by textual mental stages; no physical inference."
+    },
+    {
+      "id": "C5",
+      "base": "B5",
+      "locator": "177.1–2",
+      "case": "Middle stage with vicāra without vitakka shows actual counterexample to universal count; preserve alternate analytic contexts."
+    },
+    {
+      "id": "C6",
+      "base": "B6",
+      "locator": "171.3,176.2",
+      "case": "LM R21 independent example of level and count: cumulative receipt 2 includes 1, not sum3; same general temple domain different eras. Method analogy only."
+    }
+  ],
+  "negative_cases": [
+    "Four jhāna stage count not universal analytic enumeration: five presentation also explicit.",
+    "In four-stage scheme vitakka and vicāra disappear together; five scheme retains vicāra alone in second stage.",
+    "Two factor counts in final stages do not mean same feelings: sukhaṁ replaced by upekkhā."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_DOCTRINAL_CLASSIFICATION_AND_CORPUS",
+      "next": "Book I narrative preserve own imagery and doctrinal boundaries."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_DOCTRINAL_CLASSIFICATION_AND_CORPUS",
+      "next": "Compare Thai/PTS four/five lists and translation."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_DOCTRINAL_CLASSIFICATION_AND_CORPUS",
+      "next": "Abhidhamma→cosmology→society→religion; no physical inference."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_DOCTRINAL_CLASSIFICATION_AND_CORPUS",
+      "next": "Review distinct classifications/semantics."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No machine conscious states inferred."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_DOCTRINAL_CLASSIFICATION_AND_CORPUS",
+      "next": "Independent clinical studies and safety; no efficacy."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consented local sources."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_DOCTRINAL_CLASSIFICATION_AND_CORPUS",
+      "next": "Non-harm and non-coercive ethical research."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_DOCTRINAL_CLASSIFICATION_AND_CORPUS",
+      "next": "LM R21 chronology/cumulative receipts follow-up."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Contextual source ontology separate from identity scoring."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent engineering experiments."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent science datasets."
+    }
+  ],
+  "limits": "Doctrinal classification, not clinical procedure or guaranteed meditation outcomes. No canon change."
+}

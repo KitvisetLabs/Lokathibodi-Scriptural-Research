@@ -95,3 +95,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - [WP05 R19](RESEARCH_METHOD/LKL_WP05_R19_PATH.md): Vb11/Vb4 replicated exact eight/five factor list comparison in distinct contexts, corpus and historical revision links.
 
 - [WP05 R20](RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.md): Vb5 22 faculty lists, three independent classification totals and actual AI/identity/corpus anchors.
+
+- [WP05 R21](RESEARCH_METHOD/LKL_WP05_R21_JHANA.md): exact Vb12 four/five stage factor lists, intermediate distinction and base method links, no efficacy.
