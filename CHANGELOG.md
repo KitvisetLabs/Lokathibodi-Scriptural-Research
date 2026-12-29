@@ -101,3 +101,5 @@
 - 2026-12-29 WP05 R24: [different dhātu schemes, conditions and non-harm](RESEARCH_METHOD/LKL_WP05_R24_DHATU.md); 78 pinned terms, nine corpus anchors, actual counterexamples, 12 lanes. Five-book/94-chapter canon unchanged.
 
 - 2026-12-29 WP05 R25: [relation-specific definitions and exclusions](RESEARCH_METHOD/LKL_WP05_R25_RELATIONAL_DEFINITION.md); 57 pinned terms, four repeated three/four aggregate definitions, three context contrasts, eight pinned anchors, 12 lanes; canon unchanged.
+
+- 2026-12-29 WP05 R26: [comparison and source-body variant](RESEARCH_METHOD/LKL_WP05_R26_CONCEIT_VARIANT.md); 84 pinned terms, nine headings/eight observed pairs, duplicate-body counterexample, eight anchors, 12 lane handoffs. Five-book/94-chapter canon unchanged.

@@ -1,0 +1,483 @@
+{
+  "packet": "LKL-WP05-R26",
+  "input": "7825d94f3b1843691e2afe27beecb70e9d841207",
+  "primary": {
+    "id": "VB17",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb17_root-pli-ms.json",
+    "blob": "ee7453dbc37d9db8ad0bb82014ee9edca3f41ab5",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supported translations CC0, other rights separate; short terms and original paraphrase."
+  },
+  "matrix": [
+    {
+      "segment": "vb17:49.2",
+      "heading": "vb17:1.52",
+      "baseline": "seyyo",
+      "self": "seyyaṁ"
+    },
+    {
+      "segment": "vb17:50.2",
+      "heading": "vb17:1.53",
+      "baseline": "seyyo",
+      "self": "sadisaṁ"
+    },
+    {
+      "segment": "vb17:51.2",
+      "heading": "vb17:1.54",
+      "baseline": "seyyo",
+      "self": "hīnaṁ"
+    },
+    {
+      "segment": "vb17:52.2",
+      "heading": "vb17:1.55",
+      "baseline": "sadiso",
+      "self": "seyyaṁ"
+    },
+    {
+      "segment": "vb17:53.2",
+      "heading": "vb17:1.56",
+      "baseline": "sadiso",
+      "self": "sadisaṁ"
+    },
+    {
+      "segment": "vb17:54.2",
+      "heading": "vb17:1.57",
+      "baseline": "sadiso",
+      "self": "hīnaṁ"
+    },
+    {
+      "segment": "vb17:55.2",
+      "heading": "vb17:1.58",
+      "baseline": "hīno",
+      "self": "seyyaṁ"
+    },
+    {
+      "segment": "vb17:56.2",
+      "heading": "vb17:1.59",
+      "baseline": "hīno",
+      "self": "sadisaṁ"
+    },
+    {
+      "segment": "vb17:57.2",
+      "heading": "vb17:1.60",
+      "baseline": "hīno",
+      "self": "hīnaṁ",
+      "observed_self": "sadisaṁ"
+    }
+  ],
+  "pinned_rows": [
+    {
+      "segment": "vb17:49.2",
+      "tokens": [
+        "seyyo hoti",
+        "seyyaṁ attānaṁ dahati"
+      ]
+    },
+    {
+      "segment": "vb17:50.2",
+      "tokens": [
+        "seyyo hoti",
+        "sadisaṁ attānaṁ dahati"
+      ]
+    },
+    {
+      "segment": "vb17:51.2",
+      "tokens": [
+        "seyyo hoti",
+        "hīnaṁ attānaṁ dahati"
+      ]
+    },
+    {
+      "segment": "vb17:52.2",
+      "tokens": [
+        "sadiso hoti",
+        "seyyaṁ attānaṁ dahati"
+      ]
+    },
+    {
+      "segment": "vb17:53.2",
+      "tokens": [
+        "sadiso hoti",
+        "sadisaṁ attānaṁ dahati"
+      ]
+    },
+    {
+      "segment": "vb17:54.2",
+      "tokens": [
+        "sadiso hoti",
+        "hīnaṁ attānaṁ dahati"
+      ]
+    },
+    {
+      "segment": "vb17:55.2",
+      "tokens": [
+        "hīno hoti",
+        "seyyaṁ attānaṁ dahati"
+      ]
+    },
+    {
+      "segment": "vb17:56.2",
+      "tokens": [
+        "hīno hoti",
+        "sadisaṁ attānaṁ dahati"
+      ]
+    },
+    {
+      "segment": "vb17:57.2",
+      "tokens": [
+        "hīno hoti",
+        "sadisaṁ attānaṁ dahati"
+      ]
+    },
+    {
+      "segment": "vb17:1.52",
+      "tokens": [
+        "seyyassa seyyohamasmīti māno"
+      ]
+    },
+    {
+      "segment": "vb17:1.53",
+      "tokens": [
+        "seyyassa sadisohamasmīti māno"
+      ]
+    },
+    {
+      "segment": "vb17:1.54",
+      "tokens": [
+        "seyyassa hīnohamasmīti māno"
+      ]
+    },
+    {
+      "segment": "vb17:1.55",
+      "tokens": [
+        "sadisassa seyyohamasmīti māno"
+      ]
+    },
+    {
+      "segment": "vb17:1.56",
+      "tokens": [
+        "sadisassa sadisohamasmīti māno"
+      ]
+    },
+    {
+      "segment": "vb17:1.57",
+      "tokens": [
+        "sadisassa hīnohamasmīti māno"
+      ]
+    },
+    {
+      "segment": "vb17:1.58",
+      "tokens": [
+        "hīnassa seyyohamasmīti māno"
+      ]
+    },
+    {
+      "segment": "vb17:1.59",
+      "tokens": [
+        "hīnassa sadisohamasmīti māno"
+      ]
+    },
+    {
+      "segment": "vb17:1.60",
+      "tokens": [
+        "hīnassa hīnohamasmīti māno"
+      ]
+    },
+    {
+      "segment": "vb17:29.2",
+      "tokens": [
+        "asantuṭṭhassa",
+        "bhiyyokamyatā",
+        "atricchatā"
+      ]
+    },
+    {
+      "segment": "vb17:30.2",
+      "tokens": [
+        "asantuṭṭhassa",
+        "bhiyyokamyatā",
+        "mahicchatā"
+      ]
+    },
+    {
+      "segment": "vb17:31.2",
+      "tokens": [
+        "assaddho",
+        "saddhoti",
+        "dussīlo",
+        "sīlavāti",
+        "appassuto",
+        "bahussutoti",
+        "kusīto",
+        "āraddhavīriyoti",
+        "muṭṭhassatī",
+        "upaṭṭhitassatīti",
+        "asamāhito",
+        "samāhitoti",
+        "duppañño",
+        "paññavāti",
+        "akhīṇāsavo",
+        "khīṇāsavoti"
+      ]
+    },
+    {
+      "segment": "vb17:41.2",
+      "tokens": [
+        "Lābhasakkārasilokasannissitassa",
+        "pāpicchassa",
+        "kuhanā"
+      ]
+    },
+    {
+      "segment": "vb17:42.2",
+      "tokens": [
+        "Lābhasakkārasilokasannissitassa",
+        "pāpicchassa",
+        "lapanā"
+      ]
+    },
+    {
+      "segment": "vb17:43.2",
+      "tokens": [
+        "Lābhasakkārasilokasannissitassa",
+        "pāpicchassa",
+        "nimittakammaṁ"
+      ]
+    },
+    {
+      "segment": "vb17:44.2",
+      "tokens": [
+        "Lābhasakkārasilokasannissitassa",
+        "pāpicchassa",
+        "garahaṇā"
+      ]
+    },
+    {
+      "segment": "vb17:45.2",
+      "tokens": [
+        "Lābhasakkārasilokasannissito",
+        "pāpiccho",
+        "āmisassa"
+      ]
+    },
+    {
+      "segment": "vb17:46.2",
+      "tokens": [
+        "dhanena",
+        "mānaṁ"
+      ]
+    },
+    {
+      "segment": "vb17:47.2",
+      "tokens": [
+        "dhanena",
+        "mānaṁ"
+      ]
+    },
+    {
+      "segment": "vb17:48.2",
+      "tokens": [
+        "dhanena",
+        "omānaṁ",
+        "attavaññā"
+      ]
+    },
+    {
+      "segment": "vb17:21.1",
+      "tokens": [
+        "Aṭṭhārasa",
+        "aṭṭhārasa",
+        "chattiṁsa"
+      ]
+    },
+    {
+      "segment": "vb17:21.2",
+      "tokens": [
+        "atītāni",
+        "anāgatāni",
+        "paccuppannāni",
+        "aṭṭha taṇhāvicaritasataṁ"
+      ]
+    },
+    {
+      "segment": "vb17:310.2",
+      "tokens": [
+        "Seyyassa",
+        "sadisassa",
+        "hīnassa",
+        "seyyohamasmī",
+        "sadisohamasmī",
+        "hīnohamasmī"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7825d94f3b1843691e2afe27beecb70e9d841207/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "ให้พื้นที่แก่ความเห็นต่าง"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7825d94f3b1843691e2afe27beecb70e9d841207/RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md",
+      "blob": "cb88f3e611d9cdf26c4b59e41d51099a2e083d09",
+      "anchor": "reference-dependent"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/LKL_WP05_R17_TRAINING.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7825d94f3b1843691e2afe27beecb70e9d841207/RESEARCH_METHOD/LKL_WP05_R17_TRAINING.md",
+      "blob": "ce2522bc1fd9bcffa2a195e0c71c6750113794b9",
+      "anchor": "No actor's intentions"
+    },
+    {
+      "id": "B4",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7825d94f3b1843691e2afe27beecb70e9d841207/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7825d94f3b1843691e2afe27beecb70e9d841207/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B6",
+      "path": "research/LM-HIST-REL-R26.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/cb52e6662a3feaf0d232ad3b0b8b4bbd553665ae/research/LM-HIST-REL-R26.md",
+      "blob": "ecd013f374b29edce4cb0002f94c08737245d2f5",
+      "anchor": "never as value measures"
+    },
+    {
+      "id": "B7",
+      "path": "BOOKS/BOOK-05/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7825d94f3b1843691e2afe27beecb70e9d841207/BOOKS/BOOK-05/OUTLINE.md",
+      "blob": "1e4c5beba423888b10fe488da02036f015319232",
+      "anchor": "Proof of Humanity"
+    },
+    {
+      "id": "B8",
+      "path": "RESEARCH_METHOD/LKL_WP05_R25_RELATIONAL_DEFINITION.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7825d94f3b1843691e2afe27beecb70e9d841207/RESEARCH_METHOD/LKL_WP05_R25_RELATIONAL_DEFINITION.md",
+      "blob": "a5bba58268dcc9992233ffdae91066d25d77a327",
+      "anchor": "relation-specific definitions"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "vb17:31.2;41.2–45.2",
+      "observation": "Book III satire uses claim/action contrast, not accusations about living people."
+    },
+    {
+      "base": "B2",
+      "locator": "vb17:1.52–60;49.2–57.2",
+      "observation": "Nine comparison headings; eight distinct actual body pairs, final body repeats equality. Preserve edition anomaly."
+    },
+    {
+      "base": "B3",
+      "locator": "vb17:31.2",
+      "observation": "Nine desired-recognition examples despite described absent quality; doctrinal, no inference of real intent."
+    },
+    {
+      "base": "B4",
+      "locator": "vb17:48.2;49.2–57.2",
+      "observation": "Self-depreciation and comparison are doctrinal, not clinical or moral worth ranking."
+    },
+    {
+      "base": "B5",
+      "locator": "vb17:29.2;30.2;31.2",
+      "observation": "Two definitions differ only by label word; separate from false recognition case."
+    },
+    {
+      "base": "B6",
+      "locator": "vb17:49.2–57.2",
+      "observation": "LM R26 historical coerced status and finance are not human worth. Text case matrix never a scoring model."
+    },
+    {
+      "base": "B7",
+      "locator": "vb17:31.2;48.2",
+      "observation": "Book V Proof of Humanity concept must not substitute wealth/reputation for dignity or identity gate."
+    },
+    {
+      "base": "B8",
+      "locator": "vb17:29.2;30.2;41.2–45.2",
+      "observation": "Relation-specific descriptor overlap extends R25."
+    }
+  ],
+  "negative_cases": [
+    "Expected nine distinct definition-body pairs: 57.2 repeats 56.2 equality despite distinct inferior self-comparison heading; exact edition retained, compare PTS and Thai before judgment.",
+    "Reputation proves virtue: 31.2 explicitly depicts desired recognition despite described absence; not an inference about real actors.",
+    "Two greater/excessive wanting descriptions differ by only one label token; no distinct empirical mental states claimed.",
+    "No comparison categories used as a moral rank, profile score or human exclusion rule."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_STATUS_AND_CLAIM_DISTINCTIONS",
+      "next": "Narrative satire/edit review, no new canon."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_STATUS_AND_CLAIM_DISTINCTIONS",
+      "next": "Compare PTS and Thai editions at 57.2."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_STATUS_AND_CLAIM_DISTINCTIONS",
+      "next": "Abhidhamma→cosmology→society→religion; no ranking people."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_STATUS_AND_CLAIM_DISTINCTIONS",
+      "next": "Separate relative label and textual variant."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_STATUS_AND_CLAIM_DISTINCTIONS",
+      "next": "No AI moral cognition inference."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_STATUS_AND_CLAIM_DISTINCTIONS",
+      "next": "No clinical scoring."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consent-based practice research."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_STATUS_AND_CLAIM_DISTINCTIONS",
+      "next": "Book III social satire: verify deeds separately from reputation."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_STATUS_AND_CLAIM_DISTINCTIONS",
+      "next": "LM R26 coercion not human worth."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_STATUS_AND_CLAIM_DISTINCTIONS",
+      "next": "No profile ranking or spiritual identity gates."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent material data."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent cosmology."
+    }
+  ],
+  "limits": "Five books/94 unchanged; doctrine not psychological diagnosis, empirical rank, human valuation or supernatural proof."
+}

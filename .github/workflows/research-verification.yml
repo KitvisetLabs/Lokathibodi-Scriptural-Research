@@ -80,3 +80,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r24_dhatu.py
       - name: R25 relation-specific definition and exclusion checks
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r25_relational_definition.py
+      - name: R26 comparison heading and source-body variant
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r26_conceit_variant.py
