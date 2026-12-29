@@ -226,3 +226,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r97_inverse_root_counts.py
       - name: Verify R98 alternate CST research collation
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r98_cst_alternate_collation.py
+      - name: Verify R99 inverse support roots
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r99_inverse_support_roots.py
