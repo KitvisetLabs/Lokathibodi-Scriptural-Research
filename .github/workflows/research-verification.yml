@@ -190,3 +190,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r79_mixed_object_predominance.py
       - name: Verify R80 mixed effort investigation
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r80_mixed_effort_investigation.py
+      - name: Verify R81 mixed immediate coarising
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r81_mixed_immediate_coarising.py

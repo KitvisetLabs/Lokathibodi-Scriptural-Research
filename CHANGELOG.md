@@ -211,3 +211,5 @@
 - 2026-12-29 WP05 R79 [Object/predominance scope](RESEARCH_METHOD/LKL_WP05_R79_MIXED_OBJECT_PREDOMINANCE_SCOPE.md): three exact reordered tails and six filtered counterparts; all lanes fixed canon.
 
 - 2026-12-29 WP05 R80 [Mixed effort and investigation conditions](RESEARCH_METHOD/LKL_WP05_R80_MIXED_EFFORT_INVESTIGATION.md): six paired label sequences, changed counts, fixed canon.
+
+- 2026-12-29 WP05 R81 [Mixed immediate and coarising conditions](RESEARCH_METHOD/LKL_WP05_R81_MIXED_IMMEDIATE_COARISING.md): five literal pairs, abbreviation boundary, fixed canon.
