@@ -185,3 +185,5 @@
 - 2026-12-29 WP05 R66 [Association/disassociation scope](RESEARCH_METHOD/LKL_WP05_R66_ASSOCIATION_DISASSOCIATION_LOCAL_SCOPE.md): 3 versus 5 local pairs, one overlap and timing distinctions; fixed canon and all lanes.
 
 - 2026-12-29 WP05 R67 [Presence and absence scope](RESEARCH_METHOD/LKL_WP05_R67_PRESENCE_ABSENCE_DISAPPEARANCE_REFERENCES.md): explicit versus referenced case counts and temporal differences; fixed canon and all lanes.
+
+- 2026-12-29 WP05 R68 [Root/object/predominance combination counts](RESEARCH_METHOD/LKL_WP05_R68_ROOT_OBJECT_PREDOMINANCE_COMBINATION_COUNTS.md): actual pair list counts and exact variant; fixed canon/all lanes.

@@ -164,3 +164,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r66_association_scope.py
       - name: Verify R67 presence scope
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r67_presence_scope.py
+      - name: Verify R68 combination counts
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r68_combination_counts.py
