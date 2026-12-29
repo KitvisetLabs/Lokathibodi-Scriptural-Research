@@ -84,3 +84,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r26_conceit_variant.py
       - name: R27 comparison clause and edition register
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r27_edition_collation.py
+      - name: R28 nine/ten anger categories and eight conditional links
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r28_condition_and_anger.py

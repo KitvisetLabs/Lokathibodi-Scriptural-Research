@@ -109,3 +109,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R26: [comparison and source-body variant](RESEARCH_METHOD/LKL_WP05_R26_CONCEIT_VARIANT.md); 84 pinned terms, nine headings/eight observed pairs, duplicate-body counterexample, eight anchors, 12 lane handoffs. Five-book/94-chapter canon unchanged.
 
 - 2026-12-29 WP05 R27: [Vb17 edition collation and scope correction](RESEARCH_METHOD/LKL_WP05_R27_EDITION_COLLATION.md); four digital witness presentations, three reading tuples; 10 pinned Pāli terms and five anchors; all 12 lane handoffs; canon unchanged.
+
+- 2026-12-29 WP05 R28: [desire sequence and anger category counterexample](RESEARCH_METHOD/LKL_WP05_R28_CONDITION_AND_ANGER.md); 27 exact terms, eight links/terminal distinction, nine/ten groups, seven pinned corpus anchors, 12 lanes; canon unchanged.

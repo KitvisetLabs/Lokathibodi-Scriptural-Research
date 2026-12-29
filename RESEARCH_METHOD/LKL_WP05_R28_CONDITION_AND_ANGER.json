@@ -1,0 +1,293 @@
+{
+  "packet": "LKL-WP05-R28",
+  "input": "f76437a6faf07eb5f60e3fa9b202a469946da2d0",
+  "primary": {
+    "id": "VB17",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb17_root-pli-ms.json",
+    "blob": "ee7453dbc37d9db8ad0bb82014ee9edca3f41ab5",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supported translations CC0, other rights separate; short terms and original paraphrase."
+  },
+  "seq": [
+    "Taṇhaṁ",
+    "pariyesanā",
+    "lābho",
+    "vinicchayo",
+    "chandarāgo",
+    "ajjhosānaṁ",
+    "pariggaho",
+    "macchariyaṁ",
+    "ārakkho"
+  ],
+  "pinned_rows": [
+    {
+      "segment": "vb17:311.2",
+      "tokens": [
+        "Taṇhaṁ",
+        "pariyesanā",
+        "lābho",
+        "vinicchayo",
+        "chandarāgo",
+        "ajjhosānaṁ",
+        "pariggaho",
+        "macchariyaṁ",
+        "ārakkho",
+        "ārakkhādhikaraṇaṁ",
+        "sambhavanti"
+      ]
+    },
+    {
+      "segment": "vb17:308.2",
+      "tokens": [
+        "acarī"
+      ]
+    },
+    {
+      "segment": "vb17:308.3",
+      "tokens": [
+        "caratī"
+      ]
+    },
+    {
+      "segment": "vb17:308.4",
+      "tokens": [
+        "carissatī"
+      ]
+    },
+    {
+      "segment": "vb17:308.5",
+      "tokens": [
+        "acari"
+      ]
+    },
+    {
+      "segment": "vb17:308.6",
+      "tokens": [
+        "carati"
+      ]
+    },
+    {
+      "segment": "vb17:308.7",
+      "tokens": [
+        "carissatī"
+      ]
+    },
+    {
+      "segment": "vb17:308.8",
+      "tokens": [
+        "acari"
+      ]
+    },
+    {
+      "segment": "vb17:308.9",
+      "tokens": [
+        "carati"
+      ]
+    },
+    {
+      "segment": "vb17:308.10",
+      "tokens": [
+        "carissatī"
+      ]
+    },
+    {
+      "segment": "vb17:308.2",
+      "tokens": [
+        "Anatthaṁ me"
+      ]
+    },
+    {
+      "segment": "vb17:308.5",
+      "tokens": [
+        "piyassa me manāpassa"
+      ]
+    },
+    {
+      "segment": "vb17:308.8",
+      "tokens": [
+        "appiyassa me amanāpassa"
+      ]
+    },
+    {
+      "segment": "vb17:316.6",
+      "tokens": [
+        "aṭṭhāne vā pana āghāto jāyati"
+      ]
+    },
+    {
+      "segment": "vb17:308.11",
+      "tokens": [
+        "nava"
+      ]
+    },
+    {
+      "segment": "vb17:316.7",
+      "tokens": [
+        "dasa"
+      ]
+    },
+    {
+      "segment": "vb17:311.3",
+      "tokens": [
+        "nava taṇhāmūlakā"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/f76437a6faf07eb5f60e3fa9b202a469946da2d0/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "ให้พื้นที่แก่ความเห็นต่าง"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/f76437a6faf07eb5f60e3fa9b202a469946da2d0/RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "blob": "1daa3942f6a61eaae55ead8d412c2d539676287f",
+      "anchor": "counterexample"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/LKL_WP05_R24_DHATU.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/f76437a6faf07eb5f60e3fa9b202a469946da2d0/RESEARCH_METHOD/LKL_WP05_R24_DHATU.md",
+      "blob": "42945c816f873493784d32549877ba94f5beebcc",
+      "anchor": "non-harm"
+    },
+    {
+      "id": "B4",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/f76437a6faf07eb5f60e3fa9b202a469946da2d0/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "path": "research/LM-HIST-REL-R27.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/49562ca1e23bf909e097778236914b57c7af68f7/research/LM-HIST-REL-R27.md",
+      "blob": "9b4c85d324b8e319bb0174aa69e6d802fca096a9",
+      "anchor": "no inferred theft"
+    },
+    {
+      "id": "B6",
+      "path": "BOOKS/BOOK-04/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/f76437a6faf07eb5f60e3fa9b202a469946da2d0/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการ P และ X เป็นสมการเชิงสัญลักษณ์"
+    },
+    {
+      "id": "B7",
+      "path": "RESEARCH_METHOD/LKL_WP05_R26_CONCEIT_VARIANT.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/f76437a6faf07eb5f60e3fa9b202a469946da2d0/RESEARCH_METHOD/LKL_WP05_R26_CONCEIT_VARIANT.md",
+      "blob": "4a6613e07ef79e53f3cacade59d2dcb5e1d691ae",
+      "anchor": "eight distinct observed body pairs"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "vb17:308.2–10;316.6",
+      "observation": "Book III social satire: anger from forecast not actual wrongdoing, groundless anger counterexample; compassion not accusation."
+    },
+    {
+      "base": "B2",
+      "locator": "vb17:311.2",
+      "observation": "Eight explicit conditional links plus distinct terminal relation, not a measured causal feedback system."
+    },
+    {
+      "base": "B3",
+      "locator": "vb17:308.5–10;316.6",
+      "observation": "Self/favored/disfavored person changes doctrinal trigger; no verified motives."
+    },
+    {
+      "base": "B4",
+      "locator": "vb17:311.2;316.6",
+      "observation": "Doctrinal relation is not financial causal law; anger need not follow observed injury."
+    },
+    {
+      "base": "B5",
+      "locator": "vb17:308.2–10;316.6",
+      "observation": "LM R27 ledger discrepancy not evidence of theft; no historical influence."
+    },
+    {
+      "base": "B6",
+      "locator": "vb17:311.2",
+      "observation": "Book IV symbolic equations cannot turn desire path into money coefficients or magical control."
+    },
+    {
+      "base": "B7",
+      "locator": "vb17:308.2–10;316.6",
+      "observation": "New three-by-three group distinct from conceit matrix; tenth case expands. No profiling."
+    }
+  ],
+  "negative_cases": [
+    "Nine bases not exhaustive: 316.6 adds groundless anger beyond nine.",
+    "Anger only follows past harm: nine cases include present/future and benefit to disliked person.",
+    "Eight explicit paṭicca links and terminal relation are not identical wording: preserve final ārakkhādhikaraṇaṁ.",
+    "Doctrinal desire-to-dispute sequence is not quantitative empirical finance or prediction."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_CONDITION_AND_COUNTEREXAMPLE",
+      "next": "Narrative satire/edit review, no new canon."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_CONDITION_AND_COUNTEREXAMPLE",
+      "next": "Inspect physical PTS 1904 p.355 and Thai digital root edition lineage; no silent correction."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_CONDITION_AND_COUNTEREXAMPLE",
+      "next": "Abhidhamma→cosmology→society→religion; no ranking people."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_CONDITION_AND_COUNTEREXAMPLE",
+      "next": "Separate relative label and textual variant."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No AI moral cognition inference."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No clinical scoring."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consent-based practice research."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_CONDITION_AND_COUNTEREXAMPLE",
+      "next": "Book III social satire: verify deeds separately from reputation."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_CONDITION_AND_COUNTEREXAMPLE",
+      "next": "LM R27 stage accounting; verify documentary claims rather than blame."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_CONDITION_AND_COUNTEREXAMPLE",
+      "next": "No profile ranking or spiritual identity gates."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent material data."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent cosmology."
+    }
+  ],
+  "limits": "Five books/94 unchanged, literary outline only; no human profiling, spiritual mechanism or measurable causal inference."
+}
