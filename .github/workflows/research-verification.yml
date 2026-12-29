@@ -56,3 +56,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r12_knowledge.py
       - name: R13 variant and prior foundation anchors
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r13_variant.py
+      - name: R14 right effort and actual corpus anchors
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r14_effort.py

@@ -77,3 +77,5 @@
 
 ## 2026-12-29 — WP05 R13
 - Followed R11 variant to actual PTS/GRETIL and Thai digital root plus commentary, preserved root and alternate readings; revised uncertainty not source/canon. Five actual existing anchors and new CI verifier.
+
+- 2026-12-29 WP05 R14: Vb8/Vb9 direct textual context and six actual corpus links, noncanonical craft note, CI verifier. Five-book/94 canon unchanged.

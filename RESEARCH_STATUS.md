@@ -89,3 +89,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R13 — actual alternate edition comparison
 [Packet](RESEARCH_METHOD/LKL_WP05_R13_VARIANT.md) · [register](RESEARCH_METHOD/LKL_WP05_R13_VARIANT.json). R11 mixed reading compared to PTS, Thai digital root and distinct traditional commentary. Both readings attested, contextual explanation available, earliest history unresolved. Six pinned tokens, five foundation anchors, five manually read witness rows; CI checks pinned and structured data only. Canon unchanged.
+
+## WP05 R14 — effort and investigation
+[Packet](RESEARCH_METHOD/LKL_WP05_R14_EFFORT.md) · [register](RESEARCH_METHOD/LKL_WP05_R14_EFFORT.json). Vb8/Vb9 direct context, 23 pinned terms, six existing anchors and six practical method cases, including R13 counterexample. Twelve lanes retained, no canon/empirical change.

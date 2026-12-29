@@ -1,0 +1,262 @@
+{
+  "packet": "LKL-WP05-R14",
+  "input": "d3f5c1cd223da255655086891501f877bab4e10e",
+  "primary": [
+    {
+      "id": "VB8",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+      "blob": "36190477fd5da1effc731729278e65ab81841d97",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md covers supported translations CC0; short terms and own paraphrases, other rights separate."
+    },
+    {
+      "id": "VB9",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb9_root-pli-ms.json",
+      "blob": "6ec50f44763f1e7df1fe9c28b5b7f9455dc272e6",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md covers supported translations CC0; short terms and own paraphrases, other rights separate."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "VB8",
+      "segment": "vb8:1.2",
+      "tokens": [
+        "anuppannānaṁ",
+        "pahānāya",
+        "uppādāya",
+        "ṭhitiyā"
+      ]
+    },
+    {
+      "source": "VB8",
+      "segment": "vb8:2.4",
+      "tokens": [
+        "lobho",
+        "doso",
+        "moho"
+      ]
+    },
+    {
+      "source": "VB8",
+      "segment": "vb8:14.4",
+      "tokens": [
+        "alobho",
+        "adoso",
+        "amoho"
+      ]
+    },
+    {
+      "source": "VB8",
+      "segment": "vb8:17.2",
+      "tokens": [
+        "asammoso",
+        "bhāvanā",
+        "pāripūrī"
+      ]
+    },
+    {
+      "source": "VB9",
+      "segment": "vb9:1.2",
+      "tokens": [
+        "chandasamādhi"
+      ]
+    },
+    {
+      "source": "VB9",
+      "segment": "vb9:1.3",
+      "tokens": [
+        "vīriyasamādhi"
+      ]
+    },
+    {
+      "source": "VB9",
+      "segment": "vb9:1.4",
+      "tokens": [
+        "cittasamādhi"
+      ]
+    },
+    {
+      "source": "VB9",
+      "segment": "vb9:1.5",
+      "tokens": [
+        "vīmaṁsāsamādhi"
+      ]
+    },
+    {
+      "source": "VB9",
+      "segment": "vb9:6.2",
+      "tokens": [
+        "iddhi",
+        "samiddhi",
+        "patti"
+      ]
+    },
+    {
+      "source": "VB9",
+      "segment": "vb9:24.2",
+      "tokens": [
+        "paññā",
+        "amoho",
+        "dhammavicayo"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R13_VARIANT.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d3f5c1cd223da255655086891501f877bab4e10e/RESEARCH_METHOD/LKL_WP05_R13_VARIANT.md",
+      "blob": "cc14b5a25bf3209a8d3d2f9fe92412ad14ba1b44",
+      "anchor": "actual alternative editions"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R10_METHOD.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d3f5c1cd223da255655086891501f877bab4e10e/RESEARCH_METHOD/LKL_WP05_R10_METHOD.md",
+      "blob": "9cfc59a643609d23a68a4a557459cd534cb6dbcb",
+      "anchor": "examining reverse questions"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/LKL_WP05_R08_NARRATIVE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d3f5c1cd223da255655086891501f877bab4e10e/RESEARCH_METHOD/LKL_WP05_R08_NARRATIVE.md",
+      "blob": "2b3d0016522afa424dcf23b19dbe907ac49ef331",
+      "anchor": "humor, healing, philosophical insight"
+    },
+    {
+      "id": "B4",
+      "path": "BOOKS/BOOK-05/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d3f5c1cd223da255655086891501f877bab4e10e/BOOKS/BOOK-05/OUTLINE.md",
+      "blob": "1e4c5beba423888b10fe488da02036f015319232",
+      "anchor": "แยกภาพอนาคต"
+    },
+    {
+      "id": "B5",
+      "path": "MASTER_RESEARCH_PLAN.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d3f5c1cd223da255655086891501f877bab4e10e/MASTER_RESEARCH_PLAN.md",
+      "blob": "8844a4583a9b8d552a707c3d53b78abcdd86d1c7",
+      "anchor": "Do not present paranormal"
+    },
+    {
+      "id": "B6",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d3f5c1cd223da255655086891501f877bab4e10e/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Record uncertainty and disagreement"
+    }
+  ],
+  "cases": [
+    {
+      "id": "PREVENT",
+      "doctrine": "vb8:2.9",
+      "base": "B4",
+      "claim": "Book V material claims require experiment and lifecycle analysis; prevent speculative metaphor from becoming data.",
+      "action": "Reject empirical upgrade until independent evidence.",
+      "result": "No experiment."
+    },
+    {
+      "id": "ABANDON",
+      "doctrine": "vb8:8.8",
+      "base": "B1",
+      "claim": "R13 found actual alternate editions for Vb6 mixed wording; abandon single-edition generalization while retaining original record.",
+      "action": "Preserve competing readings and revise scope.",
+      "result": "Actual prior negative case."
+    },
+    {
+      "id": "DEVELOP",
+      "doctrine": "vb8:14.7; vb9:24.2",
+      "base": "B2",
+      "claim": "R10 reverse-question method is compatible as separate research analogy.",
+      "action": "Require counterexample test and source locator.",
+      "result": "Method development, not causal science."
+    },
+    {
+      "id": "MAINTAIN",
+      "doctrine": "vb8:16.7",
+      "base": "B6",
+      "claim": "Epistemic framework requires uncertainty/disagreement; maintain evidence labels and negative results.",
+      "action": "Keep reproducible anchors and open questions.",
+      "result": "Repository method only."
+    },
+    {
+      "id": "BOUNDARY",
+      "doctrine": "vb9:6.2",
+      "base": "B5",
+      "claim": "Iddhi is defined in terms of accomplishment/attainment in this passage; not evidence of physical effects or guaranteed success.",
+      "action": "Do not convert term to engineering/psychological efficacy.",
+      "result": "Doctrinal interpretation only."
+    },
+    {
+      "id": "CRAFT",
+      "doctrine": "vb9:24.2",
+      "base": "B3",
+      "claim": "Researching humility in humor does not establish audience reaction.",
+      "action": "Draft scene and later independent reader feedback.",
+      "result": "Noncanonical literary method."
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_DOCTRINAL_AND_CORPUS_METHOD",
+      "next": "Review actual noncanonical scene and reader feedback."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_DOCTRINAL_AND_CORPUS_METHOD",
+      "next": "Compare alternate Pāli and Thai wording."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_DOCTRINAL_AND_CORPUS_METHOD",
+      "next": "Preserve Abhidhamma→cosmology→society→religion and independent evidence."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_DOCTRINAL_AND_CORPUS_METHOD",
+      "next": "Distinguish inquiry from physical causality."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "No AI mind inference; independent argument review."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_DOCTRINAL_AND_CORPUS_METHOD",
+      "next": "Compare doctrine and measured contemplative studies separately."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Consented local cultural review."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_DOCTRINAL_AND_CORPUS_METHOD",
+      "next": "Operational non-harm and due process."
+    },
+    {
+      "lane": 9,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Compare direct historical receipt source, not doctrinal causal inference."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Independent digital identity/privacy tests."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Material/energy measurements separate."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Independent Earth/space physical datasets."
+    }
+  ],
+  "limits": "Five books/94 chapters unchanged. No clinical, physical, spiritual efficacy, machine mind or reader reaction proof. Ancient doctrine distinct from research analogy."
+}

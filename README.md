@@ -81,3 +81,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - [WP05 R12](RESEARCH_METHOD/LKL_WP05_R12_KNOWLEDGE.md): direct Vb16 knowledge modes applied to actual foundation, source/inference/personal-report/empirical separation.
 
 - [WP05 R13](RESEARCH_METHOD/LKL_WP05_R13_VARIANT.md): replicated Vb6 fourth-case variant comparison across actual MS, PTS/GRETIL, Thai digital root and distinct traditional commentary.
+
+- [WP05 R14](RESEARCH_METHOD/LKL_WP05_R14_EFFORT.md): four right efforts and investigation, six actual corpus method cases and noncanonical craft note.
