@@ -158,3 +158,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R42 [Visual Brahmavihāra scope](RESEARCH_METHOD/LKL_WP05_R42_VISUAL_BRAHMAVIHARA.md): Vb13 four analogies, universal non-hostility, distinct feeling classifications and LM visual locator crosswalk; canon unchanged.
 
 - 2026-12-29 WP05 R43 [Identical formula, contextual differences](RESEARCH_METHOD/LKL_WP05_R43_BRAHMAVIHARA_CONTEXT.md): AN4.125/126, SN46.54 and Vb13; seven corpus links and twelve lanes, no empirical realm or personal classification.
+
+- 2026-12-29 WP05 R44 [Source-quality hold and research method](RESEARCH_METHOD/LKL_WP05_R44_SOURCE_QUALITY_METHOD.md): AN3.65/MN95/Vb16; all 12 lanes exclude LM027 raw defective text; 4,001 residual raw not verified; canon unchanged.

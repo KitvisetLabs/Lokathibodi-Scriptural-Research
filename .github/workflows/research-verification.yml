@@ -116,3 +116,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r42_visual_brahmavihara.py
       - name: Verify R43 Brahmavihara context differences
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r43_brahmavihara_context.py
+      - name: Verify R44 source quality and epistemic method
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r44_source_quality_method.py

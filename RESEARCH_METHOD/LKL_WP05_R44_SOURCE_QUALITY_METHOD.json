@@ -1,0 +1,383 @@
+{
+  "primary_sources": [
+    {
+      "id": "T1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an3/an3.65_root-pli-ms.json",
+      "blob": "23f0f597f2dffc3c0b8362cb8b631e6f8ad4e630",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/mn/mn95_root-pli-ms.json",
+      "blob": "4d5d8f0ca60ccea46d464d3b684bfaf7b02e7b74",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T3",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb16_root-pli-ms.json",
+      "blob": "8a4362356aeb50a2f62f5e2d9d497d5f1d8e77fd",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "T1",
+      "segment": "an3.65:4.1",
+      "tokens": [
+        "anussavena",
+        "paramparāya",
+        "itikirāya",
+        "piṭakasampadānena",
+        "takkahetu",
+        "nayahetu",
+        "ākāraparivitakkena",
+        "diṭṭhinijjhānakkhantiyā",
+        "bhabbarūpatāya",
+        "samaṇo no garūti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an3.65:25.3",
+      "tokens": [
+        "anussavena",
+        "paramparāya",
+        "itikirāya",
+        "piṭakasampadānena",
+        "takkahetu",
+        "nayahetu",
+        "ākāraparivitakkena",
+        "diṭṭhinijjhānakkhantiyā",
+        "bhabbarūpatāya",
+        "samaṇo no garūti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an3.65:26.1",
+      "tokens": [
+        "anussavena",
+        "paramparāya",
+        "itikirāya",
+        "piṭakasampadānena",
+        "takkahetu",
+        "nayahetu",
+        "ākāraparivitakkena",
+        "diṭṭhinijjhānakkhantiyā",
+        "bhabbarūpatāya",
+        "samaṇo no garūti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an3.65:41.3",
+      "tokens": [
+        "anussavena",
+        "paramparāya",
+        "itikirāya",
+        "piṭakasampadānena",
+        "takkahetu",
+        "nayahetu",
+        "ākāraparivitakkena",
+        "diṭṭhinijjhānakkhantiyā",
+        "bhabbarūpatāya",
+        "samaṇo no garūti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an3.65:4.3",
+      "tokens": [
+        "akusalā",
+        "sāvajjā",
+        "viññugarahitā",
+        "ahitāya dukkhāya",
+        "pajaheyyātha"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an3.65:26.3",
+      "tokens": [
+        "kusalā",
+        "anavajjā",
+        "viññuppasatthā",
+        "hitāya sukhāya",
+        "upasampajja"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "mn95:14.5",
+      "tokens": [
+        "Saddhā",
+        "ruci",
+        "anussavo",
+        "ākāraparivitakko",
+        "diṭṭhinijjhānakkhanti"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "mn95:14.7",
+      "tokens": [
+        "rittaṁ tucchaṁ musā"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "mn95:14.12",
+      "tokens": [
+        "rittaṁ tucchaṁ musā"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "mn95:14.8",
+      "tokens": [
+        "bhūtaṁ tacchaṁ anaññathā"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "mn95:14.13",
+      "tokens": [
+        "bhūtaṁ tacchaṁ anaññathā"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "mn95:15.4",
+      "tokens": [
+        "evaṁ me saddhā"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "mn95:15.5",
+      "tokens": [
+        "saccamanurakkhati",
+        "na tveva"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "mn95:15.15",
+      "tokens": [
+        "na tveva tāva saccānubodho"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "mn95:20.2",
+      "tokens": [
+        "suṇāti",
+        "dhāreti",
+        "upaparikkhati",
+        "tuleti",
+        "padahati"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "mn95:20.4",
+      "tokens": [
+        "na tveva tāva saccānuppatti"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "mn95:21.4",
+      "tokens": [
+        "āsevanā",
+        "bhāvanā",
+        "bahulīkammaṁ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb16:67.1",
+      "tokens": [
+        "Cintāmayā",
+        "sutamayā",
+        "bhāvanāmayā"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb16:250.3",
+      "tokens": [
+        "parato assutvā"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb16:251.3",
+      "tokens": [
+        "parato sutvā"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "vb16:252.1",
+      "tokens": [
+        "samāpannassa",
+        "bhāvanāmayā"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการตัดวงจร"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "แยกตัวละคร/สัญลักษณ์ออกจากข้อกล่าวหาในโลกจริง"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/LKL_WP05_R39_ATHAN_CROSSWALK.md",
+      "blob": "e462a9d68b81b7da10179c59b711c1865520b132",
+      "anchor": "Peace is first priority"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "Equanimity is not indifference"
+    },
+    {
+      "id": "B6",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1e676699802110d4eb4fbe38f2dba1fe87b3ae7d/datasets/drive-import/RETRIEVAL_QUALITY.md",
+      "blob": "38807acbe2157f8c36b94db8b14a7900efb33f8e",
+      "anchor": "1,279/5,280 = 24.22%"
+    },
+    {
+      "id": "B7",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/dd0861afdefd9115997f12e327d5b5d8bbacc5c3/RESEARCH_METHOD/LKL_WP05_R12_KNOWLEDGE.md",
+      "blob": "89958dc1aedb278cd1e4090fea940db89ee71c1a",
+      "anchor": "Learning through received sources"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "analysis": "Sacred ceiling an owner-specific symbolic model; confidence or accepted tradition not proof."
+    },
+    {
+      "base": "B2",
+      "analysis": "Power and religion claims: disclose who asserts what, avoid blanket claims about communities."
+    },
+    {
+      "base": "B3",
+      "analysis": "Abhidhamma actual method: classify, inspect, seek contrary evidence, revise, non-harm."
+    },
+    {
+      "base": "B4",
+      "analysis": "Preserving source integrity versus claim validation: source file hash is evidence of identity, not content usability."
+    },
+    {
+      "base": "B5",
+      "analysis": "Non-harm plus critical evidence can coexist, no moral condemnation of a holder of belief."
+    },
+    {
+      "base": "B6",
+      "analysis": "LM027 raw derivative 1279/5280 held; only 1 of all 1279 rows with any Thai-block character; do not treat nonempty UTF-8 or 4001 residual as verified. No use or reconstruction."
+    },
+    {
+      "base": "B7",
+      "analysis": "Vb16 learned/reasoned/cultivated distinct, compare MN95 disclosed grounds versus further attainment; no substitution of contemplative assurance for empirical result."
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "SOURCE_QUALITY_HOLD_APPLIED",
+      "next": "Book I humor: a character mistakes applause for truth; show correction without humiliation.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 2,
+      "status": "SOURCE_QUALITY_HOLD_APPLIED",
+      "next": "Thai/PTS variants of eight names and Vb17 definitions.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 3,
+      "status": "SOURCE_QUALITY_HOLD_APPLIED",
+      "next": "Preserve Abhidhamma→cosmology→society→religion; no physical equivalence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 4,
+      "status": "SOURCE_QUALITY_HOLD_APPLIED",
+      "next": "Independent historical and physical evidence only.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 5,
+      "status": "SOURCE_QUALITY_HOLD_APPLIED",
+      "next": "No sentience or personality inference from the categories.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 6,
+      "status": "SOURCE_QUALITY_HOLD_APPLIED",
+      "next": "Distinguish neutral feeling, equanimity and response; independent clinical evidence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 7,
+      "status": "SOURCE_QUALITY_HOLD_APPLIED",
+      "next": "Voluntary consent and no profile.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 8,
+      "status": "SOURCE_QUALITY_HOLD_APPLIED",
+      "next": "Book III contextual power claims, alternative causes and sources.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 9,
+      "status": "SOURCE_QUALITY_HOLD_APPLIED",
+      "next": "LM R40 date/account direction before interpretation.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 10,
+      "status": "SOURCE_QUALITY_HOLD_APPLIED",
+      "next": "Book IV symbolic ceiling, non-domination.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 11,
+      "status": "SOURCE_QUALITY_HOLD_APPLIED",
+      "next": "Independent building materials/structure evidence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 12,
+      "status": "SOURCE_QUALITY_HOLD_APPLIED",
+      "next": "Realm accounts remain literary/doctrinal, not physical measurements.; LM027 excluded as default evidence in this lane."
+    }
+  ],
+  "canon": "5 books/94 chapters unchanged",
+  "quality": {
+    "held_source": "LM-027",
+    "held_rows": 1279,
+    "total_raw": 5280,
+    "remaining_unverified": 4001,
+    "manual_exceptions": 0,
+    "raw_citation_allowed": false,
+    "verified_usable_count": null
+  },
+  "limits": [
+    "No repaired text, no OCR, no private data",
+    "Primary textual comparison not replacement edition",
+    "No empirical proof from doctrine"
+  ]
+}
