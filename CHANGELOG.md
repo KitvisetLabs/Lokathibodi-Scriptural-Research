@@ -125,3 +125,5 @@
 - 2026-12-29 WP05 R36: [Anusayayamaka locus and directional alternatives](RESEARCH_METHOD/LKL_WP05_R36_TENDENCY_YAMAKA.md); 44 clauses, 68 term checks, seven labels, seven anchors and 12 lanes; canon unchanged.
 
 - 2026-12-29 WP05 R37: [Cittayamaka descriptor match and temporal scope](RESEARCH_METHOD/LKL_WP05_R37_MIND_TIME_YAMAKA.md); 31 clauses, 76 checks, 16 exact descriptor order, seven anchors and 12 lanes; canon unchanged.
+
+- 2026-12-29 WP05 R38: [Dhammayamaka three classes and context scope](RESEARCH_METHOD/LKL_WP05_R38_DHAMMA_SCOPE_YAMAKA.md); 44 clauses, 47 checks, seven anchors and 12 lanes; canon unchanged.

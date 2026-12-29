@@ -1,0 +1,483 @@
+{
+  "packet": "LKL-WP05-R38",
+  "input": "9a4619edc01fee81db0dcfcaafb7d89f09d02373",
+  "primary_sources": [
+    {
+      "id": "TEXT1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya9/ya9.1.2_root-pli-ms.json",
+      "blob": "73c690ca057df39cca765b48f702ac15fa6401fa",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "TEXT2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya9/ya9.2.1_root-pli-ms.json",
+      "blob": "9eea6eb22d35a6f9b99b0265f65a3fba8b25db74",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:1.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:2.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:3.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:4.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:5.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:6.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:7.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:8.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:9.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:10.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:11.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:12.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:15.1",
+      "tokens": [
+        "Avasesā dhammā na"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:18.1",
+      "tokens": [
+        "Avasesā dhammā na"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:21.1",
+      "tokens": [
+        "Avasesā dhammā na"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:24.1",
+      "tokens": [
+        "Avasesā dhammā na"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:27.1",
+      "tokens": [
+        "Avasesā dhammā na"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:30.1",
+      "tokens": [
+        "Avasesā dhammā na"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:45.1",
+      "tokens": [
+        "Avasesā dhammā na"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:48.1",
+      "tokens": [
+        "Avasesā dhammā na"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:51.1",
+      "tokens": [
+        "Avasesā dhammā na"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:53.1",
+      "tokens": [
+        "ṭhapetvā",
+        "na ceva"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:56.1",
+      "tokens": [
+        "ṭhapetvā",
+        "na ceva"
+      ]
+    },
+    {
+      "source": "TEXT1",
+      "segment": "ya9.1.2:59.1",
+      "tokens": [
+        "ṭhapetvā",
+        "na ceva"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:1.1",
+      "tokens": [
+        "? No."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:2.1",
+      "tokens": [
+        "? No."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:19.1",
+      "tokens": [
+        "? No."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:20.1",
+      "tokens": [
+        "? No."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:11.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:12.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:13.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:16.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:4.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:6.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:8.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:10.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:15.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:18.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:22.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:24.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:26.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:28.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:30.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya9.2.1:32.1",
+      "tokens": [
+        "no ca"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/9a4619edc01fee81db0dcfcaafb7d89f09d02373/RESEARCH_METHOD/LKL_WP05_R30_IMMEASURABLES_VARIANT.md",
+      "blob": "00fc996ad5a1b1e8569278597917f37e600b703c",
+      "anchor": "neither wholesome/unwholesome nor karmic result"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/9a4619edc01fee81db0dcfcaafb7d89f09d02373/RESEARCH_METHOD/LKL_WP05_R34_FORMATION_YAMAKA.md",
+      "blob": "03db3303cf37397ba8cd9c3f559350d9c811e311",
+      "anchor": "Nonidentity is not non-co-occurrence"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/9a4619edc01fee81db0dcfcaafb7d89f09d02373/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "แยกตัวละคร/สัญลักษณ์ออกจากข้อกล่าวหาในโลกจริง"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/9a4619edc01fee81db0dcfcaafb7d89f09d02373/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/9a4619edc01fee81db0dcfcaafb7d89f09d02373/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B6",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/9a4619edc01fee81db0dcfcaafb7d89f09d02373/RESEARCH_METHOD/LKL_WP05_R37_MIND_TIME_YAMAKA.md",
+      "blob": "61ce470fdbb53a51dc62418170533c5df44a8ae7",
+      "anchor": "response distinctions preserved"
+    },
+    {
+      "id": "B7",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/5833e59209c997fc7015748f6701b3b694143a98/research/LM-HIST-REL-R37.md",
+      "blob": "ccaf1183e80a5f2a89c175cdf85b65d652559085",
+      "anchor": "different events"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "ya9.1.2:15.1;18.1;21.1",
+      "observation": "R30 functional/neutral classification confirms third category not equivalent to either opposite; textual category, no moral rank."
+    },
+    {
+      "base": "B2",
+      "locator": "ya9.1.2:1.1–12.1;ya9.2.1:1.1;2.1",
+      "observation": "R34 identity/co-arising split: named class identity not simultaneous individual occurrence."
+    },
+    {
+      "base": "B3",
+      "locator": "ya9.1.2:45.1;48.1;51.1;ya9.2.1:11.1;12.1",
+      "observation": "Book III satire shows observers misclassify an ambiguous act as proof of a person's moral essence, not actual accusation."
+    },
+    {
+      "base": "B4",
+      "locator": "ya9.2.1:1.1–18.1",
+      "observation": "No person/AI moral profiling or inner state inference."
+    },
+    {
+      "base": "B5",
+      "locator": "ya9.1.2:53.1;56.1;59.1;ya9.2.1:30.1;32.1",
+      "observation": "Explicit remainder and negative answer classes require contextual evidence, not binary classifier."
+    },
+    {
+      "base": "B6",
+      "locator": "ya9.2.1:1.1;2.1;11.1;12.1;19.1;20.1",
+      "observation": "R37 temporal scope: person, place, combined predication remain separate."
+    },
+    {
+      "base": "B7",
+      "locator": "ya9.2.1:1.1;2.1;11.1;12.1",
+      "observation": "LM R37 distinction among administrative events supports context method only; no historical doctrinal influence."
+    }
+  ],
+  "negative_cases": [
+    "Twelve selected equivalence questions affirmed within label designation, but not all dhammas any one category.",
+    "Wholesome/unwholesome individual and combined person-place co-arising both directions No; place both affirm. Do not confuse individual event and domain.",
+    "Indeterminate with wholesome or unwholesome both individual directions conditionally qualified, place forwards affirm and reverse qualified.",
+    "Absence of one category does not prove absence of another: negated person questions 30/32 qualified; explicit remainder outside category/dhamma scope."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_DHAMMA_CATEGORY_SCOPE_AND_COARISING",
+      "next": "Book III humane satire of mistaken binaries."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_DHAMMA_CATEGORY_SCOPE_AND_COARISING",
+      "next": "Compare Thai/PTS remainder wording and classification terms."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_DHAMMA_CATEGORY_SCOPE_AND_COARISING",
+      "next": "Preserve Abhidhamma→cosmology→society→religion."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_DHAMMA_CATEGORY_SCOPE_AND_COARISING",
+      "next": "No physical mechanism or person identity inference."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_DHAMMA_CATEGORY_SCOPE_AND_COARISING",
+      "next": "No moral profiling or AI ranking."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent clinical evidence and consent."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary contemplation only."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_DHAMMA_CATEGORY_SCOPE_AND_COARISING",
+      "next": "Critique actions and institutions, not people's inherent nature."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_DHAMMA_CATEGORY_SCOPE_AND_COARISING",
+      "next": "LM R37 mixed medium evidence independent."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_DHAMMA_CATEGORY_SCOPE_AND_COARISING",
+      "next": "No spiritual classification of real persons."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent physical measures."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No empirical cosmology inference."
+    }
+  ],
+  "limits": "Canon five books/94 unchanged. Doctrinal phenomena categories not moral/person classification, diagnosis, spiritual power, physical domains, or AI sentience inference."
+}
