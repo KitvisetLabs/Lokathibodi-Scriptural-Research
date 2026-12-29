@@ -277,3 +277,5 @@
 - 2026-12-30 WP05 R112 [Co-arising and support](RESEARCH_METHOD/LKL_WP05_R112_VEDANATTIKA_COARISING_SUPPORT.md): explicit exclusion, support-mode scope and alternatives.
 
 - 2026-12-30 WP05 R113 [2470 Siam Rath printed witness](RESEARCH_METHOD/LKL_WP05_R113_SIAM_RATH_2470_REPETITION_WITNESS.md): p290 later print corroborates modern root/tail, lineage unresolved.
+
+- 2026-12-30 WP05 R114 [2470 Siam Rath §867](RESEARCH_METHOD/LKL_WP05_R114_SIAM_RATH_2470_UPANISSAYA_WITNESS.md): direct printed root and online omission, edition differences retained.
