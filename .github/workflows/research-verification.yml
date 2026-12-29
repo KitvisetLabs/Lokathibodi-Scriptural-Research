@@ -150,3 +150,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r59_predominance_submode_grid.py
       - name: Verify R60 immediate contiguous cases
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r60_immediate_contiguous_case_collation.py
+      - name: Verify R61 coarising mutual support scope
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r61_coarising_mutual_support_scope.py
