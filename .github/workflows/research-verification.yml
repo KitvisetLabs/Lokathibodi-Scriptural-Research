@@ -250,3 +250,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R109_SIAMESE_PRINT_ROOT_AND_TAIL.py
       - name: Verify R110 Siamese repetition root distinction
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R110_SIAMESE_REPETITION_ROOT_VARIANT.py
+      - name: Verify R111 feeling immediate conditions
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R111_VEDANATTIKA_IMMEDIATE_CONDITION.py
