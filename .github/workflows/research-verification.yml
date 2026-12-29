@@ -204,3 +204,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r86_mixed_resultant_nutriment.py
       - name: Verify R87 mixed nutriment kamma faculty
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r87_mixed_nutriment_kamma_faculty.py
+      - name: Verify R88 mixed faculty path jhana
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r88_mixed_faculty_path_jhana.py
