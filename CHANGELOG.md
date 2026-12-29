@@ -245,3 +245,5 @@
 - 2026-12-29 WP05 R96 [Presence coarising closure](RESEARCH_METHOD/LKL_WP05_R96_PRESENCE_COARISING_CLOSURE.md): 17 exact pairs and inverse enumeration boundary.
 
 - 2026-12-29 WP05 R97 [Inverse root counts](RESEARCH_METHOD/LKL_WP05_R97_INVERSE_ROOT_COUNTS.md): 13 printed count scopes and distinct food/faculty alternatives.
+
+- 2026-12-29 WP05 R98 [Alternate CST digitized edition collation](RESEARCH_METHOD/LKL_WP05_R98_CST_ALTERNATE_COLLATION.md): five full normalized pairs, noncommercial source, no independent witness claim.
