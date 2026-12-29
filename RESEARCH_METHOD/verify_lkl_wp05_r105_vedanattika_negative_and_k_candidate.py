@@ -26,7 +26,7 @@ for r in p["pinned_rows"]: assert all(v in sources[r["source"]][r["segment"]] fo
 def tail(i): return c[f"patthana1.3:{i}.1"].split("paccayā—",1)[1].strip()
 for i,j in p["conditions"]["pairs"]: assert tail(i)==tail(j)
 assert tail(23).startswith(tail(36).rstrip(".")+";") and p["conditions"]["neutral_extra"] in tail(23) and p["conditions"]["neutral_extra"] not in tail(36)
-assert "sukkhāya" in c["patthana1.3:31.1"] and "sukhāya" in c["patthana1.3:31.1"]
+assert "sukkhāya" in c["patthana1.3:31.1"] and "Sukhāya" in c["patthana1.3:31.1"]
 assert not p["conditions"]["direct_witness_verified"]
 for r in p["maps"]: assert r["anchor"].lower() in read(r["url"],r["blob"]).lower(),r["id"]
 assert {r["lane"] for r in p["lane_status"]}==set(range(1,13)) and p["conditions"]["actual_empirical_validation"] is None and not p["conditions"]["source_emendation"]
