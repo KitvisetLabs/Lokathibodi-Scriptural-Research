@@ -136,3 +136,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r52_relation_definition_pairs.py
       - name: Verify R53 support and repetition scope
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r53_support_repetition_scope.py
+      - name: Verify R54 question answer distinctions
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r54_question_answer_grid.py

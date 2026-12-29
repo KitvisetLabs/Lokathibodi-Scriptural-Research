@@ -1,0 +1,320 @@
+{
+  "primary_sources": [
+    {
+      "id": "T1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json",
+      "blob": "fcbd5710cbbf5b351dd450b5465639c12dc562dd",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "T1",
+      "segment": "patthana1.1:60.0.1",
+      "tokens": [
+        "Pucchāvāra"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1.0.1",
+      "tokens": [
+        "Vibhaṅgavāra"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "patthana1.1:69.1",
+      "tokens": [
+        "vitthāretabbo"
+      ]
+    }
+  ],
+  "question_grid": [
+    {
+      "antecedent": "K",
+      "segment": "patthana1.1:60.1",
+      "targets": [
+        "K",
+        "A",
+        "U",
+        "KU",
+        "AU",
+        "KA",
+        "KAU"
+      ]
+    },
+    {
+      "antecedent": "A",
+      "segment": "patthana1.1:61.1",
+      "targets": [
+        "A",
+        "K",
+        "U",
+        "KU",
+        "AU",
+        "KA",
+        "KAU"
+      ]
+    },
+    {
+      "antecedent": "U",
+      "segment": "patthana1.1:62.1",
+      "targets": [
+        "U",
+        "K",
+        "A",
+        "KU",
+        "AU",
+        "KA",
+        "KAU"
+      ]
+    },
+    {
+      "antecedent": "KU",
+      "segment": "patthana1.1:63.1",
+      "targets": [
+        "K",
+        "A",
+        "U",
+        "KU",
+        "AU",
+        "KA",
+        "KAU"
+      ]
+    },
+    {
+      "antecedent": "AU",
+      "segment": "patthana1.1:64.1",
+      "targets": [
+        "K",
+        "A",
+        "U",
+        "KU",
+        "AU",
+        "KA",
+        "KAU"
+      ]
+    },
+    {
+      "antecedent": "KA",
+      "segment": "patthana1.1:65.1",
+      "targets": [
+        "K",
+        "A",
+        "U",
+        "KU",
+        "AU",
+        "KA",
+        "KAU"
+      ]
+    },
+    {
+      "antecedent": "KAU",
+      "segment": "patthana1.1:66.1",
+      "targets": [
+        "K",
+        "A",
+        "U",
+        "KU",
+        "AU",
+        "KA",
+        "KAU"
+      ]
+    }
+  ],
+  "answer_grid": [
+    {
+      "antecedent": "K",
+      "segment": "patthana1.2:1.1",
+      "targets": [
+        "K",
+        "U",
+        "KU"
+      ]
+    },
+    {
+      "antecedent": "A",
+      "segment": "patthana1.2:2.1",
+      "targets": [
+        "A",
+        "U",
+        "AU"
+      ]
+    },
+    {
+      "antecedent": "U",
+      "segment": "patthana1.2:3.1",
+      "targets": [
+        "U"
+      ]
+    },
+    {
+      "antecedent": "KU",
+      "segment": "patthana1.2:4.1",
+      "targets": [
+        "U"
+      ]
+    },
+    {
+      "antecedent": "AU",
+      "segment": "patthana1.2:5.1",
+      "targets": [
+        "U"
+      ]
+    },
+    {
+      "antecedent": "KA",
+      "segment": null,
+      "targets": []
+    },
+    {
+      "antecedent": "KAU",
+      "segment": null,
+      "targets": []
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการตัดวงจร"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/565a637322833aafff51cec1ce4aad1c4a153b19/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57",
+      "anchor": "ภพภูมิ 31 ภพ"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "Equanimity is not indifference"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/72a25d5338fb82894e721f16c5402b17416b18f4/RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "blob": "1daa3942f6a61eaae55ead8d412c2d539676287f",
+      "anchor": "Actual conditional variants"
+    },
+    {
+      "id": "B8",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/4a85862139c43ab73ced8ad91e7d593e95fa8cd9/RESEARCH/ATHAN_CONTROL_PEACE_THEORY.md",
+      "blob": "2fbb2159e62281bd6972b2ac6054fa5909ddb9e5",
+      "anchor": "สันติภาพของโลกมาก่อนการก่อสร้าง"
+    },
+    {
+      "id": "B9",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/fadd7a22e9e2ef421b491c6529ba33de5b32abad/research/architecture/README.md",
+      "blob": "6097620bafe0e5d6818c480d5aaf746aeff34df8",
+      "anchor": "S=0 is undefined"
+    },
+    {
+      "id": "B10",
+      "url": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/2bdf3875bc82a049c3d6acd96565936cc3149fd7/research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md",
+      "blob": "872ff03a74c8c188df5337131a1425b626b7f72d",
+      "anchor": "classification does not authorize acceptance, credit or retry"
+    },
+    {
+      "id": "B11",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4993d27ce8cc7bf72de7588daff79083079498c1/research/integration/CROSS_PROJECT_INTEGRATION_R01.md",
+      "blob": "5288f55b92c322d7d174e030a05898401c4f2be2",
+      "anchor": "Research"
+    },
+    {
+      "id": "B12",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fc666c29da10a3df48b84a5d01cec78be9213dfd/research/LM-HIST-REL-R53.md",
+      "blob": "b8cf315568fafa92326edc54bcb62ca7ea6f34fa",
+      "anchor": "actual interest, performance, ownership"
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Book I humor: a character mistakes applause for truth; show correction without humiliation.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Thai/PTS variants of eight names and Vb17 definitions.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Preserve Abhidhamma→cosmology→society→religion; no physical equivalence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Independent historical and physical evidence only.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "No sentience or personality inference from the categories.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Distinguish neutral feeling, equanimity and response; independent clinical evidence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary consent and no profile.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 8,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Book III contextual power claims, alternative causes and sources.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 9,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "LM R40 date/account direction before interpretation.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Book IV symbolic ceiling, non-domination.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent building materials/structure evidence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 12,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Realm accounts remain literary/doctrinal, not physical measurements.; LM027 excluded as default evidence in this lane."
+    }
+  ],
+  "conditions": {
+    "enumerated_candidate_pairs": 49,
+    "explicit_root_answer_pairs": 9,
+    "not_affirmed_here": 40,
+    "actual_empirical_validation": null
+  },
+  "limits": [
+    "Questions are not affirmed outcomes, omitted answers not globally impossible",
+    "Textual categories not personal labels or physical proof",
+    "5 books and 94 chapters unchanged"
+  ]
+}

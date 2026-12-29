@@ -178,3 +178,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R52 [24 relation definitions and paired clauses](RESEARCH_METHOD/LKL_WP05_R52_RELATION_DEFINITION_PAIRS.md): full headings, 13 lexical comparisons, distinct contexts, ten links and 12 lanes, canon fixed.
 
 - 2026-12-29 WP05 R53 [Strong support and repetition scope](RESEARCH_METHOD/LKL_WP05_R53_SUPPORT_REPETITION_SCOPE.md): actual 9+3+3 clauses, cross-category qualifiers, eleven reciprocal corpus links incl central registry, canon/12 lanes fixed.
+
+- 2026-12-29 WP05 R54 [Question versus answer grid](RESEARCH_METHOD/LKL_WP05_R54_QUESTION_ANSWER_GRID.md): 49 questions, 9 explicit root answers, no implied 40 global impossibilities; all 12 lanes and fixed canon.
