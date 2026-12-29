@@ -194,3 +194,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R60 [Immediate contiguous local cases](RESEARCH_METHOD/LKL_WP05_R60_IMMEDIATE_CONTIGUOUS_CASE_COLLATION.md): seven exact local label-only pairs and definition context, all twelve lanes/fixed canon.
 
 - 2026-12-29 WP05 R61 [Co-arising/mutual/support scope](RESEARCH_METHOD/LKL_WP05_R61_COARISING_MUTUAL_SUPPORT_SCOPE.md): actual 9/3/13 and local lexical exceptions, all lanes/fixed canon.
+
+- 2026-12-29 WP05 R62 [Decisive support three-mode grid](RESEARCH_METHOD/LKL_WP05_R62_DECISIVE_SUPPORT_THREE_MODE_GRID.md): actual 7/7/9 mode counts and one textual punctuation difference, all 12 lanes/fixed canon.
