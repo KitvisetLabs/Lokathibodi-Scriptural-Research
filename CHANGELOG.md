@@ -85,3 +85,5 @@
 - 2026-12-29 WP05 R16: Vb10 actual factor/association distinctions and historical cross-corpus method; noncanonical craft note, verifier added.
 
 - 2026-12-29 WP05 R17: Vb14 ethical training/volition conditions, actual corpus review, noncanonical craft and source verifier.
+
+- 2026-12-29 WP05 R18: Vb4 four truths and scope counterexamples, Book I/IV and historical corpus links, verifier and handoff.

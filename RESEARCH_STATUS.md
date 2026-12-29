@@ -101,3 +101,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R17 — restraint and volition
 [Packet](RESEARCH_METHOD/LKL_WP05_R17_TRAINING.md) · [register](RESEARCH_METHOD/LKL_WP05_R17_TRAINING.json). 25 exact terms, six existing anchors and six cases including pinned Love Money R17, three actual categorical counterexamples; twelve lanes, unchanged canon.
+
+## WP05 R18 — truth and feelings
+[Packet](RESEARCH_METHOD/LKL_WP05_R18_TRUTHS.md) · [register](RESEARCH_METHOD/LKL_WP05_R18_TRUTHS.json). 31 exact terms, six existing anchors, six research applications, three textual counterexamples; 12 lanes, canon unchanged.

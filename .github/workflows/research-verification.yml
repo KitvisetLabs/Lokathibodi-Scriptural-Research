@@ -64,3 +64,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r16_factors.py
       - name: R17 training, volition and counterexample anchors
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r17_training.py
+      - name: R18 truth categories and non-applicable predicates
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r18_truths.py

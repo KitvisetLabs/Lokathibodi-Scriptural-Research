@@ -1,0 +1,264 @@
+{
+  "packet": "LKL-WP05-R18",
+  "input": "067ba532c4768db9590bf0284bab150c6beab6aa",
+  "primary": {
+    "id": "VB4",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb4_root-pli-ms.json",
+    "blob": "bf4e1c522090f15d1406cd7ec8401a80861e7c66",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supports CC0 translations, separate other rights; short terms and researcher paraphrase."
+  },
+  "pinned_rows": [
+    {
+      "segment": "vb4:1.2",
+      "tokens": [
+        "dukkhaṁ",
+        "dukkhasamudayaṁ",
+        "dukkhanirodhaṁ",
+        "dukkhanirodhagāminī"
+      ]
+    },
+    {
+      "segment": "vb4:6.2",
+      "tokens": [
+        "bhogabyasanena",
+        "rogabyasanena"
+      ]
+    },
+    {
+      "segment": "vb4:8.2",
+      "tokens": [
+        "kāyikaṁ",
+        "kāyasamphassajaṁ"
+      ]
+    },
+    {
+      "segment": "vb4:9.2",
+      "tokens": [
+        "cetasikaṁ",
+        "cetosamphassajaṁ"
+      ]
+    },
+    {
+      "segment": "vb4:17.3",
+      "tokens": [
+        "kāmataṇhā",
+        "bhavataṇhā",
+        "vibhavataṇhā"
+      ]
+    },
+    {
+      "segment": "vb4:30.2",
+      "tokens": [
+        "asesavirāganirodho",
+        "paṭinissaggo"
+      ]
+    },
+    {
+      "segment": "vb4:43.3",
+      "tokens": [
+        "sammādiṭṭhi",
+        "sammāājīvo",
+        "sammāsamādhi"
+      ]
+    },
+    {
+      "segment": "vb4:56.2",
+      "tokens": [
+        "kusalamūlāni",
+        "kammavipākā",
+        "sabbañca rūpaṁ"
+      ]
+    },
+    {
+      "segment": "vb4:109.4",
+      "tokens": [
+        "siyā kusalaṁ",
+        "siyā akusalaṁ",
+        "siyā abyākataṁ"
+      ]
+    },
+    {
+      "segment": "vb4:110.4",
+      "tokens": [
+        "siyā sukhāya",
+        "siyā dukkhāya",
+        "siyā adukkhamasukhāya",
+        "siyā na vattabbaṁ"
+      ]
+    },
+    {
+      "segment": "vb4:110.3",
+      "tokens": [
+        "sukhāya",
+        "dukkhāya",
+        "adukkhamasukhāya"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R15_ANALYSIS.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/067ba532c4768db9590bf0284bab150c6beab6aa/RESEARCH_METHOD/LKL_WP05_R15_ANALYSIS.md",
+      "blob": "0d62ce03dacca9ae8aa1f2d94344b14c94a1a840",
+      "anchor": "Neither attha nor dhamma"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R17_TRAINING.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/067ba532c4768db9590bf0284bab150c6beab6aa/RESEARCH_METHOD/LKL_WP05_R17_TRAINING.md",
+      "blob": "ce2522bc1fd9bcffa2a195e0c71c6750113794b9",
+      "anchor": "Three actual category counterexamples"
+    },
+    {
+      "id": "B3",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/067ba532c4768db9590bf0284bab150c6beab6aa/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B4",
+      "path": "BOOKS/BOOK-04/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/067ba532c4768db9590bf0284bab150c6beab6aa/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการ P และ X เป็นสมการเชิงสัญลักษณ์"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/067ba532c4768db9590bf0284bab150c6beab6aa/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B6",
+      "path": "research/LM-HIST-REL-R18.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/5063bff506cf433c0565cc9ff845ad7c8fad2b6c/research/LM-HIST-REL-R18.md",
+      "blob": "5eb7b8d3f51011104ae67bb97e1d13ea7924ef3f",
+      "anchor": "**Revision:** R17 found counterpart offers"
+    }
+  ],
+  "cases": [
+    {
+      "id": "C1",
+      "base": "B1",
+      "locator": "vb4:1.2;54.2;56.2",
+      "case": "Truth categories carry distinct doctrinal senses, consistent with R15 contextual analytic knowledge; separate issue, proposed cause, outcome and path as research questions.",
+      "limit": "Not a generic scientific law."
+    },
+    {
+      "id": "C2",
+      "base": "B2",
+      "locator": "vb4:109.4",
+      "case": "Dukkhasacca may be wholesome, unwholesome or indeterminate; reject moral blame based on distress.",
+      "limit": "Doctrinal categories, not scoring people."
+    },
+    {
+      "id": "C3",
+      "base": "B3",
+      "locator": "vb4:8.2;9.2;110.4",
+      "case": "Bodily and mental unpleasant feeling defined separately; truth of dukkha broader, including pleasant/neutral/non-applicable association. Book I imagery cannot establish physical effect.",
+      "limit": "No psychological, quantum or physiological inference."
+    },
+    {
+      "id": "C4",
+      "base": "B4",
+      "locator": "vb4:17.3;30.2",
+      "case": "Craving and cessation doctrinal; Book IV Sacred Ceiling symbolic equations not directly mapped to economic causal coefficients.",
+      "limit": "Event-specific measured model required separately."
+    },
+    {
+      "id": "C5",
+      "base": "B5",
+      "locator": "vb4:110.3;110.4",
+      "case": "Text contains explicitly not-applicable predicates, so maintain NA separate from negative or unknown.",
+      "limit": "A category non-applicability is not empirical absence."
+    },
+    {
+      "id": "C6",
+      "base": "B6",
+      "locator": "vb4:6.2;43.3",
+      "case": "LM R18 subtenant admin instruction, canceled bank phrase and earlier wage order are independent documentation of economic events; sympathy approach not actual actor inner suffering/intent.",
+      "limit": "Reported distress and administrative response do not prove settlement or historical Buddhist influence."
+    }
+  ],
+  "negative_cases": [
+    {
+      "segment": "vb4:109.4",
+      "reject": "Dukkha truth necessarily unwholesome."
+    },
+    {
+      "segment": "vb4:110.4",
+      "reject": "Dukkha truth identical with unpleasant feeling only."
+    },
+    {
+      "segment": "vb4:110.2–3",
+      "reject": "Cessation truth is a pleasant feeling."
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_TRUTH_CATEGORY_AND_METHOD",
+      "next": "Book I/IV outline linked, future noncanonical draft and reader test."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_TRUTH_CATEGORY_AND_METHOD",
+      "next": "Compare Thai and PTS Vb4 contextual classification."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_TRUTH_CATEGORY_AND_METHOD",
+      "next": "Preserve owner sequence and independent historical/physical evidence."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_TRUTH_CATEGORY_AND_METHOD",
+      "next": "Review problem/cause and predicates across edition contexts."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No AI inner-state inference; independent tests."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_TRUTH_CATEGORY_AND_METHOD",
+      "next": "Separate doctrinal and clinical categories."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consented ethnography; do not infer distress."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_TRUTH_CATEGORY_AND_METHOD",
+      "next": "Neutral non-harm, no moral blame by status."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_TRUTH_CATEGORY_AND_METHOD",
+      "next": "Follow LM R18 administrative and bank records."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Keep unknown/NA/negative distinct."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent materials and energy results."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent science/earth systems."
+    }
+  ],
+  "limits": "Doctrine, research analogy, historical evidence and physical science separate. Five books/94 unchanged; no promised spiritual or clinical effects."
+}
