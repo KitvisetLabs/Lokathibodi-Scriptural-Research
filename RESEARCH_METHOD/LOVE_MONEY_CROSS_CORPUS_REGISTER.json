@@ -1,0 +1,554 @@
+{
+  "schema_version": 1,
+  "artifact": "LKL-WP01-LM-001",
+  "date": "2026-12-29",
+  "scope": "Cross-corpus source triage; 10 selected sources, 12 claim records; not full-corpus review or canonical change",
+  "source_repository": "KitvisetLabs/Love-Money-AI-GPTs",
+  "source_commit": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+  "manifest_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/manifest.json",
+  "manifest_source_count": 29,
+  "manifest_extracted_rows": 5280,
+  "verification": {
+    "source_sample": "Exact JSONL page fields retrieved from pinned revision",
+    "synthetic_test_run": "JavaScript numeric smoke test, 8 of 8 passed; no empirical measurements",
+    "fixture_note": "Synthetic values are not scores or financial data. Null indicates source formula undefined."
+  },
+  "sources": [
+    {
+      "source_id": "LM-001",
+      "title": "A02cเงินน่ารัก.pdf",
+      "records_path": "records/finance/LM-001-love-money.jsonl",
+      "version": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+      "source_original_download_sha256": "d86cd9fba0ffd6cd15037f86b3e3dffb9b9d4603c0ca1e9e52818b1fd142cc18",
+      "extracted_record_count": 242,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "access": "public GitHub source; reuse rights not independently audited",
+      "locator_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/finance/LM-001-love-money.jsonl"
+    },
+    {
+      "source_id": "LM-002",
+      "title": "A02cแผนการเงินเพื่อการพัฒนา เกตุแก้วจุฬามณี เมืองใหม่ และอุตสาหกรรมแห่งโลกยุคอนาคต.pdf",
+      "records_path": "records/finance/LM-002-chulamani-financial-plan.jsonl",
+      "version": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+      "source_original_download_sha256": "33a63a1571b37f283b47242951c7332241c1dfe4f74505214a63e0b06fc08eba",
+      "extracted_record_count": 697,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "access": "public GitHub source; reuse rights not independently audited",
+      "locator_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/finance/LM-002-chulamani-financial-plan.jsonl"
+    },
+    {
+      "source_id": "LM-014",
+      "title": "A01a คู่มือการปฏิบัติธรรมและการพ้นทุกข์.pdf",
+      "records_path": "records/dhamma/LM-014-dhamma-practice.jsonl",
+      "version": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+      "source_original_download_sha256": "376573c95a6ad468ae59007ce82178bb3a592e4d3e13b9b8677bf9e107278822",
+      "extracted_record_count": 139,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "access": "public GitHub source; reuse rights not independently audited",
+      "locator_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/dhamma/LM-014-dhamma-practice.jsonl"
+    },
+    {
+      "source_id": "LM-017",
+      "title": "A02cโครงสร้างพื้นฐานด้านการเงินในยุคศิวิไลซ์ ยุคพระศรีอริยเมตไตรย-.pdf",
+      "records_path": "records/finance/LM-017-civilization-financial-infrastructure.jsonl",
+      "version": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+      "source_original_download_sha256": "324c7937ffde7828711356f1d918c04f1f92fea5d0ce978b010121916039c58b",
+      "extracted_record_count": 144,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "access": "public GitHub source; reuse rights not independently audited",
+      "locator_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/finance/LM-017-civilization-financial-infrastructure.jsonl"
+    },
+    {
+      "source_id": "LM-018",
+      "title": "A02cมหาวิกฤติเศรษฐกิจโลก การเปลี่ยนแปลงครั้งยิ่งใหญ่ที่สุดในประวัติศาสตร์มนุษยชาติ.pdf",
+      "records_path": "records/finance/LM-018-global-economic-crisis.jsonl",
+      "version": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+      "source_original_download_sha256": "646352379a028e39dd29f727f6b5d911200f6881d8ceb2a61884aa971ce53a8b",
+      "extracted_record_count": 75,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "access": "public GitHub source; reuse rights not independently audited",
+      "locator_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/finance/LM-018-global-economic-crisis.jsonl"
+    },
+    {
+      "source_id": "LM-019",
+      "title": "A02aนวโกวาท.pdf",
+      "records_path": "records/dhamma/LM-019-navakovada.jsonl",
+      "version": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+      "source_original_download_sha256": "f35d98bfd42a32d62a7bcbede6e431a378ae322e09b1b1de329e14eef52d155d",
+      "extracted_record_count": 25,
+      "rights": "Third-party edition; source-specific publication rights retained; not Apache-2.0.",
+      "access": "public GitHub source; reuse rights not independently audited",
+      "locator_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/dhamma/LM-019-navakovada.jsonl"
+    },
+    {
+      "source_id": "LM-020",
+      "title": "A02cสวนสาระธรรมวาสนาบารมี.pdf",
+      "records_path": "records/dhamma/LM-020-wasana-barami.jsonl",
+      "version": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+      "source_original_download_sha256": "4cd01ce3dc51454ea969a805bb72f5524bc8ad67b2aac69a4081a5c7bbd3dbb7",
+      "extracted_record_count": 191,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "access": "public GitHub source; reuse rights not independently audited",
+      "locator_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/dhamma/LM-020-wasana-barami.jsonl"
+    },
+    {
+      "source_id": "LM-025",
+      "title": "A02cการค้าและนวัตกรรม.pdf",
+      "records_path": "records/business/LM-025-trade-innovation.jsonl",
+      "version": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+      "source_original_download_sha256": "117af3a4fbd21f22e19c93a850924341570561e350e54f063d7283a3e1413924",
+      "extracted_record_count": 74,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "access": "public GitHub source; reuse rights not independently audited",
+      "locator_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/business/LM-025-trade-innovation.jsonl"
+    },
+    {
+      "source_id": "LM-028",
+      "title": "A01bสมการเหตุการณ์.pdf",
+      "records_path": "records/methods/LM-028-event-equation.jsonl",
+      "version": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+      "source_original_download_sha256": "0025d561518b7b2d1a2dac740f95d065906ee129bb3f62976afde360158c271a",
+      "extracted_record_count": 2,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "access": "public GitHub source; reuse rights not independently audited",
+      "locator_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl"
+    },
+    {
+      "source_id": "LM-029",
+      "title": "A01bสมการเพดานความศักดิ์สิทธิ์.pdf",
+      "records_path": "records/methods/LM-029-sacred-ceiling-equation.jsonl",
+      "version": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+      "source_original_download_sha256": "8fd03ddda9fb62aabfb66fd9aba005d93a5bdce7c902e57d91c2ff046a33ca27",
+      "extracted_record_count": 23,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "access": "public GitHub source; reuse rights not independently audited",
+      "locator_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-029-sacred-ceiling-equation.jsonl"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "LKL-001",
+      "source_id": "LM-001",
+      "source_locator": {
+        "field": "page",
+        "pages": [
+          4
+        ]
+      },
+      "label": "INTERPRETATION",
+      "work_packages": [
+        "WP-12",
+        "WP-13",
+        "WP-14",
+        "WP-17"
+      ],
+      "lanes": [
+        9,
+        11,
+        12
+      ],
+      "source_observation": "The document outlines a staged development scenario beginning with agriculture and biomass, not a historical chronology or observed industrial outcome.",
+      "next_action": "Compare dated case histories and costs; distinguish owner vision from measured results.",
+      "status": "OPEN_FOR_INDEPENDENT_REVIEW"
+    },
+    {
+      "claim_id": "LKL-002",
+      "source_id": "LM-002",
+      "source_locator": {
+        "field": "page",
+        "pages": [
+          2,
+          6
+        ]
+      },
+      "label": "HYPOTHESIS",
+      "work_packages": [
+        "WP-13",
+        "WP-14",
+        "WP-19"
+      ],
+      "lanes": [
+        9,
+        11,
+        12
+      ],
+      "source_observation": "The financial plan is a planning/illustrative proposal that sequences agricultural trade, processing, product validation and wider development.",
+      "next_action": "Pin plan version, verify mass/energy/accounting assumptions, obtain independently sourced local records; technical artifacts belong in Ketskaew.",
+      "status": "OPEN_FOR_INDEPENDENT_REVIEW"
+    },
+    {
+      "claim_id": "LKL-003",
+      "source_id": "LM-014",
+      "source_locator": {
+        "field": "page",
+        "pages": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "label": "INTERPRETATION",
+      "work_packages": [
+        "WP-04",
+        "WP-05",
+        "WP-09"
+      ],
+      "lanes": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_observation": "The project text links self-regulation, attention, intention, knowledge and event/sacred-ceiling frameworks under อาถรรพ์คอนโทรล.",
+      "next_action": "Map these concepts to their source/tradition and record differences from the canonical Scripture; do not infer a physical field.",
+      "status": "OPEN_FOR_INDEPENDENT_REVIEW"
+    },
+    {
+      "claim_id": "LKL-004",
+      "source_id": "LM-014",
+      "source_locator": {
+        "field": "page",
+        "pages": [
+          5,
+          6,
+          7
+        ]
+      },
+      "label": "HYPOTHESIS",
+      "work_packages": [
+        "WP-09",
+        "WP-12"
+      ],
+      "lanes": [
+        4,
+        6,
+        9
+      ],
+      "source_observation": "Claims that a mental field accelerates desired external events, improves profits or reduces errors are distinct unestablished hypotheses.",
+      "next_action": "For ordinary decision behaviour only, define an outcome, preregister alternative explanations and controls. Do not assert paranormal effects or performance guarantees; no real-person targeting or trials without ethics/consent.",
+      "status": "OPEN_FOR_INDEPENDENT_REVIEW"
+    },
+    {
+      "claim_id": "LKL-005",
+      "source_id": "LM-017",
+      "source_locator": {
+        "field": "page",
+        "pages": [
+          1,
+          3,
+          4
+        ]
+      },
+      "label": "INTERPRETATION",
+      "work_packages": [
+        "WP-05",
+        "WP-11",
+        "WP-16"
+      ],
+      "lanes": [
+        3,
+        8,
+        9,
+        10
+      ],
+      "source_observation": "The text associates a proposed digital transfer system with a Vessantara Jātaka analogy and a civilizational vision.",
+      "next_action": "Verify passage and translation from an identified Buddhist text; analyze the literary analogy separately from contemporary platform capabilities and policy.",
+      "status": "OPEN_FOR_INDEPENDENT_REVIEW"
+    },
+    {
+      "claim_id": "LKL-006",
+      "source_id": "LM-017",
+      "source_locator": {
+        "field": "page",
+        "pages": [
+          7
+        ]
+      },
+      "label": "HYPOTHESIS",
+      "work_packages": [
+        "WP-12",
+        "WP-13",
+        "WP-16"
+      ],
+      "lanes": [
+        9,
+        10,
+        12
+      ],
+      "source_observation": "A proposed economic-impact formula divides an assumed transfer-throughput quantity by a loss factor; the mathematical boundary needs clarification.",
+      "next_action": "Use the synthetic FLOW fixtures; establish units, distinguish gross/net transfer, preregister denominator handling, validate independently before any forecast.",
+      "status": "OPEN_FOR_INDEPENDENT_REVIEW"
+    },
+    {
+      "claim_id": "LKL-007",
+      "source_id": "LM-018",
+      "source_locator": {
+        "field": "page",
+        "pages": [
+          3,
+          7
+        ]
+      },
+      "label": "HYPOTHESIS",
+      "work_packages": [
+        "WP-12",
+        "WP-13"
+      ],
+      "lanes": [
+        8,
+        9,
+        12
+      ],
+      "source_observation": "The crisis text combines debt/rate/asset-price scenario narratives with religious or karmic metaphors.",
+      "next_action": "Create dated source claim register and independently verify rate/price/credit observations; distinguish historical series, forecasts and metaphor; not investment advice.",
+      "status": "OPEN_FOR_INDEPENDENT_REVIEW"
+    },
+    {
+      "claim_id": "LKL-008",
+      "source_id": "LM-019",
+      "source_locator": {
+        "field": "page",
+        "pages": [
+          1,
+          3,
+          6
+        ]
+      },
+      "label": "DOCTRINAL",
+      "work_packages": [
+        "WP-04",
+        "WP-05"
+      ],
+      "lanes": [
+        2,
+        3,
+        6
+      ],
+      "source_observation": "The referenced Thai Navakovada edition presents mindfulness/clear comprehension, ethical conduct and four immeasurables as doctrinal teaching categories.",
+      "next_action": "Check edition, passage and traditional attribution against primary texts and licensed translations; no substantial third-party text copied.",
+      "status": "OPEN_FOR_INDEPENDENT_REVIEW"
+    },
+    {
+      "claim_id": "LKL-009",
+      "source_id": "LM-020",
+      "source_locator": {
+        "field": "page",
+        "pages": [
+          1,
+          4,
+          5
+        ]
+      },
+      "label": "OPEN",
+      "work_packages": [
+        "WP-07",
+        "WP-10",
+        "WP-11"
+      ],
+      "lanes": [
+        7,
+        8,
+        9
+      ],
+      "source_observation": "Local religious narrative and criticism of exploitation in the corpus provide leads for research into social institutions and authority; claims about any individual or collective are not established.",
+      "next_action": "Use bounded, consented, community-reviewed source work; avoid assigning collective intent, supernatural status, or guilt.",
+      "status": "OPEN_FOR_INDEPENDENT_REVIEW"
+    },
+    {
+      "claim_id": "LKL-010",
+      "source_id": "LM-025",
+      "source_locator": {
+        "field": "page",
+        "pages": [
+          1,
+          2,
+          3
+        ]
+      },
+      "label": "HYPOTHESIS",
+      "work_packages": [
+        "WP-13",
+        "WP-14"
+      ],
+      "lanes": [
+        9,
+        11,
+        12
+      ],
+      "source_observation": "Trade document provides an example of scaling agricultural business projections; these are source assumptions, not audited farm results.",
+      "next_action": "Validate yield, losses, costs and prices by period/locality using rights-cleared records; preserve Pangola as implementation owner.",
+      "status": "OPEN_FOR_INDEPENDENT_REVIEW"
+    },
+    {
+      "claim_id": "LKL-011",
+      "source_id": "LM-028",
+      "source_locator": {
+        "field": "page",
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "label": "INTERPRETATION",
+      "work_packages": [
+        "WP-01",
+        "WP-09",
+        "WP-13"
+      ],
+      "lanes": [
+        4,
+        8,
+        9
+      ],
+      "source_observation": "The event-equation method proposes distinguishing inputs, outcomes and controllable/uncontrollable variables; naming variables does not establish causation.",
+      "next_action": "Create operational definitions, confounding audit, alternative models and explicit testable predictions.",
+      "status": "OPEN_FOR_INDEPENDENT_REVIEW"
+    },
+    {
+      "claim_id": "LKL-012",
+      "source_id": "LM-029",
+      "source_locator": {
+        "field": "page",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "label": "HYPOTHESIS",
+      "work_packages": [
+        "WP-09",
+        "WP-10",
+        "WP-12"
+      ],
+      "lanes": [
+        4,
+        8,
+        9
+      ],
+      "source_observation": "The Sacred Ceiling model aggregates several kinds of power and includes a cancellation under nonzero conditions. The variables lack a validated measurement scale.",
+      "next_action": "Run synthetic SCE fixtures, verify units/normalization and explicitly distinguish doctrinal/literary symbolism from measurable institutional variables; never score real people or communities.",
+      "status": "OPEN_FOR_INDEPENDENT_REVIEW"
+    }
+  ],
+  "synthetic_fixtures": [
+    {
+      "id": "SCE-01",
+      "a": 2,
+      "b": 3,
+      "c": 4,
+      "d": 5,
+      "g": 1,
+      "e": 12,
+      "f": -12,
+      "P": 24,
+      "X": 2,
+      "abs_ag": 2,
+      "domain_ok": true,
+      "check": true
+    },
+    {
+      "id": "SCE-02",
+      "a": -2,
+      "b": 3,
+      "c": -4,
+      "d": 2,
+      "g": 3,
+      "e": 1,
+      "f": -3,
+      "P": 2,
+      "X": 6,
+      "abs_ag": 6,
+      "domain_ok": true,
+      "check": true
+    },
+    {
+      "id": "SCE-03",
+      "a": 2,
+      "b": 2,
+      "c": -1,
+      "d": -1,
+      "g": 2,
+      "e": 0,
+      "f": 0,
+      "P": 0,
+      "X": null,
+      "abs_ag": 4,
+      "domain_ok": false,
+      "check": true
+    },
+    {
+      "id": "SCE-04",
+      "a": 3,
+      "b": -4,
+      "c": 1,
+      "d": 1,
+      "g": 2,
+      "e": -2,
+      "f": 4,
+      "P": 6,
+      "X": 6,
+      "abs_ag": 6,
+      "domain_ok": true,
+      "check": true
+    },
+    {
+      "id": "FLOW-1",
+      "H": 100,
+      "D": 10,
+      "F": 1,
+      "m": 1,
+      "loss": 1,
+      "source_formula": 1000,
+      "gross_benchmark": 1000,
+      "bounded_net_benchmark": 0,
+      "check": true
+    },
+    {
+      "id": "FLOW-0.1",
+      "H": 100,
+      "D": 10,
+      "F": 1,
+      "m": 1,
+      "loss": 0.1,
+      "source_formula": 10000,
+      "gross_benchmark": 1000,
+      "bounded_net_benchmark": 900,
+      "check": true
+    },
+    {
+      "id": "FLOW-0.01",
+      "H": 100,
+      "D": 10,
+      "F": 1,
+      "m": 1,
+      "loss": 0.01,
+      "source_formula": 100000,
+      "gross_benchmark": 1000,
+      "bounded_net_benchmark": 990,
+      "check": true
+    },
+    {
+      "id": "FLOW-0",
+      "H": 100,
+      "D": 10,
+      "F": 1,
+      "m": 1,
+      "loss": 0,
+      "source_formula": null,
+      "gross_benchmark": 1000,
+      "bounded_net_benchmark": 1000,
+      "check": true
+    }
+  ],
+  "handoff": {
+    "next_packet": "LKL-WP12-LM-002",
+    "priority": "Separate the mathematical claims from normative concepts; then primary-source and historical evidence review in WP-05/WP-11/WP-12/WP-13/WP-16.",
+    "dependencies": [
+      "WP-01 stable source/claim register",
+      "WP-05 Lane 3 charter",
+      "Source edition/rightsholder verification and original-page checks"
+    ],
+    "completion_gate": "Independent reviewer locates each original page, verifies or corrects paraphrase, and records timestamped source/evidence type, alternative explanations and limitations. Synthetic tests do not meet empirical validation gates."
+  }
+}

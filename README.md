@@ -40,6 +40,7 @@ Do not rename, merge, reorder, or change this architecture without explicit owne
 - [Ethics, peace and power](PHILOSOPHY/ETHICS_PEACE_AND_POWER.md)
 - [Epistemic framework](RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md)
 - [Lane 3 Research Charter — อภิธรรมจักรวาลวิทยาและศาสนา](RESEARCH_METHOD/LANE_03_RESEARCH_CHARTER.md)
+- [Love Money cross-corpus evidence bridge — LKL-WP01-LM-001](RESEARCH_METHOD/LOVE_MONEY_CROSS_CORPUS_BRIDGE.md) · [machine-readable claim/source register](RESEARCH_METHOD/LOVE_MONEY_CROSS_CORPUS_REGISTER.json)
 - [Research questions](RESEARCH_METHOD/RESEARCH_QUESTIONS.md)
 - [Provenance](PROVENANCE.md)
 - [Bilingual Thai–English glossary](GLOSSARY.md)

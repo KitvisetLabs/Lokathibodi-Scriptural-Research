@@ -29,3 +29,9 @@
 - Specified three workstreams, cross-lane interfaces, textual/doctrinal, historical/archaeological, anthropological/sociological and natural-science methods, epistemic labels, ethics safeguards, ten starter questions, deliverables and completion criteria.
 - Expanded WP-05, contribution guidance, repository navigation and research status so future human and AI collaborators can begin independent research without relying on private chat context.
 - Explicitly distinguished the creator-defined research framework from conclusions that must be independently established by evidence; substantive research remains open.
+
+## 2026-12-29 — Love Money cross-corpus evidence bridge
+- Added LKL-WP01-LM-001, a source-pinned evidence bridge for financing, politics, society, religion and อาถรรพ์คอนโทรล, using 10 selected source IDs and 12 page-located provisional claim records.
+- Completed 8 synthetic arithmetic checks of proposed formula domain boundaries; no empirical result or financial prediction is claimed.
+- Added a machine-readable register and reproducible continuation packet LKL-WP12-LM-002, with source-specific rights, attribution criteria and explicit limitations.
+- Updated README navigation and research status; preserved canonical five books, 94 chapters and 12 research lanes.

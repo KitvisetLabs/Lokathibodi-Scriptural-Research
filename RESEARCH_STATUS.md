@@ -1,4 +1,4 @@
-# Research Status — 2026-12-28
+# Research Status — 2026-12-29
 
 ## Corpus and infrastructure
 - Five canonical books and 94 chapters preserved.
@@ -18,6 +18,12 @@ This is a recommended operational baseline, not a claim that 12/36 is a uniquely
 - Recorded the creator-defined sequence: Abhidhamma foundations → cosmology/worlds → human society → emergence and development of religion.
 - Defined three workstreams, nine-plus starter research questions, cross-lane interfaces, methods, evidence labels, ethics safeguards, deliverables and completion criteria.
 - This establishes a research framework and backlog; it does not mean the substantive doctrinal, historical, archaeological, social or empirical research has already been completed.
+
+## Cross-corpus research increment — LKL-WP01-LM-001 (2026-12-29)
+- Added [Love Money evidence bridge](RESEARCH_METHOD/LOVE_MONEY_CROSS_CORPUS_BRIDGE.md) and [machine-readable register](RESEARCH_METHOD/LOVE_MONEY_CROSS_CORPUS_REGISTER.json), pinned to Love Money commit `6a58b3f03d14ec6a11d19d1a5a5c752a460698ad`.
+- Triage: 10 selected source IDs, 12 page-located claim records, 8 synthetic arithmetic checks passing, spanning WP-01/05/09/11/12/13/16 and adjacent work. The checks establish expression-domain boundaries only; no empirical, spiritual, financial or historical claim was proved.
+- Next packet LKL-WP12-LM-002: independently check original pages and edition/rights, build a historical political-economy claim register, then compare primary-text doctrinal sources in parallel. Preserve the five books/94 chapter slots and 12 lanes unchanged.
+- External open-source integration requires creator, source/DOI, exact version, license/scope, provenance and attribution; access alone is not a reuse license. No third-party source text was copied into the bridge.
 
 ## Source quality
 The bibliography distinguishes primary texts from translations, interpretive guides and scholarly reference works. Inclusion means “research lead identified”, not that every claim has been independently validated. Reuse rights of translations and hosted materials have not been audited.
