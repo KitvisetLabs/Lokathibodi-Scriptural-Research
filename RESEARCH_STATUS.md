@@ -304,3 +304,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-30 WP05 R115 [Kamma modes and enumeration](RESEARCH_METHOD/LKL_WP05_R115_VEDANATTIKA_KAMMA_COUNTS.md): eight explicit cases, local count and doctrinal boundary.
 
 - 2026-12-30 WP05 R116 [Feeling grouped counts](RESEARCH_METHOD/LKL_WP05_R116_VEDANATTIKA_GROUP_COUNTS.md): parallel positive root differs from negative kusala context; no emendation.
+
+- 2026-12-30 WP05 R117 [Siam Rath positive root comparison](RESEARCH_METHOD/LKL_WP05_R117_SIAM_RATH_POSITIVE_ROOT_COMPARISON.md): direct pp208–209 positive control distinct from mixed family.

@@ -262,3 +262,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R115_VEDANATTIKA_KAMMA_COUNTS.py
       - name: Verify R116 grouped feeling counts and root contexts
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R116_VEDANATTIKA_GROUP_COUNTS.py
+      - name: Verify R117 same-triad positive root comparison
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R117_SIAM_RATH_POSITIVE_ROOT_COMPARISON.py
