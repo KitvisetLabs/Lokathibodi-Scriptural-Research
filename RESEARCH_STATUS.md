@@ -264,3 +264,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R95 [Mixed disassociation and presence](RESEARCH_METHOD/LKL_WP05_R95_MIXED_DISASSOCIATION_PRESENCE.md): 26 full counterparts and missing-comma comparison.
 
 - 2026-12-29 WP05 R96 [Presence coarising closure](RESEARCH_METHOD/LKL_WP05_R96_PRESENCE_COARISING_CLOSURE.md): 17 exact pairs and inverse enumeration boundary.
+
+- 2026-12-29 WP05 R97 [Inverse root counts](RESEARCH_METHOD/LKL_WP05_R97_INVERSE_ROOT_COUNTS.md): 13 printed count scopes and distinct food/faculty alternatives.

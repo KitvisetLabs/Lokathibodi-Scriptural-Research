@@ -222,3 +222,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r95_mixed_disassociation_presence.py
       - name: Verify R96 presence coarising closure
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r96_presence_coarising_closure.py
+      - name: Verify R97 inverse root counts
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r97_inverse_root_counts.py
