@@ -130,3 +130,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r49_faculty_root_scope.py
       - name: Verify R50 complete contact/nutriment context lists
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r50_contact_context_lists.py
+      - name: Verify R51 Patthana condition case context
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r51_condition_case_context.py
