@@ -112,3 +112,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r40_faculty_yamaka.py
       - name: Verify R41 worldly-event and response distinctions
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r41_worldly_conditions.py
+      - name: Verify R42 visual and Brahmavihara analogies
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r42_visual_brahmavihara.py

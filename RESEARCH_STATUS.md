@@ -154,3 +154,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R40: [Indriyayamaka faculty membership and equanimity distinction](RESEARCH_METHOD/LKL_WP05_R40_FACULTY_YAMAKA.md); 70 clauses, 122 checks, 22 ordered labels, seven anchors and 12 lanes; canon unchanged.
 
 - 2026-12-29 WP05 R41 [Worldly events versus response](RESEARCH_METHOD/LKL_WP05_R41_WORLDLY_CONDITIONS.md): AN8.5/6 exact eight occurrences, Vb17 contextual definitions; seven corpus links, twelve lanes, no worldly outcome spiritual ranking; canon unchanged.
+
+- 2026-12-29 WP05 R42 [Visual Brahmavihāra scope](RESEARCH_METHOD/LKL_WP05_R42_VISUAL_BRAHMAVIHARA.md): Vb13 four analogies, universal non-hostility, distinct feeling classifications and LM visual locator crosswalk; canon unchanged.
