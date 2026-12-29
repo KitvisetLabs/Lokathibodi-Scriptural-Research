@@ -1,0 +1,376 @@
+{
+  "packet": "LKL-WP05-R33",
+  "input": "dc70e7e14d4b53891e257bca4091b43da6a236a4",
+  "primary_sources": [
+    {
+      "id": "YA5",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya5/ya5.2.1_root-pli-ms.json",
+      "blob": "2050b9846106c8204e4e70ec7cbaface31065578",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "segment": "ya5.2.1:3.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya5.2.1:12.1",
+      "tokens": [
+        "Āmantā",
+        "…pe…"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya5.2.1:15.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya5.2.1:18.1",
+      "tokens": [
+        "Āmantā",
+        "…pe…"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya5.2.1:21.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya5.2.1:36.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya5.2.1:39.1",
+      "tokens": [
+        "Āmantā"
+      ],
+      "classification": "affirmative"
+    },
+    {
+      "segment": "ya5.2.1:2.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:5.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:7.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:11.1",
+      "tokens": [
+        "no ca",
+        "tattha"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:14.1",
+      "tokens": [
+        "no ca",
+        "tattha"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:17.1",
+      "tokens": [
+        "no ca",
+        "tattha"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:23.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:25.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:27.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:29.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:31.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:38.1",
+      "tokens": [
+        "no ca",
+        "tattha"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:41.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ],
+      "classification": "qualified"
+    },
+    {
+      "segment": "ya5.2.1:8.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "negative"
+    },
+    {
+      "segment": "ya5.2.1:9.1",
+      "tokens": [
+        "? No."
+      ],
+      "classification": "negative"
+    },
+    {
+      "segment": "ya5.2.1:32.1",
+      "tokens": [
+        "Natthi."
+      ],
+      "classification": "no_instance"
+    },
+    {
+      "segment": "ya5.2.1:34.1",
+      "tokens": [
+        "Natthi."
+      ],
+      "classification": "no_instance"
+    },
+    {
+      "segment": "ya5.2.1:33.1",
+      "tokens": [
+        "Uppajjati."
+      ],
+      "classification": "arises"
+    },
+    {
+      "segment": "ya5.2.1:35.1",
+      "tokens": [
+        "Uppajjati."
+      ],
+      "classification": "arises"
+    }
+  ],
+  "classification_counts": {
+    "affirmative": 7,
+    "qualified": 13,
+    "negative": 2,
+    "no_instance": 2,
+    "arises": 2
+  },
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R32_SENSE_YAMAKA.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/dc70e7e14d4b53891e257bca4091b43da6a236a4/RESEARCH_METHOD/LKL_WP05_R32_SENSE_YAMAKA.md",
+      "blob": "9354aef32a94a027b91befbc2b407c2a07a90a11",
+      "anchor": "change of quantification/context"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R28_CONDITION_AND_ANGER.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/dc70e7e14d4b53891e257bca4091b43da6a236a4/RESEARCH_METHOD/LKL_WP05_R28_CONDITION_AND_ANGER.md",
+      "blob": "4a87c35d172700ea81a9c492acbbfc13816325d4",
+      "anchor": "eight explicit instances"
+    },
+    {
+      "id": "B3",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/dc70e7e14d4b53891e257bca4091b43da6a236a4/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B4",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/dc70e7e14d4b53891e257bca4091b43da6a236a4/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/dc70e7e14d4b53891e257bca4091b43da6a236a4/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B6",
+      "path": "RESEARCH_METHOD/LKL_WP05_R25_RELATIONAL_DEFINITION.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/dc70e7e14d4b53891e257bca4091b43da6a236a4/RESEARCH_METHOD/LKL_WP05_R25_RELATIONAL_DEFINITION.md",
+      "blob": "a5bba58268dcc9992233ffdae91066d25d77a327",
+      "anchor": "relation-specific definitions"
+    },
+    {
+      "id": "B7",
+      "path": "research/LM-HIST-REL-R32.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/21205f11c9322d0cd19c06dac0e1af090528f03b/research/LM-HIST-REL-R32.md",
+      "blob": "5c4ef200260ea22db714ad4d975948d2a5a11eb8",
+      "anchor": "provisional normalization distinctly"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "ya5.2.1:8.1;9.1;17.1;18.1",
+      "observation": "R32 person/place logic independently recurs; here neither personal origin/path co-arising is affirmed, yet place relationship changes."
+    },
+    {
+      "base": "B2",
+      "locator": "ya5.2.1:2.1;3.1;23.1",
+      "observation": "Craving-related conditions do not establish all suffering arises together with present craving; previous social sequence doctrinal not universally empirical."
+    },
+    {
+      "base": "B3",
+      "locator": "ya5.2.1:5.1;7.1;14.1;15.1",
+      "observation": "Book I realm and moment distinctions can inform literary observer's mistaken inference, not physical proof or actual afterlife."
+    },
+    {
+      "base": "B4",
+      "locator": "ya5.2.1:2.1;7.1;29.1",
+      "observation": "No AI or human mental condition diagnosis from doctrinal predicate; retain ethical dignity."
+    },
+    {
+      "base": "B5",
+      "locator": "ya5.2.1:32.1–35.1",
+      "observation": "Do not turn absent case into negative event; Natthi and Uppajjati remain distinct response forms."
+    },
+    {
+      "base": "B6",
+      "locator": "ya5.2.1:21.1;23.1;25.1;27.1",
+      "observation": "R25 relation-specific categories extend to negated predicates; no general equivalence."
+    },
+    {
+      "base": "B7",
+      "locator": "ya5.2.1:12.1;18.1;32.1–35.1",
+      "observation": "LM R32 chronology alternative and source gap are parallel disciplined handling of evidence only."
+    }
+  ],
+  "negative_cases": [
+    "Suffering to origin personally qualified, reverse affirmative; negated suffering-to-origin affirmative, converse qualified.",
+    "Suffering and path both personal directions qualified; locus path-to-suffering affirmative.",
+    "Personal origin/path co-arising both No; place origin-to-path qualified, converse abbreviated affirmative.",
+    "Natthi no-instantiation response distinct from simple No and Uppajjati; not silently normalized."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_TRUTH_PAIR_SCOPE_AND_NEGATION",
+      "next": "Humane humor from protagonist confusing premise and converse, not another's suffering."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_TRUTH_PAIR_SCOPE_AND_NEGATION",
+      "next": "Compare PTS/Thai and abbreviated questions."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_TRUTH_PAIR_SCOPE_AND_NEGATION",
+      "next": "Maintain Abhidhamma→cosmology→society→religion sequence."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_TRUTH_PAIR_SCOPE_AND_NEGATION",
+      "next": "Distinguish doctrinal not empirical cause."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_TRUTH_PAIR_SCOPE_AND_NEGATION",
+      "next": "No AI or person mind diagnosis."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Clinical evidence independently and consent."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary contemplation only."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_TRUTH_PAIR_SCOPE_AND_NEGATION",
+      "next": "Social satire without blaming suffering on individual."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_TRUTH_PAIR_SCOPE_AND_NEGATION",
+      "next": "LM source contradictions and conditional claims, no doctrinal proof."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_TRUTH_PAIR_SCOPE_AND_NEGATION",
+      "next": "No ranking people by suffering or claimed attainment."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent physical measurements."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No observed cosmological realm inferred."
+    }
+  ],
+  "limits": "Five books/94 unchanged. Selected arising questions cover three named truth predicates, not a reconstruction or denial of the fourth. No empirical proof, spiritual ranking, individual blame or efficacy claim."
+}

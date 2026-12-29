@@ -94,3 +94,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r31_yamaka_context.py
       - name: R32 sense Yamaka direction and locus checks
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r32_sense_yamaka.py
+      - name: R33 truth Yamaka scope and negative response checks
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r33_truth_yamaka.py
