@@ -220,3 +220,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r94_mixed_path_association_closure.py
       - name: Verify R95 mixed disassociation presence
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r95_mixed_disassociation_presence.py
+      - name: Verify R96 presence coarising closure
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r96_presence_coarising_closure.py

@@ -1,0 +1,294 @@
+{
+  "primary_sources": [
+    {
+      "id": "T1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json",
+      "blob": "fcbd5710cbbf5b351dd450b5465639c12dc562dd",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1567.1",
+      "tokens": [
+        "[Avipāka—5]"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1572.1",
+      "tokens": [
+        "[Savipāka—5]"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1573.1",
+      "tokens": [
+        "Atthimūlakaṁ"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1574.1",
+      "tokens": [
+        "…pe…",
+        "anantarapaccayasadisaṁ"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1575.1",
+      "tokens": [
+        "nahetuyā terasa",
+        "vitthāretabbo"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1577.0.1",
+      "tokens": [
+        "Paccayapaccanīyānuloma"
+      ]
+    }
+  ],
+  "pairs": [
+    [
+      1563,
+      1227
+    ],
+    [
+      1563,
+      1258
+    ],
+    [
+      1564,
+      1259
+    ],
+    [
+      1565,
+      1260
+    ],
+    [
+      1565,
+      1524
+    ],
+    [
+      1566,
+      1261
+    ],
+    [
+      1566,
+      1538
+    ],
+    [
+      1567,
+      1262
+    ],
+    [
+      1567,
+      1539
+    ],
+    [
+      1568,
+      1263
+    ],
+    [
+      1568,
+      1306
+    ],
+    [
+      1569,
+      1264
+    ],
+    [
+      1570,
+      1265
+    ],
+    [
+      1571,
+      1266
+    ],
+    [
+      1571,
+      1540
+    ],
+    [
+      1572,
+      1267
+    ],
+    [
+      1572,
+      1541
+    ]
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการตัดวงจร"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/565a637322833aafff51cec1ce4aad1c4a153b19/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57",
+      "anchor": "ภพภูมิ 31 ภพ"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "Equanimity is not indifference"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/72a25d5338fb82894e721f16c5402b17416b18f4/RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "blob": "1daa3942f6a61eaae55ead8d412c2d539676287f",
+      "anchor": "Actual conditional variants"
+    },
+    {
+      "id": "B8",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/4a85862139c43ab73ced8ad91e7d593e95fa8cd9/RESEARCH/ATHAN_CONTROL_PEACE_THEORY.md",
+      "blob": "2fbb2159e62281bd6972b2ac6054fa5909ddb9e5",
+      "anchor": "สันติภาพของโลกมาก่อนการก่อสร้าง"
+    },
+    {
+      "id": "B9",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/fadd7a22e9e2ef421b491c6529ba33de5b32abad/research/architecture/README.md",
+      "blob": "6097620bafe0e5d6818c480d5aaf746aeff34df8",
+      "anchor": "S=0 is undefined"
+    },
+    {
+      "id": "B10",
+      "url": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/2bdf3875bc82a049c3d6acd96565936cc3149fd7/research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md",
+      "blob": "872ff03a74c8c188df5337131a1425b626b7f72d",
+      "anchor": "classification does not authorize acceptance, credit or retry"
+    },
+    {
+      "id": "B11",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4993d27ce8cc7bf72de7588daff79083079498c1/research/integration/CROSS_PROJECT_INTEGRATION_R01.md",
+      "blob": "5288f55b92c322d7d174e030a05898401c4f2be2",
+      "anchor": "Research"
+    },
+    {
+      "id": "B15",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b18c2a99bfc42c6c5e5e06304de4d1bc46ef13d4/research/integration/CROSS_PROJECT_INTEGRATION_R02.md",
+      "blob": "b2a2497b69b3d600907069f1e0fe931c575d72b5",
+      "anchor": "Transfer only the"
+    },
+    {
+      "id": "B95",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/424b18e94424347882b185a0d9d079e916bdf32a/research/LM-HIST-REL-R94.md",
+      "blob": "9c003d2d11506671a2d612a71266e3100d4d6152",
+      "anchor": "on-account contribution"
+    },
+    {
+      "id": "B96",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/0d467560334defe20d02d6fc5464bb673996812b/RESEARCH_METHOD/LKL_WP05_R95_MIXED_DISASSOCIATION_PRESENCE.md",
+      "blob": "014661e7ded79d7e42035f9efa48c60693589e06",
+      "anchor": "punctuation"
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "For next round, follow new inverse enumeration 1577 onward; distinguish explicit printed terms, ellipses, and source-specific counts; preserve original lane purpose."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "For next round, follow new inverse enumeration 1577 onward; distinguish explicit printed terms, ellipses, and source-specific counts; preserve original lane purpose."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "For next round, follow new inverse enumeration 1577 onward; distinguish explicit printed terms, ellipses, and source-specific counts; preserve original lane purpose."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "For next round, follow new inverse enumeration 1577 onward; distinguish explicit printed terms, ellipses, and source-specific counts; preserve original lane purpose."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "For next round, follow new inverse enumeration 1577 onward; distinguish explicit printed terms, ellipses, and source-specific counts; preserve original lane purpose."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "For next round, follow new inverse enumeration 1577 onward; distinguish explicit printed terms, ellipses, and source-specific counts; preserve original lane purpose."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "For next round, follow new inverse enumeration 1577 onward; distinguish explicit printed terms, ellipses, and source-specific counts; preserve original lane purpose."
+    },
+    {
+      "lane": 8,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "For next round, follow new inverse enumeration 1577 onward; distinguish explicit printed terms, ellipses, and source-specific counts; preserve original lane purpose."
+    },
+    {
+      "lane": 9,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "For next round, follow new inverse enumeration 1577 onward; distinguish explicit printed terms, ellipses, and source-specific counts; preserve original lane purpose."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "For next round, follow new inverse enumeration 1577 onward; distinguish explicit printed terms, ellipses, and source-specific counts; preserve original lane purpose."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "For next round, follow new inverse enumeration 1577 onward; distinguish explicit printed terms, ellipses, and source-specific counts; preserve original lane purpose."
+    },
+    {
+      "lane": 12,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "For next round, follow new inverse enumeration 1577 onward; distinguish explicit printed terms, ellipses, and source-specific counts; preserve original lane purpose."
+    }
+  ],
+  "conditions": {
+    "actual_empirical_validation": null,
+    "printedCounts": [
+      20,
+      19,
+      18,
+      19,
+      18,
+      19,
+      18,
+      17,
+      18,
+      17
+    ],
+    "explicitVipakaContrast": [
+      5,
+      5
+    ],
+    "newEnumeration": 1577
+  },
+  "limits": [
+    "Exact tail comparisons not whole root equality; abbreviated rows 1574/1575 not fully expanded; no physical or spiritual efficacy inference.",
+    "Independent CST edition candidate identified, not yet retrieved or collated."
+  ]
+}
