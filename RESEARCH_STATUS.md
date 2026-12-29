@@ -308,3 +308,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-30 WP05 R117 [Siam Rath positive root comparison](RESEARCH_METHOD/LKL_WP05_R117_SIAM_RATH_POSITIVE_ROOT_COMPARISON.md): direct pp208–209 positive control distinct from mixed family.
 
 - 2026-12-30 WP05 R118 [Food/faculty group counts](RESEARCH_METHOD/LKL_WP05_R118_VEDANATTIKA_FOOD_FACULTY_COUNTS.md): local paired counts and spacing anomaly.
+
+- 2026-12-30 WP05 R119 [Feeling negative enumeration](RESEARCH_METHOD/LKL_WP05_R119_VEDANATTIKA_NEGATIVE_ENUMERATION.md): nine pairs, 24 pure negative labels and exact 20 inverse tails.
