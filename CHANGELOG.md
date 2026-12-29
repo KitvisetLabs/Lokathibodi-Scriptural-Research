@@ -50,3 +50,6 @@
 
 ## 2026-12-29 — WP05 R04
 - Collated four additional pinned Pāli files, matched 34 tokens and 11 exact corpus anchors; applied to five canonical outlines and six project files. Identified negative mappings (abyākata ≠ upekkhā; adhipati ≠ royal authority). Preserved creator's cross-portfolio Abhidhamma integration, canon and evidence boundaries.
+
+## 2026-12-29 — WP05 R05 breath case
+- Read the sixteen primary MN118 breath steps and repeated categorizations, linked Vb7 Sutta and Abhidhamma portions with explicit context differences; no literary or empirical equivalence claimed.

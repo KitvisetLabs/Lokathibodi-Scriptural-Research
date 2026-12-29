@@ -62,3 +62,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## Latest — WP05 R04 actual corpus collation
 [Packet](RESEARCH_METHOD/LKL_WP05_R04.md) · [register](RESEARCH_METHOD/LKL_WP05_R04_REGISTER.json). 34 exact token locations, 16 primary doctrinal passages, 11 actual pinned local anchors including all five book outlines. Explicit creator direction extends Abhidhamma integration to all repos. Canon and Lane 3 sequence unchanged; not a full seven-book review. Twelve lanes retain separate evidence methods and next tasks.
+
+## WP05 R05 — concrete book I textual case
+[Sixteen-step breath collation](RESEARCH_METHOD/LKL_WP05_R05_BREATH.md) directly compares MN118 and Vb7 Abhidhamma and Sutta portions: 32 token/reprise, 12 category-link and four supramundane context checks. Canon unchanged; next compare translations/commentaries, not claim clinical/physical effects.
