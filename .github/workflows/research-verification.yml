@@ -182,3 +182,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r75_negative_combination_reduction.py
       - name: Verify R76 negative root scope
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r76_negative_root_scope.py
+      - name: Verify R77 negative nutriment faculty presence scope
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r77_negative_nutriment_faculty.py

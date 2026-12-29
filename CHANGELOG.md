@@ -203,3 +203,5 @@
 - 2026-12-29 WP05 R75 [Negative combination reduction](RESEARCH_METHOD/LKL_WP05_R75_NEGATIVE_COMBINATION_REDUCTION_SCOPE.md): four actual printed trajectories, plateaus, abbreviation and variants; fixed canon all lanes.
 
 - 2026-12-29 WP05 R76 [Negative root family scope](RESEARCH_METHOD/LKL_WP05_R76_NEGATIVE_ROOT_SCOPE_COMPARISON.md): six 23-entry distributions and varying same-depth counts; all lanes fixed canon.
+
+- 2026-12-29 WP05 R77 [Negative nutriment/faculty/presence scope](RESEARCH_METHOD/LKL_WP05_R77_NEGATIVE_NUTRIMENT_FACULTY_PRESENCE_SCOPE.md): exact reciprocal rows, abbreviations and same-depth variation; fixed canon/all lanes.
