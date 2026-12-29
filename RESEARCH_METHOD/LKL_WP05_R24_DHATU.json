@@ -1,0 +1,403 @@
+{
+  "packet": "LKL-WP05-R24",
+  "input": "90ab8b2a3c5df8cfa64c17b0e66c0c01f7faab5b",
+  "primary": {
+    "id": "VB3",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb3_root-pli-ms.json",
+    "blob": "98aee9121cb495a3926f4964ef80995aa0a6bf18",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supported translations CC0, other rights separate; short terms and original paraphrase."
+  },
+  "lists": [
+    "vb3:1.2",
+    "vb3:14.2",
+    "vb3:22.2",
+    "vb3:32.2"
+  ],
+  "pinned_rows": [
+    {
+      "segment": "vb3:1.2",
+      "tokens": [
+        "pathavīdhātu",
+        "āpodhātu",
+        "tejodhātu",
+        "vāyodhātu",
+        "ākāsadhātu",
+        "viññāṇadhātu"
+      ]
+    },
+    {
+      "segment": "vb3:14.2",
+      "tokens": [
+        "sukhadhātu",
+        "dukkhadhātu",
+        "somanassadhātu",
+        "domanassadhātu",
+        "upekkhādhātu",
+        "avijjādhātu"
+      ]
+    },
+    {
+      "segment": "vb3:22.2",
+      "tokens": [
+        "kāmadhātu",
+        "byāpādadhātu",
+        "vihiṁsādhātu",
+        "nekkhammadhātu",
+        "abyāpādadhātu",
+        "avihiṁsādhātu"
+      ]
+    },
+    {
+      "segment": "vb3:32.2",
+      "tokens": [
+        "cakkhudhātu",
+        "rūpadhātu",
+        "cakkhuviññāṇadhātu",
+        "sotadhātu",
+        "saddadhātu",
+        "sotaviññāṇadhātu",
+        "ghānadhātu",
+        "gandhadhātu",
+        "ghānaviññāṇadhātu",
+        "jivhādhātu",
+        "rasadhātu",
+        "jivhāviññāṇadhātu",
+        "kāyadhātu",
+        "phoṭṭhabbadhātu",
+        "kāyaviññāṇadhātu",
+        "manodhātu",
+        "dhammadhātu",
+        "manoviññāṇadhātu"
+      ]
+    },
+    {
+      "segment": "vb3:2.3",
+      "tokens": [
+        "ajjhattikā",
+        "bāhirā"
+      ]
+    },
+    {
+      "segment": "vb3:4.3",
+      "tokens": [
+        "ajjhattikā",
+        "bāhirā"
+      ]
+    },
+    {
+      "segment": "vb3:6.3",
+      "tokens": [
+        "ajjhattikā",
+        "bāhirā"
+      ]
+    },
+    {
+      "segment": "vb3:8.3",
+      "tokens": [
+        "ajjhattikā",
+        "bāhirā"
+      ]
+    },
+    {
+      "segment": "vb3:10.3",
+      "tokens": [
+        "ajjhattikā",
+        "bāhirā"
+      ]
+    },
+    {
+      "segment": "vb3:12.2",
+      "tokens": [
+        "Cakkhuviññāṇadhātu",
+        "manoviññāṇadhātu"
+      ]
+    },
+    {
+      "segment": "vb3:15.2",
+      "tokens": [
+        "kāyikaṁ",
+        "kāyasamphassajaṁ"
+      ]
+    },
+    {
+      "segment": "vb3:17.2",
+      "tokens": [
+        "cetasikaṁ",
+        "cetosamphassajaṁ"
+      ]
+    },
+    {
+      "segment": "vb3:23.2",
+      "tokens": [
+        "Kāmapaṭisaṁyutto",
+        "micchāsaṅkappo"
+      ]
+    },
+    {
+      "segment": "vb3:23.4",
+      "tokens": [
+        "avīcinirayaṁ",
+        "paranimmitavasavattī"
+      ]
+    },
+    {
+      "segment": "vb3:27.4",
+      "tokens": [
+        "metti",
+        "mettācetovimutti"
+      ]
+    },
+    {
+      "segment": "vb3:28.4",
+      "tokens": [
+        "karuṇā",
+        "karuṇācetovimutti"
+      ]
+    },
+    {
+      "segment": "vb3:30.1",
+      "tokens": [
+        "tīṇi chakkāni",
+        "aṭṭhārasa"
+      ]
+    },
+    {
+      "segment": "vb3:35.2",
+      "tokens": [
+        "Cakkhuñca paṭicca",
+        "rūpe ca uppajjati"
+      ]
+    },
+    {
+      "segment": "vb3:38.2",
+      "tokens": [
+        "Sotañca paṭicca",
+        "sadde ca uppajjati"
+      ]
+    },
+    {
+      "segment": "vb3:41.2",
+      "tokens": [
+        "Ghānañca paṭicca",
+        "gandhe ca uppajjati"
+      ]
+    },
+    {
+      "segment": "vb3:44.2",
+      "tokens": [
+        "Jivhañca paṭicca",
+        "rase ca uppajjati"
+      ]
+    },
+    {
+      "segment": "vb3:47.2",
+      "tokens": [
+        "Kāyañca paṭicca",
+        "phoṭṭhabbe ca uppajjati"
+      ]
+    },
+    {
+      "segment": "vb3:48.2",
+      "tokens": [
+        "niruddhasamanantarā",
+        "tajjāmanodhātu"
+      ]
+    },
+    {
+      "segment": "vb3:48.6",
+      "tokens": [
+        "paṭhamasamannāhāro",
+        "tajjāmanodhātu"
+      ]
+    },
+    {
+      "segment": "vb3:49.2",
+      "tokens": [
+        "Vedanākkhandho",
+        "asaṅkhatā ca dhātu"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R23_SENSES.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/90ab8b2a3c5df8cfa64c17b0e66c0c01f7faab5b/RESEARCH_METHOD/LKL_WP05_R23_SENSES.md",
+      "blob": "47e13ac8d45cb7c49dfb6c8aac19d7eccb013bf7",
+      "anchor": "conditional predicate applicability"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/90ab8b2a3c5df8cfa64c17b0e66c0c01f7faab5b/RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md",
+      "blob": "cb88f3e611d9cdf26c4b59e41d51099a2e083d09",
+      "anchor": "reference-dependent"
+    },
+    {
+      "id": "B3",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/90ab8b2a3c5df8cfa64c17b0e66c0c01f7faab5b/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B4",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/90ab8b2a3c5df8cfa64c17b0e66c0c01f7faab5b/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/90ab8b2a3c5df8cfa64c17b0e66c0c01f7faab5b/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B6",
+      "path": "research/LM-HIST-REL-R24.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/26458579876f5dc6392921e28d5d20cc403907ef/research/LM-HIST-REL-R24.md",
+      "blob": "5bbe7bfdac1f81337f9798accb7e30c63043c57f",
+      "anchor": "K+2=6S"
+    },
+    {
+      "id": "B7",
+      "path": "RESEARCH_METHOD/LKL_WP05_R17_TRAINING.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/90ab8b2a3c5df8cfa64c17b0e66c0c01f7faab5b/RESEARCH_METHOD/LKL_WP05_R17_TRAINING.md",
+      "blob": "ce2522bc1fd9bcffa2a195e0c71c6750113794b9",
+      "anchor": "No actor's intentions"
+    },
+    {
+      "id": "B8",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/90ab8b2a3c5df8cfa64c17b0e66c0c01f7faab5b/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "ให้พื้นที่แก่ความเห็นต่าง"
+    },
+    {
+      "id": "B9",
+      "path": "BOOKS/BOOK-05/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/90ab8b2a3c5df8cfa64c17b0e66c0c01f7faab5b/BOOKS/BOOK-05/OUTLINE.md",
+      "blob": "1e4c5beba423888b10fe488da02036f015319232",
+      "anchor": "ต้องมีผลทดลอง"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "vb3:32.2;35.2–47.2",
+      "observation": "Twelve sense categories are not eighteen elements: first five organ-object-consciousness triples add associated consciousness; mental triple distinct."
+    },
+    {
+      "base": "B2",
+      "locator": "vb3:49.2",
+      "observation": "Three aggregates plus other material and unconditioned appear under dhamma element, not all five aggregates collapsed into physical substance."
+    },
+    {
+      "base": "B3",
+      "locator": "vb3:35.2;48.2,48.6",
+      "observation": "Narrative observer distinctions: condition relation plus immediate cessation or initial attention alternative; no telepathy, no physical observer proof."
+    },
+    {
+      "base": "B4",
+      "locator": "vb3:35.2–47.2",
+      "observation": "Input-object versus consciousness terms; AI signal processing isn't a validated test of first-person experience."
+    },
+    {
+      "base": "B5",
+      "locator": "vb3:1.2;14.2;22.2;30.1;32.2",
+      "observation": "Same count 18 cannot establish identical ontology; three sixes vs six triples are separate textual classifications."
+    },
+    {
+      "base": "B6",
+      "locator": "vb3:30.1;32.2",
+      "observation": "LM R24 one equation/two parameters and similar property count isn't evidence of equal scope, analogous comparison only."
+    },
+    {
+      "base": "B7",
+      "locator": "vb3:27.4;28.4",
+      "observation": "Non-ill-will and non-harm are given kindness and compassion definitions; methods require nonstigmatizing revisions, not scoring actors."
+    },
+    {
+      "base": "B8",
+      "locator": "vb3:23.2;23.4",
+      "observation": "Desire-related thought and doctrinal realm reading distinct; allow dissent in social satire, never infer group's moral nature from tradition."
+    },
+    {
+      "base": "B9",
+      "locator": "vb3:2.3;4.3;6.3;8.3;10.3",
+      "observation": "Five earth/water/fire/wind/space classifications have internal/external divisions; not periodic elements or material engineering data. Independent test remains mandatory."
+    }
+  ],
+  "negative_cases": [
+    "The discourse total is three six-member lists (18 unique terms); Abhidhamma list 18 members uses completely different exact terms: same total does not mean identical sets.",
+    "Mind element in 48.2/48.6 includes succession after sensory consciousness and initial attention alternative; do not posit only one sequence.",
+    "Kāmadhātu is defined both as desire-related thought and cosmological domain in 23.2/23.4, not a single measured category.",
+    "Internal/external applies to first five material/space group definitions, not the separate consciousness six in 12.2."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_DHATU_CLASSIFICATION",
+      "next": "Editorial observer-scene critique with two definitions; no new canon."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_DHATU_CLASSIFICATION",
+      "next": "Compare PTS/Thai editions for 3x6 vs 6x3 and mental sequence."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_DHATU_CLASSIFICATION",
+      "next": "Preserve owner sequence; doctrinal realm separate from physical space."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_DHATU_CLASSIFICATION",
+      "next": "Set identity test before equating count."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_DHATU_CLASSIFICATION",
+      "next": "Independent AI input vs consciousness tests."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_DHATU_CLASSIFICATION",
+      "next": "No clinical diagnosis from bodily and mental categories."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consented interpretation research, no profiling."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_DHATU_CLASSIFICATION",
+      "next": "Nonharm and dissent; avoid inferred motives."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_DHATU_CLASSIFICATION",
+      "next": "LM R24 explicit equation, not property-price equivalence."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_DHATU_CLASSIFICATION",
+      "next": "Preserve schema condition/counterexample and source trace."
+    },
+    {
+      "lane": 11,
+      "status": "ADVANCED_DHATU_CLASSIFICATION",
+      "next": "Independent material experiments; Book V metaphor boundaries."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Separate atmospheric/material science and doctrinal cosmology."
+    }
+  ],
+  "limits": "Canon five books/94 unchanged. Doctrine is not empirical physiology, engineering, AI consciousness, magic or political causal proof."
+}

@@ -76,3 +76,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r22_aggregates.py
       - name: R23 sense list order and conditional predicate checks
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r23_senses.py
+      - name: R24 distinct eighteen elements and five conditional clauses
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r24_dhatu.py
