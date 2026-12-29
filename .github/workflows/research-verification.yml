@@ -42,3 +42,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r05_breath.py
       - name: R06 person designation and base anchors
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r06_person.py
+      - name: R07 sacred place and paired source checks
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r07_sacred_method.py

@@ -56,3 +56,6 @@
 
 ## 2026-12-29 — WP05 R06
 - Three new primary Pāli source files from two further Abhidhamma books; person debate/classification, six named enumerations and six actual foundation anchors, including Book V identity framing. CI verifier included; no physical or ontological conclusion from text.
+
+## 2026-12-29 — WP05 R07
+- Collated 14 Dhātukathā headings and six Yamaka paired questions, four pilgrimage and four stupa lexical categories; compared historic Lumbini inscription and scholarly variant, linked seven local foundation anchors; first direct source contact all seven Abhidhamma books, no full-reading claim. Read-only CI tests updated.

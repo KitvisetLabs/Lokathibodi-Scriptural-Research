@@ -1,0 +1,328 @@
+{
+  "packet": "LKL-WP05-R07-SACRED-METHOD",
+  "input": "55b2d4d995dc815016b68a8c66ca12c0a8f6b880",
+  "sources": [
+    {
+      "id": "DN16",
+      "path": "root/pli/ms/sutta/dn/dn16_root-pli-ms.json",
+      "blob": "639428bc657a1550d612d7f2638b127d291a6a5f",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/dn/dn16_root-pli-ms.json",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition; SuttaCentral Bilara contributors",
+      "rights": "Canonical terms, exact locators and own paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md ; third-party rights retained."
+    },
+    {
+      "id": "DT11",
+      "path": "root/pli/ms/abhidhamma/dt/dt1/dt1.1_root-pli-ms.json",
+      "blob": "4e1bce253c1f100e6c9b45ef19ff87c5a3891c51",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/dt/dt1/dt1.1_root-pli-ms.json",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition; SuttaCentral Bilara contributors",
+      "rights": "Canonical terms, exact locators and own paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md ; third-party rights retained."
+    },
+    {
+      "id": "YA111",
+      "path": "root/pli/ms/abhidhamma/ya/ya1/ya1.1.1_root-pli-ms.json",
+      "blob": "1c7a149ed4d321c70d26dc3b73609dd9847fae6a",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya1/ya1.1.1_root-pli-ms.json",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition; SuttaCentral Bilara contributors",
+      "rights": "Canonical terms, exact locators and own paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md ; third-party rights retained."
+    }
+  ],
+  "historical_sources": [
+    {
+      "id": "H1925",
+      "creator": "King Aśoka, Rummindei inscription; E. Hultzsch editor and translator, Inscriptions of Asoka (CII I)",
+      "version": "Oxford Clarendon Press for Government of India, 1925, pp.164–165; Theosis transcription verified 2026-11-12",
+      "url": "https://theosislibrary.com/library/verified-ashoka-edicts-rummindei",
+      "scan": "https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch",
+      "locators": "Lines 1–5; Hultzsch sentences A–C",
+      "rights": "1925 edition public-domain in many jurisdictions; consult jurisdiction, digitization and image rights separately. No images/translations copied; own paraphrase and short Prakrit terms.",
+      "access": "2026-12-29; read hosted transcription and translation, not independently read stone/scan."
+    },
+    {
+      "id": "T2006",
+      "creator": "K. Tsukamoto",
+      "version": "Reconsidering the Rummindei Pillar Edict of Aśoka, vol.54 no.3, 2006, pp.1113–1120",
+      "url": "https://www.jstage.jst.go.jp/article/ibk1952/54/3/54_3_1113/_pdf",
+      "doi": "https://doi.org/10.4259/ibk.54.1113",
+      "locators": "pp.1118–1120, fiscal interpretation and translation",
+      "rights": "Publicly readable author research, reuse rights not assumed; cite and paraphrase only.",
+      "access": "2026-12-29; author article pages read."
+    }
+  ],
+  "site_records": [
+    {
+      "id": "S1",
+      "source": "DN16",
+      "segment": "dn16:5.8.3",
+      "token": "jāto",
+      "label": "birth",
+      "context": "Canonical four place categories; only the birth-place category compared to Lumbini inscription; no other geographic attribution by this case."
+    },
+    {
+      "id": "S2",
+      "source": "DN16",
+      "segment": "dn16:5.8.4",
+      "token": "abhisambuddho",
+      "label": "awakening",
+      "context": "Canonical four place categories; only the birth-place category compared to Lumbini inscription; no other geographic attribution by this case."
+    },
+    {
+      "id": "S3",
+      "source": "DN16",
+      "segment": "dn16:5.8.5",
+      "token": "pavattitan",
+      "label": "turning the Dhamma wheel",
+      "context": "Canonical four place categories; only the birth-place category compared to Lumbini inscription; no other geographic attribution by this case."
+    },
+    {
+      "id": "S4",
+      "source": "DN16",
+      "segment": "dn16:5.8.6",
+      "token": "parinibbuto",
+      "label": "final extinguishment",
+      "context": "Canonical four place categories; only the birth-place category compared to Lumbini inscription; no other geographic attribution by this case."
+    }
+  ],
+  "stupa_records": [
+    {
+      "id": "S5",
+      "source": "DN16",
+      "segment": "dn16:5.12.3",
+      "tokens": [
+        "tathāgato",
+        "paccekasambuddho",
+        "sāvako",
+        "cakkavattī"
+      ],
+      "interpretation": "Four categories worthy of stupa within text; neither building engineering nor supernatural control."
+    }
+  ],
+  "dt_headings": [
+    {
+      "segment": "dt1.1:2.1",
+      "text_analysis": "Inclusion/non-inclusion"
+    },
+    {
+      "segment": "dt1.1:3.1",
+      "text_analysis": "Combinations of grouping and association"
+    },
+    {
+      "segment": "dt1.1:4.1",
+      "text_analysis": "Combinations of grouping and association"
+    },
+    {
+      "segment": "dt1.1:5.1",
+      "text_analysis": "Combinations of grouping and association"
+    },
+    {
+      "segment": "dt1.1:6.1",
+      "text_analysis": "Combinations of grouping and association"
+    },
+    {
+      "segment": "dt1.1:7.1",
+      "text_analysis": "Association/dissociation"
+    },
+    {
+      "segment": "dt1.1:8.1",
+      "text_analysis": "Combinations of grouping and association"
+    },
+    {
+      "segment": "dt1.1:9.1",
+      "text_analysis": "Combinations of grouping and association"
+    },
+    {
+      "segment": "dt1.1:10.1",
+      "text_analysis": "Combinations of grouping and association"
+    },
+    {
+      "segment": "dt1.1:11.1",
+      "text_analysis": "Combinations of grouping and association"
+    },
+    {
+      "segment": "dt1.1:12.1",
+      "text_analysis": "Combinations of grouping and association"
+    },
+    {
+      "segment": "dt1.1:13.1",
+      "text_analysis": "Combinations of grouping and association"
+    },
+    {
+      "segment": "dt1.1:14.1",
+      "text_analysis": "Combinations of grouping and association"
+    },
+    {
+      "segment": "dt1.1:15.1",
+      "text_analysis": "Combinations of grouping and association"
+    }
+  ],
+  "yamaka_pairs": [
+    {
+      "forward": "ya1.1.1:2.1",
+      "reverse": "ya1.1.1:3.1",
+      "boundary": "Paired questions; no answer inferred from question form."
+    },
+    {
+      "forward": "ya1.1.1:4.1",
+      "reverse": "ya1.1.1:5.1",
+      "boundary": "Paired questions; no answer inferred from question form."
+    },
+    {
+      "forward": "ya1.1.1:6.1",
+      "reverse": "ya1.1.1:7.1",
+      "boundary": "Paired questions; no answer inferred from question form."
+    },
+    {
+      "forward": "ya1.1.1:8.1",
+      "reverse": "ya1.1.1:9.1",
+      "boundary": "Paired questions; no answer inferred from question form."
+    },
+    {
+      "forward": "ya1.1.1:10.1",
+      "reverse": "ya1.1.1:11.1",
+      "boundary": "Paired questions; no answer inferred from question form."
+    },
+    {
+      "forward": "ya1.1.1:12.1",
+      "reverse": "ya1.1.1:13.1",
+      "boundary": "Paired questions; no answer inferred from question form."
+    }
+  ],
+  "maps": [
+    {
+      "id": "M1",
+      "path": "BOOKS/BOOK-02/OUTLINE.md",
+      "anchor": "บท 6–10",
+      "application": "DN16 sacred places/Stupa categories and Lumbini inscription are historical/doctrinal context; celestial Ketskaew data center is literary invention.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/55b2d4d995dc815016b68a8c66ca12c0a8f6b880/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57"
+    },
+    {
+      "id": "M2",
+      "path": "BOOKS/BOOK-04/OUTLINE.md",
+      "anchor": "บท 16–20",
+      "application": "Dhātukathā categories and Yamaka paired questions inspire explicit type and direction discipline; do not infer converses, use independent event evidence.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/55b2d4d995dc815016b68a8c66ca12c0a8f6b880/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412"
+    },
+    {
+      "id": "M3",
+      "path": "BOOKS/BOOK-05/OUTLINE.md",
+      "anchor": "บท 13–18",
+      "application": "Religious monument history informs symbolism, not physical building specs, site strength, or energy performance.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/55b2d4d995dc815016b68a8c66ca12c0a8f6b880/BOOKS/BOOK-05/OUTLINE.md",
+      "blob": "1e4c5beba423888b10fe488da02036f015319232"
+    },
+    {
+      "id": "M4",
+      "path": "PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "anchor": "Ketskaew Chulamani as a humane institution",
+      "application": "Separate respect for cultural practice from supernatural coercion; consent and open access evaluated independently.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/55b2d4d995dc815016b68a8c66ca12c0a8f6b880/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4"
+    },
+    {
+      "id": "M5",
+      "path": "KETSKAEW_CHULAMANI/REAL_WORLD_DESIGN_RESEARCH.md",
+      "anchor": "A terrestrial building is a human-made architectural interpretation",
+      "application": "Historic monument context not an engineering benchmark; keep site/structural validation in dedicated repository.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/55b2d4d995dc815016b68a8c66ca12c0a8f6b880/KETSKAEW_CHULAMANI/REAL_WORLD_DESIGN_RESEARCH.md",
+      "blob": "dfbcac0897e68412a96e2cb7bedf2dfeb18d314a"
+    },
+    {
+      "id": "M6",
+      "path": "MASTER_RESEARCH_PLAN.md",
+      "anchor": "Lane 7",
+      "application": "Local Isan fieldwork and provenance remain distinct from Lumbini pilgrimage example; don't infer cultural equivalence.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/55b2d4d995dc815016b68a8c66ca12c0a8f6b880/MASTER_RESEARCH_PLAN.md",
+      "blob": "8844a4583a9b8d552a707c3d53b78abcdd86d1c7"
+    },
+    {
+      "id": "M7",
+      "path": "MASTER_RESEARCH_PLAN.md",
+      "anchor": "Lane 11",
+      "application": "Engineering materials, tests and measurements independent from textual classifications and ancient stonework.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/55b2d4d995dc815016b68a8c66ca12c0a8f6b880/MASTER_RESEARCH_PLAN.md",
+      "blob": "8844a4583a9b8d552a707c3d53b78abcdd86d1c7"
+    }
+  ],
+  "checks": {
+    "site_tokens": 4,
+    "stupa_tokens": 4,
+    "dt_headings": 14,
+    "yamaka_question_pairs": 6,
+    "base_anchors": 7,
+    "passed": true
+  },
+  "seven_book_contact": [
+    "Dhammasaṅgaṇī R02/R04",
+    "Vibhaṅga R02–R05",
+    "Dhātukathā R07",
+    "Puggalapaññatti R06",
+    "Kathāvatthu R06",
+    "Yamaka R07",
+    "Paṭṭhāna R04"
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_TEXTUAL_HISTORICAL_MAPPING",
+      "next": "Keep Book II themes only and no title changes."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_TEXTUAL_HISTORICAL_MAPPING",
+      "next": "Compare alternate Pāli editions / source variant apparatus and translation contexts."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_TEXTUAL_HISTORICAL_MAPPING",
+      "next": "Full cross-tradition atlas and L03-Q005 primary visual/text history, not presumed literal."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_TEXTUAL_HISTORICAL_MAPPING",
+      "next": "Distinguish doctrinal categories from philosophy of mind and physical time."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_TEXTUAL_OR_DESIGN_BOUNDARY",
+      "next": "No AI consciousness implementation/test."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_TEXTUAL_HISTORICAL_MAPPING",
+      "next": "Compare primary ethics/meditation teachings; no clinical inference."
+    },
+    {
+      "lane": 7,
+      "status": "BOUNDARY_REVIEW_ONLY",
+      "next": "Consented local Isan oral-history source work; no data collected."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_TEXTUAL_HISTORICAL_MAPPING",
+      "next": " Study institutional/ethical comparisons with real primary sources."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_TEXTUAL_HISTORICAL_MAPPING",
+      "next": "WP12 historical case dossiers like Love Money 1225 tax case, not doctrinal historical chronology."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_TEXTUAL_OR_DESIGN_BOUNDARY",
+      "next": "No digital identity implementation."
+    },
+    {
+      "lane": 11,
+      "status": "BOUNDARY_REVIEW_ONLY",
+      "next": "No material or energy test."
+    },
+    {
+      "lane": 12,
+      "status": "BOUNDARY_REVIEW_ONLY",
+      "next": "Scientific cosmology independently sourced; no identity with religious arithmetic."
+    }
+  ],
+  "limits": "Not full seven-book review. Ancient monument history not archaeological fieldwork by this project or physical engineering evidence. No magical causal claims."
+}

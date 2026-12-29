@@ -68,3 +68,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R06 — person designation and identity boundary
 [Packet](RESEARCH_METHOD/LKL_WP05_R06_PERSON.md) · [register](RESEARCH_METHOD/LKL_WP05_R06_PERSON.json). Three new Pāli files from Kathāvatthu and Puggalapaññatti, six enumeration counts, eight exact tokens and six foundation anchors; advances Lane 5 and 10 conceptually without asserting machine consciousness or assigning human status. Canon unchanged; all twelve lane status/handoffs preserved.
+
+## WP05 R07 — sacred-place evidence and categorical direction
+[Packet](RESEARCH_METHOD/LKL_WP05_R07_SACRED_METHOD.md) · [register](RESEARCH_METHOD/LKL_WP05_R07_SACRED_METHOD.json). New Dhātukathā and Yamaka initial passages complete first direct source contact across all seven Abhidhamma books; DN16 four sacred places and four stupa categories, Lumbini inscription/translation debate, 7 actual foundation anchors. Twelve lanes retained; lanes 7/11/12 boundary only, no fieldwork or empirical engineering results. Canon unchanged.
