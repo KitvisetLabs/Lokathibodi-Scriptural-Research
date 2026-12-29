@@ -75,3 +75,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - [WP05 R09](RESEARCH_METHOD/LKL_WP05_R09_ISAN.md): Dan Sai local documentary case, distinct origin traditions, Jātaka/Vibhaṅga contextual comparison, five exact foundation anchors; no fieldwork or canon change.
 
 - [WP05 R10](RESEARCH_METHOD/LKL_WP05_R10_METHOD.md): operational Abhidhamma-inspired method, actual primary Yamaka answers and scoped source counterexamples, five-step procedure, no empirical conflation.
+
+- [WP05 R11](RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md): actual Vb6 conditional forms, reciprocal markers and four counterexamples; distinguish doctrinal relationships from model/engineering evidence.

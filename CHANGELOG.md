@@ -68,3 +68,6 @@
 
 ## 2026-12-29 — WP05 R10
 - Operationalized the creator's Abhidhamma methodology with explicit conditions, counterexamples, revised claim scope and non-harm; primary Yamaka answer passages, six base anchors and four scoped negative cases verified, no canon change.
+
+## 2026-12-29 — WP05 R11
+- Compared actual Vb6 Sutta and Abhidhamma condition forms and reciprocal passage, preserving exact variant wording. Four counterexample scopes and seven exact base anchors, CI verifier and all-lane handoff. No canon change.

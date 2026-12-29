@@ -80,3 +80,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R10 — owner-directed research method
 [Packet](RESEARCH_METHOD/LKL_WP05_R10_METHOD.md) · [register](RESEARCH_METHOD/LKL_WP05_R10_METHOD.json). Four primary sources, 14 exact tokens, six existing corpus anchors, five-step procedure and four actual negative-case reviews. All 12 lanes receive method integration, not twelve new domain results. Canon unchanged.
+
+## WP05 R11 — conditional structures, explicit variants
+[Packet](RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md) · [register](RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.json). Five clause counts, fourteen exact terms, eight reciprocal markers, explicit terminal boundary and seven source-grounded anchors; preserve source variant and counterexamples rather than normalize it. Method applied across lanes; 11/12 method boundary only, no science/engineering data. Canon unchanged.

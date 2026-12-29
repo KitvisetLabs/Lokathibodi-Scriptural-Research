@@ -1,0 +1,265 @@
+{
+  "packet": "LKL-WP05-R11-CONDITIONS",
+  "input": "afd1931c27bf67167cc92c983d2778842f46f118",
+  "source": {
+    "id": "VB6",
+    "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+    "path": "root/pli/ms/abhidhamma/vb/vb6_root-pli-ms.json",
+    "blob": "54d471d16ee497ba24a2fdded2780b3f6f8ae3aa",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb6_root-pli-ms.json",
+    "rights": "Short terms and own paraphrase. Supported Bilara translations CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; third-party rights separate."
+  },
+  "sequences": [
+    {
+      "id": "S1",
+      "segment": "vb6:1.1",
+      "edge_count": 11,
+      "context": "Suttantabhājanīya",
+      "tokens": [
+        "viññāṇapaccayā nāmarūpaṁ",
+        "nāmarūpapaccayā saḷāyatanaṁ",
+        "saḷāyatanapaccayā phasso"
+      ]
+    },
+    {
+      "id": "S2",
+      "segment": "vb6:27.1",
+      "edge_count": 11,
+      "context": "Abhidhammabhājanīya Paccayacatukka",
+      "tokens": [
+        "viññāṇapaccayā nāmaṁ",
+        "nāmapaccayā chaṭṭhāyatanaṁ",
+        "chaṭṭhāyatanapaccayā phasso"
+      ]
+    },
+    {
+      "id": "S3",
+      "segment": "vb6:28.1",
+      "edge_count": 10,
+      "context": "Abhidhammabhājanīya Paccayacatukka",
+      "tokens": [
+        "viññāṇapaccayā nāmaṁ",
+        "nāmapaccayā phasso"
+      ]
+    },
+    {
+      "id": "S4",
+      "segment": "vb6:29.1",
+      "edge_count": 11,
+      "context": "Abhidhammabhājanīya Paccayacatukka",
+      "tokens": [
+        "viññāṇapaccayā nāmarūpaṁ",
+        "nāmarūpapaccayā chaṭṭhāyatanaṁ",
+        "chaṭṭhāyatanapaccayā phasso"
+      ]
+    },
+    {
+      "id": "S5",
+      "segment": "vb6:30.1",
+      "edge_count": 11,
+      "context": "Abhidhammabhājanīya Paccayacatukka",
+      "tokens": [
+        "viññāṇapaccayā nāmarūpaṁ",
+        "nāmarūpapaccayā saḷāyatanaṁ",
+        "chaṭṭhāyatanapaccayā phasso"
+      ]
+    }
+  ],
+  "reciprocal": [
+    {
+      "segment": "vb6:42.1",
+      "marker": "paccayāpi",
+      "interpretation": "A stated reciprocal pair in this doctrinal context, not modern empirical causality."
+    },
+    {
+      "segment": "vb6:42.2",
+      "marker": "paccayāpi",
+      "interpretation": "A stated reciprocal pair in this doctrinal context, not modern empirical causality."
+    },
+    {
+      "segment": "vb6:42.3",
+      "marker": "paccayāpi",
+      "interpretation": "A stated reciprocal pair in this doctrinal context, not modern empirical causality."
+    },
+    {
+      "segment": "vb6:42.4",
+      "marker": "paccayāpi",
+      "interpretation": "A stated reciprocal pair in this doctrinal context, not modern empirical causality."
+    },
+    {
+      "segment": "vb6:42.5",
+      "marker": "paccayāpi",
+      "interpretation": "A stated reciprocal pair in this doctrinal context, not modern empirical causality."
+    },
+    {
+      "segment": "vb6:42.6",
+      "marker": "paccayāpi",
+      "interpretation": "A stated reciprocal pair in this doctrinal context, not modern empirical causality."
+    },
+    {
+      "segment": "vb6:42.7",
+      "marker": "paccayāpi",
+      "interpretation": "A stated reciprocal pair in this doctrinal context, not modern empirical causality."
+    },
+    {
+      "segment": "vb6:42.8",
+      "marker": "paccayāpi",
+      "interpretation": "A stated reciprocal pair in this doctrinal context, not modern empirical causality."
+    }
+  ],
+  "terminal_segment": {
+    "id": "vb6:42.9",
+    "paired_marker": false,
+    "limit": "No explicit paccayāpi marker in this segment; no claim outside selected passage."
+  },
+  "base_mappings": [
+    {
+      "id": "M1",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "anchor": "บท 1–3",
+      "application": "Multiple doctrinal relation types/contexts, not physical particle interactions or clock.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/afd1931c27bf67167cc92c983d2778842f46f118/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5"
+    },
+    {
+      "id": "M2",
+      "path": "BOOKS/BOOK-02/OUTLINE.md",
+      "anchor": "บท 15–18",
+      "application": "Karmic mirror story image not observation; reciprocal text does not prove remote punishment.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/afd1931c27bf67167cc92c983d2778842f46f118/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57"
+    },
+    {
+      "id": "M3",
+      "path": "BOOKS/BOOK-04/OUTLINE.md",
+      "anchor": "บท 16–20",
+      "application": "Specify event-specific edge types, direction, test, and scope; no formula from canonical terms alone.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/afd1931c27bf67167cc92c983d2778842f46f118/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412"
+    },
+    {
+      "id": "M4",
+      "path": "BOOKS/BOOK-05/OUTLINE.md",
+      "anchor": "บท 1–6",
+      "application": "Do not map doctrinal edge to material, energy or agricultural engineering equation without measurements.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/afd1931c27bf67167cc92c983d2778842f46f118/BOOKS/BOOK-05/OUTLINE.md",
+      "blob": "1e4c5beba423888b10fe488da02036f015319232"
+    },
+    {
+      "id": "M5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "anchor": "Do not upgrade a literary premise to empirical fact.",
+      "application": "Keep separate observed source, interpretive relation and model hypothesis.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/afd1931c27bf67167cc92c983d2778842f46f118/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83"
+    },
+    {
+      "id": "M6",
+      "path": "MASTER_RESEARCH_PLAN.md",
+      "anchor": "Lane 11",
+      "application": "Engineering requires actual physical model and test; doctrine method only.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/afd1931c27bf67167cc92c983d2778842f46f118/MASTER_RESEARCH_PLAN.md",
+      "blob": "8844a4583a9b8d552a707c3d53b78abcdd86d1c7"
+    },
+    {
+      "id": "M7",
+      "path": "MASTER_RESEARCH_PLAN.md",
+      "anchor": "Lane 12",
+      "application": "Cosmology and real physical causal processes require independent sources/measurements.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/afd1931c27bf67167cc92c983d2778842f46f118/MASTER_RESEARCH_PLAN.md",
+      "blob": "8844a4583a9b8d552a707c3d53b78abcdd86d1c7"
+    }
+  ],
+  "counterexamples": [
+    {
+      "claim": "All five selected formulations are the same 11-clause chain.",
+      "result": "REFUTED_IN_SELECTED_TEXT",
+      "evidence": "S3=10 clauses; differences in nāma/nāmarūpa and sixth/six sense terms."
+    },
+    {
+      "claim": "Every relation in Vb6:42 is explicitly reciprocal.",
+      "result": "NOT_SUPPORTED_IN_SELECTED_TEXT",
+      "evidence": "Eight marked reciprocal clauses, unpaired terminal clause visible; no corpus-wide inference."
+    },
+    {
+      "claim": "S5 can be silently normalized to S4 or S1.",
+      "result": "REJECTED_EDITORIAL_POLICY",
+      "evidence": "Exact Vb6:30.1 uses saḷāyatana preceding chaṭṭhāyatana; preserve and seek edition comparison."
+    },
+    {
+      "claim": "Canonical relation statements are measured physical/financial edges.",
+      "result": "NOT_ESTABLISHED",
+      "evidence": "Textual categories, no numerical empirical intervention dataset."
+    }
+  ],
+  "checks": {
+    "five_clause_counts": true,
+    "token_pairs": 14,
+    "reciprocal_markers": 8,
+    "base_anchors": 7,
+    "passed": true
+  },
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_CANONICAL_CONDITION_COMPARISON",
+      "next": "Keep Book II themes only and no title changes."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_CANONICAL_CONDITION_COMPARISON",
+      "next": "Compare alternate Pāli editions / source variant apparatus and translation contexts."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_CANONICAL_CONDITION_COMPARISON",
+      "next": "Full cross-tradition atlas and L03-Q005 primary visual/text history, not presumed literal."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_CANONICAL_CONDITION_COMPARISON",
+      "next": "Distinguish doctrinal categories from philosophy of mind and physical time."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "No AI consciousness implementation/test."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "Compare primary ethics/meditation teachings; no clinical inference."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "Consented local Isan oral-history source work; no data collected."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_CANONICAL_CONDITION_COMPARISON",
+      "next": " Study institutional/ethical comparisons with real primary sources."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_CANONICAL_CONDITION_COMPARISON",
+      "next": "WP12 historical case dossiers like Love Money 1225 tax case, not doctrinal historical chronology."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_INTEGRATION_REVIEW_NOT_DOMAIN_RESULT",
+      "next": "No digital identity implementation."
+    },
+    {
+      "lane": 11,
+      "status": "ADVANCED_METHOD_BOUNDARY_ONLY",
+      "next": "No material or energy test."
+    },
+    {
+      "lane": 12,
+      "status": "ADVANCED_METHOD_BOUNDARY_ONLY",
+      "next": "Scientific cosmology independently sourced; no identity with religious arithmetic."
+    }
+  ],
+  "limits": "Selected canonical language and structural graph observation; no mathematical universal causal law, science or supernatural inference, no normalized edition or canon change."
+}
