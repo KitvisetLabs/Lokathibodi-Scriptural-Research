@@ -154,3 +154,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r61_coarising_mutual_support_scope.py
       - name: Verify R62 decisive support mode grid
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r62_decisive_support_three_mode_grid.py
+      - name: Verify R63 pre post arising direction
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r63_pre_post_arising_direction.py

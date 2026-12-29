@@ -175,3 +175,5 @@
 - 2026-12-29 WP05 R61 [Co-arising/mutual/support scope](RESEARCH_METHOD/LKL_WP05_R61_COARISING_MUTUAL_SUPPORT_SCOPE.md): actual 9/3/13 and local lexical exceptions, all lanes/fixed canon.
 
 - 2026-12-29 WP05 R62 [Decisive support three-mode grid](RESEARCH_METHOD/LKL_WP05_R62_DECISIVE_SUPPORT_THREE_MODE_GRID.md): actual 7/7/9 mode counts and one textual punctuation difference, all 12 lanes/fixed canon.
+
+- 2026-12-29 WP05 R63 [Pre/post arising direction](RESEARCH_METHOD/LKL_WP05_R63_PRE_POST_ARISING_DIRECTION.md): three each local reversed category pairs and explicit time-qualified exception, all lanes and fixed canon.
