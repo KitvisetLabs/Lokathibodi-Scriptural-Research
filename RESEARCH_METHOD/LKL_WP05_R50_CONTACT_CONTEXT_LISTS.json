@@ -1,0 +1,690 @@
+{
+  "primary_sources": [
+    {
+      "id": "V",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb18_root-pli-ms.json",
+      "blob": "68ab8e3ebb1f9bc7d6db7f45f6c72cd4e56ee07c",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "V",
+      "segment": "vb18:12.2",
+      "tokens": [
+        "Kabaḷīkārāhāro",
+        "phassāhāro",
+        "manosañcetanāhāro",
+        "viññāṇāhāro"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:13.2",
+      "tokens": [
+        "Cakkhusamphasso",
+        "sotasamphasso",
+        "ghānasamphasso",
+        "jivhāsamphasso",
+        "kāyasamphasso",
+        "manodhātusamphasso",
+        "manoviññāṇadhātusamphasso"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:14.2",
+      "tokens": [
+        "Cakkhusamphassajā vedanā",
+        "sotasamphassajā vedanā",
+        "ghānasamphassajā vedanā",
+        "jivhāsamphassajā vedanā",
+        "kāyasamphassajā vedanā",
+        "manodhātusamphassajā vedanā",
+        "manoviññāṇadhātusamphassajā vedanā"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:15.2",
+      "tokens": [
+        "Cakkhusamphassajā saññā",
+        "sotasamphassajā saññā",
+        "ghānasamphassajā saññā",
+        "jivhāsamphassajā saññā",
+        "kāyasamphassajā saññā",
+        "manodhātusamphassajā saññā",
+        "manoviññāṇadhātusamphassajā saññā"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:16.2",
+      "tokens": [
+        "Cakkhusamphassajā cetanā",
+        "sotasamphassajā cetanā",
+        "ghānasamphassajā cetanā",
+        "jivhāsamphassajā cetanā",
+        "kāyasamphassajā cetanā",
+        "manodhātusamphassajā cetanā",
+        "manoviññāṇadhātusamphassajā cetanā"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:17.2",
+      "tokens": [
+        "Cakkhuviññāṇaṁ",
+        "sotaviññāṇaṁ",
+        "ghānaviññāṇaṁ",
+        "jivhāviññāṇaṁ",
+        "kāyaviññāṇaṁ",
+        "manodhātu",
+        "manoviññāṇadhātu"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:26.2",
+      "tokens": [
+        "Kabaḷīkārāhāro",
+        "phassāhāro",
+        "manosañcetanāhāro",
+        "viññāṇāhāro"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:27.2",
+      "tokens": [
+        "Cakkhusamphasso sotasamphasso",
+        "ghānasamphasso",
+        "jivhāsamphasso",
+        "kāyasamphasso",
+        "manodhātusamphasso",
+        "manoviññāṇadhātusamphasso"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:28.2",
+      "tokens": [
+        "Cakkhusamphassajā vedanā",
+        "sotasamphassajā vedanā",
+        "ghānasamphassajā vedanā",
+        "jivhāsamphassajā vedanā",
+        "kāyasamphassajā vedanā",
+        "manodhātusamphassajā vedanā",
+        "manoviññāṇadhātusamphassajā vedanā"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:29.2",
+      "tokens": [
+        "Cakkhusamphassajā saññā",
+        "sotasamphassajā saññā",
+        "ghānasamphassajā saññā",
+        "jivhāsamphassajā saññā",
+        "kāyasamphassajā saññā",
+        "manodhātusamphassajā saññā",
+        "manoviññāṇadhātusamphassajā saññā"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:30.2",
+      "tokens": [
+        "Cakkhusamphassajā cetanā",
+        "sotasamphassajā cetanā",
+        "ghānasamphassajā cetanā",
+        "jivhāsamphassajā cetanā",
+        "kāyasamphassajā cetanā",
+        "manodhātusamphassajā cetanā",
+        "manoviññāṇadhātusamphassajā cetanā"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:31.2",
+      "tokens": [
+        "Cakkhuviññāṇaṁ",
+        "sotaviññāṇaṁ",
+        "ghānaviññāṇaṁ",
+        "jivhāviññāṇaṁ",
+        "kāyaviññāṇaṁ",
+        "manodhātu",
+        "manoviññāṇadhātu"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:43.2",
+      "tokens": [
+        "Phassāhāro",
+        "manosañcetanāhāro",
+        "viññāṇāhāro"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:44.2",
+      "tokens": [
+        "Cakkhusamphasso",
+        "sotasamphasso",
+        "manodhātusamphasso",
+        "manoviññāṇadhātusamphasso"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:54.2",
+      "tokens": [
+        "Phassāhāro",
+        "manosañcetanāhāro",
+        "viññāṇāhāro"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:55.2",
+      "tokens": [
+        "Manoviññāṇadhātusamphasso"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:67.2",
+      "tokens": [
+        "Phassāhāro",
+        "manosañcetanāhāro",
+        "viññāṇāhāro"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:68.2",
+      "tokens": [
+        "Manoviññāṇadhātusamphasso"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:45.5",
+      "tokens": [
+        "Cakkhuviññāṇaṁ",
+        "sotaviññāṇaṁ",
+        "manodhātu",
+        "manoviññāṇadhātu"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:56.5",
+      "tokens": [
+        "Manoviññāṇadhātu"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:69.5",
+      "tokens": [
+        "Manoviññāṇadhātu"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:45.1",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:45.2",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:45.3",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:56.1",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:56.2",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:56.3",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:69.1",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:69.2",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "V",
+      "segment": "vb18:69.3",
+      "tokens": [
+        "…pe…"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/565a637322833aafff51cec1ce4aad1c4a153b19/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57",
+      "anchor": "ภพภูมิ 31 ภพ"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/565a637322833aafff51cec1ce4aad1c4a153b19/RESEARCH_METHOD/LKL_WP05_R02.md",
+      "blob": "f3f2e481e931fb6b696bf0f00cd9e272ab388a77",
+      "anchor": "Textual link from categories to cosmology"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/565a637322833aafff51cec1ce4aad1c4a153b19/RESEARCH_METHOD/LKL_WP05_R03.md",
+      "blob": "d988187908ebaac4a585a23ca24d22739e6e8bfe",
+      "anchor": "not a fourth spatial realm"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/565a637322833aafff51cec1ce4aad1c4a153b19/RESEARCH_METHOD/LKL_WP05_R40_FACULTY_YAMAKA.md",
+      "blob": "83311e621a5701483e7f3a792c8396fec0079626",
+      "anchor": "22 ordered labels"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B6",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/14116d4abac7dfa1e06be02826e1175279a7652e/research/LM-HIST-REL-R49.md",
+      "blob": "40d913f1ac5b923bc16d5a794e143cf9f672024a",
+      "anchor": "same second indiction"
+    },
+    {
+      "id": "B7",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/8303068d258323e510c711dcfd068b84fdd349f5/RESEARCH_METHOD/LKL_WP05_R49_FACULTY_ROOT_SCOPE.md",
+      "blob": "8facb64e16f0f29d7745d798e40a7aa930584a0a",
+      "anchor": "not all 60"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "analysis": "Book II textual realm atlas now distinguishes nutriment/contact/mind, not physical claims."
+    },
+    {
+      "base": "B2",
+      "analysis": "R02 selected 12 checks expanded to actual complete list memberships; ellipses not filled."
+    },
+    {
+      "base": "B3",
+      "analysis": "Arupa/apariyapanna exact same selected lists, not same spatial context or identity."
+    },
+    {
+      "base": "B4",
+      "analysis": "R40 complete list/order checks used with actual punctuation exception and context boundary."
+    },
+    {
+      "base": "B5",
+      "analysis": "Feeling/perception/intention terms distinct despite same count; not neuroscience or actual mind profile."
+    },
+    {
+      "base": "B6",
+      "analysis": "Petra receipt second indiction repeated in separate docs; same label or count does not prove same event."
+    },
+    {
+      "base": "B7",
+      "analysis": "R49 contextual root/faculty list approach extended to nutriment, contact and mind; nine abbreviated feeling/perception/intention clauses left open."
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "Book I humor: a character mistakes applause for truth; show correction without humiliation.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "Thai/PTS variants of eight names and Vb17 definitions.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "Preserve Abhidhamma→cosmology→society→religion; no physical equivalence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "Independent historical and physical evidence only.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "No sentience or personality inference from the categories.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "Distinguish neutral feeling, equanimity and response; independent clinical evidence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary consent and no profile.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 8,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Book III contextual power claims, alternative causes and sources.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 9,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "LM R40 date/account direction before interpretation.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Book IV symbolic ceiling, non-domination.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent building materials/structure evidence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 12,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "Realm accounts remain literary/doctrinal, not physical measurements.; LM027 excluded as default evidence in this lane."
+    }
+  ],
+  "lists": [
+    {
+      "segment": "vb18:12.2",
+      "count": 4,
+      "labels": [
+        "Kabaḷīkārāhāro",
+        "phassāhāro",
+        "manosañcetanāhāro",
+        "viññāṇāhāro"
+      ],
+      "raw": "Kabaḷīkārāhāro, phassāhāro, manosañcetanāhāro, viññāṇāhāro"
+    },
+    {
+      "segment": "vb18:13.2",
+      "count": 7,
+      "labels": [
+        "Cakkhusamphasso",
+        "sotasamphasso",
+        "ghānasamphasso",
+        "jivhāsamphasso",
+        "kāyasamphasso",
+        "manodhātusamphasso",
+        "manoviññāṇadhātusamphasso"
+      ],
+      "raw": "Cakkhusamphasso, sotasamphasso, ghānasamphasso, jivhāsamphasso, kāyasamphasso, manodhātusamphasso, manoviññāṇadhātusamphasso"
+    },
+    {
+      "segment": "vb18:14.2",
+      "count": 7,
+      "labels": [
+        "Cakkhusamphassajā vedanā",
+        "sotasamphassajā vedanā",
+        "ghānasamphassajā vedanā",
+        "jivhāsamphassajā vedanā",
+        "kāyasamphassajā vedanā",
+        "manodhātusamphassajā vedanā",
+        "manoviññāṇadhātusamphassajā vedanā"
+      ],
+      "raw": "Cakkhusamphassajā vedanā, sotasamphassajā vedanā, ghānasamphassajā vedanā, jivhāsamphassajā vedanā, kāyasamphassajā vedanā, manodhātusamphassajā vedanā, manoviññāṇadhātusamphassajā vedanā"
+    },
+    {
+      "segment": "vb18:15.2",
+      "count": 7,
+      "labels": [
+        "Cakkhusamphassajā saññā",
+        "sotasamphassajā saññā",
+        "ghānasamphassajā saññā",
+        "jivhāsamphassajā saññā",
+        "kāyasamphassajā saññā",
+        "manodhātusamphassajā saññā",
+        "manoviññāṇadhātusamphassajā saññā"
+      ],
+      "raw": "Cakkhusamphassajā saññā, sotasamphassajā saññā, ghānasamphassajā saññā, jivhāsamphassajā saññā, kāyasamphassajā saññā, manodhātusamphassajā saññā, manoviññāṇadhātusamphassajā saññā"
+    },
+    {
+      "segment": "vb18:16.2",
+      "count": 7,
+      "labels": [
+        "Cakkhusamphassajā cetanā",
+        "sotasamphassajā cetanā",
+        "ghānasamphassajā cetanā",
+        "jivhāsamphassajā cetanā",
+        "kāyasamphassajā cetanā",
+        "manodhātusamphassajā cetanā",
+        "manoviññāṇadhātusamphassajā cetanā"
+      ],
+      "raw": "Cakkhusamphassajā cetanā, sotasamphassajā cetanā, ghānasamphassajā cetanā, jivhāsamphassajā cetanā, kāyasamphassajā cetanā, manodhātusamphassajā cetanā, manoviññāṇadhātusamphassajā cetanā"
+    },
+    {
+      "segment": "vb18:17.2",
+      "count": 7,
+      "labels": [
+        "Cakkhuviññāṇaṁ",
+        "sotaviññāṇaṁ",
+        "ghānaviññāṇaṁ",
+        "jivhāviññāṇaṁ",
+        "kāyaviññāṇaṁ",
+        "manodhātu",
+        "manoviññāṇadhātu"
+      ],
+      "raw": "Cakkhuviññāṇaṁ, sotaviññāṇaṁ, ghānaviññāṇaṁ, jivhāviññāṇaṁ, kāyaviññāṇaṁ, manodhātu, manoviññāṇadhātu"
+    },
+    {
+      "segment": "vb18:26.2",
+      "count": 4,
+      "labels": [
+        "Kabaḷīkārāhāro",
+        "phassāhāro",
+        "manosañcetanāhāro",
+        "viññāṇāhāro"
+      ],
+      "raw": "Kabaḷīkārāhāro, phassāhāro, manosañcetanāhāro, viññāṇāhāro"
+    },
+    {
+      "segment": "vb18:27.2",
+      "count": 7,
+      "labels": [
+        "Cakkhusamphasso",
+        "sotasamphasso",
+        "ghānasamphasso",
+        "jivhāsamphasso",
+        "kāyasamphasso",
+        "manodhātusamphasso",
+        "manoviññāṇadhātusamphasso"
+      ],
+      "raw": "Cakkhusamphasso sotasamphasso, ghānasamphasso, jivhāsamphasso, kāyasamphasso, manodhātusamphasso, manoviññāṇadhātusamphasso"
+    },
+    {
+      "segment": "vb18:28.2",
+      "count": 7,
+      "labels": [
+        "Cakkhusamphassajā vedanā",
+        "sotasamphassajā vedanā",
+        "ghānasamphassajā vedanā",
+        "jivhāsamphassajā vedanā",
+        "kāyasamphassajā vedanā",
+        "manodhātusamphassajā vedanā",
+        "manoviññāṇadhātusamphassajā vedanā"
+      ],
+      "raw": "Cakkhusamphassajā vedanā, sotasamphassajā vedanā, ghānasamphassajā vedanā, jivhāsamphassajā vedanā, kāyasamphassajā vedanā, manodhātusamphassajā vedanā, manoviññāṇadhātusamphassajā vedanā"
+    },
+    {
+      "segment": "vb18:29.2",
+      "count": 7,
+      "labels": [
+        "Cakkhusamphassajā saññā",
+        "sotasamphassajā saññā",
+        "ghānasamphassajā saññā",
+        "jivhāsamphassajā saññā",
+        "kāyasamphassajā saññā",
+        "manodhātusamphassajā saññā",
+        "manoviññāṇadhātusamphassajā saññā"
+      ],
+      "raw": "Cakkhusamphassajā saññā, sotasamphassajā saññā, ghānasamphassajā saññā, jivhāsamphassajā saññā, kāyasamphassajā saññā, manodhātusamphassajā saññā, manoviññāṇadhātusamphassajā saññā"
+    },
+    {
+      "segment": "vb18:30.2",
+      "count": 7,
+      "labels": [
+        "Cakkhusamphassajā cetanā",
+        "sotasamphassajā cetanā",
+        "ghānasamphassajā cetanā",
+        "jivhāsamphassajā cetanā",
+        "kāyasamphassajā cetanā",
+        "manodhātusamphassajā cetanā",
+        "manoviññāṇadhātusamphassajā cetanā"
+      ],
+      "raw": "Cakkhusamphassajā cetanā, sotasamphassajā cetanā, ghānasamphassajā cetanā, jivhāsamphassajā cetanā, kāyasamphassajā cetanā, manodhātusamphassajā cetanā, manoviññāṇadhātusamphassajā cetanā"
+    },
+    {
+      "segment": "vb18:31.2",
+      "count": 7,
+      "labels": [
+        "Cakkhuviññāṇaṁ",
+        "sotaviññāṇaṁ",
+        "ghānaviññāṇaṁ",
+        "jivhāviññāṇaṁ",
+        "kāyaviññāṇaṁ",
+        "manodhātu",
+        "manoviññāṇadhātu"
+      ],
+      "raw": "Cakkhuviññāṇaṁ, sotaviññāṇaṁ, ghānaviññāṇaṁ, jivhāviññāṇaṁ, kāyaviññāṇaṁ, manodhātu, manoviññāṇadhātu"
+    },
+    {
+      "segment": "vb18:43.2",
+      "count": 3,
+      "labels": [
+        "Phassāhāro",
+        "manosañcetanāhāro",
+        "viññāṇāhāro"
+      ],
+      "raw": "Phassāhāro, manosañcetanāhāro, viññāṇāhāro"
+    },
+    {
+      "segment": "vb18:44.2",
+      "count": 4,
+      "labels": [
+        "Cakkhusamphasso",
+        "sotasamphasso",
+        "manodhātusamphasso",
+        "manoviññāṇadhātusamphasso"
+      ],
+      "raw": "Cakkhusamphasso, sotasamphasso, manodhātusamphasso, manoviññāṇadhātusamphasso"
+    },
+    {
+      "segment": "vb18:54.2",
+      "count": 3,
+      "labels": [
+        "Phassāhāro",
+        "manosañcetanāhāro",
+        "viññāṇāhāro"
+      ],
+      "raw": "Phassāhāro, manosañcetanāhāro, viññāṇāhāro"
+    },
+    {
+      "segment": "vb18:55.2",
+      "count": 1,
+      "labels": [
+        "Manoviññāṇadhātusamphasso"
+      ],
+      "raw": "Manoviññāṇadhātusamphasso"
+    },
+    {
+      "segment": "vb18:67.2",
+      "count": 3,
+      "labels": [
+        "Phassāhāro",
+        "manosañcetanāhāro",
+        "viññāṇāhāro"
+      ],
+      "raw": "Phassāhāro, manosañcetanāhāro, viññāṇāhāro"
+    },
+    {
+      "segment": "vb18:68.2",
+      "count": 1,
+      "labels": [
+        "Manoviññāṇadhātusamphasso"
+      ],
+      "raw": "Manoviññāṇadhātusamphasso"
+    },
+    {
+      "segment": "vb18:45.5",
+      "count": 4,
+      "labels": [
+        "Cakkhuviññāṇaṁ",
+        "sotaviññāṇaṁ",
+        "manodhātu",
+        "manoviññāṇadhātu"
+      ],
+      "raw": "Cakkhuviññāṇaṁ, sotaviññāṇaṁ, manodhātu, manoviññāṇadhātu"
+    },
+    {
+      "segment": "vb18:56.5",
+      "count": 1,
+      "labels": [
+        "Manoviññāṇadhātu"
+      ],
+      "raw": "Manoviññāṇadhātu"
+    },
+    {
+      "segment": "vb18:69.5",
+      "count": 1,
+      "labels": [
+        "Manoviññāṇadhātu"
+      ],
+      "raw": "Manoviññāṇadhātu"
+    }
+  ],
+  "limits": [
+    "No physical realm or personal mind inference",
+    "Do not fill abbreviated source",
+    "Punctuation normalization explicitly one clause only",
+    "LM027 held"
+  ]
+}

@@ -149,3 +149,5 @@
 - 2026-12-29 WP05 R48 [Vb18 12-axis realm/context matrix](RESEARCH_METHOD/LKL_WP05_R48_REALM_CONTEXT_MATRIX.md): five summary vectors, actual arising exceptions and source limits, all twelve lanes and canon fixed.
 
 - 2026-12-29 WP05 R49 [Faculty and root contextual list checks](RESEARCH_METHOD/LKL_WP05_R49_FACULTY_ROOT_SCOPE.md): 22/14/11/12 actual complete lists, contextual root slots, ellipses held; all twelve lanes and canon unchanged.
+
+- 2026-12-29 WP05 R50 [Complete contact/nutriment context lists](RESEARCH_METHOD/LKL_WP05_R50_CONTACT_CONTEXT_LISTS.md): 21 full lists, nine abbreviation markers, one explicit punctuation variant, twelve lanes and canon unchanged.
