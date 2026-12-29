@@ -87,3 +87,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - [WP05 R15](RESEARCH_METHOD/LKL_WP05_R15_ANALYSIS.md): Vb15 four analytic knowledges and actual Love Money historical case, doctrine and empirical source distinctions.
 
 - [WP05 R16](RESEARCH_METHOD/LKL_WP05_R16_FACTORS.md): Vb10 seven factors and three textual counterexamples, linked to actual method and historical source data.
+
+- [WP05 R17](RESEARCH_METHOD/LKL_WP05_R17_TRAINING.md): Vb14 five trainings and three actual category counterexamples, ethical source separation and noncanonical craft note.

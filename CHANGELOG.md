@@ -83,3 +83,5 @@
 - 2026-12-29 WP05 R15: Vb15 contextual categories applied to actual historical oath/receipt source, independent evidence boundaries and pinned cross-repo handoff.
 
 - 2026-12-29 WP05 R16: Vb10 actual factor/association distinctions and historical cross-corpus method; noncanonical craft note, verifier added.
+
+- 2026-12-29 WP05 R17: Vb14 ethical training/volition conditions, actual corpus review, noncanonical craft and source verifier.

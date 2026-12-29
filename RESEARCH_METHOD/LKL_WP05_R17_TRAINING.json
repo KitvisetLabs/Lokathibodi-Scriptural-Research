@@ -1,0 +1,254 @@
+{
+  "packet": "LKL-WP05-R17",
+  "input": "2bb599fa488ae40786f94a6cb5f6c956a4b29dbc",
+  "primary": {
+    "id": "VB14",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb14_root-pli-ms.json",
+    "blob": "cb33945c63e32de938a9aa35f326d01728debc98",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md covers supported translations CC0; other rights separate, terms and independent paraphrase only."
+  },
+  "pinned_rows": [
+    {
+      "segment": "vb14:1.2",
+      "tokens": [
+        "pāṇātipātā",
+        "adinnādānā",
+        "kāmesumicchācārā",
+        "musāvādā",
+        "surāmerayamajjapamādaṭṭhānā"
+      ]
+    },
+    {
+      "segment": "vb14:2.2",
+      "tokens": [
+        "virati",
+        "veramaṇī",
+        "akiriyā",
+        "anajjhāpatti",
+        "ñāṇasampayuttaṁ"
+      ]
+    },
+    {
+      "segment": "vb14:3.2",
+      "tokens": [
+        "cetanā",
+        "sañcetanā"
+      ]
+    },
+    {
+      "segment": "vb14:4.2",
+      "tokens": [
+        "phasso",
+        "avikkhepo"
+      ]
+    },
+    {
+      "segment": "vb14:5.8",
+      "tokens": [
+        "upekkhāsahagataṁ",
+        "ñāṇavippayuttaṁ",
+        "sasaṅkhārena"
+      ]
+    },
+    {
+      "segment": "vb14:27.1",
+      "tokens": [
+        "Kusalāyeva"
+      ]
+    },
+    {
+      "segment": "vb14:28.1",
+      "tokens": [
+        "sukhāya vedanāya",
+        "adukkhamasukhāya"
+      ]
+    },
+    {
+      "segment": "vb14:49.1",
+      "tokens": [
+        "Na hetū",
+        "hetusampayuttā"
+      ]
+    },
+    {
+      "segment": "vb14:53.1",
+      "tokens": [
+        "no cittā",
+        "cetasikā",
+        "cittasampayuttā"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R16_FACTORS.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/2bb599fa488ae40786f94a6cb5f6c956a4b29dbc/RESEARCH_METHOD/LKL_WP05_R16_FACTORS.md",
+      "blob": "64fc2d5cb623907f8fe22ffa2483b0557c95258a",
+      "anchor": "Three actual distinctions"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R10_METHOD.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/2bb599fa488ae40786f94a6cb5f6c956a4b29dbc/RESEARCH_METHOD/LKL_WP05_R10_METHOD.md",
+      "blob": "9cfc59a643609d23a68a4a557459cd534cb6dbcb",
+      "anchor": "examining reverse questions"
+    },
+    {
+      "id": "B3",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/2bb599fa488ae40786f94a6cb5f6c956a4b29dbc/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "ให้พื้นที่แก่ความเห็นต่าง"
+    },
+    {
+      "id": "B4",
+      "path": "MASTER_RESEARCH_PLAN.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/2bb599fa488ae40786f94a6cb5f6c956a4b29dbc/MASTER_RESEARCH_PLAN.md",
+      "blob": "8844a4583a9b8d552a707c3d53b78abcdd86d1c7",
+      "anchor": "Peace must never be used"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/2bb599fa488ae40786f94a6cb5f6c956a4b29dbc/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "avoid unsupported claims about real people"
+    },
+    {
+      "id": "B6",
+      "path": "research/LM-HIST-REL-R17.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/3bba94756e49c515bea55b5e8f266547684a14c0/research/LM-HIST-REL-R17.md",
+      "blob": "0d696c9d6f10cabb99f8162e0861ab9265ded22d",
+      "anchor": "**Revision to R16:**"
+    }
+  ],
+  "cases": [
+    {
+      "id": "A1",
+      "base": "B1",
+      "locator": "vb14:28.1",
+      "case": "Training classifications may involve pleasant or neutral feeling; R16 already preserved such factor distinctions.",
+      "action": "Reject equation of ethical restraint and feeling pleasure.",
+      "result": "Primary category counterexample."
+    },
+    {
+      "id": "A2",
+      "base": "B2",
+      "locator": "vb14:2.2; 3.2; 4.2",
+      "case": "Text gives abstention, volition, and associated dhamma descriptions.",
+      "action": "Separate stated rule, intent as attributed in text, and verifiable conduct; never infer an actor's mind.",
+      "result": "Three direct different descriptions, not identical evidence classes."
+    },
+    {
+      "id": "A3",
+      "base": "B3",
+      "locator": "vb14:1.2; 5.8",
+      "case": "Book III symbolism of manipulation and religion remains fiction; text itself permits different awareness conditions in wholesome restraint.",
+      "action": "No labels of good/bad people; avoid inferring intention from performance or pleasure.",
+      "result": "Literary guardrail."
+    },
+    {
+      "id": "A4",
+      "base": "B4",
+      "locator": "vb14:49.1; 53.1",
+      "case": "Five trainings are analyzed as associated with roots, and mental factors not citta itself, not roots.",
+      "action": "Do not equate ethical norm with political/mental control; respect dissent.",
+      "result": "Category counterexample, no coercive implementation."
+    },
+    {
+      "id": "A5",
+      "base": "B5",
+      "locator": "vb14:1.2 musāvādā",
+      "case": "Abstention from false speech doctrinal analogue for documenting uncertainty.",
+      "action": "Distinguish unverified claim from deliberate lie; correction not accusation.",
+      "result": "Evidence class, non-harm."
+    },
+    {
+      "id": "A6",
+      "base": "B6",
+      "locator": "vb14:3.2; 4.2",
+      "case": "LM R17 counterpart describes intent and named amounts, not bank receipt; R16 updated without claiming settlement.",
+      "action": "Separate quoted intention, claim, independent records, actual outcome; preserve contradictory dates.",
+      "result": "Actual cross-corpus revision not inner-state proof."
+    }
+  ],
+  "negative_cases": [
+    {
+      "segment": "vb14:5.8",
+      "reject": "All wholesome restraint necessarily knowledge-associated."
+    },
+    {
+      "segment": "vb14:28.1",
+      "reject": "All wholesome restraint necessarily pleasant."
+    },
+    {
+      "segment": "vb14:49.1;53.1",
+      "reject": "Training factors are themselves roots or citta."
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_ETHICAL_CATEGORY_AND_COUNTEREXAMPLES",
+      "next": "Test humane satire with independent readers."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_ETHICAL_CATEGORY_AND_COUNTEREXAMPLES",
+      "next": "Compare Vb14 Thai/PTS, especially training definitions."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_ETHICAL_CATEGORY_AND_COUNTEREXAMPLES",
+      "next": "Abhidhamma→cosmology→society→religion sequence, independent evidence."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_ETHICAL_CATEGORY_AND_COUNTEREXAMPLES",
+      "next": "Separate behavior from mind inference."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Do not assign AI intention, ethics or consciousness from output."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_ETHICAL_CATEGORY_AND_COUNTEREXAMPLES",
+      "next": "Clinical or psychological evidence independent."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Consented cultural sources, no group labels."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_ETHICAL_CATEGORY_AND_COUNTEREXAMPLES",
+      "next": "Study non-harm, due process and actual institutions."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_ETHICAL_CATEGORY_AND_COUNTEREXAMPLES",
+      "next": "Follow LM R17 acceptance/payment record."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Provenance, privacy; no intent profiling."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Independent material/energy evidence."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_NOT_DOMAIN_RESULT",
+      "next": "Independent science; no doctrinal physical proof."
+    }
+  ],
+  "limits": "Normative doctrine and analytical factors are not moral-scoring algorithm, legal authority, physical mechanism or inner-state evidence. Five books/94 unchanged."
+}

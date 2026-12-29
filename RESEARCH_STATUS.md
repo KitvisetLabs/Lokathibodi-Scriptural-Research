@@ -98,3 +98,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R16 — factors and association
 [Packet](RESEARCH_METHOD/LKL_WP05_R16_FACTORS.md) · [register](RESEARCH_METHOD/LKL_WP05_R16_FACTORS.json). 25 exact terms, six base anchors, seven method links, three textual counterexamples; all 12 lanes, canon unchanged.
+
+## WP05 R17 — restraint and volition
+[Packet](RESEARCH_METHOD/LKL_WP05_R17_TRAINING.md) · [register](RESEARCH_METHOD/LKL_WP05_R17_TRAINING.json). 25 exact terms, six existing anchors and six cases including pinned Love Money R17, three actual categorical counterexamples; twelve lanes, unchanged canon.
