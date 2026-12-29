@@ -1,0 +1,442 @@
+{
+  "primary_sources": [
+    {
+      "id": "T1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.125_root-pli-ms.json",
+      "blob": "356c32af68bacdc474a154127e854d377ea198af",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.126_root-pli-ms.json",
+      "blob": "47f4d8daf3d3c6f07d0c568e37f98703bb297b51",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T3",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/sn/sn46/sn46.54_root-pli-ms.json",
+      "blob": "42fe31a92899803864dd56ee933d3e15b30cf810",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T4",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "blob": "4462b2fa96dc3f9805bbdf5a55fe28fe72eff1db",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "T1",
+      "segment": "an4.125:1.3",
+      "tokens": [
+        "appamāṇena",
+        "averena",
+        "abyāpajjena"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an4.125:2.3",
+      "tokens": [
+        "appamāṇena",
+        "averena",
+        "abyāpajjena"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an4.126:1.3",
+      "tokens": [
+        "appamāṇena",
+        "averena",
+        "abyāpajjena"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an4.126:2.3",
+      "tokens": [
+        "appamāṇena",
+        "averena",
+        "abyāpajjena"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an4.125:1.4",
+      "tokens": [
+        "tadassādeti",
+        "nikāmeti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an4.125:2.4",
+      "tokens": [
+        "tadassādeti",
+        "nikāmeti"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an4.125:1.5",
+      "tokens": [
+        "aparihīno",
+        "brahmakāyikānaṁ"
+      ]
+    },
+    {
+      "source": "T1",
+      "segment": "an4.125:2.5",
+      "tokens": [
+        "aparihīno",
+        "ābhassarānaṁ"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an4.126:1.4",
+      "tokens": [
+        "rūpagataṁ",
+        "vedanāgataṁ",
+        "saññāgataṁ",
+        "saṅkhāragataṁ",
+        "viññāṇagataṁ",
+        "aniccato",
+        "anattato"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an4.126:2.4",
+      "tokens": [
+        "rūpagataṁ",
+        "vedanāgataṁ",
+        "saññāgataṁ",
+        "saṅkhāragataṁ",
+        "viññāṇagataṁ",
+        "aniccato",
+        "anattato"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an4.126:1.5",
+      "tokens": [
+        "suddhāvāsānaṁ"
+      ]
+    },
+    {
+      "source": "T2",
+      "segment": "an4.126:2.5",
+      "tokens": [
+        "suddhāvāsānaṁ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:3.2",
+      "tokens": [
+        "appamāṇena",
+        "averena",
+        "abyāpajjena"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:3.3",
+      "tokens": [
+        "appamāṇena",
+        "averena",
+        "abyāpajjena"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:3.4",
+      "tokens": [
+        "appamāṇena",
+        "averena",
+        "abyāpajjena"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:3.5",
+      "tokens": [
+        "appamāṇena",
+        "averena",
+        "abyāpajjena"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:5.1",
+      "tokens": [
+        "neva abhinandiṁsu nappaṭikkosiṁsu"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:5.3",
+      "tokens": [
+        "atthaṁ ājānissāmā"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:12.3",
+      "tokens": [
+        "vivekanissitaṁ",
+        "virāganissitaṁ",
+        "nirodhanissitaṁ",
+        "vossaggapariṇāmiṁ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:13.3",
+      "tokens": [
+        "vivekanissitaṁ",
+        "virāganissitaṁ",
+        "nirodhanissitaṁ",
+        "vossaggapariṇāmiṁ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:14.3",
+      "tokens": [
+        "vivekanissitaṁ",
+        "virāganissitaṁ",
+        "nirodhanissitaṁ",
+        "vossaggapariṇāmiṁ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:15.3",
+      "tokens": [
+        "vivekanissitaṁ",
+        "virāganissitaṁ",
+        "nirodhanissitaṁ",
+        "vossaggapariṇāmiṁ"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:12.9",
+      "tokens": [
+        "Subhaparamāhaṁ",
+        "uttarivimuttiṁ appaṭivijjhato"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:13.7",
+      "tokens": [
+        "Ākāsānañcāyatanaparamāhaṁ",
+        "uttarivimuttiṁ appaṭivijjhato"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:14.7",
+      "tokens": [
+        "Viññāṇañcāyatanaparamāhaṁ",
+        "uttarivimuttiṁ appaṭivijjhato"
+      ]
+    },
+    {
+      "source": "T3",
+      "segment": "sn46.54:15.10",
+      "tokens": [
+        "Ākiñcaññāyatanaparamāhaṁ",
+        "uttarivimuttiṁ appaṭivijjhato"
+      ]
+    },
+    {
+      "source": "T4",
+      "segment": "vb13:1.3",
+      "tokens": [
+        "appamāṇena",
+        "averena",
+        "abyāpajjena"
+      ]
+    },
+    {
+      "source": "T4",
+      "segment": "vb13:1.5",
+      "tokens": [
+        "appamāṇena",
+        "averena",
+        "abyāpajjena"
+      ]
+    },
+    {
+      "source": "T4",
+      "segment": "vb13:1.7",
+      "tokens": [
+        "appamāṇena",
+        "averena",
+        "abyāpajjena"
+      ]
+    },
+    {
+      "source": "T4",
+      "segment": "vb13:1.9",
+      "tokens": [
+        "appamāṇena",
+        "averena",
+        "abyāpajjena"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการตัดวงจร"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "แยกตัวละคร/สัญลักษณ์ออกจากข้อกล่าวหาในโลกจริง"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/LKL_WP05_R39_ATHAN_CROSSWALK.md",
+      "blob": "e462a9d68b81b7da10179c59b711c1865520b132",
+      "anchor": "Peace is first priority"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "Equanimity is not indifference"
+    },
+    {
+      "id": "B6",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/016cb705e9a6cc90b699783c19bb52784460fc82/research/LM-VISUAL-R41.md",
+      "blob": "2810ebf3f065550ecc2d093b50979a276eb86dca",
+      "anchor": "LM-010"
+    },
+    {
+      "id": "B7",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6f82b7a92a0516d6043941a2a6f2a2196e14f782/research/LM-HIST-REL-R42.md",
+      "blob": "8871b6c6ee97f6540f2698d19f369acee08fd675",
+      "anchor": "Do not silently revise source"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "analysis": "Book IV formula cannot infer one universal narrative outcome from similarly worded practice; textual conditional contexts differ."
+    },
+    {
+      "base": "B2",
+      "analysis": "SN46.54 dialogue reports comparable language from other wanderers. Inquiry precedes assent/rejection; do not project textual contest onto living groups."
+    },
+    {
+      "base": "B3",
+      "analysis": "Peace-first framing: investigate conditions and avoid coercive classification."
+    },
+    {
+      "base": "B4",
+      "analysis": "Same verbal formula not same surrounding evidence; AN realm descriptions remain doctrinal, not physical observations."
+    },
+    {
+      "base": "B5",
+      "analysis": "Equanimity/mindfulness is not passivity; ask four method questions before asserting a conclusion."
+    },
+    {
+      "base": "B6",
+      "analysis": "LM visual circles as owner graphic; no necessary causal ladder, avoid treating names as same process."
+    },
+    {
+      "base": "B7",
+      "analysis": "LM granary same arithmetic may depend on restored figures and source scope; local evidence and alternate reading determine interpretation. No claimed Buddhist connection."
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_BRAHMAVIHARA_DISTINCTION_VISUAL_SCOPE",
+      "next": "Book I humor: a character mistakes applause for truth; show correction without humiliation."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_BRAHMAVIHARA_DISTINCTION_VISUAL_SCOPE",
+      "next": "Thai/PTS variants of eight names and Vb17 definitions."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_BRAHMAVIHARA_DISTINCTION_VISUAL_SCOPE",
+      "next": "Preserve Abhidhamma→cosmology→society→religion; no physical equivalence."
+    },
+    {
+      "lane": 4,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent historical and physical evidence only."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No sentience or personality inference from the categories."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_BRAHMAVIHARA_DISTINCTION_VISUAL_SCOPE",
+      "next": "Distinguish neutral feeling, equanimity and response; independent clinical evidence."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary consent and no profile."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_BRAHMAVIHARA_DISTINCTION_VISUAL_SCOPE",
+      "next": "Book III contextual power claims, alternative causes and sources."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_BRAHMAVIHARA_DISTINCTION_VISUAL_SCOPE",
+      "next": "LM R40 date/account direction before interpretation."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_BRAHMAVIHARA_DISTINCTION_VISUAL_SCOPE",
+      "next": "Book IV symbolic ceiling, non-domination."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent building materials/structure evidence."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Realm accounts remain literary/doctrinal, not physical measurements."
+    }
+  ],
+  "canon": "5 books/94 chapters unchanged",
+  "limits": [
+    "No person profiling or religious ranking",
+    "No physical realm or mental state validation",
+    "No causal link to LM"
+  ]
+}

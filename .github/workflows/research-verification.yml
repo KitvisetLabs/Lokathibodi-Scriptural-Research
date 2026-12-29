@@ -114,3 +114,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r41_worldly_conditions.py
       - name: Verify R42 visual and Brahmavihara analogies
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r42_visual_brahmavihara.py
+      - name: Verify R43 Brahmavihara context differences
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r43_brahmavihara_context.py

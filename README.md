@@ -139,3 +139,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R41 [Worldly events versus response](RESEARCH_METHOD/LKL_WP05_R41_WORLDLY_CONDITIONS.md): AN8.5/6 exact eight occurrences, Vb17 contextual definitions; seven corpus links, twelve lanes, no worldly outcome spiritual ranking; canon unchanged.
 
 - 2026-12-29 WP05 R42 [Visual Brahmavihāra scope](RESEARCH_METHOD/LKL_WP05_R42_VISUAL_BRAHMAVIHARA.md): Vb13 four analogies, universal non-hostility, distinct feeling classifications and LM visual locator crosswalk; canon unchanged.
+
+- 2026-12-29 WP05 R43 [Identical formula, contextual differences](RESEARCH_METHOD/LKL_WP05_R43_BRAHMAVIHARA_CONTEXT.md): AN4.125/126, SN46.54 and Vb13; seven corpus links and twelve lanes, no empirical realm or personal classification.
