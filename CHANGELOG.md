@@ -129,3 +129,5 @@
 - 2026-12-29 WP05 R38: [Dhammayamaka three classes and context scope](RESEARCH_METHOD/LKL_WP05_R38_DHAMMA_SCOPE_YAMAKA.md); 44 clauses, 47 checks, seven anchors and 12 lanes; canon unchanged.
 
 - 2026-12-29 WP05 R39: [Athan Control, sacred ceiling and KC peace-first source crosswalk](RESEARCH_METHOD/LKL_WP05_R39_ATHAN_CROSSWALK.md); 12 clauses/30 checks, seven exact public anchors and 12 lanes; canon unchanged.
+
+- 2026-12-29 WP05 R40: [Indriyayamaka faculty membership and equanimity distinction](RESEARCH_METHOD/LKL_WP05_R40_FACULTY_YAMAKA.md); 70 clauses, 122 checks, 22 ordered labels, seven anchors and 12 lanes; canon unchanged.

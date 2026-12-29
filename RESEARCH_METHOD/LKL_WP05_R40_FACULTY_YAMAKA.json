@@ -1,0 +1,758 @@
+{
+  "packet": "LKL-WP05-R40",
+  "input": "1598fa767680c18b1adde4dc10a63740b2d20611",
+  "primary_sources": [
+    {
+      "id": "TEXT1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya10/ya10.1.1_root-pli-ms.json",
+      "blob": "e3295fc6912d0ac0c946071f2af7625b9a8942b2",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "TEXT2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya10/ya10.1.2_root-pli-ms.json",
+      "blob": "2aeeaa0aee54def72f8bafcc71d06dd15fab6b00",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "TEXT3",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya10/ya10.2.1_root-pli-ms.json",
+      "blob": "4dd3caec2dca8390b3cb814892f6feaee0487c9c",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "TEXT4",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb5_root-pli-ms.json",
+      "blob": "77c4717f2bb3a5583812f817cda419577a591b59",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "TEXT1",
+      "segment": "ya10.1.1:2.1",
+      "tokens": [
+        "cakkhundriyaṁ",
+        "sotindriyaṁ",
+        "ghānindriyaṁ",
+        "jivhindriyaṁ",
+        "kāyindriyaṁ",
+        "manindriyaṁ",
+        "itthindriyaṁ",
+        "purisindriyaṁ",
+        "jīvitindriyaṁ",
+        "sukhindriyaṁ",
+        "dukkhindriyaṁ",
+        "somanassindriyaṁ",
+        "domanassindriyaṁ",
+        "upekkhindriyaṁ",
+        "saddhindriyaṁ",
+        "vīriyindriyaṁ",
+        "satindriyaṁ",
+        "samādhindriyaṁ",
+        "paññindriyaṁ",
+        "anaññātaññassāmītindriyaṁ",
+        "aññindriyaṁ",
+        "aññātāvindriyaṁ"
+      ]
+    },
+    {
+      "source": "TEXT4",
+      "segment": "vb5:1.2",
+      "tokens": [
+        "cakkhundriyaṁ",
+        "sotindriyaṁ",
+        "ghānindriyaṁ",
+        "jivhindriyaṁ",
+        "kāyindriyaṁ",
+        "manindriyaṁ",
+        "itthindriyaṁ",
+        "purisindriyaṁ",
+        "jīvitindriyaṁ",
+        "sukhindriyaṁ",
+        "dukkhindriyaṁ",
+        "somanassindriyaṁ",
+        "domanassindriyaṁ",
+        "upekkhindriyaṁ",
+        "saddhindriyaṁ",
+        "vīriyindriyaṁ",
+        "satindriyaṁ",
+        "samādhindriyaṁ",
+        "paññindriyaṁ",
+        "anaññātaññassāmītindriyaṁ",
+        "aññindriyaṁ",
+        "aññātāvindriyaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:2.1",
+      "tokens": [
+        "na cakkhundriyaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:5.1",
+      "tokens": [
+        "na sotindriyaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:12.1",
+      "tokens": [
+        "na kāyindriyaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:31.1",
+      "tokens": [
+        "na upekkhindriyaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:16.1",
+      "tokens": [
+        "? No."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:17.1",
+      "tokens": [
+        "? No."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:18.1",
+      "tokens": [
+        "? No."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:19.1",
+      "tokens": [
+        "? No."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:3.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:6.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:7.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:8.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:9.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:10.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:13.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:14.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:15.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:20.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:21.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:22.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:23.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:24.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:25.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:26.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:27.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:28.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:29.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:32.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:33.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:34.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:35.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:36.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:37.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:38.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:39.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:40.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:41.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:42.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:43.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:44.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:45.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:46.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:47.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:48.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:51.1",
+      "tokens": [
+        "ṭhapetvā",
+        "na ceva"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:54.1",
+      "tokens": [
+        "ṭhapetvā",
+        "na ceva"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:61.1",
+      "tokens": [
+        "ṭhapetvā",
+        "na ceva"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:65.1",
+      "tokens": [
+        "ṭhapetvā",
+        "na ceva"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:67.1",
+      "tokens": [
+        "ṭhapetvā",
+        "na ceva"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:69.1",
+      "tokens": [
+        "ṭhapetvā",
+        "na ceva"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:71.1",
+      "tokens": [
+        "ṭhapetvā",
+        "na ceva"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya10.1.2:84.1",
+      "tokens": [
+        "ṭhapetvā",
+        "na ceva"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:17.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:22.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:35.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:2.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:4.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:19.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:21.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:24.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:26.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:28.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:30.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:32.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:34.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya10.2.1:37.1",
+      "tokens": [
+        "no ca"
+      ]
+    },
+    {
+      "source": "TEXT4",
+      "segment": "vb5:18.2",
+      "tokens": [
+        "adukkhamasukhaṁ",
+        "vedanā"
+      ]
+    },
+    {
+      "source": "TEXT4",
+      "segment": "vb5:21.2",
+      "tokens": [
+        "sati",
+        "satibalaṁ"
+      ]
+    }
+  ],
+  "list": [
+    "cakkhundriyaṁ",
+    "sotindriyaṁ",
+    "ghānindriyaṁ",
+    "jivhindriyaṁ",
+    "kāyindriyaṁ",
+    "manindriyaṁ",
+    "itthindriyaṁ",
+    "purisindriyaṁ",
+    "jīvitindriyaṁ",
+    "sukhindriyaṁ",
+    "dukkhindriyaṁ",
+    "somanassindriyaṁ",
+    "domanassindriyaṁ",
+    "upekkhindriyaṁ",
+    "saddhindriyaṁ",
+    "vīriyindriyaṁ",
+    "satindriyaṁ",
+    "samādhindriyaṁ",
+    "paññindriyaṁ",
+    "anaññātaññassāmītindriyaṁ",
+    "aññindriyaṁ",
+    "aññātāvindriyaṁ"
+  ],
+  "ordered_match_count": 22,
+  "designation_counts": {
+    "affirmative": 36,
+    "qualified": 4,
+    "negative": 4
+  },
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/1598fa767680c18b1adde4dc10a63740b2d20611/RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.md",
+      "blob": "dce787a25510fa5ae51b5367e941dec335281f55",
+      "anchor": "identical 22 faculties"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/1598fa767680c18b1adde4dc10a63740b2d20611/RESEARCH_METHOD/LKL_WP05_R35_ELEMENT_YAMAKA.md",
+      "blob": "fd4884ac4261f9c3edf846a9e09588b8992e6ab4",
+      "anchor": "lexical/doctrinal distinctions"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/1598fa767680c18b1adde4dc10a63740b2d20611/RESEARCH_METHOD/LKL_WP05_R39_ATHAN_CROSSWALK.md",
+      "blob": "e462a9d68b81b7da10179c59b711c1865520b132",
+      "anchor": "Peace is first priority"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/1598fa767680c18b1adde4dc10a63740b2d20611/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/1598fa767680c18b1adde4dc10a63740b2d20611/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B6",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/1598fa767680c18b1adde4dc10a63740b2d20611/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B7",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/61c7fe591246971cfa57317142f4bd464a6899a2/research/LM-COMMON-CORPUS-29-R01.md",
+      "blob": "d1585ed33028946d42816b54603a10a45fb12dca",
+      "anchor": "Owner designated"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "ya10.1.1:2.1;vb5:1.2",
+      "observation": "R20 same ordered 22 labels extends to Yamaka; mind, feeling and capacity axes differ."
+    },
+    {
+      "base": "B2",
+      "locator": "ya10.1.2:2.1;5.1",
+      "observation": "R35 figurative eye/hearing excluded from faculty likewise, not proof of supernatural perception."
+    },
+    {
+      "base": "B3",
+      "locator": "ya10.1.2:31.1;32.1;vb5:18.2;21.2",
+      "observation": "Athan symbolic self-regulation: upekkhā broader than upekkhindriya; no spiritual purity metric."
+    },
+    {
+      "base": "B4",
+      "locator": "ya10.2.1:17.1–37.1",
+      "observation": "Book I literary observer distinguishes sensory modality, mental categories and nonidentity; no physiological evidence."
+    },
+    {
+      "base": "B5",
+      "locator": "ya10.1.2:16.1–19.1;65.1–71.1",
+      "observation": "Woman/man labels not identical to faculty in either direction; do not use doctrine to classify people or gender."
+    },
+    {
+      "base": "B6",
+      "locator": "ya10.2.1:2.1;4.1;17.1;19.1;22.1;24.1",
+      "observation": "Identity and co-arising vary by scope, no individual ability/moral rank."
+    },
+    {
+      "base": "B7",
+      "locator": "ya10.1.2:31.1;32.1",
+      "observation": "Common corpus routing: actual LM028/029 sources are method and hypotheses; not scientific evidence; use all 29 with rights and holds."
+    }
+  ],
+  "negative_cases": [
+    "Same 22 ordered labels not identical definitions of all contexts; four forward qualifications.",
+    "Woman/man vs corresponding faculty four negative identity answers; remainder excludes both terms, no personal gender classification or binary rank.",
+    "Equanimity broad term not equivalent to feeling faculty; reverse affirmative, no measurement of St/Pv or spiritual purity.",
+    "Eye and hearing two-way qualified, eye→life and mind affirmative but converse qualified, other pairs differ. No empirical sensory or mental mechanism."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_FACULTY_MEMBERSHIP_AND_SCOPE",
+      "next": "Book I compassionate humor from observer confusion."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_FACULTY_MEMBERSHIP_AND_SCOPE",
+      "next": "Thai/PTS 22 terms and four broad exclusions."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_FACULTY_MEMBERSHIP_AND_SCOPE",
+      "next": "Abhidhamma→cosmology→society→religion remains fixed."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_FACULTY_MEMBERSHIP_AND_SCOPE",
+      "next": "Do not conflate faculties with physical entities."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_FACULTY_MEMBERSHIP_AND_SCOPE",
+      "next": "No AI sentience or personal gender inference."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_FACULTY_MEMBERSHIP_AND_SCOPE",
+      "next": "Equanimity/neutral feeling distinct; clinical evidence independent."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary practice and oral history consent."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_FACULTY_MEMBERSHIP_AND_SCOPE",
+      "next": "No person profiling; critique claims."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_FACULTY_MEMBERSHIP_AND_SCOPE",
+      "next": "LM common map, historical evidence independently."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_FACULTY_MEMBERSHIP_AND_SCOPE",
+      "next": "No spiritual ranking or automated classification."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent measurable structures/materials."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No empirical realm claims."
+    }
+  ],
+  "limits": "Five books/94 unchanged; doctrinal terms not clinical, physiological, gender classification, spiritual ranking, AI consciousness or supernatural proof."
+}
