@@ -86,3 +86,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r27_edition_collation.py
       - name: R28 nine/ten anger categories and eight conditional links
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r28_condition_and_anger.py
+      - name: R29 observation counts and cultivation predicate distinctions
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r29_observation_scope.py

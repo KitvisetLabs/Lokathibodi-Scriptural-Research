@@ -1,0 +1,398 @@
+{
+  "packet": "LKL-WP05-R29",
+  "input": "b259ef2e4396bf2f3ea05b785f6c9ceda819ecc3",
+  "primary": {
+    "id": "VB7",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb7_root-pli-ms.json",
+    "blob": "3711d40131e84486dd40e3ee2d54077e19fa0edd",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supported translations CC0, other rights separate; short terms and original paraphrase."
+  },
+  "feeling": [
+    "vb7:12.2",
+    "vb7:13.2",
+    "vb7:14.2"
+  ],
+  "cognition": [
+    "vb7:17.2",
+    "vb7:18.2",
+    "vb7:19.2"
+  ],
+  "world": [
+    "vb7:10.3",
+    "vb7:15.8",
+    "vb7:20.8",
+    "vb7:33.3"
+  ],
+  "world_common": [
+    "vb7:10.4",
+    "vb7:15.9",
+    "vb7:20.9",
+    "vb7:33.4"
+  ],
+  "equal_definition": [
+    "vb7:5.3",
+    "vb7:8.3",
+    "vb7:28.3",
+    "vb7:31.3"
+  ],
+  "pinned_rows": [
+    {
+      "segment": "vb7:1.2",
+      "tokens": [
+        "ajjhattaṁ kāye",
+        "bahiddhā kāye",
+        "ajjhattabahiddhā kāye",
+        "ajjhattaṁ vedanāsu",
+        "ajjhattaṁ citte",
+        "ajjhattaṁ dhammesu"
+      ]
+    },
+    {
+      "segment": "vb7:12.2",
+      "tokens": [
+        "vedayāmī",
+        "sāmisaṁ",
+        "nirāmisaṁ"
+      ]
+    },
+    {
+      "segment": "vb7:13.2",
+      "tokens": [
+        "vedayatī",
+        "sāmisaṁ",
+        "nirāmisaṁ"
+      ]
+    },
+    {
+      "segment": "vb7:14.2",
+      "tokens": [
+        "sukhā vedanā",
+        "sāmisā",
+        "nirāmisā"
+      ]
+    },
+    {
+      "segment": "vb7:17.2",
+      "tokens": [
+        "me cittan",
+        "sarāgaṁ",
+        "avimuttaṁ"
+      ]
+    },
+    {
+      "segment": "vb7:18.2",
+      "tokens": [
+        "sarāgamassa cittan",
+        "sarāgaṁ",
+        "avimuttaṁ"
+      ]
+    },
+    {
+      "segment": "vb7:19.2",
+      "tokens": [
+        "sarāgaṁ cittan",
+        "sarāgaṁ",
+        "avimuttaṁ"
+      ]
+    },
+    {
+      "segment": "vb7:5.3",
+      "tokens": [
+        "paññā",
+        "dhammavicayo"
+      ]
+    },
+    {
+      "segment": "vb7:8.3",
+      "tokens": [
+        "paññā",
+        "dhammavicayo"
+      ]
+    },
+    {
+      "segment": "vb7:28.3",
+      "tokens": [
+        "paññā",
+        "dhammavicayo"
+      ]
+    },
+    {
+      "segment": "vb7:31.3",
+      "tokens": [
+        "paññā",
+        "dhammavicayo"
+      ]
+    },
+    {
+      "segment": "vb7:10.3",
+      "tokens": [
+        "kāyo loko"
+      ]
+    },
+    {
+      "segment": "vb7:15.8",
+      "tokens": [
+        "vedanā loko"
+      ]
+    },
+    {
+      "segment": "vb7:20.8",
+      "tokens": [
+        "cittaṁ loko"
+      ]
+    },
+    {
+      "segment": "vb7:33.3",
+      "tokens": [
+        "dhammā loko"
+      ]
+    },
+    {
+      "segment": "vb7:10.4",
+      "tokens": [
+        "Pañcapi upādānakkhandhā loko"
+      ]
+    },
+    {
+      "segment": "vb7:15.9",
+      "tokens": [
+        "Pañcapi upādānakkhandhā loko"
+      ]
+    },
+    {
+      "segment": "vb7:20.9",
+      "tokens": [
+        "Pañcapi upādānakkhandhā loko"
+      ]
+    },
+    {
+      "segment": "vb7:33.4",
+      "tokens": [
+        "Pañcapi upādānakkhandhā loko"
+      ]
+    },
+    {
+      "segment": "vb7:22.2",
+      "tokens": [
+        "atthi me",
+        "natthi me",
+        "uppādo",
+        "pahānaṁ",
+        "anuppādo"
+      ]
+    },
+    {
+      "segment": "vb7:23.1",
+      "tokens": [
+        "atthi me",
+        "natthi me",
+        "uppādo",
+        "bhāvanāya pāripūrī"
+      ]
+    },
+    {
+      "segment": "vb7:24.2",
+      "tokens": [
+        "atthissa",
+        "natthissa",
+        "pahānaṁ",
+        "anuppādo"
+      ]
+    },
+    {
+      "segment": "vb7:25.1",
+      "tokens": [
+        "atthissa",
+        "natthissa",
+        "bhāvanāya pāripūrī"
+      ]
+    },
+    {
+      "segment": "vb7:26.2",
+      "tokens": [
+        "atthi kāmacchando",
+        "natthi kāmacchando",
+        "pahānaṁ",
+        "anuppādo"
+      ]
+    },
+    {
+      "segment": "vb7:27.1",
+      "tokens": [
+        "atthi satisambojjhaṅgo",
+        "natthi satisambojjhaṅgo",
+        "bhāvanāya pāripūrī"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R05_BREATH.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b259ef2e4396bf2f3ea05b785f6c9ceda819ecc3/RESEARCH_METHOD/LKL_WP05_R05_BREATH.md",
+      "blob": "b3c45b2aa2c6c4016c9da5a88eac2b201efa3daf",
+      "anchor": "dark/light imagery"
+    },
+    {
+      "id": "B2",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b259ef2e4396bf2f3ea05b785f6c9ceda819ecc3/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B3",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b259ef2e4396bf2f3ea05b785f6c9ceda819ecc3/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B4",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b259ef2e4396bf2f3ea05b785f6c9ceda819ecc3/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "path": "research/LM-HIST-REL-R28.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/9e99a7d28959d4016aea5a35a8001eeed11da1b9/research/LM-HIST-REL-R28.md",
+      "blob": "143ae252bb8a4d41d5146d26f51f8cd10f834843",
+      "anchor": "actual food intake"
+    },
+    {
+      "id": "B6",
+      "path": "RESEARCH_METHOD/LKL_WP05_R25_RELATIONAL_DEFINITION.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b259ef2e4396bf2f3ea05b785f6c9ceda819ecc3/RESEARCH_METHOD/LKL_WP05_R25_RELATIONAL_DEFINITION.md",
+      "blob": "a5bba58268dcc9992233ffdae91066d25d77a327",
+      "anchor": "relation-specific definitions"
+    },
+    {
+      "id": "B7",
+      "path": "RESEARCH_METHOD/LKL_WP05_R28_CONDITION_AND_ANGER.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b259ef2e4396bf2f3ea05b785f6c9ceda819ecc3/RESEARCH_METHOD/LKL_WP05_R28_CONDITION_AND_ANGER.md",
+      "blob": "4a87c35d172700ea81a9c492acbbfc13816325d4",
+      "anchor": "counterexample"
+    },
+    {
+      "id": "B8",
+      "path": "BUDDHIST_STUDIES/NON_ATTACHMENT_AND_PRACTICE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b259ef2e4396bf2f3ea05b785f6c9ceda819ecc3/BUDDHIST_STUDIES/NON_ATTACHMENT_AND_PRACTICE.md",
+      "blob": "c80b33947805b7f085b387489ec1a1b4755444c5",
+      "anchor": "Identify contemplative accounts as first-person reports."
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "vb7:1.2;12.2–14.2",
+      "observation": "R05 breath mapping now extends to 9 feeling recognition clauses, context pronoun shifts; no mandatory sensory experiences."
+    },
+    {
+      "base": "B2",
+      "locator": "vb7:10.3;15.8;20.8;33.3",
+      "observation": "Book I world imagery may depict four contemplation contexts, not objective physical worlds or telepathy."
+    },
+    {
+      "base": "B3",
+      "locator": "vb7:17.2–19.2",
+      "observation": "16 mind descriptions repeated across contextual views; not empirical observation of another person's inner experience nor AI consciousness proof."
+    },
+    {
+      "base": "B4",
+      "locator": "vb7:22.2;23.1",
+      "observation": "Present/absent, arising, removal and cultivation distinct; text doctrine not measured psychological causal law."
+    },
+    {
+      "base": "B5",
+      "locator": "vb7:12.2–14.2",
+      "observation": "LM R28 nominal ration vs actual food intake as analogy for category distinction, not Buddhist influence."
+    },
+    {
+      "base": "B6",
+      "locator": "vb7:5.3;8.3;28.3;31.3",
+      "observation": "Contemplation and clear comprehension share exact description here; context matters, not universal identity."
+    },
+    {
+      "base": "B7",
+      "locator": "vb7:22.2–27.1",
+      "observation": "Presence/absence and future nonarising vs cultivation provide alternative conditions; anger narratives not diagnosis."
+    },
+    {
+      "base": "B8",
+      "locator": "vb7:22.2–27.1",
+      "observation": "Support owner voluntary observation of arise/cease, preserve report/clinical boundaries."
+    }
+  ],
+  "negative_cases": [
+    "Word 'world' always refers to physical cosmos: source gives four contextual domain definitions and same five clinging-aggregates parallel; no astrophysical claim.",
+    "Same 9 or 16 recognition counts imply identical first/external/combined statements: pronouns and predicate syntax differ.",
+    "All contemplation categories should be eliminated: hindrance passages use abandonment/nonarising while awakening factor passages use cultivation/completion.",
+    "External observation wording proves mind reading: doctrinal text not verified empirical capacity, no consent waived."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_OBSERVATION_SCOPE",
+      "next": "Narrative satire/edit review, no new canon."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_OBSERVATION_SCOPE",
+      "next": "Inspect physical PTS 1904 p.355 and Thai digital root edition lineage; no silent correction."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_OBSERVATION_SCOPE",
+      "next": "Abhidhamma→cosmology→society→religion; no ranking people."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_OBSERVATION_SCOPE",
+      "next": "Separate relative label and textual variant."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_OBSERVATION_SCOPE",
+      "next": "No AI moral cognition inference."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_OBSERVATION_SCOPE",
+      "next": "Voluntary practice and first-person self-report only; independent clinical evidence."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consent-based practice research."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_OBSERVATION_SCOPE",
+      "next": "Book III social satire: verify deeds separately from reputation."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_OBSERVATION_SCOPE",
+      "next": "LM R28 nominal ration vs actual experience"
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_OBSERVATION_SCOPE",
+      "next": "No profile ranking or spiritual identity gates."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent material data."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent cosmology."
+    }
+  ],
+  "limits": "Canon 5 books/94 unchanged; no telepathy, medical or physical cosmology claims, no profiling."
+}
