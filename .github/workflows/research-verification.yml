@@ -106,3 +106,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r37_mind_time_yamaka.py
       - name: R38 Dhamma Yamaka designation and locus scope
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r38_dhamma_scope_yamaka.py
+      - name: R39 Athan source crosswalk, intention and conditional timing
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r39_athan_crosswalk.py
