@@ -1,0 +1,460 @@
+{
+  "packet": "LKL-WP05-R37",
+  "input": "da561497b4472054eaddd245e483ca95b2a43bde",
+  "primary_sources": [
+    {
+      "id": "TEXT1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya8/ya8.1.2_root-pli-ms.json",
+      "blob": "0c083dae7eb54505537f4a96c46b6611252c37d1",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "TEXT2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya8/ya8.2.1_root-pli-ms.json",
+      "blob": "17e4aad98f52c91c7a8fa02e6081a15825ca847d",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "TEXT3",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb7_root-pli-ms.json",
+      "blob": "3711d40131e84486dd40e3ee2d54077e19fa0edd",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "TEXT1",
+      "segment": "ya8.1.2:1.1",
+      "tokens": [
+        "…pe…",
+        "sarāgaṁ",
+        "vītarāgaṁ",
+        "sadosaṁ",
+        "vītadosaṁ",
+        "samohaṁ",
+        "vītamohaṁ",
+        "saṅkhittaṁ",
+        "vikkhittaṁ",
+        "mahaggataṁ",
+        "amahaggataṁ",
+        "sauttaraṁ",
+        "anuttaraṁ",
+        "samāhitaṁ",
+        "asamāhitaṁ",
+        "vimuttaṁ",
+        "avimuttaṁ"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "vb7:17.2",
+      "tokens": [
+        "sarāgaṁ",
+        "vītarāgaṁ",
+        "sadosaṁ",
+        "vītadosaṁ",
+        "samohaṁ",
+        "vītamohaṁ",
+        "saṅkhittaṁ",
+        "vikkhittaṁ",
+        "mahaggataṁ",
+        "amahaggataṁ",
+        "sauttaraṁ",
+        "anuttaraṁ",
+        "samāhitaṁ",
+        "asamāhitaṁ",
+        "vimuttaṁ",
+        "avimuttaṁ",
+        "pajānāti"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:3.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:6.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:11.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:12.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:17.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:18.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:33.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:36.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:8.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:10.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:14.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:16.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:20.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:24.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:26.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:28.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:30.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:32.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:38.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:42.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:2.1",
+      "tokens": [
+        "Pacchimacittassa",
+        "Itaresaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:4.1",
+      "tokens": [
+        "? No."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:5.1",
+      "tokens": [
+        "Natthi."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:21.1",
+      "tokens": [
+        "Uppajjittha."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:22.1",
+      "tokens": [
+        "Natthi."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:34.1",
+      "tokens": [
+        "Natthi."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:35.1",
+      "tokens": [
+        "Uppajjittha."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:39.1",
+      "tokens": [
+        "Nirujjhittha."
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya8.2.1:40.1",
+      "tokens": [
+        "Natthi."
+      ]
+    }
+  ],
+  "descriptor_list": [
+    "sarāgaṁ",
+    "vītarāgaṁ",
+    "sadosaṁ",
+    "vītadosaṁ",
+    "samohaṁ",
+    "vītamohaṁ",
+    "saṅkhittaṁ",
+    "vikkhittaṁ",
+    "mahaggataṁ",
+    "amahaggataṁ",
+    "sauttaraṁ",
+    "anuttaraṁ",
+    "samāhitaṁ",
+    "asamāhitaṁ",
+    "vimuttaṁ",
+    "avimuttaṁ"
+  ],
+  "ordered_match_count": 16,
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/da561497b4472054eaddd245e483ca95b2a43bde/RESEARCH_METHOD/LKL_WP05_R29_OBSERVATION_SCOPE.md",
+      "blob": "d788583c9fbc21bca497d24397bfefa8c5dbf19c",
+      "anchor": "sixteen mind recognition expressions"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/da561497b4472054eaddd245e483ca95b2a43bde/RESEARCH_METHOD/LKL_WP05_R33_TRUTH_YAMAKA.md",
+      "blob": "2903884414391adeddfe4cc2e871d1c6d6053421",
+      "anchor": "Natthi (no instance)"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/da561497b4472054eaddd245e483ca95b2a43bde/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/da561497b4472054eaddd245e483ca95b2a43bde/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/da561497b4472054eaddd245e483ca95b2a43bde/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B6",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/da561497b4472054eaddd245e483ca95b2a43bde/RESEARCH_METHOD/LKL_WP05_R31_YAMAKA_CONTEXT.md",
+      "blob": "6624268d0285e3461b0c912abb67ca4aad34b260",
+      "anchor": "Past personal"
+    },
+    {
+      "id": "B7",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/3e7d94a55c9438d7545dd3b5d78312215d2113cd/research/LM-HIST-REL-R36.md",
+      "blob": "deaeef323d04fda44c4bcc26cf3172ccc40a0002",
+      "anchor": "distinct temporal archives"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "ya8.1.2:1.1;vb7:17.2",
+      "observation": "Same ordered 16 descriptors, arising question vs first-person recognition, not same experiential claim."
+    },
+    {
+      "base": "B2",
+      "locator": "ya8.2.1:4.1;5.1;21.1;22.1;39.1;40.1",
+      "observation": "No vs Natthi and affirmative/past response distinct; do not normalize to false."
+    },
+    {
+      "base": "B3",
+      "locator": "ya8.2.1:6.1;8.1;12.1;14.1;24.1;26.1",
+      "observation": "Book I mind-moment narrative distinguish currently arising/already arisen/ceasing/future; no physical duration."
+    },
+    {
+      "base": "B4",
+      "locator": "ya8.1.2:1.1;vb7:17.2;ya8.2.1:2.1",
+      "observation": "No inner-state reading or AI sentience/death equivalence."
+    },
+    {
+      "base": "B5",
+      "locator": "ya8.2.1:4.1;5.1;22.1;34.1",
+      "observation": "Preserve no-instance and temporal condition, not prediction."
+    },
+    {
+      "base": "B6",
+      "locator": "ya8.2.1:18.1;20.1;24.1;26.1;32.1;33.1",
+      "observation": "R31 temporal scope now explicit arising vs occurred vs future."
+    },
+    {
+      "base": "B7",
+      "locator": "ya8.2.1:18.1;20.1;24.1;26.1",
+      "observation": "LM R36 distinct archive times and conditional conversion, method analogy only."
+    }
+  ],
+  "negative_cases": [
+    "Identical descriptors not identical epistemic claims.",
+    "Arising→already arisen and cessation→already arisen affirm; converses qualified.",
+    "Present/past/future not interchangeable; both directions of present/future qualified.",
+    "No, Natthi, Uppajjittha and Nirujjhittha distinctions retained."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_MIND_DESCRIPTOR_AND_TEMPORAL_SCOPE",
+      "next": "Book I temporal verbs and memory humor."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_MIND_DESCRIPTOR_AND_TEMPORAL_SCOPE",
+      "next": "Thai/PTS compare temporal terminology."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_MIND_DESCRIPTOR_AND_TEMPORAL_SCOPE",
+      "next": "Preserve Abhidhamma→cosmology→society→religion."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_MIND_DESCRIPTOR_AND_TEMPORAL_SCOPE",
+      "next": "No physical duration."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_MIND_DESCRIPTOR_AND_TEMPORAL_SCOPE",
+      "next": "No AI consciousness test."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent clinical and voluntary consensual reports."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary practice."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_MIND_DESCRIPTOR_AND_TEMPORAL_SCOPE",
+      "next": "Satire of claims to read minds."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_MIND_DESCRIPTOR_AND_TEMPORAL_SCOPE",
+      "next": "LM cross-time conversion and source context."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_MIND_DESCRIPTOR_AND_TEMPORAL_SCOPE",
+      "next": "No spiritual ranking."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent physiological measures."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No empirical afterlife proof."
+    }
+  ],
+  "limits": "Five books/94 unchanged; doctrinal mental/final-moment contexts not clinical death prediction, mind reading, AI sentience or afterlife proof."
+}

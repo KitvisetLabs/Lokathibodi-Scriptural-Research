@@ -127,3 +127,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R35: [Dhātuyamaka membership and metaphor exclusions](RESEARCH_METHOD/LKL_WP05_R35_ELEMENT_YAMAKA.md); 36 clauses, 56 token checks, exact 18-element comparison, seven anchors and 12 lanes; canon unchanged.
 
 - 2026-12-29 WP05 R36: [Anusayayamaka locus and directional alternatives](RESEARCH_METHOD/LKL_WP05_R36_TENDENCY_YAMAKA.md); 44 clauses, 68 term checks, seven labels, seven anchors and 12 lanes; canon unchanged.
+
+- 2026-12-29 WP05 R37: [Cittayamaka descriptor match and temporal scope](RESEARCH_METHOD/LKL_WP05_R37_MIND_TIME_YAMAKA.md); 31 clauses, 76 checks, 16 exact descriptor order, seven anchors and 12 lanes; canon unchanged.
