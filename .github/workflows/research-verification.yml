@@ -200,3 +200,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r84_mixed_decisive_prearising.py
       - name: Verify R85 mixed kamma repetition
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r85_mixed_kamma_repetition.py
+      - name: Verify R86 mixed resultant nutriment
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r86_mixed_resultant_nutriment.py

@@ -227,3 +227,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R85 [Mixed kamma and repetition](RESEARCH_METHOD/LKL_WP05_R85_MIXED_KAMMA_REPETITION.md): five exact pairs and polarity preservation.
 
 For citation metadata of the original owner-led project, see [CITATION.cff](CITATION.cff). Cite canonical Pāli and third-party editions separately; no release version or publication date is implied.
+
+- 2026-12-29 WP05 R86 [Mixed resultant and nutriment](RESEARCH_METHOD/LKL_WP05_R86_MIXED_RESULTANT_NUTRIMENT.md): six counterpart pairs and punctuation scope.

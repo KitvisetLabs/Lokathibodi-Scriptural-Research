@@ -242,3 +242,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R84 [Mixed decisive support and pre-arising](RESEARCH_METHOD/LKL_WP05_R84_MIXED_DECISIVE_PREARISING.md): nine exact counterparts; unresolved polarity variant.
 
 - 2026-12-29 WP05 R85 [Mixed kamma and repetition](RESEARCH_METHOD/LKL_WP05_R85_MIXED_KAMMA_REPETITION.md): five exact pairs and polarity preservation.
+
+- 2026-12-29 WP05 R86 [Mixed resultant and nutriment](RESEARCH_METHOD/LKL_WP05_R86_MIXED_RESULTANT_NUTRIMENT.md): six counterpart pairs and punctuation scope.
