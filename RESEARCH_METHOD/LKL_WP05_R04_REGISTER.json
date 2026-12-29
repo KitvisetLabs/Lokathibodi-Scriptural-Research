@@ -1,0 +1,457 @@
+{
+  "packet": "LKL-WP05-R04",
+  "date": "2026-12-29",
+  "input": "887b1c40790f6a44df64e529885dc26b7511d270",
+  "owner_direction": "Integrate Abhidhamma across all existing foundation material, all research repos; explicit creator direction. Canon 5 books/94 chapters unchanged.",
+  "sources": [
+    {
+      "id": "VB13",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "4462b2fa96dc3f9805bbdf5a55fe28fe72eff1db",
+      "path": "root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "PAT",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "path": "root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "VB1",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "5db03af6dd7e531b34de30c259746bf65bb60fa1",
+      "path": "root/pli/ms/abhidhamma/vb/vb1_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb1_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "VB7",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "3711d40131e84486dd40e3ee2d54077e19fa0edd",
+      "path": "root/pli/ms/abhidhamma/vb/vb7_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb7_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "DS",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "57675a4b505a9acfa6a0b3607069d6d7baac2013",
+      "path": "root/pli/ms/abhidhamma/ds/ds1/ds1.1_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ds/ds1/ds1.1_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "VB18",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "68ab8e3ebb1f9bc7d6db7f45f6c72cd4e56ee07c",
+      "path": "root/pli/ms/abhidhamma/vb/vb18_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb18_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    }
+  ],
+  "passages": [
+    {
+      "id": "A01",
+      "source": "VB1",
+      "segment": "vb1:2.2",
+      "tokens": [
+        "rūpakkhandho",
+        "vedanākkhandho",
+        "saññākkhandho",
+        "saṅkhārakkhandho",
+        "viññāṇakkhandho"
+      ],
+      "interpretation": "Five-aggregate enumeration; doctrinal categories, not five particles or four bodies."
+    },
+    {
+      "id": "A02",
+      "source": "VB7",
+      "segment": "vb7:1.2",
+      "tokens": [
+        "kāyānupassī",
+        "vedanānupassī",
+        "cittānupassī",
+        "dhammānupassī"
+      ],
+      "interpretation": "Four establishments of mindfulness; body, feeling, mind and phenomena. Not the 16 breath steps or a clinical outcome."
+    },
+    {
+      "id": "A03",
+      "source": "VB13",
+      "segment": "vb13:1.2",
+      "tokens": [
+        "mettāsahagatena"
+      ],
+      "interpretation": "Loving-kindness orientation in the textual practice."
+    },
+    {
+      "id": "A04",
+      "source": "VB13",
+      "segment": "vb13:1.4",
+      "tokens": [
+        "karuṇāsahagatena"
+      ],
+      "interpretation": "Compassion orientation in the textual practice."
+    },
+    {
+      "id": "A05",
+      "source": "VB13",
+      "segment": "vb13:1.6",
+      "tokens": [
+        "muditāsahagatena"
+      ],
+      "interpretation": "Appreciative joy orientation in the textual practice."
+    },
+    {
+      "id": "A06",
+      "source": "VB13",
+      "segment": "vb13:1.8",
+      "tokens": [
+        "upekkhāsahagatena"
+      ],
+      "interpretation": "Equanimity orientation in the textual practice."
+    },
+    {
+      "id": "A07",
+      "source": "VB13",
+      "segment": "vb13:1.9",
+      "tokens": [
+        "averena",
+        "abyāpajjena"
+      ],
+      "interpretation": "Non-hostility and non-affliction in the pervasive equanimity passage; not passivity or coercion."
+    },
+    {
+      "id": "A08",
+      "source": "PAT",
+      "segment": "patthana1.1:2.1",
+      "tokens": [
+        "hetupaccayo",
+        "upanissayapaccayo",
+        "kammapaccayo",
+        "vipākapaccayo"
+      ],
+      "interpretation": "Twenty-four named conditions in summary; distinctions do not directly identify historical causes."
+    },
+    {
+      "id": "A09",
+      "source": "PAT",
+      "segment": "patthana1.1:7.1",
+      "tokens": [
+        "chandādhipati",
+        "vīriyādhipati",
+        "cittādhipati",
+        "vīmaṁsādhipati"
+      ],
+      "interpretation": "Dominance-condition passage concerns four factors, not a ruler's political authority."
+    },
+    {
+      "id": "A10",
+      "source": "PAT",
+      "segment": "patthana1.1:28.1",
+      "tokens": [
+        "aññamañña"
+      ],
+      "interpretation": "Mutual conditionality in the stated doctrinal categories, not proof of institutional feedback."
+    },
+    {
+      "id": "A11",
+      "source": "PAT",
+      "segment": "patthana1.1:40.1",
+      "tokens": [
+        "kusalākusalaṁ kammaṁ",
+        "cetanā",
+        "vipākānaṁ"
+      ],
+      "interpretation": "Kamma-condition distinguishes intentional action and result in doctrine; not a tax receipt or remote supernatural punishment."
+    },
+    {
+      "id": "A12",
+      "source": "PAT",
+      "segment": "patthana1.1:41.1",
+      "tokens": [
+        "vipākā",
+        "khandhā"
+      ],
+      "interpretation": "Result-condition is a doctrinal category, not a measured empirical event outcome."
+    },
+    {
+      "id": "A13",
+      "source": "DS",
+      "segment": "ds1.1:1.1",
+      "tokens": [
+        "kusalā dhammā"
+      ],
+      "interpretation": "Wholesome category in ethical triad."
+    },
+    {
+      "id": "A14",
+      "source": "DS",
+      "segment": "ds1.1:2.1",
+      "tokens": [
+        "akusalā dhammā"
+      ],
+      "interpretation": "Unwholesome category in ethical triad."
+    },
+    {
+      "id": "A15",
+      "source": "DS",
+      "segment": "ds1.1:3.1",
+      "tokens": [
+        "abyākatā dhammā"
+      ],
+      "interpretation": "Undeclared category: not a direct synonym for equanimity, neutrality or missing evidence."
+    },
+    {
+      "id": "A16",
+      "source": "VB18",
+      "segment": "vb18:167.2",
+      "tokens": [
+        "avīcinirayaṁ",
+        "paranimmitavasavattī"
+      ],
+      "interpretation": "Textual bounds of sense sphere; not a physically measured cosmological map."
+    }
+  ],
+  "mappings": [
+    {
+      "id": "B1",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "anchor": "บท 1–3",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/887b1c40790f6a44df64e529885dc26b7511d270/BOOKS/BOOK-01/OUTLINE.md",
+      "passage_ids": [
+        "A01",
+        "A02"
+      ],
+      "application": "Use aggregate/attention distinction in story planning; do not equate rūpa with a quantum particle or prove moment duration.",
+      "classification": "INTERPRETIVE_TEXTUAL_MAPPING_NOT_EQUIVALENCE"
+    },
+    {
+      "id": "B2",
+      "path": "BOOKS/BOOK-02/OUTLINE.md",
+      "anchor": "บท 1–5",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/887b1c40790f6a44df64e529885dc26b7511d270/BOOKS/BOOK-02/OUTLINE.md",
+      "passage_ids": [
+        "A01",
+        "A16"
+      ],
+      "application": "Cross-check realm and aggregate terms separately. Four project bodies are literary framework, not claimed canonical equivalence.",
+      "classification": "INTERPRETIVE_TEXTUAL_MAPPING_NOT_EQUIVALENCE"
+    },
+    {
+      "id": "B3",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "anchor": "บท 1–5",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/887b1c40790f6a44df64e529885dc26b7511d270/BOOKS/BOOK-03/OUTLINE.md",
+      "passage_ids": [
+        "A03",
+        "A04",
+        "A13",
+        "A14",
+        "A15"
+      ],
+      "application": "Examine conduct, charity and institutional incentives without diagnosing opponents' minds or treating wealth as unwholesome by itself.",
+      "classification": "INTERPRETIVE_TEXTUAL_MAPPING_NOT_EQUIVALENCE"
+    },
+    {
+      "id": "B4",
+      "path": "BOOKS/BOOK-04/OUTLINE.md",
+      "anchor": "บท 16–20",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/887b1c40790f6a44df64e529885dc26b7511d270/BOOKS/BOOK-04/OUTLINE.md",
+      "passage_ids": [
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "application": "Distinguish doctrinal conditionality from measured event relationships. Political dominance is not adhipati-paccaya by lexical similarity.",
+      "classification": "INTERPRETIVE_TEXTUAL_MAPPING_NOT_EQUIVALENCE"
+    },
+    {
+      "id": "B5",
+      "path": "BOOKS/BOOK-05/OUTLINE.md",
+      "anchor": "บท 19–22",
+      "blob": "1e4c5beba423888b10fe488da02036f015319232",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/887b1c40790f6a44df64e529885dc26b7511d270/BOOKS/BOOK-05/OUTLINE.md",
+      "passage_ids": [
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "application": "Frame ethical ends of technology alongside relinquishment; not proof that technology delivers liberation.",
+      "classification": "INTERPRETIVE_TEXTUAL_MAPPING_NOT_EQUIVALENCE"
+    },
+    {
+      "id": "P1",
+      "path": "PHILOSOPHY/CORE_PRINCIPLES.md",
+      "anchor": "Non-attachment and non-harm",
+      "blob": "78fef2e307c72fd4e3e9d33abdf1b875629ae38d",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/887b1c40790f6a44df64e529885dc26b7511d270/PHILOSOPHY/CORE_PRINCIPLES.md",
+      "passage_ids": [
+        "A06",
+        "A07"
+      ],
+      "application": "Project's non-domination ethic has a doctrinal comparison in non-hostility; non-attachment itself needs separate textual collation.",
+      "classification": "INTERPRETIVE_TEXTUAL_MAPPING_NOT_EQUIVALENCE"
+    },
+    {
+      "id": "P2",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "anchor": "first-person experience",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/887b1c40790f6a44df64e529885dc26b7511d270/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "passage_ids": [
+        "A01",
+        "A02"
+      ],
+      "application": "Use conceptual distinctions in human-AI philosophy; no inference about machine consciousness.",
+      "classification": "INTERPRETIVE_TEXTUAL_MAPPING_NOT_EQUIVALENCE"
+    },
+    {
+      "id": "P3",
+      "path": "PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "anchor": "Four Immeasurables",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/887b1c40790f6a44df64e529885dc26b7511d270/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "passage_ids": [
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "application": "Four exact doctrinal orientations match project's named fourfold ethical framework; protect dissent and no supernatural enforcement.",
+      "classification": "INTERPRETIVE_TEXTUAL_MAPPING_NOT_EQUIVALENCE"
+    },
+    {
+      "id": "P4",
+      "path": "BUDDHIST_STUDIES/NON_ATTACHMENT_AND_PRACTICE.md",
+      "anchor": "Ānāpānasati",
+      "blob": "c80b33947805b7f085b387489ec1a1b4755444c5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/887b1c40790f6a44df64e529885dc26b7511d270/BUDDHIST_STUDIES/NON_ATTACHMENT_AND_PRACTICE.md",
+      "passage_ids": [
+        "A02"
+      ],
+      "application": "Satipaṭṭhāna provides broader doctrinal context; sixteen breath steps remain a separate primary Sutta task.",
+      "classification": "INTERPRETIVE_TEXTUAL_MAPPING_NOT_EQUIVALENCE"
+    },
+    {
+      "id": "P5",
+      "path": "KETSKAEW_CHULAMANI/REAL_WORLD_DESIGN_RESEARCH.md",
+      "anchor": "public access, contemplation, education",
+      "blob": "dfbcac0897e68412a96e2cb7bedf2dfeb18d314a",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/887b1c40790f6a44df64e529885dc26b7511d270/KETSKAEW_CHULAMANI/REAL_WORLD_DESIGN_RESEARCH.md",
+      "passage_ids": [
+        "A03",
+        "A04",
+        "A07"
+      ],
+      "application": "Ethical/access lens for humane center; independently verify actual accessibility, consent and design.",
+      "classification": "INTERPRETIVE_TEXTUAL_MAPPING_NOT_EQUIVALENCE"
+    },
+    {
+      "id": "P6",
+      "path": "RESEARCH_METHOD/LOVE_MONEY_CROSS_CORPUS_BRIDGE.md",
+      "anchor": "Sacred Ceiling",
+      "blob": "6bd98df65bb0af108403dce02de24f27e0684713",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/887b1c40790f6a44df64e529885dc26b7511d270/RESEARCH_METHOD/LOVE_MONEY_CROSS_CORPUS_BRIDGE.md",
+      "passage_ids": [
+        "A08",
+        "A09",
+        "A11",
+        "A12"
+      ],
+      "application": "Map conditions and intention as textual concepts; keep event-specific models and causal measurements outside the text.",
+      "classification": "INTERPRETIVE_TEXTUAL_MAPPING_NOT_EQUIVALENCE"
+    }
+  ],
+  "lanes": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_TEXTUAL_OR_BASE_MAPPING",
+      "next": "Keep Book II themes only and no title changes."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_TEXTUAL_OR_BASE_MAPPING",
+      "next": "Compare alternate Pāli editions / source variant apparatus and translation contexts."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_TEXTUAL_OR_BASE_MAPPING",
+      "next": "Full cross-tradition atlas and L03-Q005 primary visual/text history, not presumed literal."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_TEXTUAL_OR_BASE_MAPPING",
+      "next": "Distinguish doctrinal categories from philosophy of mind and physical time."
+    },
+    {
+      "lane": 5,
+      "status": "OPEN_WITH_INTEGRATION_BOUNDARY",
+      "next": "No AI consciousness implementation/test."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_TEXTUAL_OR_BASE_MAPPING",
+      "next": "Compare primary ethics/meditation teachings; no clinical inference."
+    },
+    {
+      "lane": 7,
+      "status": "OPEN_WITH_INTEGRATION_BOUNDARY",
+      "next": "Consented local Isan oral-history source work; no data collected."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_TEXTUAL_OR_BASE_MAPPING",
+      "next": " Study institutional/ethical comparisons with real primary sources."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_TEXTUAL_OR_BASE_MAPPING",
+      "next": "WP12 historical case dossiers like Love Money 1225 tax case, not doctrinal historical chronology."
+    },
+    {
+      "lane": 10,
+      "status": "OPEN_WITH_INTEGRATION_BOUNDARY",
+      "next": "No digital identity implementation."
+    },
+    {
+      "lane": 11,
+      "status": "OPEN_WITH_INTEGRATION_BOUNDARY",
+      "next": "No material or energy test."
+    },
+    {
+      "lane": 12,
+      "status": "OPEN_WITH_INTEGRATION_BOUNDARY",
+      "next": "Scientific cosmology independently sourced; no identity with religious arithmetic."
+    }
+  ],
+  "checks": {
+    "token_count": 34,
+    "anchor_count": 11,
+    "all_tokens_found": true,
+    "all_anchors_found": true,
+    "patthana_conditions": 24,
+    "appamanna": 4,
+    "khandha": 5,
+    "status": "TEXTUAL_STRUCTURAL_CHECK_NOT_EMPIRICAL"
+  }
+}

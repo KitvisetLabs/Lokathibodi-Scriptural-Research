@@ -58,3 +58,5 @@ Original materials that the relevant rights holder is authorized to license are 
 
 ## Latest creator-directed Abhidhamma integration
 [WP05 R03 primary textual collation and foundation-corpus crosswalk](RESEARCH_METHOD/LKL_WP05_R03.md) integratesพระอภิธรรม as the lens across all existing foundation data. It routes 29 Love Money source IDs, 15 local foundation files, seven Abhidhamma books and all 12 lanes. This is a research working index, not a replacement for the canonical five books/94 chapters.
+
+- [WP05 R04 actual Abhidhamma passage-to-base mapping](RESEARCH_METHOD/LKL_WP05_R04.md): 16 doctrinal passage IDs and 11 verified base file anchors including all five outlines. Creator-directed integration across the portfolio; textual proof is not empirical evidence.

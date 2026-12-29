@@ -59,3 +59,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## Latest — WP05 R03, corpus integration
 [Primary text packet and handoff](RESEARCH_METHOD/LKL_WP05_R03.md) · [register](RESEARCH_METHOD/LKL_WP05_R03_REGISTER.json). 31 candidate realm names and six textual calendar/lifespan comparisons; 25 textual/arithmetic checks are doctrine-only. All 29 Love Money manifest entries and 15 local foundation files now routed, seven Abhidhamma books staged and 12 lane next tasks identified. Corpus routing is not full review. Next execute source-by-source review and textual collation before making historical or empirical claims.
+
+## Latest — WP05 R04 actual corpus collation
+[Packet](RESEARCH_METHOD/LKL_WP05_R04.md) · [register](RESEARCH_METHOD/LKL_WP05_R04_REGISTER.json). 34 exact token locations, 16 primary doctrinal passages, 11 actual pinned local anchors including all five book outlines. Explicit creator direction extends Abhidhamma integration to all repos. Canon and Lane 3 sequence unchanged; not a full seven-book review. Twelve lanes retain separate evidence methods and next tasks.

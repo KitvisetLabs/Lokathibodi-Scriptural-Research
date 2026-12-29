@@ -62,3 +62,6 @@ No source corpus is relicensed by this connection. For relevant external researc
 
 ## Owner clarification — 2026-12-29 15:03 ICT
 The creator clarified the goal: research คัมภีร์โลกาธิบดี by integrating พระอภิธรรม with **all the existing foundation information in the project**, not studying it as a separate lane in isolation. [WP05 R03](LKL_WP05_R03.md) now maps 15 actual base files, seven Abhidhamma books, 29 Love Money source IDs, five canonical books and 12 research lanes. It routes further work, not completion of all underlying reviews. Distinguish textual canonical doctrine, literary interpretation, empirical observations and unverified claims. Preserve the fixed Lane 3 sequence and the five-book/94-chapter work.
+
+## Expanded creator scope — 2026-12-29
+The creator directed Abhidhamma integration across all research repositories, applying each repo's own evidence and existing foundation rather than replacing its methods. [WP05 R04](LKL_WP05_R04.md) performs the next concrete passage-to-base step across all five outlines, ethical/practice documents, facility bridge and Love Money cross-corpus bridge. Seven-book full review remains open.

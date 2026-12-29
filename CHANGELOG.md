@@ -47,3 +47,6 @@
 
 ## 2026-12-29 — WP05 R03 / clarified creator scope
 - Creator clarified that Abhidhamma integrates with all existing foundation corpus, not a standalone topic. Added source-specific crosswalk and a provisional multi-segment 31-realm Pāli atlas plus six cross-text deva calendar/lifespan rows and aggregate arithmetic. Levels of textual doctrine, empirical evidence and literary interpretation remain distinct; canon unchanged.
+
+## 2026-12-29 — WP05 R04
+- Collated four additional pinned Pāli files, matched 34 tokens and 11 exact corpus anchors; applied to five canonical outlines and six project files. Identified negative mappings (abyākata ≠ upekkhā; adhipati ≠ royal authority). Preserved creator's cross-portfolio Abhidhamma integration, canon and evidence boundaries.
