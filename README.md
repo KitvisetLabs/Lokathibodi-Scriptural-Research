@@ -239,3 +239,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - 2026-12-29 WP05 R90 [Mixed faculty root closure](RESEARCH_METHOD/LKL_WP05_R90_MIXED_FACULTY_ROOT_CLOSURE.md): six abbreviated vs six full exact counterparts.
 
 - 2026-12-29 WP05 R91 [Mixed jhāna root scope](RESEARCH_METHOD/LKL_WP05_R91_MIXED_JHANA_ROOT_SCOPE.md): 22 printed counterparts and one specific omission.
+
+- 2026-12-29 WP05 R92 [Mixed jhāna path boundary](RESEARCH_METHOD/LKL_WP05_R92_MIXED_JHANA_PATH_BOUNDARY.md): 24 printed matches, distinct root-specific negative labels.

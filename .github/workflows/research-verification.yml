@@ -212,3 +212,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r90_mixed_faculty_root_closure.py
       - name: Verify R91 mixed jhana root scope
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r91_mixed_jhana_root_scope.py
+      - name: Verify R92 mixed jhana path boundary
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r92_mixed_jhana_path_boundary.py
