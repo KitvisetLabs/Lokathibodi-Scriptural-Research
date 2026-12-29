@@ -244,3 +244,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r106_vedanattika_count_scope.py
       - name: Verify R107 Vedanattika object alternatives
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r107_vedanattika_object_alternatives.py
+      - name: Verify R108 feeling alternatives and predominance
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R108_FEELING_OBJECT_PREDOMINANCE.py
