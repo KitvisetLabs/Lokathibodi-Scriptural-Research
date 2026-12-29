@@ -236,3 +236,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R81 [Mixed immediate and coarising conditions](RESEARCH_METHOD/LKL_WP05_R81_MIXED_IMMEDIATE_COARISING.md): five literal pairs, abbreviation boundary, fixed canon.
 
 - 2026-12-29 WP05 R82 [Mixed mutuality and support](RESEARCH_METHOD/LKL_WP05_R82_MIXED_MUTUALITY_SUPPORT.md): seven paired tails and exact spacing variant.
+
+- 2026-12-29 WP05 R83 [Mixed support miscellany](RESEARCH_METHOD/LKL_WP05_R83_MIXED_SUPPORT_MISCELLANY.md): nine exact and one spacing-normalized counterpart.
