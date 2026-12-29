@@ -256,3 +256,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R91 [Mixed jhāna root scope](RESEARCH_METHOD/LKL_WP05_R91_MIXED_JHANA_ROOT_SCOPE.md): 22 printed counterparts and one specific omission.
 
 - 2026-12-29 WP05 R92 [Mixed jhāna path boundary](RESEARCH_METHOD/LKL_WP05_R92_MIXED_JHANA_PATH_BOUNDARY.md): 24 printed matches, distinct root-specific negative labels.
+
+- 2026-12-29 WP05 R93 [Mixed path compound scope](RESEARCH_METHOD/LKL_WP05_R93_MIXED_PATH_COMPOUND_SCOPE.md): 27 printed counterparts and one extra label.
