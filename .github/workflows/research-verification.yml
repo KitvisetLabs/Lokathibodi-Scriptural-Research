@@ -90,3 +90,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r29_observation_scope.py
       - name: R30 immeasurables context and compassion-stage variant
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r30_immeasurables_variant.py
+      - name: R31 Yamaka direction and temporal/locus counterexamples
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r31_yamaka_context.py

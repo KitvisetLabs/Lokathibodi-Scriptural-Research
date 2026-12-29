@@ -1,0 +1,400 @@
+{
+  "packet": "LKL-WP05-R31",
+  "input": "c1947626633e1a8de5e869e630ea49a0127c4618",
+  "primary_sources": [
+    {
+      "id": "YA1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya2/ya2.1.2_root-pli-ms.json",
+      "blob": "6181f8867d55e7779cc7e6f0e0349ca5813d661d",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0, other rights separate; short terms and original paraphrase."
+    },
+    {
+      "id": "YA2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya2/ya2.2.1_root-pli-ms.json",
+      "blob": "addda8e367dd6167268cd9660bfd423f5e933e90",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0, other rights separate; short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:2.1",
+      "tokens": [
+        "Piyarūpaṁ sātarūpaṁ",
+        "na rūpakkhandho"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:3.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:4.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:5.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:7.1",
+      "tokens": [
+        "Diṭṭhisaññā",
+        "na saññākkhandho"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:8.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:10.1",
+      "tokens": [
+        "ṭhapetvā avasesā",
+        "na saṅkhārakkhandho"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:11.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:12.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:13.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:14.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:16.1",
+      "tokens": [
+        "Piyarūpaṁ sātarūpaṁ",
+        "na rūpakkhandho"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:21.1",
+      "tokens": [
+        "Diṭṭhisaññā",
+        "na saññākkhandho"
+      ]
+    },
+    {
+      "source": "YA1",
+      "segment": "ya2.1.2:24.1",
+      "tokens": [
+        "ṭhapetvā",
+        "na saṅkhārakkhandho"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:2.1",
+      "tokens": [
+        "Asaññasattaṁ",
+        "no ca tesaṁ vedanākkhandho",
+        "Pañcavokāraṁ"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:4.1",
+      "tokens": [
+        "Arūpaṁ",
+        "no ca tesaṁ rūpakkhandho",
+        "Pañcavokāraṁ"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:6.1",
+      "tokens": [
+        "Asaññasatte",
+        "no ca tattha vedanākkhandho"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:8.1",
+      "tokens": [
+        "Arūpe",
+        "no ca tattha rūpakkhandho"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:14.1",
+      "tokens": [
+        "Arūpaṁ",
+        "no ca tesaṁ vedanākkhandho nuppajjati",
+        "Sabbesaṁ cavantānaṁ"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:16.1",
+      "tokens": [
+        "Asaññasattaṁ",
+        "no ca tesaṁ rūpakkhandho nuppajjati",
+        "Sabbesaṁ cavantānaṁ"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:23.1",
+      "tokens": [
+        "uppajjittha",
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:24.1",
+      "tokens": [
+        "uppajjittha",
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:26.1",
+      "tokens": [
+        "Asaññasatte",
+        "no ca tattha vedanākkhandho"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:28.1",
+      "tokens": [
+        "Arūpe",
+        "no ca tattha rūpakkhandho"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:41.1",
+      "tokens": [
+        "uppajjissati",
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:43.1",
+      "tokens": [
+        "arūpaṁ",
+        "parinibbāyissanti",
+        "no ca tesaṁ rūpakkhandho"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:45.1",
+      "tokens": [
+        "Asaññasatte",
+        "no ca tattha vedanākkhandho"
+      ]
+    },
+    {
+      "source": "YA2",
+      "segment": "ya2.2.1:47.1",
+      "tokens": [
+        "Arūpe",
+        "no ca tattha rūpakkhandho"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R10_METHOD.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/c1947626633e1a8de5e869e630ea49a0127c4618/RESEARCH_METHOD/LKL_WP05_R10_METHOD.md",
+      "blob": "9cfc59a643609d23a68a4a557459cd534cb6dbcb",
+      "anchor": "paired questions"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/c1947626633e1a8de5e869e630ea49a0127c4618/RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md",
+      "blob": "cb88f3e611d9cdf26c4b59e41d51099a2e083d09",
+      "anchor": "reference-dependent"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/LKL_WP05_R25_RELATIONAL_DEFINITION.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/c1947626633e1a8de5e869e630ea49a0127c4618/RESEARCH_METHOD/LKL_WP05_R25_RELATIONAL_DEFINITION.md",
+      "blob": "a5bba58268dcc9992233ffdae91066d25d77a327",
+      "anchor": "relation-specific definitions"
+    },
+    {
+      "id": "B4",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/c1947626633e1a8de5e869e630ea49a0127c4618/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B5",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/c1947626633e1a8de5e869e630ea49a0127c4618/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B6",
+      "path": "research/LM-HIST-REL-R30.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2030920c5404d0389aeae84196c9751b1377926a/research/LM-HIST-REL-R30.md",
+      "blob": "b61849100bad5a96588863afcc4bd77940086ffa",
+      "anchor": "conditional routes"
+    },
+    {
+      "id": "B7",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/c1947626633e1a8de5e869e630ea49a0127c4618/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "ya2.1.2:2.1–13.1",
+      "observation": "R10 paired logic: three forward qualified and two bidirectional affirmatives, actual counterexamples."
+    },
+    {
+      "base": "B2",
+      "locator": "ya2.1.2:2.1;7.1;10.1",
+      "observation": "R22 aggregate labels can differ by ordinary term vs named aggregate; no universal equivalence."
+    },
+    {
+      "base": "B3",
+      "locator": "ya2.1.2:10.1;24.1",
+      "observation": "R25 explicit exclusion retained as scope, not all saṅkhāra occurrences identical."
+    },
+    {
+      "base": "B4",
+      "locator": "ya2.2.1:2.1;4.1;23.1–28.1;41.1–47.1",
+      "observation": "Book I changing time/person/location contexts are doctrinal cosmology, not physical spacetime or afterlife evidence."
+    },
+    {
+      "base": "B5",
+      "locator": "ya2.2.1:2.1;4.1",
+      "observation": "Presence of form/feeling paired conditional statements not human/AI sentience test."
+    },
+    {
+      "base": "B6",
+      "locator": "ya2.2.1:23.1–28.1;41.1–47.1",
+      "observation": "LM R30 actual grain procurement branches and scope versus outcome; document conditional logic, not historical influence."
+    },
+    {
+      "base": "B7",
+      "locator": "ya2.2.1:14.1;16.1;41.1;43.1",
+      "observation": "Doctrinal negation, time and locus counterexamples, no measured mechanism."
+    }
+  ],
+  "negative_cases": [
+    "All five plain terms equivalent to named aggregates: three forward definitions qualified (rūpa, saññā, saṅkhāra), while feeling and consciousness both directions affirmed in selected question set.",
+    "Past person and place propositions same: past personal both Āmantā, location has counterexamples.",
+    "Future person propositions symmetric: forward affirmed, converse conditional with formless final-release case.",
+    "No form implies no feeling at present: negated personal answer explicitly distinguishes doctrinal formless cases; reverse also qualified."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_YAMAKA_CONTEXT_LOGIC",
+      "next": "Narrative satire/edit review, no new canon."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_YAMAKA_CONTEXT_LOGIC",
+      "next": "Compare Thai and PTS for context-specific paired answers."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_YAMAKA_CONTEXT_LOGIC",
+      "next": "Abhidhamma→cosmology→society→religion; no ranking people."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_YAMAKA_CONTEXT_LOGIC",
+      "next": "Separate relative label and textual variant."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_YAMAKA_CONTEXT_LOGIC",
+      "next": "No AI moral cognition inference."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary practice and first-person self-report only; independent clinical evidence."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consent-based practice research."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_YAMAKA_CONTEXT_LOGIC",
+      "next": "Book III social satire: verify deeds separately from reputation."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_YAMAKA_CONTEXT_LOGIC",
+      "next": "LM R30 conditional branches and actual evidence, do not equate."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_YAMAKA_CONTEXT_LOGIC",
+      "next": "No profile ranking or spiritual identity gates."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent material data."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent cosmology."
+    }
+  ],
+  "limits": "Five books/94 unchanged; doctrinal realm descriptions are not empirically established, no physical/AI thought-mind claims."
+}
