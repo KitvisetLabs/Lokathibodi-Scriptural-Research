@@ -72,3 +72,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r20_faculties.py
       - name: R21 four/five jhana factor list collation
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r21_jhana.py
+      - name: R22 five aggregates and relative category checks
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r22_aggregates.py

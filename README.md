@@ -97,3 +97,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - [WP05 R20](RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.md): Vb5 22 faculty lists, three independent classification totals and actual AI/identity/corpus anchors.
 
 - [WP05 R21](RESEARCH_METHOD/LKL_WP05_R21_JHANA.md): exact Vb12 four/five stage factor lists, intermediate distinction and base method links, no efficacy.
+
+- [WP05 R22](RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md): Vb1 five aggregate comparison axes and actual near/far context counterexamples, AI/Book I/IV and historical links.

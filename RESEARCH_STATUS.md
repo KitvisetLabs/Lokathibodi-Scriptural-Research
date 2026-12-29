@@ -113,3 +113,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R21 — jhāna stages and factors
 [Packet](RESEARCH_METHOD/LKL_WP05_R21_JHANA.md) · [register](RESEARCH_METHOD/LKL_WP05_R21_JHANA.json). Nine exact factor lists, 35 terms, six actual base anchors and matched/inserted stage counterexample; canon unchanged, 12 lanes.
+
+## WP05 R22 — aggregates and relative classification
+[Packet](RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md) · [register](RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.json). 43 exact terms, five parallel headings and five relative conclusions, seven base anchors and three counterexamples; 12 lanes, canon unchanged.

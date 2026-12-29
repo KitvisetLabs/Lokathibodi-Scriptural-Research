@@ -93,3 +93,5 @@
 - 2026-12-29 WP05 R20: Vb5 faculty taxonomy and explicit classification axes, AI/identity/non-profiling corpus review, verifier.
 
 - 2026-12-29 WP05 R21: Vb12 four/five factors and exact alignment, contextual corpus synthesis and verifier.
+
+- 2026-12-29 WP05 R22: Vb1 reference-dependent classification and concrete corpus links, no physical/identity scale, verifier.

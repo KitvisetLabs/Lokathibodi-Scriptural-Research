@@ -1,0 +1,306 @@
+{
+  "packet": "LKL-WP05-R22",
+  "input": "3bfe7eb6e3c94a80ab3a2f51cf4fc16852a96c67",
+  "primary": {
+    "id": "VB1",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb1_root-pli-ms.json",
+    "blob": "5db03af6dd7e531b34de30c259746bf65bb60fa1",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supported translations CC0, other rights separate; short terms and original paraphrase."
+  },
+  "pinned_rows": [
+    {
+      "segment": "vb1:2.2",
+      "tokens": [
+        "rūpakkhandho",
+        "vedanākkhandho",
+        "saññākkhandho",
+        "saṅkhārakkhandho",
+        "viññāṇakkhandho"
+      ]
+    },
+    {
+      "segment": "vb1:3.2",
+      "tokens": [
+        "dūre santike",
+        "abhisaññūhitvā abhisaṅkhipitvā"
+      ]
+    },
+    {
+      "segment": "vb1:15.2",
+      "tokens": [
+        "dūre santike",
+        "abhisaññūhitvā abhisaṅkhipitvā"
+      ]
+    },
+    {
+      "segment": "vb1:25.2",
+      "tokens": [
+        "dūre santike",
+        "abhisaññūhitvā abhisaṅkhipitvā"
+      ]
+    },
+    {
+      "segment": "vb1:35.2",
+      "tokens": [
+        "dūre santike",
+        "abhisaññūhitvā abhisaṅkhipitvā"
+      ]
+    },
+    {
+      "segment": "vb1:45.2",
+      "tokens": [
+        "dūre santike",
+        "abhisaññūhitvā abhisaṅkhipitvā"
+      ]
+    },
+    {
+      "segment": "vb1:14.4",
+      "tokens": [
+        "upādāyupādāya",
+        "dūre santike"
+      ]
+    },
+    {
+      "segment": "vb1:24.13",
+      "tokens": [
+        "upādāyupādāya",
+        "dūre santike"
+      ]
+    },
+    {
+      "segment": "vb1:34.13",
+      "tokens": [
+        "upādāyupādāya",
+        "dūre santike"
+      ]
+    },
+    {
+      "segment": "vb1:44.13",
+      "tokens": [
+        "upādāyupādāya",
+        "dūre santike"
+      ]
+    },
+    {
+      "segment": "vb1:54.13",
+      "tokens": [
+        "upādāyupādāya",
+        "dūre santike"
+      ]
+    },
+    {
+      "segment": "vb1:21.2",
+      "tokens": [
+        "Akusalā",
+        "oḷārikā",
+        "kusalābyākatā",
+        "sukhumā"
+      ]
+    },
+    {
+      "segment": "vb1:21.3",
+      "tokens": [
+        "Kusalākusalā",
+        "oḷārikā",
+        "abyākatā",
+        "sukhumā"
+      ]
+    },
+    {
+      "segment": "vb1:23.2",
+      "tokens": [
+        "Akusalā",
+        "kusalābyākatāhi",
+        "dūre"
+      ]
+    },
+    {
+      "segment": "vb1:24.2",
+      "tokens": [
+        "Akusalā",
+        "akusalāya",
+        "santike"
+      ]
+    },
+    {
+      "segment": "vb1:14.2",
+      "tokens": [
+        "āsanne",
+        "upakaṭṭhe",
+        "avidūre",
+        "santike"
+      ]
+    }
+  ],
+  "heading_segments": [
+    "vb1:3.2",
+    "vb1:15.2",
+    "vb1:25.2",
+    "vb1:35.2",
+    "vb1:45.2"
+  ],
+  "relative_segments": [
+    "vb1:14.4",
+    "vb1:24.13",
+    "vb1:34.13",
+    "vb1:44.13",
+    "vb1:54.13"
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/3bfe7eb6e3c94a80ab3a2f51cf4fc16852a96c67/RESEARCH_METHOD/LKL_WP05_R20_FACULTIES.md",
+      "blob": "dce787a25510fa5ae51b5367e941dec335281f55",
+      "anchor": "different textual classification axes"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R21_JHANA.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/3bfe7eb6e3c94a80ab3a2f51cf4fc16852a96c67/RESEARCH_METHOD/LKL_WP05_R21_JHANA.md",
+      "blob": "1c9e648de98d28b8694acd2fb1d06d7626e2d4bc",
+      "anchor": "Actual factor counts"
+    },
+    {
+      "id": "B3",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/3bfe7eb6e3c94a80ab3a2f51cf4fc16852a96c67/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B4",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/3bfe7eb6e3c94a80ab3a2f51cf4fc16852a96c67/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B5",
+      "path": "BOOKS/BOOK-04/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/3bfe7eb6e3c94a80ab3a2f51cf4fc16852a96c67/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการ P และ X เป็นสมการเชิงสัญลักษณ์"
+    },
+    {
+      "id": "B6",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/3bfe7eb6e3c94a80ab3a2f51cf4fc16852a96c67/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B7",
+      "path": "research/LM-HIST-REL-R22.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/edcd51596cf5fd25f0c688328c79c2c04c2fb42e/research/LM-HIST-REL-R22.md",
+      "blob": "ae1c7f94bc557b52dda404907c3b21e1d2a4d9f1",
+      "anchor": "**father's share**"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "vb1:21.2–3",
+      "observation": "One feeling class can be coarse or subtle depending comparison; corroborates multi-axis faculty methodology."
+    },
+    {
+      "base": "B2",
+      "locator": "vb1:3.2,15.2",
+      "observation": "Group heading vs member properties, as four/five stage scheme separates count of stages and factors."
+    },
+    {
+      "base": "B3",
+      "locator": "vb1:13.2;14.2;23.2;24.2",
+      "observation": "Material near/far and affective near/far use different reference. Book I quantum/observer metaphors not literal metric or telepathy."
+    },
+    {
+      "base": "B4",
+      "locator": "vb1:45.2;54.13",
+      "observation": "Consciousness aggregate has relative categories, not evidence of AI first-person experience or particle physics."
+    },
+    {
+      "base": "B5",
+      "locator": "vb1:12.4;21.8",
+      "observation": "Relative comparison prompts explicit reference and unit in Book IV symbolic equations, not doctrinal coefficients for economy."
+    },
+    {
+      "base": "B6",
+      "locator": "vb1:23.2;24.2",
+      "observation": "Do not use qualitative similarity as physical distance or objective moral scoring."
+    },
+    {
+      "base": "B7",
+      "locator": "vb1:21.2–3",
+      "observation": "LM R22 father share denominator vs whole office and penalty kite/deben conflict demonstrate why reference frames matter; no Buddhist historical influence."
+    }
+  ],
+  "negative_cases": [
+    "Wholesome feeling is subtle relative to unwholesome in 21.2 grouping, coarse relative to indeterminate in 21.3 grouping: no fixed global grading.",
+    "Near/far in feeling is relation of category in 23.2/24.2; not physical distance.",
+    "Five aggregate headings share comparison axes, not a single identical measurement or substance."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_RELATIVE_CLASSIFICATION",
+      "next": "Different Book I metaphors, noncanonical editorial review."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_RELATIVE_CLASSIFICATION",
+      "next": "Compare PTS/Thai relative terminology."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_RELATIVE_CLASSIFICATION",
+      "next": "Owner sequence; doctrinal/physical world boundaries."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_RELATIVE_CLASSIFICATION",
+      "next": "Clarify category logic and reference-dependent predicates."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_RELATIVE_CLASSIFICATION",
+      "next": "Separate AI consciousness research."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_RELATIVE_CLASSIFICATION",
+      "next": "No medical effect claims."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consented ethnography."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_RELATIVE_CLASSIFICATION",
+      "next": "No moral scoring or stigmatization."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_RELATIVE_CLASSIFICATION",
+      "next": "LM R22 office share and document chain follow-through."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_RELATIVE_CLASSIFICATION",
+      "next": "Source relationship and provenance, independent identity/privacy tests."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent physical materials."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent cosmology/earth data."
+    }
+  ],
+  "limits": "Five aggregate doctrinal axes not physics or identity scoring. Five books/94 unchanged."
+}
