@@ -145,3 +145,5 @@
 - 2026-12-29 WP05 R46 [Observation domain and temporal conditions](RESEARCH_METHOD/LKL_WP05_R46_OBSERVATION_CONDITIONS.md): MN47/AN4.192/Vb16, four context conditions, seven corpus links, 12 lanes and canon fixed.
 
 - 2026-12-29 WP05 R47 [Giving motives and transfer roles](RESEARCH_METHOD/LKL_WP05_R47_GIVING_MOTIVE_SCOPE.md): AN8.31/33 and Vb16, two eightfold lists, LM R46 distinct private/public/church transfers, all twelve lanes and canon fixed.
+
+- 2026-12-29 WP05 R48 [Vb18 12-axis realm/context matrix](RESEARCH_METHOD/LKL_WP05_R48_REALM_CONTEXT_MATRIX.md): five summary vectors, actual arising exceptions and source limits, all twelve lanes and canon fixed.

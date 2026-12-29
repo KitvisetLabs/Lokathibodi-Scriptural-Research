@@ -124,3 +124,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r46_observation_conditions.py
       - name: Verify R47 giving motive scope
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r47_giving_motive_scope.py
+      - name: Verify R48 Vb18 summary and arising context
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r48_realm_context_matrix.py
