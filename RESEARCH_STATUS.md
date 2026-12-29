@@ -210,3 +210,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R68 [Root/object/predominance combination counts](RESEARCH_METHOD/LKL_WP05_R68_ROOT_OBJECT_PREDOMINANCE_COMBINATION_COUNTS.md): actual pair list counts and exact variant; fixed canon/all lanes.
 
 - 2026-12-29 WP05 R69 [Adjacency/co-arising support combinations](RESEARCH_METHOD/LKL_WP05_R69_ADJACENCY_COARISING_SUPPORT_COMBINATIONS.md): exact swapped label parallels and subset counts; all lanes, fixed canon.
+
+- 2026-12-29 WP05 R70 [Decisive support/arising combinations](RESEARCH_METHOD/LKL_WP05_R70_DECISIVE_SUPPORT_ARISING_COMBINATIONS.md): pair/compound scope and chronological distinctions; all lanes fixed canon.
