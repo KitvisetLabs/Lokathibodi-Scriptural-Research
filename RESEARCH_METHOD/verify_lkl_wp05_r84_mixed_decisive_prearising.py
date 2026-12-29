@@ -28,7 +28,7 @@ def items(i): return re.split(r"(?:paccayā |(?:anti|īti) )",row(i))[-1].split(
 for i,j in p["pairs"]: assert items(i)==items(j),(i,j)
 assert "āsevana atthi vigatanti" in row(1274) and "Āsevana anantara samanantara upanissaya natthi vigatanti" in row(1291)
 assert items(1274)==items(1291) and "atthi vigatanti" in row(1274) and "natthi vigatanti" in row(1291)
-assert all(x.split()[-1]=="nava" for x in items(1269)) and len(items(1269))==22
+assert all(x.split()[-1]=="nava" for x in items(1269)) and len(items(1269))==23
 assert all(x.split()[-1]=="dve" for x in items(1275)) and all(x.split()[-1]=="ekaṁ" for x in items(1276))
 for r in p["maps"]: assert r["anchor"] in read(r["url"],r["blob"]),r["id"]
 assert {r["lane"] for r in p["lane_status"]}==set(range(1,13)) and p["conditions"]["actual_empirical_validation"] is None

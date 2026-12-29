@@ -26,7 +26,7 @@ for r in p["pinned_rows"]: assert all(v in sources[r["source"]][r["segment"]] fo
 def row(i): return b[f"patthana1.2:{i}.1"]
 def items(i): return re.split(r"(?:paccayā |(?:anti|īti) )",row(i))[-1].split(" [")[0].strip().rstrip(".").split(", ")
 for i,j in p["pairs"]: assert items(i)==items(j)
-assert [x for x in items(1287) if not x.startswith("navippayutte ")]==items(1288)
+assert items(1287)==items(1288) and len(items(1287))==20 and all(not x.startswith("navippayutte ") for x in items(1287))
 assert [len(items(i)) for i in [1293,*range(1296,1305)]]==p["conditions"]["counts"]
 assert [x.split()[0] for x in items(1296) if x.split()[0]!="naaññamaññe"]==[x.split()[0] for x in items(1297)]
 assert [x.split()[0] for x in items(1297) if x.split()[0]!="nasampayutte"]==[x.split()[0] for x in items(1298)]
