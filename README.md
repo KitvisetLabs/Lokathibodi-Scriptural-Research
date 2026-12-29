@@ -213,3 +213,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R78 [Mixed root enumeration](RESEARCH_METHOD/LKL_WP05_R78_MIXED_ROOT_CONDITION_ENUMERATION.md): polarity boundary and nine paired tail scope changes; all lanes fixed canon.
 
 - 2026-12-29 WP05 R79 [Object/predominance scope](RESEARCH_METHOD/LKL_WP05_R79_MIXED_OBJECT_PREDOMINANCE_SCOPE.md): three exact reordered tails and six filtered counterparts; all lanes fixed canon.
+
+- 2026-12-29 WP05 R80 [Mixed effort and investigation conditions](RESEARCH_METHOD/LKL_WP05_R80_MIXED_EFFORT_INVESTIGATION.md): six paired label sequences, changed counts, fixed canon.

@@ -188,3 +188,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r78_mixed_root_scope.py
       - name: Verify R79 mixed object predominance
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r79_mixed_object_predominance.py
+      - name: Verify R80 mixed effort investigation
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r80_mixed_effort_investigation.py
