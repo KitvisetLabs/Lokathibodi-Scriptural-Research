@@ -176,3 +176,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r72_jhana_path_association.py
       - name: Verify R73 presence disappearance closure
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r73_presence_disappearance_closure.py
+      - name: Verify R74 negative extraction scope
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r74_negative_extraction_scope.py
