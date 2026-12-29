@@ -1,0 +1,278 @@
+{
+  "primary_sources": [
+    {
+      "id": "T1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json",
+      "blob": "fcbd5710cbbf5b351dd450b5465639c12dc562dd",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T3",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.3_root-pli-ms.json",
+      "blob": "54c71310ea5ff65230bc2fe40ca8e6b291bc57f1",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Supported translations CC0 per pinned LICENSE; other rights separate; short terms, original analysis."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "T2",
+      "segment": "patthana1.2:1291.1",
+      "tokens": [
+        "Āsevana anantara samanantara upanissaya natthi vigatanti",
+        "noatthiyā tīṇi, noavigate tīṇi"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการตัดวงจร"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/565a637322833aafff51cec1ce4aad1c4a153b19/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57",
+      "anchor": "ภพภูมิ 31 ภพ"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "Equanimity is not indifference"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/72a25d5338fb82894e721f16c5402b17416b18f4/RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "blob": "1daa3942f6a61eaae55ead8d412c2d539676287f",
+      "anchor": "Actual conditional variants"
+    },
+    {
+      "id": "B8",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/4a85862139c43ab73ced8ad91e7d593e95fa8cd9/RESEARCH/ATHAN_CONTROL_PEACE_THEORY.md",
+      "blob": "2fbb2159e62281bd6972b2ac6054fa5909ddb9e5",
+      "anchor": "สันติภาพของโลกมาก่อนการก่อสร้าง"
+    },
+    {
+      "id": "B9",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/fadd7a22e9e2ef421b491c6529ba33de5b32abad/research/architecture/README.md",
+      "blob": "6097620bafe0e5d6818c480d5aaf746aeff34df8",
+      "anchor": "S=0 is undefined"
+    },
+    {
+      "id": "B10",
+      "url": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/2bdf3875bc82a049c3d6acd96565936cc3149fd7/research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md",
+      "blob": "872ff03a74c8c188df5337131a1425b626b7f72d",
+      "anchor": "classification does not authorize acceptance, credit or retry"
+    },
+    {
+      "id": "B11",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4993d27ce8cc7bf72de7588daff79083079498c1/research/integration/CROSS_PROJECT_INTEGRATION_R01.md",
+      "blob": "5288f55b92c322d7d174e030a05898401c4f2be2",
+      "anchor": "Research"
+    },
+    {
+      "id": "B15",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b18c2a99bfc42c6c5e5e06304de4d1bc46ef13d4/research/integration/CROSS_PROJECT_INTEGRATION_R02.md",
+      "blob": "b2a2497b69b3d600907069f1e0fe931c575d72b5",
+      "anchor": "Transfer only the"
+    },
+    {
+      "id": "B99",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/40be610ebf8a753c422219399185f9f8e0be787a/RESEARCH_METHOD/LKL_WP05_R97_INVERSE_ROOT_COUNTS.md",
+      "blob": "fd3857e3c2b790be2ec42f2f21ca3798846e34ff",
+      "anchor": "explicit printed"
+    },
+    {
+      "id": "B102",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/2214fa3ac71b22f0541e04a8adb5e86a5c245e64/RESEARCH_METHOD/LKL_WP05_R98_CST_ALTERNATE_COLLATION.md",
+      "blob": "3f8dbce8abf2ecf03d6465707788d421d2a11d09",
+      "anchor": "Shared irregularities"
+    },
+    {
+      "id": "B103",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2393f33d84935f5c66c41a220d8962a4f5959ec2/research/LM-HIST-REL-R99.md",
+      "blob": "758812bb7b3110c08a8cd0998a2881301ed63731",
+      "anchor": "bounded reporting statement"
+    },
+    {
+      "id": "B104",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/c60a9d63f6887067f288e2744671247b6d6b2e14/RESEARCH_METHOD/LKL_WP05_R100_PTS_ROOT_VARIANT.md",
+      "blob": "d70def33a3342da7179058de0b3cac8f14e4b5fa",
+      "anchor": "full negative tails"
+    },
+    {
+      "id": "B105",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/5ca155c2ed4550a09f23be65270eaf75015e4be2/research/LM-HIST-REL-R100.md",
+      "blob": "cb0b0d522bfdb97f17bd4259559b16cd81c50edf",
+      "anchor": "exact event linkage"
+    },
+    {
+      "id": "B106",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/f802f2ad45ea268bac9ec8eb0f6ede2284d6400b/research/LM-HIST-REL-R101.md",
+      "blob": "5b31eecb6806c6e2dfe6f936a90cea63d4cf7fd8",
+      "anchor": "Nominal equal quantities"
+    },
+    {
+      "id": "B107",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e83afda77d0414ee9686aa88de1940203b3ab691/RESEARCH_METHOD/LKL_WP05_R102_PTS_PRINT_APPARATUS_AND_INVERSE.md",
+      "blob": "fa8c05e7a8a9bf8b5c8b73108171bbc4f720ea6f",
+      "anchor": "K substitutes condition numbers"
+    },
+    {
+      "id": "B108",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/7e319d199462cd4a624ab48c4267ab0299f78dd4/research/LM-HIST-REL-R102.md",
+      "blob": "cc80bb7083b49687e73d11d15c74c6f8f8b61451",
+      "anchor": "Church is location marker"
+    },
+    {
+      "id": "B109",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7806ebcddaa3083ec0d2d955c15b1d1c9f8f6db9/RESEARCH_METHOD/LKL_WP05_R103_PTS_SIGLUM_AND_INVERSE.md",
+      "blob": "673e61a670fe82ed37269067c203e8e209023137",
+      "anchor": "Siamese printed edition"
+    },
+    {
+      "id": "B110",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fd124440569d048f8e53994da4725b0f4adbb78b/research/LM-HIST-REL-R103.md",
+      "blob": "118ccf5dbcb1abfe313b8c5e3e19432a3af81473",
+      "anchor": "Not the actual account"
+    },
+    {
+      "id": "B111",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/819b4b1b96f2b908253734e0ba6c15f624f0a9f4/RESEARCH_METHOD/LKL_WP05_R104_KUSALATTIKA_CLOSURE_VEDANATTIKA.md",
+      "blob": "fcaa4394f614ce372fb6cf10d5a971e8edd08e30",
+      "anchor": "Vedanāttika"
+    },
+    {
+      "id": "B112",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/227a905f198d9a4f1d96c3cd989508f3d6bfc9d2/research/LM-HIST-REL-R104.md",
+      "blob": "a3da91f2ed549c035190a82f127000b2ec7ebf34",
+      "anchor": "not full balance"
+    },
+    {
+      "id": "B113",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/bccfbab6eca07d8f8f9ef949ce46cbc22bcecb69/RESEARCH_METHOD/LKL_WP05_R105_VEDANATTIKA_NEGATIVE_AND_K_CANDIDATE.md",
+      "blob": "59cb28bc18b58ca6d8db614327759e109065cb06",
+      "anchor": "no reliable exact target reading"
+    },
+    {
+      "id": "B114",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4cc955d028b731b675bfcdaff2e917730d96711c/research/LM-HIST-REL-R105.md",
+      "blob": "98038a32f40063b89e68c3d2b53d034f86b9c292",
+      "anchor": "difference½"
+    },
+    {
+      "id": "B115",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/a600c26c9a931b06dd7cf291d1486cdbd7134c79/RESEARCH_METHOD/LKL_WP05_R106_VEDANATTIKA_COUNT_SCOPE.md",
+      "blob": "33e12de6bed8b4b1112e4643c7cd5810c4b1bfd9",
+      "anchor": "negative-positive"
+    }
+  ],
+  "conditions": {
+    "actual_empirical_validation": null,
+    "source_emendation": false
+  },
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Verify Siam Rath §867 printed page and compare exact omitted label; seek independent reader; no original reading claim."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Verify Siam Rath §867 printed page and compare exact omitted label; seek independent reader; no original reading claim."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Verify Siam Rath §867 printed page and compare exact omitted label; seek independent reader; no original reading claim."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Verify Siam Rath §867 printed page and compare exact omitted label; seek independent reader; no original reading claim."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Verify Siam Rath §867 printed page and compare exact omitted label; seek independent reader; no original reading claim."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Verify Siam Rath §867 printed page and compare exact omitted label; seek independent reader; no original reading claim."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Verify Siam Rath §867 printed page and compare exact omitted label; seek independent reader; no original reading claim."
+    },
+    {
+      "lane": 8,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Verify Siam Rath §867 printed page and compare exact omitted label; seek independent reader; no original reading claim."
+    },
+    {
+      "lane": 9,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Verify Siam Rath §867 printed page and compare exact omitted label; seek independent reader; no original reading claim."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Verify Siam Rath §867 printed page and compare exact omitted label; seek independent reader; no original reading claim."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Verify Siam Rath §867 printed page and compare exact omitted label; seek independent reader; no original reading claim."
+    },
+    {
+      "lane": 12,
+      "status": "ADVANCED_QUESTION_ANSWER_DISTINCTION",
+      "next": "Verify Siam Rath §867 printed page and compare exact omitted label; seek independent reader; no original reading claim."
+    }
+  ],
+  "limits": [
+    "Doctrinal relations and normative alternatives, not empirical psychology or actual rebirth proof.",
+    "No spiritual diagnosis or control; no copied harmful act list."
+  ],
+  "print_evidence": {
+    "creator": "Kingdom of Siam edition 1925–1928, vol40 Paṭṭhāna I, Chulalongkorn University rare-book digital scan",
+    "catalog": "https://www.car.chula.ac.th/rarebook/book2/Trapitaka_v1-45_2470-1-22-2018.pdf",
+    "url": "https://www.car.chula.ac.th/rarebook/book2/clra58_0040.pdf",
+    "bytes": 217725709,
+    "sha256": "397d7e03483d53c4c724e6041fecd1cbed3a2a7add3055ffe882eafe557fd2c4",
+    "pdf_pages": 686,
+    "index_zero": 302,
+    "printed_page": 290,
+    "section": 881,
+    "root": "āsevana anantara samanantara upanissaya natthi vigatanti",
+    "tail": [
+      "noatthiyā tīṇi",
+      "noavigate tīṇi"
+    ],
+    "visually_checked": true,
+    "rights": "Historic 2470 edition; archive scan rights separate, only source links, short collation and analysis; no reproduction.",
+    "copy_identity": null,
+    "manuscript_independence": null,
+    "original_reading": null
+  }
+}

@@ -281,3 +281,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - 2026-12-30 WP05 R111 [Immediate feeling condition](RESEARCH_METHOD/LKL_WP05_R111_VEDANATTIKA_IMMEDIATE_CONDITION.md): explicit same/change pairs and doctrinal boundaries.
 
 - 2026-12-30 WP05 R112 [Co-arising and support](RESEARCH_METHOD/LKL_WP05_R112_VEDANATTIKA_COARISING_SUPPORT.md): explicit exclusion, support-mode scope and alternatives.
+
+- 2026-12-30 WP05 R113 [2470 Siam Rath printed witness](RESEARCH_METHOD/LKL_WP05_R113_SIAM_RATH_2470_REPETITION_WITNESS.md): p290 later print corroborates modern root/tail, lineage unresolved.

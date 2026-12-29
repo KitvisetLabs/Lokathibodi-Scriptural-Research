@@ -254,3 +254,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R111_VEDANATTIKA_IMMEDIATE_CONDITION.py
       - name: Verify R112 co-arising and decisive support
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R112_VEDANATTIKA_COARISING_SUPPORT.py
+      - name: Verify R113 later Siam Rath comparison metadata
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R113_SIAM_RATH_2470_REPETITION_WITNESS.py
