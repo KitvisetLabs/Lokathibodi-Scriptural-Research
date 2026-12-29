@@ -270,3 +270,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R119_VEDANATTIKA_NEGATIVE_ENUMERATION.py
       - name: Verify R120 direct 1893 positive root metadata
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R120_SIAMESE_1893_POSITIVE_ROOT_CONTROL.py
+      - name: Verify R121 feeling inverse closure
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R121_VEDANATTIKA_INVERSE_CLOSURE.py

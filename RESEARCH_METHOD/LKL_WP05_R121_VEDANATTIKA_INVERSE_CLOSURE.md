@@ -1,0 +1,7 @@
+# WP05 R121 — Vedanāttika inverse closure and heading/body scope
+
+[Mahāsaṅgīti Bilara root 1.3](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.3_root-pli-ms.json) 233–245; exact creator, rights and anchors [JSON](LKL_WP05_R121_VEDANATTIKA_INVERSE_CLOSURE.json). Original analysis.
+
+233–234 give decisive support nine and kamma eight in abbreviated inverse combinations. 235 heading Catuvīsaka (saupanissaya) but body explicitly has naupanissayapaccayā and ends kamme aṭṭha; 236 heading (sakamma) body has nakammapaccayā and ends upanissaye nava. 241/242 repeat these body/heading patterns under noavigata root: 241 uses compressed labels without the usual paccayā on every item, not an ellipsis; 242 explicitly abbreviated. Preserve heading and body separately; do not interchange them based on expected semantics. 239 includes object nine and predominance four; 240 more restricted and excludes object/predominance from explicit positive list. 243 delegates calculation to kusala-triad recitation method; 244 closes inverse and 245 explicitly closes entire Vedanāttika. No invented expansion; next new triad starts separately.
+
+All 12 lanes, canon five books/94 chapters and literary scope unchanged. Conditional research focuses on actual text, alternatives and revisability; no spiritual control, actual mental efficacy or scientific validation. Historical data method analogy: label and recorded body must both be checked, not silently equated.
