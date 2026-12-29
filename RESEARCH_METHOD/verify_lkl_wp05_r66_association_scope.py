@@ -29,7 +29,7 @@ for r in p["grids"]:
     pairs=[]
     for i in range(r["start"],r["end"]+1):
         m=re.match(rf"(\w+) dhammo (\w+) dhammassa {r['relation']}paccayena",b[f"patthana1.2:{i}.1"]); assert m,i
-        pairs.append(code[m[1]]+":"+code[m[2]])
+        pairs.append(code[m[1].lower()]+":"+code[m[2].lower()])
     assert pairs==r["pairs"]; sets.append(set(pairs))
 assert sorted(sets[0]&sets[1])==p["conditions"]["overlap"] and len(sets[0]|sets[1])==7
 for i in (863,864): assert "sahajātaṁ, pacchājātaṁ" in b[f"patthana1.2:{i}.1"]
