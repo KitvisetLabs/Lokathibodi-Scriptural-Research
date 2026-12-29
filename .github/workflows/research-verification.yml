@@ -100,3 +100,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r34_formation_yamaka.py
       - name: R35 element Yamaka membership, lexical and template limits
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r35_element_yamaka.py
+      - name: R36 tendency Yamaka loci and directional limits
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r36_tendency_yamaka.py

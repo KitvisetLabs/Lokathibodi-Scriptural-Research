@@ -1,0 +1,562 @@
+{
+  "packet": "LKL-WP05-R36",
+  "input": "b6b22bbbb60bbe59c66c888dcc95bd660e2d7de9",
+  "primary_sources": [
+    {
+      "id": "YA71",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya7/ya7.1_root-pli-ms.json",
+      "blob": "ed7741fbf75232a22f717cd0a0b4587bb9226ace",
+      "creator": "Mahāsaṅgīti canonical Pāli SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "YA72",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya7/ya7.2.1_root-pli-ms.json",
+      "blob": "ca62875ad52a73e480ac7bb23236f54a32f9e96c",
+      "creator": "Mahāsaṅgīti canonical Pāli SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "YA71",
+      "segment": "ya7.1:2.1",
+      "tokens": [
+        "Sattānusayā",
+        "kāmarāgānusayo",
+        "paṭighānusayo",
+        "mānānusayo",
+        "diṭṭhānusayo",
+        "vicikicchānusayo",
+        "bhavarāgānusayo",
+        "avijjānusayo"
+      ]
+    },
+    {
+      "source": "YA71",
+      "segment": "ya7.1:3.1",
+      "tokens": [
+        "Kāmadhātuyā",
+        "dvīsu vedanāsu"
+      ]
+    },
+    {
+      "source": "YA71",
+      "segment": "ya7.1:4.1",
+      "tokens": [
+        "Dukkhāya vedanāya"
+      ]
+    },
+    {
+      "source": "YA71",
+      "segment": "ya7.1:5.1",
+      "tokens": [
+        "Kāmadhātuyā",
+        "rūpadhātuyā",
+        "arūpadhātuyā"
+      ]
+    },
+    {
+      "source": "YA71",
+      "segment": "ya7.1:6.1",
+      "tokens": [
+        "Sabbasakkāyapariyāpannesu"
+      ]
+    },
+    {
+      "source": "YA71",
+      "segment": "ya7.1:7.1",
+      "tokens": [
+        "Sabbasakkāyapariyāpannesu"
+      ]
+    },
+    {
+      "source": "YA71",
+      "segment": "ya7.1:8.1",
+      "tokens": [
+        "Rūpadhātuyā",
+        "arūpadhātuyā"
+      ]
+    },
+    {
+      "source": "YA71",
+      "segment": "ya7.1:9.1",
+      "tokens": [
+        "Sabbasakkāyapariyāpannesu"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:1.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:2.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:3.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:8.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:11.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:12.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:15.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:18.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:22.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:28.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:31.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:32.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:39.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:40.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:41.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:46.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:5.1",
+      "tokens": [
+        "no ca",
+        "Anāgāmissa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:7.1",
+      "tokens": [
+        "no ca",
+        "Puthujjanassa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:10.1",
+      "tokens": [
+        "no ca",
+        "Puthujjanassa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:14.1",
+      "tokens": [
+        "no ca",
+        "Anāgāmissa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:17.1",
+      "tokens": [
+        "no ca",
+        "Anāgāmissa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:20.1",
+      "tokens": [
+        "no ca",
+        "Anāgāmissa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:25.1",
+      "tokens": [
+        "no ca",
+        "Anāgāmissa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:27.1",
+      "tokens": [
+        "no ca",
+        "Puthujjanassa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:35.1",
+      "tokens": [
+        "no ca",
+        "Puthujjanassa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:38.1",
+      "tokens": [
+        "no ca",
+        "Puthujjanassa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:43.1",
+      "tokens": [
+        "no ca",
+        "Anāgāmissa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:45.1",
+      "tokens": [
+        "no ca",
+        "Puthujjanassa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:49.1",
+      "tokens": [
+        "no ca",
+        "Anāgāmissa"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:21.1",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:23.1",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:29.1",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:33.1",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:36.1",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:44.1",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "YA72",
+      "segment": "ya7.2.1:47.1",
+      "tokens": [
+        "…pe…"
+      ]
+    }
+  ],
+  "list": [
+    "kāmarāgānusayo",
+    "paṭighānusayo",
+    "mānānusayo",
+    "diṭṭhānusayo",
+    "vicikicchānusayo",
+    "bhavarāgānusayo",
+    "avijjānusayo"
+  ],
+  "explicit_affirmative_segment_numbers": [
+    1,
+    2,
+    3,
+    8,
+    11,
+    12,
+    15,
+    18,
+    22,
+    28,
+    31,
+    32,
+    39,
+    40,
+    41,
+    46
+  ],
+  "explicit_qualified_segment_numbers": [
+    5,
+    7,
+    10,
+    14,
+    17,
+    20,
+    25,
+    27,
+    35,
+    38,
+    43,
+    45,
+    49
+  ],
+  "abbreviation_segment_numbers": [
+    21,
+    23,
+    29,
+    33,
+    36,
+    44,
+    47
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R28_CONDITION_AND_ANGER.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b6b22bbbb60bbe59c66c888dcc95bd660e2d7de9/RESEARCH_METHOD/LKL_WP05_R28_CONDITION_AND_ANGER.md",
+      "blob": "4a87c35d172700ea81a9c492acbbfc13816325d4",
+      "anchor": "anger without grounds"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R35_ELEMENT_YAMAKA.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b6b22bbbb60bbe59c66c888dcc95bd660e2d7de9/RESEARCH_METHOD/LKL_WP05_R35_ELEMENT_YAMAKA.md",
+      "blob": "fd4884ac4261f9c3edf846a9e09588b8992e6ab4",
+      "anchor": "lexical/doctrinal distinctions"
+    },
+    {
+      "id": "B3",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b6b22bbbb60bbe59c66c888dcc95bd660e2d7de9/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "แยกตัวละคร/สัญลักษณ์ออกจากข้อกล่าวหาในโลกจริง"
+    },
+    {
+      "id": "B4",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b6b22bbbb60bbe59c66c888dcc95bd660e2d7de9/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b6b22bbbb60bbe59c66c888dcc95bd660e2d7de9/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B6",
+      "path": "RESEARCH_METHOD/LKL_WP05_R30_IMMEASURABLES_VARIANT.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b6b22bbbb60bbe59c66c888dcc95bd660e2d7de9/RESEARCH_METHOD/LKL_WP05_R30_IMMEASURABLES_VARIANT.md",
+      "blob": "00fc996ad5a1b1e8569278597917f37e600b703c",
+      "anchor": "non-hostile and non-afflicting"
+    },
+    {
+      "id": "B7",
+      "path": "research/LM-HIST-REL-R35.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/bac42876fb53c5a86a69ceb7358cd88d88ecbbd8/research/LM-HIST-REL-R35.md",
+      "blob": "14345bb423afff0f8818824023dacc9e6818806a",
+      "anchor": "both year24"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "ya7.1:3.1–9.1;ya7.2.1:3.1–17.1",
+      "observation": "R28 anger grounds and craving sequence distinct from underlying tendency categories; no motive prediction."
+    },
+    {
+      "base": "B2",
+      "locator": "ya7.1:3.1;5.1;8.1",
+      "observation": "R35 element labels now contrasted with doctrinal domain scopes; not physical regions."
+    },
+    {
+      "base": "B3",
+      "locator": "ya7.2.1:3.1;5.1;7.1;8.1",
+      "observation": "Book III social satire: character's sweeping inference from concealed motive fails reverse test; no real person accusation."
+    },
+    {
+      "base": "B4",
+      "locator": "ya7.2.1:1.1–17.1",
+      "observation": "Doctrinal categories not a human/AI profile or inference of inner state."
+    },
+    {
+      "base": "B5",
+      "locator": "ya7.2.1:21.1;23.1;44.1;47.1",
+      "observation": "Preserve abbreviations and conditional claims; no reconstruction of absent questions."
+    },
+    {
+      "base": "B6",
+      "locator": "ya7.1:4.1;ya7.2.1:18.1;20.1",
+      "observation": "Non-hostility and compassion ethical lens, no diagnosing other peoples' anger."
+    },
+    {
+      "base": "B7",
+      "locator": "ya7.2.1:1.1–17.1;41.1–49.1",
+      "observation": "LM R35 same-year different rates demonstrate why context and competing alternative matter; historical data independent."
+    }
+  ],
+  "negative_cases": [
+    "Seven labels differ in doctrinal locus: three identical broad context phrases, others distinct; no uniform locus.",
+    "Desire/aversion paired both affirm in selected passage; desire→conceit affirms, converse conditional.",
+    "Desire→view/doubt qualified, reverse affirmative; desire→existence passion/ignorance affirmative, converse qualified.",
+    "Two-term conjunction questions 41/43 and 44/45/46 show asymmetric cases and abbreviation; cannot infer universal equivalence or fill gaps."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_TENDENCY_SCOPE_AND_ASYMMETRY",
+      "next": "Narrative humor: overconfident narrator must retreat from inference."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_TENDENCY_SCOPE_AND_ASYMMETRY",
+      "next": "Thai/PTS source collation of abridged clauses."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_TENDENCY_SCOPE_AND_ASYMMETRY",
+      "next": "Maintain Abhidhamma→cosmology→society→religion; no person ranking."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_TENDENCY_SCOPE_AND_ASYMMETRY",
+      "next": "Do not turn realms into physical ontology."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_TENDENCY_SCOPE_AND_ASYMMETRY",
+      "next": "No AI/human mind inference."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent health data with consent."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary practice, no diagnosis."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_TENDENCY_SCOPE_AND_ASYMMETRY",
+      "next": "Book III satire of acts/institutions, not hidden motives."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_TENDENCY_SCOPE_AND_ASYMMETRY",
+      "next": "LM R35 alternative exchange conditions independently."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_TENDENCY_SCOPE_AND_ASYMMETRY",
+      "next": "No profiling or entitlement gates by spiritual category."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent material data."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No empirically observed realms."
+    }
+  ],
+  "limits": "Five books/94 unchanged. Doctrinal categories not clinical diagnosis, profile, person ranking, inner-state prediction, or supernatural efficacy."
+}
