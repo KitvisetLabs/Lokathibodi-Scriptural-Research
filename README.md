@@ -171,3 +171,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R57 [Negative root contexts](RESEARCH_METHOD/LKL_WP05_R57_NEGATIVE_ROOT_CONTEXTS.md): actual 2/2/4/4/2/2, distinct summary15 not reconstructed; all 12 lanes unchanged canon.
 
 - 2026-12-29 WP05 R58 [Object condition response grid](RESEARCH_METHOD/LKL_WP05_R58_OBJECT_CONDITION_RESPONSE_GRID.md): nine textual category pairs, shared activity and different response, all 12 lanes and fixed canon.
+
+- 2026-12-29 WP05 R59 [Predominance submode grid](RESEARCH_METHOD/LKL_WP05_R59_PREDOMINANCE_SUBMODE_GRID.md): ten pairs, 7/7 submodes and overlap4, no authority inference, 12 lanes/fixed canon.

@@ -146,3 +146,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r57_negative_root_contexts.py
       - name: Verify R58 object condition response grid
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r58_object_condition_response_grid.py
+      - name: Verify R59 predominance submode grid
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r59_predominance_submode_grid.py
