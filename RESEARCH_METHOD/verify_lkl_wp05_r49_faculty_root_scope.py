@@ -24,7 +24,7 @@ assert len(sources)==1 and len(p["pinned_rows"])==16
 for r in p["pinned_rows"]: assert all(t in sources[r["source"]][r["segment"]] for t in r["tokens"]),r["segment"]
 d=sources["V"]; ls={r["id"]:r["labels"] for r in p["lists"]}
 for r in p["lists"]: assert d[r["segment"]].strip().rstrip("—").split(", ")==r["labels"] and len(r["labels"])==r["count"]
-assert set(ls["rupa"])-set(ls["arupa"])=={"Cakkhundriyaṁ","sotindriyaṁ","anaññātaññassāmītindriyaṁ"}
+assert {x.casefold() for x in ls["rupa"]}-{x.casefold() for x in ls["arupa"]}=={"cakkhundriyaṁ","sotindriyaṁ","anaññātaññassāmītindriyaṁ"}
 assert set(ls["apariyapanna"])-set(ls["arupa"])=={"anaññātaññassāmītindriyaṁ"} and set(ls["arupa"])<=set(ls["apariyapanna"])
 assert [sum(p["root_slots"][k]) for k in ("all","rupa","arupa","apariyapanna")]==[9,8,8,6]
 assert len(p["maps"])==len(p["cases"])==7
