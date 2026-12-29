@@ -113,3 +113,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R28: [desire sequence and anger category counterexample](RESEARCH_METHOD/LKL_WP05_R28_CONDITION_AND_ANGER.md); 27 exact terms, eight links/terminal distinction, nine/ten groups, seven pinned corpus anchors, 12 lanes; canon unchanged.
 
 - 2026-12-29 WP05 R29: [observation scope and cultivation distinctions](RESEARCH_METHOD/LKL_WP05_R29_OBSERVATION_SCOPE.md); 63 exact terms, 9 and 16 repeated counts, four world definitions, eight corpus anchors and 12 lanes; canon unchanged.
+
+- 2026-12-29 WP05 R30: [immeasurables contexts and compassion stage variant](RESEARCH_METHOD/LKL_WP05_R30_IMMEASURABLES_VARIANT.md); 47 terms, three four-term lists, two alternate edition witnesses, seven source anchors and 12 lanes; canon unchanged.

@@ -88,3 +88,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r28_condition_and_anger.py
       - name: R29 observation counts and cultivation predicate distinctions
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r29_observation_scope.py
+      - name: R30 immeasurables context and compassion-stage variant
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r30_immeasurables_variant.py
