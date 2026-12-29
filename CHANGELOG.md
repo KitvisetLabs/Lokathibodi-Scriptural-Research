@@ -199,3 +199,5 @@
 - 2026-12-29 WP05 R73 [Presence/disappearance combination closure](RESEARCH_METHOD/LKL_WP05_R73_PRESENCE_DISAPPEARANCE_COMBINATION_CLOSURE.md): 27 exact counterpart clauses, two variants and explicit section closure; all lanes fixed canon.
 
 - 2026-12-29 WP05 R74 [Negative extraction and tally scope](RESEARCH_METHOD/LKL_WP05_R74_NEGATIVE_EXTRACTION_AND_COUNT_SCOPE.md): 15 local explicit heads, separate 24 tally entries; all lanes fixed canon.
+
+- 2026-12-29 WP05 R75 [Negative combination reduction](RESEARCH_METHOD/LKL_WP05_R75_NEGATIVE_COMBINATION_REDUCTION_SCOPE.md): four actual printed trajectories, plateaus, abbreviation and variants; fixed canon all lanes.

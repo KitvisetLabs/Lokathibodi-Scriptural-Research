@@ -178,3 +178,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r73_presence_disappearance_closure.py
       - name: Verify R74 negative extraction scope
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r74_negative_extraction_scope.py
+      - name: Verify R75 negative combination reduction
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r75_negative_combination_reduction.py
