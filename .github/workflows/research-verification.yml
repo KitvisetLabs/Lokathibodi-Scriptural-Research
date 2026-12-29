@@ -138,3 +138,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r53_support_repetition_scope.py
       - name: Verify R54 question answer distinctions
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r54_question_answer_grid.py
+      - name: Verify R55 four modes and count exceptions
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r55_pair_count_mode_exceptions.py
