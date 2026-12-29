@@ -261,3 +261,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - 2026-12-29 WP05 R101 [Inverse temporal karma scopes](RESEARCH_METHOD/LKL_WP05_R101_INVERSE_TEMPORAL_KARMA.md): ten explicit scopes and seven counterpart matches.
 
 - 2026-12-29 WP05 R102 [PTS print apparatus and inverse scopes](RESEARCH_METHOD/LKL_WP05_R102_PTS_PRINT_APPARATUS_AND_INVERSE.md): actual print p210/211 visual verification, two apparatus variants, seven inverse counterparts.
+
+- 2026-12-29 WP05 R103 [PTS siglum and inverse scopes](RESEARCH_METHOD/LKL_WP05_R103_PTS_SIGLUM_AND_INVERSE.md): actual Foreword xiii and p1 visual checks, six inverse counterparts.

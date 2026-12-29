@@ -234,3 +234,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r101_inverse_temporal_karma.py
       - name: Verify R102 print apparatus and inverse scopes
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r102_pts_print_apparatus_and_inverse.py
+      - name: Verify R103 PTS siglum and inverse scopes
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r103_pts_siglum_and_inverse.py
