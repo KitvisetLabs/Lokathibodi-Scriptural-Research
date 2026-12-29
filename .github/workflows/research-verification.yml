@@ -216,3 +216,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r92_mixed_jhana_path_boundary.py
       - name: Verify R93 mixed path compound scope
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r93_mixed_path_compound_scope.py
+      - name: Verify R94 mixed path association closure
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r94_mixed_path_association_closure.py
