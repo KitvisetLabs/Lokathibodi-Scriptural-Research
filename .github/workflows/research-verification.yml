@@ -264,3 +264,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R116_VEDANATTIKA_GROUP_COUNTS.py
       - name: Verify R117 same-triad positive root comparison
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R117_SIAM_RATH_POSITIVE_ROOT_COMPARISON.py
+      - name: Verify R118 food and faculty group counts
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R118_VEDANATTIKA_FOOD_FACULTY_COUNTS.py
