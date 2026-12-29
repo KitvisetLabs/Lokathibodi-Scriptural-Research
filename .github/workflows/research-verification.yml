@@ -142,3 +142,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r55_pair_count_mode_exceptions.py
       - name: Verify R56 seven root dependence contexts
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r56_seven_dependency_contexts.py
+      - name: Verify R57 negative root contexts and summary
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r57_negative_root_contexts.py
