@@ -1,0 +1,300 @@
+{
+  "packet": "LKL-WP05-R08-NARRATIVE",
+  "input": "eebb7d03da3a9f3a262762a66de199fd7fbd45e6",
+  "sources": [
+    {
+      "id": "DN11",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/sutta/dn/dn11_root-pli-ms.json",
+      "blob": "64192d27d51aadccf0918e76bd5380720a6adb2a",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/dn/dn11_root-pli-ms.json",
+      "rights": "Source-specific; short terms, own paraphrase and original fictional demonstration. Supported Bilara translations CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; third-party rights separately retained."
+    },
+    {
+      "id": "VB17",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/vb/vb17_root-pli-ms.json",
+      "blob": "ee7453dbc37d9db8ad0bb82014ee9edca3f41ab5",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb17_root-pli-ms.json",
+      "rights": "Source-specific; short terms, own paraphrase and original fictional demonstration. Supported Bilara translations CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; third-party rights separately retained."
+    }
+  ],
+  "beats": [
+    {
+      "id": "B1",
+      "source": "DN11",
+      "segment": "dn11:81.3",
+      "token": "cattāro mahābhūtā",
+      "reading": "Specific question; stakes are knowing, not prestige."
+    },
+    {
+      "id": "B2",
+      "source": "DN11",
+      "segment": "dn11:81.5",
+      "token": "ahamasmi",
+      "reading": "First display of titles instead of answer."
+    },
+    {
+      "id": "B3",
+      "source": "DN11",
+      "segment": "dn11:82.7",
+      "token": "ahamasmi",
+      "reading": "Repeated display heightens contrast."
+    },
+    {
+      "id": "B4",
+      "source": "DN11",
+      "segment": "dn11:83.6",
+      "token": "ekamantaṁ",
+      "reading": "Private withdrawal changes the social setting."
+    },
+    {
+      "id": "B5",
+      "source": "DN11",
+      "segment": "dn11:83.7",
+      "token": "aññātaṁ",
+      "reading": "Audience expectation of all-knowing power explained in narrative."
+    },
+    {
+      "id": "B6",
+      "source": "DN11",
+      "segment": "dn11:83.9",
+      "token": "na jānāmi",
+      "reading": "Admission of not knowing resolves the comic contrast."
+    },
+    {
+      "id": "B7",
+      "source": "DN11",
+      "segment": "dn11:85.6",
+      "token": "tameva nāvaṁ paccāgacchati",
+      "reading": "Return-to-boat simile: searching without success, then return."
+    },
+    {
+      "id": "B8",
+      "source": "DN11",
+      "segment": "dn11:85.8",
+      "token": "pañho evaṁ pucchitabbo",
+      "reading": "Question reformulated; intellectual humility as transition, not physical cosmology proof."
+    }
+  ],
+  "vb_groups": [
+    {
+      "id": "V1",
+      "range": [
+        49,
+        51
+      ],
+      "name": "Initial comparative self-conceit forms (three)",
+      "segments": [
+        "vb17:1.49",
+        "vb17:1.50",
+        "vb17:1.51"
+      ]
+    },
+    {
+      "id": "V2",
+      "range": [
+        52,
+        60
+      ],
+      "name": "Nine combined status comparisons",
+      "segments": [
+        "vb17:1.52",
+        "vb17:1.53",
+        "vb17:1.54",
+        "vb17:1.55",
+        "vb17:1.56",
+        "vb17:1.57",
+        "vb17:1.58",
+        "vb17:1.59",
+        "vb17:1.60"
+      ]
+    },
+    {
+      "id": "V3",
+      "range": [
+        61,
+        67
+      ],
+      "name": "Seven named forms",
+      "segments": [
+        "vb17:1.61",
+        "vb17:1.62",
+        "vb17:1.63",
+        "vb17:1.64",
+        "vb17:1.65",
+        "vb17:1.66",
+        "vb17:1.67"
+      ]
+    }
+  ],
+  "vb_passages": [
+    {
+      "id": "V4",
+      "source": "VB17",
+      "segment": "vb17:31.2",
+      "token": "duppañño",
+      "reading": "Text addresses desire to appear wise despite lacking wisdom; doctrinal examination, not clinical diagnosis."
+    },
+    {
+      "id": "V5",
+      "source": "VB17",
+      "segment": "vb17:46.2",
+      "token": "dhanena",
+      "reading": "Wealth is among listed grounds of comparative conceit, not wealth itself inherently wrongful or causal coefficient."
+    },
+    {
+      "id": "V6",
+      "source": "VB17",
+      "segment": "vb17:47.2",
+      "token": "mānaṁ",
+      "reading": "Comparative conceit also includes equality comparison, not only superiority."
+    },
+    {
+      "id": "V7",
+      "source": "VB17",
+      "segment": "vb17:48.2",
+      "token": "omānaṁ",
+      "reading": "Inferiority comparison includes self-disparagement; avoid jokes against vulnerable characters."
+    }
+  ],
+  "maps": [
+    {
+      "id": "M1",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "anchor": "บท 1–3",
+      "application": "Research humility: distinguish doctrinal question from particle/physical model; never use the episode as proof of telepathy.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/eebb7d03da3a9f3a262762a66de199fd7fbd45e6/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5"
+    },
+    {
+      "id": "M2",
+      "path": "BOOKS/BOOK-02/OUTLINE.md",
+      "anchor": "บท 6–10",
+      "application": "Celestial authority and knowledge are literary possibilities, not a measured hierarchy of power.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/eebb7d03da3a9f3a262762a66de199fd7fbd45e6/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57"
+    },
+    {
+      "id": "M3",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "anchor": "บท 1–5",
+      "application": "Satire of institutional prestige and deflection; critique behavior, not religious community.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/eebb7d03da3a9f3a262762a66de199fd7fbd45e6/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981"
+    },
+    {
+      "id": "M4",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "anchor": "บท 15–18",
+      "application": "Truth-telling tension; allow admission, repair, compassion; no real-person accusation.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/eebb7d03da3a9f3a262762a66de199fd7fbd45e6/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981"
+    },
+    {
+      "id": "M5",
+      "path": "BOOKS/BOOK-04/OUTLINE.md",
+      "anchor": "บท 16–20",
+      "application": "Vb17 wealth/status comparison contextualizes conceit, not mathematical proof of Sacred Ceiling.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/eebb7d03da3a9f3a262762a66de199fd7fbd45e6/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412"
+    },
+    {
+      "id": "M6",
+      "path": "PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "anchor": "Peace is not coercive control",
+      "application": "Punch up at claimed power, protect scrutiny and dissent; avoid humiliation.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/eebb7d03da3a9f3a262762a66de199fd7fbd45e6/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4"
+    },
+    {
+      "id": "M7",
+      "path": "PHILOSOPHY/CORE_PRINCIPLES.md",
+      "anchor": "Knowledge is not possession",
+      "application": "Reveal learning via honest uncertainty; relinquish authority instead of adding domination.",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/eebb7d03da3a9f3a262762a66de199fd7fbd45e6/PHILOSOPHY/CORE_PRINCIPLES.md",
+      "blob": "78fef2e307c72fd4e3e9d33abdf1b875629ae38d"
+    }
+  ],
+  "checks": {
+    "dn_tokens": 8,
+    "vb_headings": 19,
+    "vb_tokens": 4,
+    "base_anchors": 7,
+    "passed": true
+  },
+  "narrative_prototype": {
+    "status": "NONCANONICAL_CRAFT_DEMONSTRATION",
+    "title": "ใบรับรองความสงบ",
+    "beats": [
+      "fictional institution's absurd metric",
+      "ordinary practical question",
+      "self-correction without humiliation",
+      "helpful action and gentle callback"
+    ],
+    "human_reader_test": "Not executed; invite consented voluntary readers later for amusement/warmth/clarity rather than infer sales."
+  },
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_TEXTUAL_NARRATIVE_OR_ETHICAL",
+      "next": "Keep Book II themes only and no title changes."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_TEXTUAL_NARRATIVE_OR_ETHICAL",
+      "next": "Compare alternate Pāli editions / source variant apparatus and translation contexts."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_TEXTUAL_NARRATIVE_OR_ETHICAL",
+      "next": "Full cross-tradition atlas and L03-Q005 primary visual/text history, not presumed literal."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_TEXTUAL_NARRATIVE_OR_ETHICAL",
+      "next": "Distinguish doctrinal categories from philosophy of mind and physical time."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_TEXTUAL_OR_DESIGN_BOUNDARY",
+      "next": "No AI consciousness implementation/test."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_TEXTUAL_NARRATIVE_OR_ETHICAL",
+      "next": "Compare primary ethics/meditation teachings; no clinical inference."
+    },
+    {
+      "lane": 7,
+      "status": "BOUNDARY_REVIEW_ONLY",
+      "next": "Consented local Isan oral-history source work; no data collected."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_TEXTUAL_NARRATIVE_OR_ETHICAL",
+      "next": " Study institutional/ethical comparisons with real primary sources."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_TEXTUAL_NARRATIVE_OR_ETHICAL",
+      "next": "WP12 historical case dossiers like Love Money 1225 tax case, not doctrinal historical chronology."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_TEXTUAL_OR_DESIGN_BOUNDARY",
+      "next": "No digital identity implementation."
+    },
+    {
+      "lane": 11,
+      "status": "BOUNDARY_REVIEW_ONLY",
+      "next": "No material or energy test."
+    },
+    {
+      "lane": 12,
+      "status": "BOUNDARY_REVIEW_ONLY",
+      "next": "Scientific cosmology independently sourced; no identity with religious arithmetic."
+    }
+  ],
+  "limits": "Original fictional craft demonstration, not a commissioned canon rewrite, no empirical reader test, no spiritual or psychological score of real people."
+}

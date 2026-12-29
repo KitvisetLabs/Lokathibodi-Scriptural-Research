@@ -59,3 +59,6 @@
 
 ## 2026-12-29 — WP05 R07
 - Collated 14 Dhātukathā headings and six Yamaka paired questions, four pilgrimage and four stupa lexical categories; compared historic Lumbini inscription and scholarly variant, linked seven local foundation anchors; first direct source contact all seven Abhidhamma books, no full-reading claim. Read-only CI tests updated.
+
+## 2026-12-29 — WP05 R08
+- Added primary narrative technique and conceit text comparison, mapped to actual Book I–IV and philosophical anchors, with original Thai gentle-satire craft experiment distinctly noncanonical. No actual reader testing; read-only CI verifier added.

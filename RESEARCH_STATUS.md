@@ -71,3 +71,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R07 — sacred-place evidence and categorical direction
 [Packet](RESEARCH_METHOD/LKL_WP05_R07_SACRED_METHOD.md) · [register](RESEARCH_METHOD/LKL_WP05_R07_SACRED_METHOD.json). New Dhātukathā and Yamaka initial passages complete first direct source contact across all seven Abhidhamma books; DN16 four sacred places and four stupa categories, Lumbini inscription/translation debate, 7 actual foundation anchors. Twelve lanes retained; lanes 7/11/12 boundary only, no fieldwork or empirical engineering results. Canon unchanged.
+
+## WP05 R08 — narrative, wisdom and humane satire
+[Packet](RESEARCH_METHOD/LKL_WP05_R08_NARRATIVE.md) · [register](RESEARCH_METHOD/LKL_WP05_R08_NARRATIVE.json). DN11 narrative and Vb17 conceit primary textual comparison, 8+4 exact tokens and 19 headings, 7 pinned corpus anchors; original noncanonical craft sample; no reader test or sales promise. All twelve lanes retained, canon unchanged.

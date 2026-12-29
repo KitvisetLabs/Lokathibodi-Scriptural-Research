@@ -69,3 +69,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - [WP05 R06](RESEARCH_METHOD/LKL_WP05_R06_PERSON.md): person designation and canonical debate integrated with actual AI philosophy and digital identity base items. R06 added to read-only research CI.
 
 - [WP05 R07](RESEARCH_METHOD/LKL_WP05_R07_SACRED_METHOD.md): sacred-place primary textual/historical case, Dhātukathā/Yamaka research-method integration, initial canonical passage contact across all seven books (not full review).
+
+- [WP05 R08](RESEARCH_METHOD/LKL_WP05_R08_NARRATIVE.md): primary narrative/Abhidhamma comparison for humane humor, original Thai noncanonical craft experiment, seven actual foundation anchors.
