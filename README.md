@@ -205,3 +205,5 @@ The read-only [research verification workflow](.github/workflows/research-verifi
 - 2026-12-29 WP05 R74 [Negative extraction and tally scope](RESEARCH_METHOD/LKL_WP05_R74_NEGATIVE_EXTRACTION_AND_COUNT_SCOPE.md): 15 local explicit heads, separate 24 tally entries; all lanes fixed canon.
 
 - 2026-12-29 WP05 R75 [Negative combination reduction](RESEARCH_METHOD/LKL_WP05_R75_NEGATIVE_COMBINATION_REDUCTION_SCOPE.md): four actual printed trajectories, plateaus, abbreviation and variants; fixed canon all lanes.
+
+- 2026-12-29 WP05 R76 [Negative root family scope](RESEARCH_METHOD/LKL_WP05_R76_NEGATIVE_ROOT_SCOPE_COMPARISON.md): six 23-entry distributions and varying same-depth counts; all lanes fixed canon.

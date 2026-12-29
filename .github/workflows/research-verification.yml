@@ -180,3 +180,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r74_negative_extraction_scope.py
       - name: Verify R75 negative combination reduction
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r75_negative_combination_reduction.py
+      - name: Verify R76 negative root scope
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r76_negative_root_scope.py
