@@ -198,3 +198,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R62 [Decisive support three-mode grid](RESEARCH_METHOD/LKL_WP05_R62_DECISIVE_SUPPORT_THREE_MODE_GRID.md): actual 7/7/9 mode counts and one textual punctuation difference, all 12 lanes/fixed canon.
 
 - 2026-12-29 WP05 R63 [Pre/post arising direction](RESEARCH_METHOD/LKL_WP05_R63_PRE_POST_ARISING_DIRECTION.md): three each local reversed category pairs and explicit time-qualified exception, all lanes and fixed canon.
+
+- 2026-12-29 WP05 R64 [Repetition karma result timing](RESEARCH_METHOD/LKL_WP05_R64_REPETITION_KARMA_RESULT_TIMING.md): 3/7/1 local cases, two temporal split rows, functional exception, twelve lanes/fixed canon.

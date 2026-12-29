@@ -156,3 +156,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r62_decisive_support_three_mode_grid.py
       - name: Verify R63 pre post arising direction
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r63_pre_post_arising_direction.py
+      - name: Verify R64 repetition karma result timing
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r64_repetition_karma_result_timing.py
