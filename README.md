@@ -295,3 +295,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - 2026-12-30 WP05 R118 [Food/faculty group counts](RESEARCH_METHOD/LKL_WP05_R118_VEDANATTIKA_FOOD_FACULTY_COUNTS.md): local paired counts and spacing anomaly.
 
 - 2026-12-30 WP05 R119 [Feeling negative enumeration](RESEARCH_METHOD/LKL_WP05_R119_VEDANATTIKA_NEGATIVE_ENUMERATION.md): nine pairs, 24 pure negative labels and exact 20 inverse tails.
+
+- 2026-12-30 WP05 R120 [1893 positive root control](RESEARCH_METHOD/LKL_WP05_R120_SIAMESE_1893_POSITIVE_ROOT_CONTROL.md): direct pp163/164 both natthi-vigata; mixed family variants retained.

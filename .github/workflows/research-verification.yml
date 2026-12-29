@@ -268,3 +268,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R118_VEDANATTIKA_FOOD_FACULTY_COUNTS.py
       - name: Verify R119 negative and inverse count boundaries
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R119_VEDANATTIKA_NEGATIVE_ENUMERATION.py
+      - name: Verify R120 direct 1893 positive root metadata
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R120_SIAMESE_1893_POSITIVE_ROOT_CONTROL.py
