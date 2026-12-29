@@ -1,0 +1,421 @@
+{
+  "packet": "LKL-WP05-R02",
+  "date": "2026-12-29",
+  "input_head": "d9cf315903a4bcc84a19fe1824a4e34b2af024b5",
+  "status": "PRIMARY_TEXT_TRIAGE_AND_STRUCTURAL_COUNTS_NOT_EMPIRICAL",
+  "sources": [
+    {
+      "id": "DS-TIKA",
+      "title": "Dhammasaṅgaṇī — Tikamātikā",
+      "creator": "Ancient Pāli canonical text transmitted by the Theravāda textual tradition; digital root edition by SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 (ms)",
+      "version": "Mahāsaṅgīti root Pāli edition (ms), suttacentral/bilara-data published commit 995417f177901d74fd036aca3903cb9f1deff02b",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ds/ds1/ds1.1_root-pli-ms.json",
+      "blob": "57675a4b505a9acfa6a0b3607069d6d7baac2013",
+      "accessed": "2026-12-29",
+      "rights": "Ancient source text; SuttaCentral licensing and project-specific scope at https://suttacentral.net/licensing and Bilara LICENSE.md. No bulk text reproduction or training dataset. Original paraphrase and structural counts only; no blanket relicensing."
+    },
+    {
+      "id": "VB-18",
+      "title": "Vibhaṅga 18 — Dhammahadayavibhaṅga",
+      "creator": "Ancient Pāli canonical text transmitted by the Theravāda textual tradition; digital root edition by SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 (ms)",
+      "version": "Mahāsaṅgīti root Pāli edition (ms), suttacentral/bilara-data published commit 995417f177901d74fd036aca3903cb9f1deff02b",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb18_root-pli-ms.json",
+      "blob": "68ab8e3ebb1f9bc7d6db7f45f6c72cd4e56ee07c",
+      "accessed": "2026-12-29",
+      "rights": "Ancient source text; SuttaCentral licensing and project-specific scope at https://suttacentral.net/licensing and Bilara LICENSE.md. No bulk text reproduction or training dataset. Original paraphrase and structural counts only; no blanket relicensing."
+    },
+    {
+      "id": "DN-27",
+      "title": "Dīgha Nikāya 27 — Aggañña",
+      "creator": "Ancient Pāli canonical text transmitted by the Theravāda textual tradition; digital root edition by SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 (ms)",
+      "version": "Mahāsaṅgīti root Pāli edition (ms), suttacentral/bilara-data published commit 995417f177901d74fd036aca3903cb9f1deff02b",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/dn/dn27_root-pli-ms.json",
+      "blob": "48b705bea1339f0d17feccbc681958cb3b92a255",
+      "accessed": "2026-12-29",
+      "rights": "Ancient source text; SuttaCentral licensing and project-specific scope at https://suttacentral.net/licensing and Bilara LICENSE.md. No bulk text reproduction or training dataset. Original paraphrase and structural counts only; no blanket relicensing."
+    },
+    {
+      "id": "DN-27-RD1921",
+      "title": "Aggañña Suttanta, Dialogues of the Buddha Part III",
+      "creator": "T. W. Rhys Davids and C. A. F. Rhys Davids (English translation)",
+      "version": "1921, Part III, Pali Text Society/Oxford edition; printed page 88 (PTS section 20–21)",
+      "url": "https://wiswo.org/books/_resources/book-reference-pdfs/Rhys-Davids-TW-1921-Dialogues-Of-The-Buddha-Part-3.pdf#page=104",
+      "accessed": "2026-12-29",
+      "rights": "Historical translation (1921); no copied translation text; scan reuse terms not audited."
+    }
+  ],
+  "claims": [
+    {
+      "id": "L03-R02-01",
+      "source": "DS-TIKA",
+      "segments": [
+        "ds1.1:1.0.1",
+        "ds1.1:1.1",
+        "ds1.1:2.1",
+        "ds1.1:3.1"
+      ],
+      "label": "DOCTRINAL",
+      "claim_th": "กรอบกุสลติกะจำแนกธรรมเป็นสามประเภท: กุศล อกุศล และอัพยากต (สามหมวดข้อความ)",
+      "limit": "Category of phenomena, not ranking types of persons; not a validated psychological instrument.",
+      "questions": [
+        "L03-Q001",
+        "L03-Q002"
+      ],
+      "lanes": [
+        2,
+        3,
+        4
+      ],
+      "review": "provisional_source_paraphrase"
+    },
+    {
+      "id": "L03-R02-02",
+      "source": "DS-TIKA",
+      "segments": [
+        "ds1.1:4.0",
+        "ds1.1:4.1",
+        "ds1.1:5.1",
+        "ds1.1:6.1"
+      ],
+      "label": "DOCTRINAL",
+      "claim_th": "เวทนาติกะเป็นอีกแกนจำแนก ได้แก่ ธรรมประกอบด้วยสุขเวทนา ทุกขเวทนา และเวทนาไม่สุขไม่ทุกข์",
+      "limit": "Do not equate hedonic neutral feeling, ethically undetermined dhamma and creator's emotional neutrality/equanimity; distinct terminology pending comparison.",
+      "questions": [
+        "L03-Q001",
+        "L03-Q002"
+      ],
+      "lanes": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "review": "provisional_source_paraphrase"
+    },
+    {
+      "id": "L03-R02-03",
+      "source": "VB-18",
+      "segments": [
+        "vb18:1.1",
+        "vb18:2.1",
+        "vb18:3.2",
+        "vb18:4.2",
+        "vb18:5.2"
+      ],
+      "label": "DOCTRINAL",
+      "claim_th": "คัมภีร์วิภังค์บท 18 ใช้คำถามและรายการจำแนกหมวด เช่น ขันธ์ อายตนะ ธาตุ",
+      "limit": "Textual enumeration, not physical particles, neural states, or quantitative observations.",
+      "questions": [
+        "L03-Q002"
+      ],
+      "lanes": [
+        2,
+        3,
+        4
+      ],
+      "review": "provisional_source_paraphrase"
+    },
+    {
+      "id": "L03-R02-04",
+      "source": "VB-18",
+      "segments": [
+        "vb18:19.1",
+        "vb18:33.1",
+        "vb18:47.1",
+        "vb18:58.1"
+      ],
+      "label": "DOCTRINAL",
+      "claim_th": "บทย่อยอุปปัตตานุปปัตติวาราจำแนกหมวดในกามธาตุ รูปธาตุ อรูปธาตุ และหมวดอปริยาปันนะที่แยกไว้ต่างหาก",
+      "limit": "This is an explicit textual bridge from Abhidhamma taxonomy to cosmological categories; apariyāpanna is not asserted as a fourth spatial realm. No 31-plane full atlas validated.",
+      "questions": [
+        "L03-Q003",
+        "L03-Q004"
+      ],
+      "lanes": [
+        2,
+        3,
+        4,
+        12
+      ],
+      "review": "provisional_source_paraphrase"
+    },
+    {
+      "id": "L03-R02-05",
+      "source": "DN-27",
+      "segments": [
+        "dn27:10.1",
+        "dn27:10.2",
+        "dn27:10.4",
+        "dn27:10.5",
+        "dn27:11.1",
+        "dn27:11.2"
+      ],
+      "label": "DOCTRINAL",
+      "claim_th": "อัคคัญญสูตรบรรยายการหดและขยายโลกกับสภาวะของสัตว์ตามเรื่องเล่า",
+      "limit": "Religious cosmological account, not a natural-science measurement or archaeological chronology.",
+      "questions": [
+        "L03-Q003",
+        "L03-Q009"
+      ],
+      "lanes": [
+        2,
+        3,
+        4,
+        12
+      ],
+      "review": "provisional_source_paraphrase"
+    },
+    {
+      "id": "L03-R02-06",
+      "source": "DN-27",
+      "segments": [
+        "dn27:17.21",
+        "dn27:17.22",
+        "dn27:17.23",
+        "dn27:18.27",
+        "dn27:18.28",
+        "dn27:19.1"
+      ],
+      "label": "DOCTRINAL",
+      "claim_th": "เรื่องเล่าเชื่อมการเก็บสะสมข้าว ความไม่งอกซ้ำ การแบ่งเขต และการเอาส่วนที่มิได้ให้",
+      "limit": "Narrative relationship; not empirical proof of origin of land tenure or crop science.",
+      "questions": [
+        "L03-Q006"
+      ],
+      "lanes": [
+        3,
+        7,
+        8,
+        9,
+        11
+      ],
+      "review": "provisional_source_paraphrase"
+    },
+    {
+      "id": "L03-R02-07",
+      "source": "DN-27",
+      "segments": [
+        "dn27:20.0",
+        "dn27:20.1",
+        "dn27:20.8",
+        "dn27:20.9",
+        "dn27:21.1",
+        "dn27:21.2",
+        "dn27:21.3"
+      ],
+      "label": "DOCTRINAL",
+      "claim_th": "เรื่องเล่าเสนอการเลือกผู้ทำหน้าที่จัดการข้อพิพาทและให้ส่วนข้าวเป็นการตอบแทน ก่อนแนะนำชื่อมหาสมมติ ขัตติยะ และราชาในเรื่อง",
+      "limit": "A scriptural narrative of legitimation and in-kind provision; not attested historical sovereign or fiscal record. Historical translation comparison RD1921 §20–21 supports the reading of rice share.",
+      "questions": [
+        "L03-Q006",
+        "L03-Q007"
+      ],
+      "lanes": [
+        3,
+        8,
+        9
+      ],
+      "review": "provisional_source_paraphrase"
+    },
+    {
+      "id": "L03-R02-08",
+      "source": "DN-27",
+      "segments": [
+        "dn27:22.0",
+        "dn27:22.1",
+        "dn27:22.2",
+        "dn27:22.10",
+        "dn27:23.1",
+        "dn27:24.0",
+        "dn27:25.0",
+        "dn27:26.1",
+        "dn27:26.7",
+        "dn27:31.1"
+      ],
+      "label": "DOCTRINAL",
+      "claim_th": "ช่วงหลังวางที่มาของวงสังคมและสมณะตามเรื่องเล่า และวางเกณฑ์ธรรมเหนือชาติกำเนิดในบทสรุป",
+      "limit": "Do not read polemical descriptions as factual claims about any present religious or caste group; historical emergence requires separate evidence.",
+      "questions": [
+        "L03-Q006",
+        "L03-Q007",
+        "L03-Q010"
+      ],
+      "lanes": [
+        2,
+        3,
+        7,
+        8,
+        9
+      ],
+      "review": "provisional_source_paraphrase"
+    }
+  ],
+  "enumeration_checks": [
+    {
+      "name": "kāmadhātu",
+      "kind": "realm_category",
+      "summary_segment": "vb18:19.1",
+      "list_segments": [
+        "vb18:20.2",
+        "vb18:21.2",
+        "vb18:22.2"
+      ],
+      "categories": [
+        "khandha",
+        "āyatana",
+        "dhātu"
+      ],
+      "summary_counts": [
+        5,
+        12,
+        18
+      ],
+      "list_counts": [
+        5,
+        12,
+        18
+      ],
+      "match": true
+    },
+    {
+      "name": "rūpadhātu",
+      "kind": "realm_category",
+      "summary_segment": "vb18:33.1",
+      "list_segments": [
+        "vb18:34.2",
+        "vb18:35.2",
+        "vb18:36.2"
+      ],
+      "categories": [
+        "khandha",
+        "āyatana",
+        "dhātu"
+      ],
+      "summary_counts": [
+        5,
+        6,
+        9
+      ],
+      "list_counts": [
+        5,
+        6,
+        9
+      ],
+      "match": true
+    },
+    {
+      "name": "arūpadhātu",
+      "kind": "realm_category",
+      "summary_segment": "vb18:47.1",
+      "list_segments": [
+        "vb18:48.2",
+        "vb18:49.2",
+        "vb18:50.2"
+      ],
+      "categories": [
+        "khandha",
+        "āyatana",
+        "dhātu"
+      ],
+      "summary_counts": [
+        4,
+        2,
+        2
+      ],
+      "list_counts": [
+        4,
+        2,
+        2
+      ],
+      "match": true
+    },
+    {
+      "name": "apariyāpanna",
+      "kind": "not_included_category_not_fourth_realm",
+      "summary_segment": "vb18:58.1",
+      "list_segments": [
+        "vb18:59.2",
+        "vb18:60.2",
+        "vb18:61.2"
+      ],
+      "categories": [
+        "khandha",
+        "āyatana",
+        "dhātu"
+      ],
+      "summary_counts": [
+        4,
+        2,
+        2
+      ],
+      "list_counts": [
+        4,
+        2,
+        2
+      ],
+      "match": true
+    }
+  ],
+  "lane_progress": [
+    {
+      "lane": 1,
+      "status": "SUPPORTING_RANGE_LINK_ONLY",
+      "next": "No chapters added; themes only."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_PRIMARY_TEXT",
+      "next": "compare another Pāli edition and historical translation/edition metadata."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_Q001_Q002_Q003_TEXTUAL",
+      "next": "separate 31 planes sources and historical chronology; independent review."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_CONCEPT_BOUNDARY",
+      "next": "distinguish consciousness taxonomy and philosophy of mind."
+    },
+    {
+      "lane": 5,
+      "status": "OPEN",
+      "next": "no machine consciousness test."
+    },
+    {
+      "lane": 6,
+      "status": "PARTIAL_TEXTUAL_TERMS_ONLY",
+      "next": "cross-check mindfulness/equanimity primary passages; no health evidence."
+    },
+    {
+      "lane": 7,
+      "status": "PARTIAL_NARRATIVE_LEAD",
+      "next": "consent-based Isan source work; no current ethnographic data."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_TEXTUAL_NORMATIVE",
+      "next": "compare documented governance and non-harm with jurisprudence."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_TEXTUAL_NARRATIVE",
+      "next": "WP12 independent historical institutions; link Love Money England case only as separate comparison."
+    },
+    {
+      "lane": 10,
+      "status": "OPEN",
+      "next": "no digital identity implementation."
+    },
+    {
+      "lane": 11,
+      "status": "OPEN",
+      "next": "no crop/biomass experiment; rice in narrative is not agronomy evidence."
+    },
+    {
+      "lane": 12,
+      "status": "ADVANCED_BOUNDARY_ONLY",
+      "next": "no astronomical hypothesis confirmed; comparative source audit."
+    }
+  ]
+}

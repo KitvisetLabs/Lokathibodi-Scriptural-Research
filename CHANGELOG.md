@@ -40,3 +40,7 @@
 - Added LKL-SCOPE-2026-12-29, linking original canonical outline/range, philosophy, glossary, Lane 3 sequence and Love Money exact-source locators.
 - Reaffirmed creator literary/philosophical purpose, non-harm and knowledge/self-discovery; research supports the narrative and does not modify canon.
 - Preserved the earlier cross-corpus evidence bridge and all canonical files; identified next WP-05 and LKL-WP12-LM-002 work. No new experiment or empirical result.
+
+## 2026-12-29 — WP05 primary-text packet R02
+- Added four pinned/source-version records, eight segment-located provisional doctrinal observations and 12 checked textual enumeration counts (Dhammasaṅgaṇī, Vibhaṅga 18 and DN 27; historical translation comparison for DN27 §20–21).
+- Added reproducible structural check, lane statuses and next source-comparison tasks; preserved canon, narrative purpose and doctrinal/empirical boundary.

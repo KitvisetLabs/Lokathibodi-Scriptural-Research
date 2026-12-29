@@ -30,6 +30,10 @@ This is a recommended operational baseline, not a claim that 12/36 is a uniquely
 - Locked interpretation: five-book narrative and philosophical human self-discovery remain central; cross-corpus, financial and engineering research supports rather than replaces them. Lane 3 retains Abhidhamma → cosmology → worlds/human society → religion as the owner-defined research direction, not established scientific chronology.
 - Next: WP-05 L03-Q001–Q003 primary-source collation and WP-01 source/claim registration; continue LKL-WP12-LM-002/Love Money R02 using verified case-specific event methods, existing thematic ranges and no invented chapter titles. Review source-specific rights, historical uncertainty and doctrine/literary/empirical distinctions.
 
+## LKL-WP05-R02 — primary-text collation (2026-12-29)
+- [WP05 packet](RESEARCH_METHOD/LKL_WP05_R02.md) and [register](RESEARCH_METHOD/LKL_WP05_R02_REGISTER.json): four exact sources including pinned Dhammasaṅgaṇī, Vibhaṅga and DN27 texts; eight provisional doctrinal observations and 12/12 selected enumeration checks. Direct Abhidhamma taxonomy/realm labeling and a bounded social/religious narrative sequence; no empirical cosmology or chronology.
+- Twelve lane statuses record actual advancement versus unresolved work. No canonical chapters/titles, medical, engineering or supernatural claims changed or validated. Next independently compare source editions/translations and separate doctrinal atlas from historical/archaeological case dossiers; continue WP-12 with distinct primary documentary cases, not scripture as evidence of actual history.
+
 ## Source quality
 The bibliography distinguishes primary texts from translations, interpretive guides and scholarly reference works. Inclusion means “research lead identified”, not that every claim has been independently validated. Reuse rights of translations and hosted materials have not been audited.
 
