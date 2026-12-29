@@ -227,3 +227,5 @@
 - 2026-12-29 WP05 R87 [Mixed nutriment kamma faculty](RESEARCH_METHOD/LKL_WP05_R87_MIXED_NUTRIMENT_KAMMA_FACULTY.md): eight exact reciprocal tails and absent mutuality countercase.
 
 - 2026-12-29 WP05 R88 [Mixed faculty path jhāna](RESEARCH_METHOD/LKL_WP05_R88_MIXED_FACULTY_PATH_JHANA.md): three literal tails, nine filters and eight abbreviated counterparts.
+
+- 2026-12-29 WP05 R89 [Mixed faculty compound abbreviation](RESEARCH_METHOD/LKL_WP05_R89_MIXED_FACULTY_COMPOUND_ABBREVIATION.md): 23 printed matches, explicit variant and scope.
