@@ -99,3 +99,5 @@
 - 2026-12-29 WP05 R23: [sense bases, list ordering and conditional predicate applicability](RESEARCH_METHOD/LKL_WP05_R23_SENSES.md); 67 pinned terms, 3 lists, 6 source/base anchors, checks and 12 lane handoff. Canon remains five books/94 chapters.
 
 - 2026-12-29 WP05 R24: [different dhātu schemes, conditions and non-harm](RESEARCH_METHOD/LKL_WP05_R24_DHATU.md); 78 pinned terms, nine corpus anchors, actual counterexamples, 12 lanes. Five-book/94-chapter canon unchanged.
+
+- 2026-12-29 WP05 R25: [relation-specific definitions and exclusions](RESEARCH_METHOD/LKL_WP05_R25_RELATIONAL_DEFINITION.md); 57 pinned terms, four repeated three/four aggregate definitions, three context contrasts, eight pinned anchors, 12 lanes; canon unchanged.

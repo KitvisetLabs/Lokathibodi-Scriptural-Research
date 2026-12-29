@@ -1,0 +1,355 @@
+{
+  "packet": "LKL-WP05-R25",
+  "input": "91235944db543d4a7dfdbbc0afd681e8dd1bf4b4",
+  "primary": {
+    "id": "VB6",
+    "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb6_root-pli-ms.json",
+    "blob": "54d471d16ee497ba24a2fdded2780b3f6f8ae3aa",
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+    "rights": "Pinned LICENSE.md supported translations CC0, other rights separate; short terms and original paraphrase."
+  },
+  "groups": [
+    "vb6:9.4",
+    "vb6:53.2",
+    "vb6:91.2",
+    "vb6:101.2"
+  ],
+  "exclusions": [
+    "vb6:68.3",
+    "vb6:102.3",
+    "vb6:139.3",
+    "vb6:188.3"
+  ],
+  "equal_definition": [
+    "vb6:52.2",
+    "vb6:54.2"
+  ],
+  "pinned_rows": [
+    {
+      "segment": "vb6:9.4",
+      "tokens": [
+        "Vedanākkhandho",
+        "saññākkhandho",
+        "saṅkhārakkhandho"
+      ]
+    },
+    {
+      "segment": "vb6:53.2",
+      "tokens": [
+        "Vedanākkhandho",
+        "saññākkhandho",
+        "saṅkhārakkhandho"
+      ]
+    },
+    {
+      "segment": "vb6:91.2",
+      "tokens": [
+        "Vedanākkhandho",
+        "saññākkhandho",
+        "saṅkhārakkhandho"
+      ]
+    },
+    {
+      "segment": "vb6:101.2",
+      "tokens": [
+        "Vedanākkhandho",
+        "saññākkhandho",
+        "saṅkhārakkhandho"
+      ]
+    },
+    {
+      "segment": "vb6:68.3",
+      "tokens": [
+        "Ṭhapetvā phassaṁ",
+        "vedanākkhandho",
+        "saññākkhandho",
+        "saṅkhārakkhandho",
+        "viññāṇakkhandho"
+      ]
+    },
+    {
+      "segment": "vb6:102.3",
+      "tokens": [
+        "Ṭhapetvā phassaṁ",
+        "vedanākkhandho",
+        "saññākkhandho",
+        "saṅkhārakkhandho",
+        "viññāṇakkhandho"
+      ]
+    },
+    {
+      "segment": "vb6:139.3",
+      "tokens": [
+        "Ṭhapetvā phassaṁ",
+        "vedanākkhandho",
+        "saññākkhandho",
+        "saṅkhārakkhandho",
+        "viññāṇakkhandho"
+      ]
+    },
+    {
+      "segment": "vb6:188.3",
+      "tokens": [
+        "Ṭhapetvā phassaṁ",
+        "vedanākkhandho",
+        "saññākkhandho",
+        "saṅkhārakkhandho",
+        "viññāṇakkhandho"
+      ]
+    },
+    {
+      "segment": "vb6:17.2",
+      "tokens": [
+        "sattānaṁ",
+        "khandhānaṁ pātubhāvo",
+        "āyatanānaṁ paṭilābho"
+      ]
+    },
+    {
+      "segment": "vb6:60.2",
+      "tokens": [
+        "dhammānaṁ",
+        "pātubhāvo"
+      ]
+    },
+    {
+      "segment": "vb6:18.4",
+      "tokens": [
+        "sattānaṁ",
+        "indriyānaṁ paripāko"
+      ]
+    },
+    {
+      "segment": "vb6:61.4",
+      "tokens": [
+        "dhammānaṁ",
+        "āyuno saṁhāni"
+      ]
+    },
+    {
+      "segment": "vb6:19.2",
+      "tokens": [
+        "sattānaṁ",
+        "jīvitindriyassupacchedo"
+      ]
+    },
+    {
+      "segment": "vb6:61.7",
+      "tokens": [
+        "dhammānaṁ",
+        "aniccatā antaradhānaṁ"
+      ]
+    },
+    {
+      "segment": "vb6:52.2",
+      "tokens": [
+        "cittaṁ",
+        "viññāṇakkhandho",
+        "tajjāmanoviññāṇadhātu"
+      ]
+    },
+    {
+      "segment": "vb6:54.2",
+      "tokens": [
+        "cittaṁ",
+        "viññāṇakkhandho",
+        "tajjāmanoviññāṇadhātu"
+      ]
+    },
+    {
+      "segment": "vb6:59.2",
+      "tokens": [
+        "Ṭhapetvā upādānaṁ",
+        "viññāṇakkhandho"
+      ]
+    },
+    {
+      "segment": "vb6:63.1",
+      "tokens": [
+        "nāmapaccayā phasso"
+      ]
+    },
+    {
+      "segment": "vb6:68.1",
+      "tokens": [
+        "Nāmapaccayā phassoti"
+      ]
+    },
+    {
+      "segment": "vb6:69.2",
+      "tokens": [
+        "phasso",
+        "samphusitattaṁ"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/91235944db543d4a7dfdbbc0afd681e8dd1bf4b4/RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "blob": "1daa3942f6a61eaae55ead8d412c2d539676287f",
+      "anchor": "Comma-delimited"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R24_DHATU.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/91235944db543d4a7dfdbbc0afd681e8dd1bf4b4/RESEARCH_METHOD/LKL_WP05_R24_DHATU.md",
+      "blob": "42945c816f873493784d32549877ba94f5beebcc",
+      "anchor": "condition alternatives"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/91235944db543d4a7dfdbbc0afd681e8dd1bf4b4/RESEARCH_METHOD/LKL_WP05_R22_AGGREGATES.md",
+      "blob": "cb88f3e611d9cdf26c4b59e41d51099a2e083d09",
+      "anchor": "reference-dependent"
+    },
+    {
+      "id": "B4",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/91235944db543d4a7dfdbbc0afd681e8dd1bf4b4/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/91235944db543d4a7dfdbbc0afd681e8dd1bf4b4/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B6",
+      "path": "research/LM-HIST-REL-R25.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b5a51af3eac7e3b9ae98560a393cd0ee04f0303e/research/LM-HIST-REL-R25.md",
+      "blob": "26a28bb167cdaec691107932ad7a5b37fd93d34b",
+      "anchor": "restitution"
+    },
+    {
+      "id": "B7",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/91235944db543d4a7dfdbbc0afd681e8dd1bf4b4/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "ให้พื้นที่แก่ความเห็นต่าง"
+    },
+    {
+      "id": "B8",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/91235944db543d4a7dfdbbc0afd681e8dd1bf4b4/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "vb6:53.2;68.3;102.3;139.3;188.3",
+      "observation": "R11 clause variants now mapped to distinct definitions of name, not only edge ordering. Three aggregates vs four excluding contact."
+    },
+    {
+      "base": "B2",
+      "locator": "vb6:52.2;54.2",
+      "observation": "Identical textual description of consciousness and sixth sense in selected context, not across all dhātu schemes."
+    },
+    {
+      "base": "B3",
+      "locator": "vb6:9.4;68.3;59.2",
+      "observation": "Aggregate grouping depends on predication; contact or clinging explicitly excluded depending relation."
+    },
+    {
+      "base": "B4",
+      "locator": "vb6:17.2;60.2;61.7",
+      "observation": "Narrative birth/death of beings versus arising/ceasing phenomena use different contexts; no clock speed, quantum particle or afterlife measurement."
+    },
+    {
+      "base": "B5",
+      "locator": "vb6:18.4;61.4;19.2;61.7",
+      "observation": "Do not equate word identity or doctrine with measured biological death and physical decay."
+    },
+    {
+      "base": "B6",
+      "locator": "vb6:68.3;59.2",
+      "observation": "LM R25 restitution vector excluding stated bridewealth and separate payment; exclusion operands must be declared, analogy only."
+    },
+    {
+      "base": "B7",
+      "locator": "vb6:59.2;68.3",
+      "observation": "A character can realize a category may exclude the very relation target; social critique must distinguish stated institution from inferred motive."
+    },
+    {
+      "base": "B8",
+      "locator": "vb6:52.2;54.2",
+      "observation": "Same wording in canonical context is not evidence that computational definitions or first-person experience are identical."
+    }
+  ],
+  "negative_cases": [
+    "Nāma always denotes only three aggregates: falsified by four aggregate list explicitly excluding contact at 68.3 and three repetitions.",
+    "All definitions of jāti, jarā and maraṇa refer to biological beings: selected Abhidhamma definitions instead use dhammānaṁ.",
+    "Identical descriptor across relational roles proves their universal identity: 52.2 and 54.2 are identical wording but context-specific.",
+    "No exclusions needed in aggregate classification: 59.2 expressly excludes clinging and 68.3 excludes contact."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_RELATIONAL_DEFINITION",
+      "next": "Review scene scope, not new canon."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_RELATIONAL_DEFINITION",
+      "next": "Compare edition-specific nāma and exclusion clauses."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_RELATIONAL_DEFINITION",
+      "next": "Differentiate birth/rebirth doctrine and empirical ontology."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_RELATIONAL_DEFINITION",
+      "next": "Define relation-specific exclusion before comparison."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_RELATIONAL_DEFINITION",
+      "next": "Separate AI signal processing and phenomenology."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_RELATIONAL_DEFINITION",
+      "next": "Do not infer clinical death mechanisms from doctrine."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consent-based interpretation only."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_RELATIONAL_DEFINITION",
+      "next": "Avoid identity scoring, preserve dignity."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_RELATIONAL_DEFINITION",
+      "next": "LM R25 exclusion and event-specific vectors."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_RELATIONAL_DEFINITION",
+      "next": "Track exclusion and scope metadata."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent physical measurement."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent cosmology and biology."
+    }
+  ],
+  "limits": "Five books/94 unchanged; doctrine not scientific causality, medical facts, social profiling or supernatural proof."
+}
