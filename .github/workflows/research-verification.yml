@@ -174,3 +174,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r71_result_nutriment_faculty.py
       - name: Verify R72 jhana path association combinations
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r72_jhana_path_association.py
+      - name: Verify R73 presence disappearance closure
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r73_presence_disappearance_closure.py
