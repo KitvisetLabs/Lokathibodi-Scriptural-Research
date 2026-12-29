@@ -252,3 +252,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R110_SIAMESE_REPETITION_ROOT_VARIANT.py
       - name: Verify R111 feeling immediate conditions
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R111_VEDANATTIKA_IMMEDIATE_CONDITION.py
+      - name: Verify R112 co-arising and decisive support
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R112_VEDANATTIKA_COARISING_SUPPORT.py

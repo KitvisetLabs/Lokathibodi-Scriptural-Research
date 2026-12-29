@@ -273,3 +273,5 @@
 - 2026-12-30 WP05 R110 [Siamese repetition root](RESEARCH_METHOD/LKL_WP05_R110_SIAMESE_REPETITION_ROOT_VARIANT.md): p229 atthi-vigata versus modern natthi-vigata and reported K atthi-avigata; exact copy unknown.
 
 - 2026-12-30 WP05 R111 [Immediate feeling condition](RESEARCH_METHOD/LKL_WP05_R111_VEDANATTIKA_IMMEDIATE_CONDITION.md): explicit same/change pairs and doctrinal boundaries.
+
+- 2026-12-30 WP05 R112 [Co-arising and support](RESEARCH_METHOD/LKL_WP05_R112_VEDANATTIKA_COARISING_SUPPORT.md): explicit exclusion, support-mode scope and alternatives.
