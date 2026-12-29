@@ -280,3 +280,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R124_COMMENTARY_SCOPE_AND_VIPAKATTIKA.py
       - name: Verify R125 negative resultant triad
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R125_VIPAKATTIKA_NEGATIVE_SCOPE.py
+      - name: Verify R126 BJT electronic count control
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R126_BJT_VIPAKATTIKA_CONTROL.py
