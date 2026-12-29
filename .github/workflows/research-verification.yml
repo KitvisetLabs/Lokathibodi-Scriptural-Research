@@ -132,3 +132,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r50_contact_context_lists.py
       - name: Verify R51 Patthana condition case context
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r51_condition_case_context.py
+      - name: Verify R52 24 relation definition headings
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r52_relation_definition_pairs.py

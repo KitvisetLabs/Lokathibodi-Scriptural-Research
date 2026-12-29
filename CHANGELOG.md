@@ -153,3 +153,5 @@
 - 2026-12-29 WP05 R50 [Complete contact/nutriment context lists](RESEARCH_METHOD/LKL_WP05_R50_CONTACT_CONTEXT_LISTS.md): 21 full lists, nine abbreviation markers, one explicit punctuation variant, twelve lanes and canon unchanged.
 
 - 2026-12-29 WP05 R51 [Paṭṭhāna conditional case and reciprocal corpus scope](RESEARCH_METHOD/LKL_WP05_R51_CONDITION_CASE_CONTEXT.md): 24/23 context distinction, seven observed relation counts, nine actual links LM/KC/AISU/LMH, 12 lanes and canon fixed.
+
+- 2026-12-29 WP05 R52 [24 relation definitions and paired clauses](RESEARCH_METHOD/LKL_WP05_R52_RELATION_DEFINITION_PAIRS.md): full headings, 13 lexical comparisons, distinct contexts, ten links and 12 lanes, canon fixed.

@@ -1,0 +1,828 @@
+{
+  "primary_sources": [
+    {
+      "id": "P",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "P",
+      "segment": "patthana1.1:4.1",
+      "tokens": [
+        "<b>Hetupaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:5.1",
+      "tokens": [
+        "<b>Ārammaṇapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:7.1",
+      "tokens": [
+        "<b>Adhipatipaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:9.1",
+      "tokens": [
+        "<b>Anantarapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:18.1",
+      "tokens": [
+        "<b>Samanantarapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:27.1",
+      "tokens": [
+        "<b>Sahajātapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:28.1",
+      "tokens": [
+        "<b>Aññamaññapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:29.1",
+      "tokens": [
+        "<b>Nissayapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:31.1",
+      "tokens": [
+        "<b>Upanissayapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:35.1",
+      "tokens": [
+        "<b>Purejātapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:38.1",
+      "tokens": [
+        "<b>Pacchājātapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:39.1",
+      "tokens": [
+        "<b>Āsevanapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:40.1",
+      "tokens": [
+        "<b>Kammapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:41.1",
+      "tokens": [
+        "<b>Vipākapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:42.1",
+      "tokens": [
+        "<b>Āhārapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:43.1",
+      "tokens": [
+        "<b>Indriyapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:45.1",
+      "tokens": [
+        "<b>Jhānapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:46.1",
+      "tokens": [
+        "<b>Maggapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:47.1",
+      "tokens": [
+        "<b>Sampayuttapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:48.1",
+      "tokens": [
+        "<b>Vippayuttapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:49.1",
+      "tokens": [
+        "<b>Atthipaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:53.1",
+      "tokens": [
+        "<b>Natthipaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:54.1",
+      "tokens": [
+        "<b>Vigatapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:55.1",
+      "tokens": [
+        "<b>Avigatapaccayo</b>ti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:2.1",
+      "tokens": [
+        "Hetupaccayo",
+        "ārammaṇapaccayo",
+        "adhipatipaccayo",
+        "anantarapaccayo",
+        "samanantarapaccayo",
+        "sahajātapaccayo",
+        "aññamaññapaccayo",
+        "nissayapaccayo",
+        "upanissayapaccayo",
+        "purejātapaccayo",
+        "pacchājātapaccayo",
+        "āsevanapaccayo",
+        "kammapaccayo",
+        "vipākapaccayo",
+        "āhārapaccayo",
+        "indriyapaccayo",
+        "jhānapaccayo",
+        "maggapaccayo",
+        "sampayuttapaccayo",
+        "vippayuttapaccayo",
+        "atthipaccayo",
+        "natthipaccayo",
+        "vigatapaccayo",
+        "avigatapaccayoti"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:9.1",
+      "tokens": [
+        "anantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:18.1",
+      "tokens": [
+        "samanantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:10.1",
+      "tokens": [
+        "anantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:19.1",
+      "tokens": [
+        "samanantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:11.1",
+      "tokens": [
+        "anantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:20.1",
+      "tokens": [
+        "samanantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:12.1",
+      "tokens": [
+        "anantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:21.1",
+      "tokens": [
+        "samanantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:13.1",
+      "tokens": [
+        "anantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:22.1",
+      "tokens": [
+        "samanantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:14.1",
+      "tokens": [
+        "anantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:23.1",
+      "tokens": [
+        "samanantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:15.1",
+      "tokens": [
+        "anantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:24.1",
+      "tokens": [
+        "samanantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:16.1",
+      "tokens": [
+        "anantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:25.1",
+      "tokens": [
+        "samanantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:17.1",
+      "tokens": [
+        "anantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:26.1",
+      "tokens": [
+        "samanantarapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:49.1",
+      "tokens": [
+        "atthipaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:55.1",
+      "tokens": [
+        "avigatapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:50.1",
+      "tokens": [
+        "atthipaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:56.1",
+      "tokens": [
+        "avigatapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:51.1",
+      "tokens": [
+        "atthipaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:57.1",
+      "tokens": [
+        "avigatapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:52.1",
+      "tokens": [
+        "atthipaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:58.1",
+      "tokens": [
+        "avigatapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:17.1",
+      "tokens": [
+        "dhammānaṁ anantarā"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:26.1",
+      "tokens": [
+        "dhammānaṁ samanantarā"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:27.1",
+      "tokens": [
+        "kiñci kāle sahajātapaccayena",
+        "kiñci kāle na sahajātapaccayena"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:38.1",
+      "tokens": [
+        "pacchājātā",
+        "purejātassa"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:53.1",
+      "tokens": [
+        "samanantaraniruddhā",
+        "paṭuppannānaṁ"
+      ]
+    },
+    {
+      "source": "P",
+      "segment": "patthana1.1:54.1",
+      "tokens": [
+        "samanantaravigatā",
+        "paṭuppannānaṁ"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการตัดวงจร"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/565a637322833aafff51cec1ce4aad1c4a153b19/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57",
+      "anchor": "ภพภูมิ 31 ภพ"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "Equanimity is not indifference"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/72a25d5338fb82894e721f16c5402b17416b18f4/RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "blob": "1daa3942f6a61eaae55ead8d412c2d539676287f",
+      "anchor": "Actual conditional variants"
+    },
+    {
+      "id": "B6",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/f1619c0d472d62eef013c482fbb8d47d20284a27/research/LM-HIST-REL-R51.md",
+      "blob": "e65a6415966b60bdb406284f9f7dc3fbddc42c06",
+      "anchor": "conditional alternatives"
+    },
+    {
+      "id": "B7",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/40d58cd1956100e9fcaad81e1f63cae513e7ce26/RESEARCH_METHOD/LKL_WP05_R51_CONDITION_CASE_CONTEXT.md",
+      "blob": "b677de2c9b842743e7fe41e960d391b529ec7457",
+      "anchor": "24 relation categories"
+    },
+    {
+      "id": "B8",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/4a85862139c43ab73ced8ad91e7d593e95fa8cd9/RESEARCH/ATHAN_CONTROL_PEACE_THEORY.md",
+      "blob": "2fbb2159e62281bd6972b2ac6054fa5909ddb9e5",
+      "anchor": "สันติภาพของโลกมาก่อนการก่อสร้าง"
+    },
+    {
+      "id": "B9",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/fadd7a22e9e2ef421b491c6529ba33de5b32abad/research/architecture/README.md",
+      "blob": "6097620bafe0e5d6818c480d5aaf746aeff34df8",
+      "anchor": "S=0 is undefined"
+    },
+    {
+      "id": "B10",
+      "url": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/2bdf3875bc82a049c3d6acd96565936cc3149fd7/research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md",
+      "blob": "872ff03a74c8c188df5337131a1425b626b7f72d",
+      "anchor": "classification does not authorize acceptance, credit or retry"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "analysis": "Book IV symbolic equation must retain named edge and time context, not a universal law."
+    },
+    {
+      "base": "B2",
+      "analysis": "Book II karmic mirror literary, no automatic punishment from mutual terms."
+    },
+    {
+      "base": "B3",
+      "analysis": "Non-harm and no person classification, distinction supports critical revision."
+    },
+    {
+      "base": "B4",
+      "analysis": "Doctrinal relation wording not empirical measurement."
+    },
+    {
+      "base": "B5",
+      "analysis": "R11 source variation remains respected; selected relation-pair match only."
+    },
+    {
+      "base": "B6",
+      "analysis": "Petra half/third and capital repetition not necessarily same event; source predicate and context matter."
+    },
+    {
+      "base": "B7",
+      "analysis": "R51 24 global vs 23 contextual extended to 24 exact definition headings."
+    },
+    {
+      "base": "B8",
+      "analysis": "KC peace-first spiritual proposal remains unverified; named cessation or presence not efficacy."
+    },
+    {
+      "base": "B9",
+      "analysis": "AISU R44 equal proxy different distribution, no inferred welfare."
+    },
+    {
+      "base": "B10",
+      "analysis": "LMH R12 shape classification no transfer or retry authorization."
+    }
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "Book I humor: a character mistakes applause for truth; show correction without humiliation.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "Thai/PTS variants of eight names and Vb17 definitions.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "Preserve Abhidhamma→cosmology→society→religion; no physical equivalence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "Independent historical and physical evidence only.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "No sentience or personality inference from the categories.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "Distinguish neutral feeling, equanimity and response; independent clinical evidence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Voluntary consent and no profile.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 8,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Book III contextual power claims, alternative causes and sources.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 9,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "LM R40 date/account direction before interpretation.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Book IV symbolic ceiling, non-domination.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent building materials/structure evidence.; LM027 excluded as default evidence in this lane."
+    },
+    {
+      "lane": 12,
+      "status": "ADVANCED_TEXTUAL_REALM_CONTEXT_MATRIX",
+      "next": "Realm accounts remain literary/doctrinal, not physical measurements.; LM027 excluded as default evidence in this lane."
+    }
+  ],
+  "headings": [
+    {
+      "segment": "patthana1.1:4.1",
+      "label": "Hetupaccayo"
+    },
+    {
+      "segment": "patthana1.1:5.1",
+      "label": "Ārammaṇapaccayo"
+    },
+    {
+      "segment": "patthana1.1:7.1",
+      "label": "Adhipatipaccayo"
+    },
+    {
+      "segment": "patthana1.1:9.1",
+      "label": "Anantarapaccayo"
+    },
+    {
+      "segment": "patthana1.1:18.1",
+      "label": "Samanantarapaccayo"
+    },
+    {
+      "segment": "patthana1.1:27.1",
+      "label": "Sahajātapaccayo"
+    },
+    {
+      "segment": "patthana1.1:28.1",
+      "label": "Aññamaññapaccayo"
+    },
+    {
+      "segment": "patthana1.1:29.1",
+      "label": "Nissayapaccayo"
+    },
+    {
+      "segment": "patthana1.1:31.1",
+      "label": "Upanissayapaccayo"
+    },
+    {
+      "segment": "patthana1.1:35.1",
+      "label": "Purejātapaccayo"
+    },
+    {
+      "segment": "patthana1.1:38.1",
+      "label": "Pacchājātapaccayo"
+    },
+    {
+      "segment": "patthana1.1:39.1",
+      "label": "Āsevanapaccayo"
+    },
+    {
+      "segment": "patthana1.1:40.1",
+      "label": "Kammapaccayo"
+    },
+    {
+      "segment": "patthana1.1:41.1",
+      "label": "Vipākapaccayo"
+    },
+    {
+      "segment": "patthana1.1:42.1",
+      "label": "Āhārapaccayo"
+    },
+    {
+      "segment": "patthana1.1:43.1",
+      "label": "Indriyapaccayo"
+    },
+    {
+      "segment": "patthana1.1:45.1",
+      "label": "Jhānapaccayo"
+    },
+    {
+      "segment": "patthana1.1:46.1",
+      "label": "Maggapaccayo"
+    },
+    {
+      "segment": "patthana1.1:47.1",
+      "label": "Sampayuttapaccayo"
+    },
+    {
+      "segment": "patthana1.1:48.1",
+      "label": "Vippayuttapaccayo"
+    },
+    {
+      "segment": "patthana1.1:49.1",
+      "label": "Atthipaccayo"
+    },
+    {
+      "segment": "patthana1.1:53.1",
+      "label": "Natthipaccayo"
+    },
+    {
+      "segment": "patthana1.1:54.1",
+      "label": "Vigatapaccayo"
+    },
+    {
+      "segment": "patthana1.1:55.1",
+      "label": "Avigatapaccayo"
+    }
+  ],
+  "global_labels": [
+    "Hetupaccayo",
+    "ārammaṇapaccayo",
+    "adhipatipaccayo",
+    "anantarapaccayo",
+    "samanantarapaccayo",
+    "sahajātapaccayo",
+    "aññamaññapaccayo",
+    "nissayapaccayo",
+    "upanissayapaccayo",
+    "purejātapaccayo",
+    "pacchājātapaccayo",
+    "āsevanapaccayo",
+    "kammapaccayo",
+    "vipākapaccayo",
+    "āhārapaccayo",
+    "indriyapaccayo",
+    "jhānapaccayo",
+    "maggapaccayo",
+    "sampayuttapaccayo",
+    "vippayuttapaccayo",
+    "atthipaccayo",
+    "natthipaccayo",
+    "vigatapaccayo",
+    "avigatapaccayoti"
+  ],
+  "paired": [
+    {
+      "left": "patthana1.1:9.1",
+      "right": "patthana1.1:18.1",
+      "from": "anantara",
+      "to": "samanantara",
+      "extra": false
+    },
+    {
+      "left": "patthana1.1:10.1",
+      "right": "patthana1.1:19.1",
+      "from": "anantara",
+      "to": "samanantara",
+      "extra": false
+    },
+    {
+      "left": "patthana1.1:11.1",
+      "right": "patthana1.1:20.1",
+      "from": "anantara",
+      "to": "samanantara",
+      "extra": false
+    },
+    {
+      "left": "patthana1.1:12.1",
+      "right": "patthana1.1:21.1",
+      "from": "anantara",
+      "to": "samanantara",
+      "extra": false
+    },
+    {
+      "left": "patthana1.1:13.1",
+      "right": "patthana1.1:22.1",
+      "from": "anantara",
+      "to": "samanantara",
+      "extra": false
+    },
+    {
+      "left": "patthana1.1:14.1",
+      "right": "patthana1.1:23.1",
+      "from": "anantara",
+      "to": "samanantara",
+      "extra": false
+    },
+    {
+      "left": "patthana1.1:15.1",
+      "right": "patthana1.1:24.1",
+      "from": "anantara",
+      "to": "samanantara",
+      "extra": false
+    },
+    {
+      "left": "patthana1.1:16.1",
+      "right": "patthana1.1:25.1",
+      "from": "anantara",
+      "to": "samanantara",
+      "extra": false
+    },
+    {
+      "left": "patthana1.1:17.1",
+      "right": "patthana1.1:26.1",
+      "from": "anantara",
+      "to": "samanantara",
+      "extra": true
+    },
+    {
+      "left": "patthana1.1:49.1",
+      "right": "patthana1.1:55.1",
+      "from": "atthi",
+      "to": "avigata",
+      "extra": false
+    },
+    {
+      "left": "patthana1.1:50.1",
+      "right": "patthana1.1:56.1",
+      "from": "atthi",
+      "to": "avigata",
+      "extra": false
+    },
+    {
+      "left": "patthana1.1:51.1",
+      "right": "patthana1.1:57.1",
+      "from": "atthi",
+      "to": "avigata",
+      "extra": false
+    },
+    {
+      "left": "patthana1.1:52.1",
+      "right": "patthana1.1:58.1",
+      "from": "atthi",
+      "to": "avigata",
+      "extra": false
+    }
+  ],
+  "limits": [
+    "No empirical mechanism, person ranking, physical inference",
+    "Exact original wording retained",
+    "No real payment or spiritual protection proof",
+    "LM027 held"
+  ]
+}
