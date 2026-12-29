@@ -1,0 +1,320 @@
+{
+  "packet": "LKL-WP05-R19",
+  "input": "39e4bf6727f66376492f572db23cbd42129e28e5",
+  "primary": [
+    {
+      "id": "VB11",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb11_root-pli-ms.json",
+      "blob": "904ed4478c5b560006f191d2c2b6933fcf5745b0",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supports CC0 translations, other rights separate; terms and own paraphrase only."
+    },
+    {
+      "id": "VB4",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb4_root-pli-ms.json",
+      "blob": "bf4e1c522090f15d1406cd7ec8401a80861e7c66",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supports CC0 translations, other rights separate; terms and own paraphrase only."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "VB11",
+      "segment": "vb11:1.2",
+      "tokens": [
+        "sammādiṭṭhi",
+        "sammāsaṅkappo",
+        "sammāvācā",
+        "sammākammanto",
+        "sammāājīvo",
+        "sammāvāyāmo",
+        "sammāsati",
+        "sammāsamādhi"
+      ]
+    },
+    {
+      "source": "VB11",
+      "segment": "vb11:23.2",
+      "tokens": [
+        "sammādiṭṭhi",
+        "sammāsaṅkappo",
+        "sammāvāyāmo",
+        "sammāsati",
+        "sammāsamādhi"
+      ]
+    },
+    {
+      "source": "VB11",
+      "segment": "vb11:24.2",
+      "tokens": [
+        "lokuttaraṁ jhānaṁ",
+        "pañcaṅgiko maggo"
+      ]
+    },
+    {
+      "source": "VB11",
+      "segment": "vb11:34.4",
+      "tokens": [
+        "vipākaṁ",
+        "aṭṭhaṅgiko maggo"
+      ]
+    },
+    {
+      "source": "VB11",
+      "segment": "vb11:36.4",
+      "tokens": [
+        "vipākaṁ",
+        "pañcaṅgiko maggo"
+      ]
+    },
+    {
+      "source": "VB11",
+      "segment": "vb11:43.1",
+      "tokens": [
+        "siyā abyākatā",
+        "Siyā kusalā"
+      ]
+    },
+    {
+      "source": "VB11",
+      "segment": "vb11:44.2",
+      "tokens": [
+        "satta maggaṅgā",
+        "adukkhamasukhāya"
+      ]
+    },
+    {
+      "source": "VB11",
+      "segment": "vb11:3.2",
+      "tokens": [
+        "abyāpādasaṅkappo",
+        "avihiṁsāsaṅkappo"
+      ]
+    },
+    {
+      "source": "VB4",
+      "segment": "vb4:43.3",
+      "tokens": [
+        "sammādiṭṭhi",
+        "sammāvācā",
+        "sammākammanto",
+        "sammāājīvo",
+        "sammāsamādhi"
+      ]
+    },
+    {
+      "source": "VB4",
+      "segment": "vb4:87.3",
+      "tokens": [
+        "sammādiṭṭhi",
+        "sammāsaṅkappo",
+        "sammāvāyāmo",
+        "sammāsati",
+        "sammāsamādhi"
+      ]
+    },
+    {
+      "source": "VB4",
+      "segment": "vb4:96.3",
+      "tokens": [
+        "sammādiṭṭhi",
+        "sammāsamādhi"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R18_TRUTHS.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39e4bf6727f66376492f572db23cbd42129e28e5/RESEARCH_METHOD/LKL_WP05_R18_TRUTHS.md",
+      "blob": "eced7d0aa3919a83428f4802b99747cb4f62da6e",
+      "anchor": "Genuine textual counterexamples"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R17_TRAINING.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39e4bf6727f66376492f572db23cbd42129e28e5/RESEARCH_METHOD/LKL_WP05_R17_TRAINING.md",
+      "blob": "ce2522bc1fd9bcffa2a195e0c71c6750113794b9",
+      "anchor": "Three actual category counterexamples"
+    },
+    {
+      "id": "B3",
+      "path": "RESEARCH_METHOD/LKL_WP05_R14_EFFORT.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39e4bf6727f66376492f572db23cbd42129e28e5/RESEARCH_METHOD/LKL_WP05_R14_EFFORT.md",
+      "blob": "0fda809f6ac07de9493b65954da07f725ec3bda1",
+      "anchor": "Actual counterexample"
+    },
+    {
+      "id": "B4",
+      "path": "BOOKS/BOOK-03/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39e4bf6727f66376492f572db23cbd42129e28e5/BOOKS/BOOK-03/OUTLINE.md",
+      "blob": "ab77fe2a6e469b7d7ee1ad06be2570dfdf7cb981",
+      "anchor": "ให้พื้นที่แก่ความเห็นต่าง"
+    },
+    {
+      "id": "B5",
+      "path": "MASTER_RESEARCH_PLAN.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39e4bf6727f66376492f572db23cbd42129e28e5/MASTER_RESEARCH_PLAN.md",
+      "blob": "8844a4583a9b8d552a707c3d53b78abcdd86d1c7",
+      "anchor": "Peace must never be used"
+    },
+    {
+      "id": "B6",
+      "path": "research/LM-HIST-REL-R19.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/3cd8a1bf61b2c835b664978795380d4a6886fbbc/research/LM-HIST-REL-R19.md",
+      "blob": "2812454c8f79520a80459de6eb44d5482d70eda6",
+      "anchor": "**parallel versions of same petition, direction unresolved"
+    }
+  ],
+  "cases": [
+    {
+      "id": "C1",
+      "base": "B1",
+      "locator": "vb4:43.3,87.3; vb11:1.2,23.2",
+      "case": "R18 four truths referred to eight path factors. Direct Vb4 and Vb11 also give a five-factor analytic presentation. Same text tradition retains both; not all contexts identical.",
+      "action": "Add cross-reference, preserve earlier context."
+    },
+    {
+      "id": "C2",
+      "base": "B2",
+      "locator": "vb11:23.2",
+      "case": "Three ethical speech/action/livelihood factors absent in five item analytical subset, but present in 1.2.",
+      "action": "Reject treating omission as doctrinal repeal or permission to act harmfully."
+    },
+    {
+      "id": "C3",
+      "base": "B3",
+      "locator": "vb11:34.4,36.4; 43.1",
+      "case": "Both eight/five appear in vipāka context; path factors may be wholesome or indeterminate in question section.",
+      "action": "Avoid single category claim; repeat source comparison and preserve conditions."
+    },
+    {
+      "id": "C4",
+      "base": "B4",
+      "locator": "vb11:3.2",
+      "case": "Non-ill-will and non-harm intentions in doctrinal context; existing Book III protects dissent.",
+      "action": "Write literary ethical critique without real-person labels."
+    },
+    {
+      "id": "C5",
+      "base": "B5",
+      "locator": "vb11:4.2,5.2,6.2",
+      "case": "Normative right speech, acts and livelihood explicit in full list.",
+      "action": "Noncoercion, review, evidence and respectful dissent preserved as research practice, not legal authority."
+    },
+    {
+      "id": "C6",
+      "base": "B6",
+      "locator": "vb11:2.2,3.2",
+      "case": "LM R19's rule/complaint and actual bilingual direction counterexample: revise prior certainty, preserve original observations, do not assign guilt or claim winning receipt.",
+      "action": "Use evidence and counterexample review not doctrinal causation."
+    }
+  ],
+  "lists": {
+    "full": [
+      [
+        "VB11",
+        "vb11:1.2"
+      ],
+      [
+        "VB4",
+        "vb4:43.3"
+      ]
+    ],
+    "subset": [
+      [
+        "VB11",
+        "vb11:23.2"
+      ],
+      [
+        "VB11",
+        "vb11:24.3"
+      ],
+      [
+        "VB11",
+        "vb11:36.5"
+      ],
+      [
+        "VB4",
+        "vb4:87.3"
+      ],
+      [
+        "VB4",
+        "vb4:96.3"
+      ]
+    ],
+    "omitted": [
+      "sammāvācā",
+      "sammākammanto",
+      "sammāājīvo"
+    ]
+  },
+  "negative_cases": [
+    "All path analyses use exactly 8 factors: rejected by explicit five list in two chapters.",
+    "A five-factor listing repeals ethics: unsupported, full eight remain and distinct context.",
+    "Every path factor necessarily wholesome: 43.1 permits indeterminate in analysis."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_PARALLEL_CANONICAL_CONTEXTS",
+      "next": "Book III literary critique, noncanonical readers review."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_PARALLEL_CANONICAL_CONTEXTS",
+      "next": "Compare Thai/PTS five/eight wording and context."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_PARALLEL_CANONICAL_CONTEXTS",
+      "next": "Maintain owner sequence and methodological distinctions."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_PARALLEL_CANONICAL_CONTEXTS",
+      "next": "Formal set comparison and scope review."
+    },
+    {
+      "lane": 5,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No machine consciousness or intent inference."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_PARALLEL_CANONICAL_CONTEXTS",
+      "next": "Doctrine and clinical evidence separate."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consented local sources."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_PARALLEL_CANONICAL_CONTEXTS",
+      "next": "Ethical review, dissent, not coercion."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_PARALLEL_CANONICAL_CONTEXTS",
+      "next": "LM R19 auction procedure/receipt research."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Contextual ontology and version control."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent materials/energy results."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent cosmology science."
+    }
+  ],
+  "limits": "Eight/five textual lists in selected Mahāsaṅgīti passages, no claim of universal best reading or spiritual efficacy. Five-book 94 canonical structure unchanged."
+}

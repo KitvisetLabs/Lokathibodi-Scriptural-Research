@@ -66,3 +66,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r17_training.py
       - name: R18 truth categories and non-applicable predicates
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r18_truths.py
+      - name: R19 replicated eight and five factor list checks
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r19_path.py

@@ -104,3 +104,6 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 
 ## WP05 R18 — truth and feelings
 [Packet](RESEARCH_METHOD/LKL_WP05_R18_TRUTHS.md) · [register](RESEARCH_METHOD/LKL_WP05_R18_TRUTHS.json). 31 exact terms, six existing anchors, six research applications, three textual counterexamples; 12 lanes, canon unchanged.
+
+## WP05 R19 — path contexts
+[Packet](RESEARCH_METHOD/LKL_WP05_R19_PATH.md) · [register](RESEARCH_METHOD/LKL_WP05_R19_PATH.json). 37 exact tokens, seven ordered lists, three omitted terms as explicit contextual subset, six pinned corpus anchors; 12 lanes retained, canon unchanged.

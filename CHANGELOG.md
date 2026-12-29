@@ -87,3 +87,5 @@
 - 2026-12-29 WP05 R17: Vb14 ethical training/volition conditions, actual corpus review, noncanonical craft and source verifier.
 
 - 2026-12-29 WP05 R18: Vb4 four truths and scope counterexamples, Book I/IV and historical corpus links, verifier and handoff.
+
+- 2026-12-29 WP05 R19: two-chapter eight/five contextual list collation, three omitted factors not ethical repeal, pinned historical revision and verifier.
