@@ -238,3 +238,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r103_pts_siglum_and_inverse.py
       - name: Verify R104 Kusalattika closure and Vedanattika opening
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r104_kusalattika_closure_vedanattika.py
+      - name: Verify R105 Vedanattika negative contrast
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r105_vedanattika_negative_and_k_candidate.py

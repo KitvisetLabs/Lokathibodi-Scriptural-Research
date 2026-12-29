@@ -280,3 +280,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-29 WP05 R103 [PTS siglum and inverse scopes](RESEARCH_METHOD/LKL_WP05_R103_PTS_SIGLUM_AND_INVERSE.md): actual Foreword xiii and p1 visual checks, six inverse counterparts.
 
 - 2026-12-29 WP05 R104 [Kusalattika closure and Vedanāttika opening](RESEARCH_METHOD/LKL_WP05_R104_KUSALATTIKA_CLOSURE_VEDANATTIKA.md): exact source boundary and scoped doctrinal distinctions.
+
+- 2026-12-29 WP05 R105 [Vedanāttika negative roots and K candidate](RESEARCH_METHOD/LKL_WP05_R105_VEDANATTIKA_NEGATIVE_AND_K_CANDIDATE.md): two exact tails and neutral extra clause; plausible edition, not direct witness.
