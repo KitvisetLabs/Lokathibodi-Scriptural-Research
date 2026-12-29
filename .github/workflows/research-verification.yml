@@ -98,3 +98,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r33_truth_yamaka.py
       - name: R34 formation Yamaka identity vs arising
         run: python3 RESEARCH_METHOD/verify_lkl_wp05_r34_formation_yamaka.py
+      - name: R35 element Yamaka membership, lexical and template limits
+        run: python3 RESEARCH_METHOD/verify_lkl_wp05_r35_element_yamaka.py

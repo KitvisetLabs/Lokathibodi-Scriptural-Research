@@ -1,0 +1,509 @@
+{
+  "packet": "LKL-WP05-R35",
+  "input": "39bcbff2d0bee7df7d0aa84459c92af8317faf2d",
+  "primary_sources": [
+    {
+      "id": "TEXT1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya4/ya4.1.1_root-pli-ms.json",
+      "blob": "4988ce80eb12024f1999b4e8e3c6cd5c4fba4338",
+      "creator": "Mahāsaṅgīti canonical Pāli SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "TEXT2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya4/ya4.1.2_root-pli-ms.json",
+      "blob": "a9c0f214b078ee60a5f2e8d4ffe878df4c115ccf",
+      "creator": "Mahāsaṅgīti canonical Pāli SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "TEXT3",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya4/ya4.2.1_root-pli-ms.json",
+      "blob": "a92757e32d8297f5706dda55f72d84016d5f9f08",
+      "creator": "Mahāsaṅgīti canonical Pāli SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "TEXT4",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb3_root-pli-ms.json",
+      "blob": "98aee9121cb495a3926f4964ef80995aa0a6bf18",
+      "creator": "Mahāsaṅgīti canonical Pāli SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "TEXT1",
+      "segment": "ya4.1.1:2.1",
+      "tokens": [
+        "Aṭṭhārasa",
+        "manodhātu",
+        "manoviññāṇadhātu"
+      ]
+    },
+    {
+      "source": "TEXT4",
+      "segment": "vb3:32.2",
+      "tokens": [
+        "cakkhudhātu",
+        "manodhātu",
+        "manoviññāṇadhātu"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:2.1",
+      "tokens": [
+        "na cakkhudhātu",
+        "Dibbacakkhu"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:5.1",
+      "tokens": [
+        "na sotadhātu",
+        "Dibbasotaṁ"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:11.1",
+      "tokens": [
+        "na kāyadhātu",
+        "ṭhapetvā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:14.1",
+      "tokens": [
+        "na rūpadhātu",
+        "ṭhapetvā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:18.1",
+      "tokens": [
+        "na gandhadhātu",
+        "Sīlagandho"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:21.1",
+      "tokens": [
+        "na rasadhātu",
+        "Attharaso"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:28.1",
+      "tokens": [
+        "na manodhātu",
+        "ṭhapetvā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:33.1",
+      "tokens": [
+        "na dhammadhātu",
+        "ṭhapetvā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:3.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:6.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:12.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:15.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:19.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:22.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:29.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:34.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:7.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:8.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:24.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:25.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:30.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:31.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:9.1",
+      "tokens": [
+        "ghānadhātusadisā"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:26.1",
+      "tokens": [
+        "…pe…"
+      ]
+    },
+    {
+      "source": "TEXT2",
+      "segment": "ya4.1.2:76.1",
+      "tokens": [
+        "āyatanayamake",
+        "dhātuyamakepi"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya4.2.1:2.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya4.2.1:4.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya4.2.1:11.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya4.2.1:14.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya4.2.1:17.1",
+      "tokens": [
+        "no ca",
+        "tesaṁ"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya4.2.1:9.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya4.2.1:12.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya4.2.1:15.1",
+      "tokens": [
+        "Āmantā"
+      ]
+    },
+    {
+      "source": "TEXT3",
+      "segment": "ya4.2.1:18.1",
+      "tokens": [
+        "āyatanayamakaṁ",
+        "dhātuyamakampi",
+        "vibhajitabbaṁ"
+      ]
+    }
+  ],
+  "lists": {
+    "yamaka": [
+      "cakkhudhātu",
+      "sotadhātu",
+      "ghānadhātu",
+      "jivhādhātu",
+      "kāyadhātu",
+      "rūpadhātu",
+      "saddadhātu",
+      "gandhadhātu",
+      "rasadhātu",
+      "phoṭṭhabbadhātu",
+      "cakkhuviññāṇadhātu",
+      "sotaviññāṇadhātu",
+      "ghānaviññāṇadhātu",
+      "jivhāviññāṇadhātu",
+      "kāyaviññāṇadhātu",
+      "manodhātu",
+      "manoviññāṇadhātu",
+      "dhammadhātu"
+    ],
+    "vibhanga": [
+      "cakkhudhātu",
+      "rūpadhātu",
+      "cakkhuviññāṇadhātu",
+      "sotadhātu",
+      "saddadhātu",
+      "sotaviññāṇadhātu",
+      "ghānadhātu",
+      "gandhadhātu",
+      "ghānaviññāṇadhātu",
+      "jivhādhātu",
+      "rasadhātu",
+      "jivhāviññāṇadhātu",
+      "kāyadhātu",
+      "phoṭṭhabbadhātu",
+      "kāyaviññāṇadhātu",
+      "manodhātu",
+      "dhammadhātu",
+      "manoviññāṇadhātu"
+    ],
+    "same_position_count": 4,
+    "membership_count": 18
+  },
+  "maps": [
+    {
+      "id": "B1",
+      "path": "RESEARCH_METHOD/LKL_WP05_R24_DHATU.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39bcbff2d0bee7df7d0aa84459c92af8317faf2d/RESEARCH_METHOD/LKL_WP05_R24_DHATU.md",
+      "blob": "42945c816f873493784d32549877ba94f5beebcc",
+      "anchor": "six triples"
+    },
+    {
+      "id": "B2",
+      "path": "RESEARCH_METHOD/LKL_WP05_R32_SENSE_YAMAKA.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39bcbff2d0bee7df7d0aa84459c92af8317faf2d/RESEARCH_METHOD/LKL_WP05_R32_SENSE_YAMAKA.md",
+      "blob": "9354aef32a94a027b91befbc2b407c2a07a90a11",
+      "anchor": "change of quantification/context"
+    },
+    {
+      "id": "B3",
+      "path": "BOOKS/BOOK-01/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39bcbff2d0bee7df7d0aa84459c92af8317faf2d/BOOKS/BOOK-01/OUTLINE.md",
+      "blob": "c69e2dc4a8bd92b2107021c5e293335473ae4ba5",
+      "anchor": "ในฐานะแนวคิดของเรื่อง"
+    },
+    {
+      "id": "B4",
+      "path": "PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39bcbff2d0bee7df7d0aa84459c92af8317faf2d/PHILOSOPHY/HUMAN_ESSENCE_BEYOND_AI.md",
+      "blob": "6c78c5cca7e9d9696909173ee577a1bc0fd022d6",
+      "anchor": "first-person experience"
+    },
+    {
+      "id": "B5",
+      "path": "RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39bcbff2d0bee7df7d0aa84459c92af8317faf2d/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B6",
+      "path": "RESEARCH_METHOD/LKL_WP05_R31_YAMAKA_CONTEXT.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/39bcbff2d0bee7df7d0aa84459c92af8317faf2d/RESEARCH_METHOD/LKL_WP05_R31_YAMAKA_CONTEXT.md",
+      "blob": "6624268d0285e3461b0c912abb67ca4aad34b260",
+      "anchor": "word/category relations"
+    },
+    {
+      "id": "B7",
+      "path": "research/LM-HIST-REL-R34.md",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/823b1872c94c5b6d3971cf3eaea91dad4f9fc120/research/LM-HIST-REL-R34.md",
+      "blob": "ca1ba8a6f096aa5692c6552c186ad5f817178f9b",
+      "anchor": "counterexample to universal waiver"
+    }
+  ],
+  "cases": [
+    {
+      "base": "B1",
+      "locator": "ya4.1.1:2.1;vb3:32.2",
+      "observation": "Vb3 six triples vs Yamaka grouped categories: same 18 descriptor membership, distinct order."
+    },
+    {
+      "base": "B2",
+      "locator": "ya4.2.1:2.1–18.1",
+      "observation": "Explicit template referral to Āyatanayamaka; observed element clauses not full re-expansion."
+    },
+    {
+      "base": "B3",
+      "locator": "ya4.1.2:2.1;5.1;18.1;21.1",
+      "observation": "Book I observer and figurative terms: textual exclusion of 'divine eye'/wisdom eye from eye-element; no extrasensory proof."
+    },
+    {
+      "base": "B4",
+      "locator": "ya4.1.2:28.1–31.1",
+      "observation": "Mind terms have distinct scope, no human/AI sentience inference."
+    },
+    {
+      "base": "B5",
+      "locator": "ya4.1.2:76.1;ya4.2.1:18.1",
+      "observation": "Template marker not a fully specified clause; preserve lacuna and separate edition."
+    },
+    {
+      "base": "B6",
+      "locator": "ya4.1.2:2.1–34.1",
+      "observation": "R31 lexical logic extended: eight qualified broad labels, reverse affirmative; three actual both-way affirmations."
+    },
+    {
+      "base": "B7",
+      "locator": "ya4.1.2:2.1;11.1;ya4.2.1:18.1",
+      "observation": "LM R34 documentary exception and non-universal scope parallel research discipline, not historical influence."
+    }
+  ],
+  "negative_cases": [
+    "Not all broad terms identical to corresponding element: eight explicit forward qualifications, reverse affirm.",
+    "Eye/hearing metaphor expressions excluded from eye/hearing elements; not evidence of special perception.",
+    "Same 18 terms with different sequence is same membership only, not identical definitions.",
+    "Template references and abbreviated rows do not justify asserting fully explicit text for missing pairs."
+  ],
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_ELEMENT_MEMBERSHIP_AND_METAPHOR_SCOPE",
+      "next": "Literary metaphor about eyes of insight not sensory power; humane humor."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_ELEMENT_MEMBERSHIP_AND_METAPHOR_SCOPE",
+      "next": "Collate Thai/PTS template and figurative terms."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_ELEMENT_MEMBERSHIP_AND_METAPHOR_SCOPE",
+      "next": "Maintain Abhidhamma→cosmology→society→religion."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_ELEMENT_MEMBERSHIP_AND_METAPHOR_SCOPE",
+      "next": "Keep textual categories separate from material physics."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_ELEMENT_MEMBERSHIP_AND_METAPHOR_SCOPE",
+      "next": "Do not infer AI sentience."
+    },
+    {
+      "lane": 6,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent clinical evidence."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Consent-based practice only."
+    },
+    {
+      "lane": 8,
+      "status": "ADVANCED_ELEMENT_MEMBERSHIP_AND_METAPHOR_SCOPE",
+      "next": "Social satire targets conceptual errors."
+    },
+    {
+      "lane": 9,
+      "status": "ADVANCED_ELEMENT_MEMBERSHIP_AND_METAPHOR_SCOPE",
+      "next": "LM R34 explicit exception discipline independently."
+    },
+    {
+      "lane": 10,
+      "status": "ADVANCED_ELEMENT_MEMBERSHIP_AND_METAPHOR_SCOPE",
+      "next": "No rank or special-perception assessment."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "Independent physical measures."
+    },
+    {
+      "lane": 12,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "No observed realm inference."
+    }
+  ],
+  "limits": "Canonical five books/94 unchanged. Lexical/doctrinal analysis not measured sensation, physical matter, special powers, or AI consciousness proof."
+}
