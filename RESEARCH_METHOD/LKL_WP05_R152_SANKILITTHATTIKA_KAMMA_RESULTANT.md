@@ -1,0 +1,9 @@
+# R152 — Saṅkiliṭṭhattika kamma timing, resultant and abbreviated nutrient/faculty frames
+
+[Mahāsaṅgīti Pāli, SuttaCentral Bilara contributors, exact T6](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json), blob `03dc14ca2bab3c08465eeeb2ba8dde7849da6fc7`; supported translations CC0 per pinned LICENSE, other rights separate. Short terms and original analysis, literary canon 5/94 fixed.
+
+T6:66–72 kamma headers 7 (AA AB AAB BB CC CB CBC), three explicitly dual bold co-arising and different-moment markers (67/69/70). Rows71/72 use unbolded co-arising terms; row66/68 unmarked here. T6:73–76 resultant 4 (BB CC CB CBC), strict subset of displayed kamma signatures. This is a lexical relation comparison, not proof of identical mechanism, actual moral result or timing. R73 body includes rebirth terminology and supports doctrinal analysis, not observed physiology.
+
+Food 77–79: AA and CC explicitly abbreviated with tīṇi, BB full. Faculty 80–82: AA abbreviated, BB full, row82 only C subject stem before abbreviation, not silently expanded to CC. Both full rows have distinct body terms, nutrient vocabulary vs faculty and material life faculty; no scientific physiology claim. T6:83 links jhāna/path/association in abbreviated row, no invented expansions. 
+
+Book IV and II literary applications: differentiate intention, result, timing and missing relation; a fictional narrator's confident inference can be gently challenged by the text's own gaps. No person category, spiritual efficacy, harmful control or empirical inference. All twelve lanes routed in [register](LKL_WP05_R152_SANKILITTHATTIKA_KAMMA_RESULTANT.json); next T6:84+ dissociation/presence and exact source markers, retain R147 print uncertainty.

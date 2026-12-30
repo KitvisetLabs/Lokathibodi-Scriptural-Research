@@ -361,3 +361,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R150 object and predominance](RESEARCH_METHOD/LKL_WP05_R150_SANKILITTHATTIKA_OBJECT_PREDOMINANCE.md): 6/8 signatures, 4 dual subtype labels and contrasted review versus attachment wording.
 
 - [R151 temporal and decisive support](RESEARCH_METHOD/LKL_WP05_R151_SANKILITTHATTIKA_TEMPORAL_SUPPORT.md): 7/8/3/3/3 signatures, preserve subtype declarations and distinct temporal frames.
+
+- [R152 kamma/resultant and abbreviated faculty](RESEARCH_METHOD/LKL_WP05_R152_SANKILITTHATTIKA_KAMMA_RESULTANT.md): seven/four signatures, three dual labels and partial C-only header.

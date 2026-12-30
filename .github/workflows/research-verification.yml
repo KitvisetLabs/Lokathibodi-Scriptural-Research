@@ -349,3 +349,6 @@ jobs:
 
       - name: Verify R151 temporal and decisive support scopes
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R151_SANKILITTHATTIKA_TEMPORAL_SUPPORT.py
+
+      - name: Verify R152 kamma resultant and abbreviated faculties
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R152_SANKILITTHATTIKA_KAMMA_RESULTANT.py
