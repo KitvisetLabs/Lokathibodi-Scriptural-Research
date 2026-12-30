@@ -359,3 +359,5 @@
 - [R152 kamma/resultant and abbreviated faculty](RESEARCH_METHOD/LKL_WP05_R152_SANKILITTHATTIKA_KAMMA_RESULTANT.md): seven/four signatures, three dual labels and partial C-only header.
 
 - [R153 dissociation and presence labels](RESEARCH_METHOD/LKL_WP05_R153_SANKILITTHATTIKA_PRESENCE_LABELS.md): 5/13 signatures, repeated post tags and declared pre tags not bold.
+
+- [R154 alternate CST presence collation](RESEARCH_METHOD/LKL_WP05_R154_CST_SANKILITTHATTIKA_PRESENCE_COLLATION.md): 4/4 normalized text matches, lexical repeated labels retained, markup differs.
