@@ -412,3 +412,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R173 temporal and repetition](RESEARCH_METHOD/LKL_WP05_R173_VITAKKATTIKA_PANHA_TEMPORAL_REPETITION.md): pre/post five each only one shared, repetition21/support25; canon unchanged.
 
 - [R174 kamma and resultant](RESEARCH_METHOD/LKL_WP05_R174_VITAKKATTIKA_PANHA_KAMMA_RESULTANT.md): 11 dual-tag kamma heads, resultant12 displayed/conditional21; canon unchanged.
+
+- [R175 nutriment, faculty, jhana, path](RESEARCH_METHOD/LKL_WP05_R175_VITAKKATTIKA_PANHA_NUTRIMENT_FACULTY_JHANA_PATH.md): 6/6 and 11/6 displayed, grouped 11/11/21/16; canon unchanged.

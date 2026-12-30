@@ -418,3 +418,6 @@ jobs:
 
       - name: Verify R174 kamma and resultant
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R174_VITAKKATTIKA_PANHA_KAMMA_RESULTANT.py
+
+      - name: Verify R175 nutriment faculty jhana path
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R175_VITAKKATTIKA_PANHA_NUTRIMENT_FACULTY_JHANA_PATH.py

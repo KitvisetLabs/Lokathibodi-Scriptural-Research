@@ -1,0 +1,9 @@
+# R175 — Vitakkattika Pañhāvāra nutriment, faculty, jhāna and path
+
+Research owner: Kanutsanan Pongpanna. คัมภีร์โลกาธิบดี canon remains 5 books and 94 chapters; owner site unchanged. Continue [R174](LKL_WP05_R174_VITAKKATTIKA_PANHA_KAMMA_RESULTANT.md).
+
+Primary [Bilara Pāli MS T7](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob `1869cac069183d5d4e0a10880bea9798701f4bc7`, Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis.. No independent manuscript claim.
+
+T7:508–514 nutriment and 515–521 faculty each six independently displayed leading heads in same order (A>A,A>B,B>B,B>C,B>BC,C>C), plus A-root seven-case instruction. Conditional each 7+4=11, not 11 independent rows. T7:522–534 jhāna11 independent heads plus A-seven/B-five instructions, conditional 7+5+9=21. Path535–542 six independent heads (A>A,B>B,C>C,AB>A,AB>C,AB>AC), plus same A-seven/B-five instructions, conditional 7+5+4=16. Path displayed heads proper subset jhāna; five jhāna-only C>B,C>BC,BC>B,BC>C,BC>BC. Counts may match in a group yet not overall; no unseen heads inferred or full expansion claimed. A/B/C are textual indices, not person rankings. T7:543 association boundary.
+
+Literary/philosophical method: distinguish doctrinal categories and source abbreviation from actual independent empirical observations; a narrator may correct a misleading identical count. No nutrition advice, measured faculty, spiritual efficacy or grade of person. Twelve lanes retained, next association/dissociation. Verify `python3 RESEARCH_METHOD/verify_LKL_WP05_R175_VITAKKATTIKA_PANHA_NUTRIMENT_FACULTY_JHANA_PATH.py`.
