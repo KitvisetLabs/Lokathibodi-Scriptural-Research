@@ -367,3 +367,6 @@ jobs:
 
       - name: Verify R157 mixed polarity and triad closure
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R157_CST_SANKILITTHATTIKA_CLOSURE.py
+
+      - name: Verify R158 Vitakkattika opening source signatures
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R158_VITAKKATTIKA_OPENING.py

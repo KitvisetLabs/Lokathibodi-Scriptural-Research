@@ -376,3 +376,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R156 CST negative extraction](RESEARCH_METHOD/LKL_WP05_R156_CST_NEGATIVE_EXTRACTION.md): fourteen matches and pure negative 24 labels, count terms not case cardinality.
 
 - [R157 mixed polarity and triad closure](RESEARCH_METHOD/LKL_WP05_R157_CST_SANKILITTHATTIKA_CLOSURE.md): 19 mixed differences and 23 inverse numeric matches, first volume closure distinct.
+
+- [R158 Vitakkattika opening](RESEARCH_METHOD/LKL_WP05_R158_VITAKKATTIKA_OPENING.md): 37/21 exact displayed signatures, delimiter counterexample, explicit expansion instruction.
