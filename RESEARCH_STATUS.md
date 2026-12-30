@@ -472,3 +472,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R195 T9 inverse closure](RESEARCH_METHOD/LKL_WP05_R195_DASSANENAPAHATABBATTIKA_INVERSE_CLOSURE.md): fourteen inverse heads, negative24 and mixed19/23, explicit conclusion.
 
 - [R196 T10 opening](RESEARCH_METHOD/LKL_WP05_R196_DASSANENAPAHATABBAHETUKATTIKA_OPENING.md): exact title and root17 vs T9 nine, object9 visible/11 declared, summary23; textual only.
+
+- [R197 T10 negative and mixed](RESEARCH_METHOD/LKL_WP05_R197_DASSANENAPAHATABBAHETUKATTIKA_NEGATIVE_MIXED.md): negative20/mixed15/21, five omitted and fifteen unchanged; immediate conditions5 vs3; textual only.

@@ -484,3 +484,6 @@ jobs:
 
       - name: Verify R196 T10 opening and count scope
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R196_DASSANENAPAHATABBAHETUKATTIKA_OPENING.py
+
+      - name: Verify R197 T10 negative and mixed frame
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R197_DASSANENAPAHATABBAHETUKATTIKA_NEGATIVE_MIXED.py
