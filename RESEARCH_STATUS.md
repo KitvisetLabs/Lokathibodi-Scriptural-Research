@@ -419,3 +419,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R169 co-arising and succession](RESEARCH_METHOD/LKL_WP05_R169_VITAKKATTIKA_PANHA_COARISING.md): 30/25 heads, 20 shared; canon unchanged.
 
 - [R170 mutuality and co-arising](RESEARCH_METHOD/LKL_WP05_R170_VITAKKATTIKA_PANHA_MUTUALITY.md): 28/30 displayed proper subset, same head differing body; canon unchanged.
+
+- [R171 dependence abbreviations](RESEARCH_METHOD/LKL_WP05_R171_VITAKKATTIKA_PANHA_DEPENDENCE.md): 17 displayed rows, 20 visible signatures, conditional group sum30; canon unchanged.

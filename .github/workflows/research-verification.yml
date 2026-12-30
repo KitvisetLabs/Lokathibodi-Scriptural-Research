@@ -406,3 +406,6 @@ jobs:
 
       - name: Verify R170 mutuality
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R170_VITAKKATTIKA_PANHA_MUTUALITY.py
+
+      - name: Verify R171 dependence abbreviations
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R171_VITAKKATTIKA_PANHA_DEPENDENCE.py

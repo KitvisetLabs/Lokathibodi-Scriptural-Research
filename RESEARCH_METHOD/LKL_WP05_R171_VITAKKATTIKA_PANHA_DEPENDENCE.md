@@ -1,0 +1,9 @@
+# R171 — Vitakkattika Pañhāvāra dependence and abbreviated groups
+
+Research owner: Kanutsanan Pongpanna. คัมภีร์โลกาธิบดี canon 5 books and 94 chapters unchanged; owner site unchanged. Continue [R170](LKL_WP05_R170_VITAKKATTIKA_PANHA_MUTUALITY.md).
+
+Primary [Bilara Pāli MS T7](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob `1869cac069183d5d4e0a10880bea9798701f4bc7`, Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis. No independent manuscript or original reading claim.
+
+T7:410–426 dependence has 17 displayed rows. 410–411 each leading head and explicit abbreviated count satta=7/pañca=5; 412–424 thirteen further complete leading condition headers, not fully written bodies. 425 AB subject groups A,C,AC outcomes with tīṇi=3 and ellipses; 426 ABC groups A,C with explicit two cases to expand. Conditional group scope 7+5+13+3+2=30 matches 30 visible co-arising heads from R169, but only 15 complete leading condition headers plus five explicit grouped outcomes are individually visible. Ten remaining signatures cannot be claimed independently printed/verified. All twenty visible signatures occur in co-arising, no inferred equivalence of whole bodies or absent heads. T7:427 Upanissaya starts decisive support.
+
+Literary/philosophical method: an index count can match yet underlying detail remain absent; character should say what they know versus what they inferred, correct gently and test independent sources. No empirical causality, personal rating or spiritual efficacy. Twelve lanes preserved with next decisive support. Verify `python3 RESEARCH_METHOD/verify_LKL_WP05_R171_VITAKKATTIKA_PANHA_DEPENDENCE.py`.
