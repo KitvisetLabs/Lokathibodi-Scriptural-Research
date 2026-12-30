@@ -357,3 +357,5 @@
 - [R151 temporal and decisive support](RESEARCH_METHOD/LKL_WP05_R151_SANKILITTHATTIKA_TEMPORAL_SUPPORT.md): 7/8/3/3/3 signatures, preserve subtype declarations and distinct temporal frames.
 
 - [R152 kamma/resultant and abbreviated faculty](RESEARCH_METHOD/LKL_WP05_R152_SANKILITTHATTIKA_KAMMA_RESULTANT.md): seven/four signatures, three dual labels and partial C-only header.
+
+- [R153 dissociation and presence labels](RESEARCH_METHOD/LKL_WP05_R153_SANKILITTHATTIKA_PRESENCE_LABELS.md): 5/13 signatures, repeated post tags and declared pre tags not bold.

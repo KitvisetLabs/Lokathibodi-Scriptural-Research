@@ -352,3 +352,6 @@ jobs:
 
       - name: Verify R152 kamma resultant and abbreviated faculties
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R152_SANKILITTHATTIKA_KAMMA_RESULTANT.py
+
+      - name: Verify R153 dissociation and presence literal labels
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R153_SANKILITTHATTIKA_PRESENCE_LABELS.py
