@@ -1,0 +1,8 @@
+# WP05 R142: Upādinnattika immediate, co-arising and mutual signatures
+Research owner Kanutsanan Pongpanna. [Bilara T5 primary](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), blob `d7d4d433abb7038b400708f1158ff544bf07a641`; Mahāsaṅgīti Pāli, SuttaCentral contributors; [pinned license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md), supported translations CC0, other rights separate. Original analysis.
+
+- Immediate188–194 seven directed headers, same number as root but only four exact prefix matches, three new191/192/194. Earlier/succeeding aggregates and sequence examples are doctrinal categories, no elapsed-time measurement. 195 explicitly likens contiguous condition to immediate; full expansion not performed.
+- Co-arising196–204 nine directed headers: seven exact root correspondences and two new mixed-source headers203/204. Bodies distinguish aggregate/materiality categories and context. Mutual205–207 three exact co-arising prefixes (196/199/200), not proof mutuality applies to all co-arising cases.
+- Support208–216 nine displayed rows, abbreviations212/213 one/three, source-level expansion required; distinct relation despite shared terms. No material ontology, empirical physics or health inference.
+
+Book I/II concept logic and Book IV satire can distinguish sequence from simultaneity and mutual dependence; source conditions are literary/philosophical, not authority or personal status claims. Canon5/94 and all12 lane handoff preserved. Next decisive support217 onwards.

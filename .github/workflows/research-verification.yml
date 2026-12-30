@@ -319,3 +319,6 @@ jobs:
 
       - name: Verify R141 object and predominance question scope
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R141_UPADINNATTIKA_OBJECT_PREDOMINANCE.py
+
+      - name: Verify R142 immediate coarising and mutual scopes
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R142_UPADINNATTIKA_IMMEDIATE_COARISING.py
