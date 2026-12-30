@@ -466,3 +466,6 @@ jobs:
 
       - name: Verify R190 T9 Saṁsaṭṭha closure
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R190_DASSANENAPAHATABBATTIKA_SAMSATTHA_CLOSURE.py
+
+      - name: Verify R191 T9 Pañhā root object
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R191_DASSANENAPAHATABBATTIKA_PANHA_ROOT_OBJECT.py

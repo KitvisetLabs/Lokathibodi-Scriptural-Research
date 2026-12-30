@@ -460,3 +460,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R189 T9 negative closure](RESEARCH_METHOD/LKL_WP05_R189_DASSANENAPAHATABBATTIKA_PACCAYA_NEGATIVE_CLOSURE.md): six of20 negative changes, twenty of21 reverse changes, Paccayavāra closure.
 
 - [R190 T9 Saṁsaṭṭha closure](RESEARCH_METHOD/LKL_WP05_R190_DASSANENAPAHATABBATTIKA_SAMSATTHA_CLOSURE.md): four frame counts23/10/7/21, reverse exact Paṭicca vector, no formal complement.
+
+- [R191 T9 Pañhā root object](RESEARCH_METHOD/LKL_WP05_R191_DASSANENAPAHATABBATTIKA_PANHA_ROOT_OBJECT.md): seven root six complete, eight object, ten predominance; doctrinal cognition terms not detection evidence.
