@@ -385,3 +385,6 @@ jobs:
 
       - name: Verify R163 support root and count exceptions
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R163_VITAKKATTIKA_SUPPORT_ROOT.py
+
+      - name: Verify R164 negative support counts and partial continuations
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R164_VITAKKATTIKA_SUPPORT_NEGATIVE_COUNTS.py

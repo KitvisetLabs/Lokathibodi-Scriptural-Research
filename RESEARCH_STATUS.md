@@ -405,3 +405,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R162 Vitakkattika negative count and closure](RESEARCH_METHOD/LKL_WP05_R162_VITAKKATTIKA_NEGATIVE_COUNTS_CLOSURE.md): seven/ten complete heads,20 negative labels, inverse grouped differences, 199 closure.
 
 - [R163 Vitakkattika support root](RESEARCH_METHOD/LKL_WP05_R163_VITAKKATTIKA_SUPPORT_ROOT.md): 14/15 complete heads, three explicit support count exceptions.
+
+- [R164 Vitakkattika support negative counts](RESEARCH_METHOD/LKL_WP05_R164_VITAKKATTIKA_SUPPORT_NEGATIVE_COUNTS.md): 20 labels, two differing counts and partial continuation scope.
