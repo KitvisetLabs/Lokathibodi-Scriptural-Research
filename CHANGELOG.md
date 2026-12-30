@@ -443,3 +443,5 @@
 - [R190 T9 Saṁsaṭṭha closure](RESEARCH_METHOD/LKL_WP05_R190_DASSANENAPAHATABBATTIKA_SAMSATTHA_CLOSURE.md): four frame counts23/10/7/21, reverse exact Paṭicca vector, no formal complement.
 
 - [R191 T9 Pañhā root object](RESEARCH_METHOD/LKL_WP05_R191_DASSANENAPAHATABBATTIKA_PANHA_ROOT_OBJECT.md): seven root six complete, eight object, ten predominance; doctrinal cognition terms not detection evidence.
+
+- [R192 T9 Pañhā support](RESEARCH_METHOD/LKL_WP05_R192_DASSANENAPAHATABBATTIKA_PANHA_SUPPORT.md): seven succession, five co-arising, three mutuality, nine dependence, eight decisive support heads.

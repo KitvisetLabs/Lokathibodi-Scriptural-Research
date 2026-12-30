@@ -469,3 +469,6 @@ jobs:
 
       - name: Verify R191 T9 Pañhā root object
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R191_DASSANENAPAHATABBATTIKA_PANHA_ROOT_OBJECT.py
+
+      - name: Verify R192 T9 Pañhā support
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R192_DASSANENAPAHATABBATTIKA_PANHA_SUPPORT.py
