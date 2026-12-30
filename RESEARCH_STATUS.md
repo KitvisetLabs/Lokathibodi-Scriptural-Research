@@ -434,3 +434,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [Owner-directed ghost detector/camera and purported other-plane communication research](RESEARCH_METHOD/GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md): doctrinal/fictional/empirical boundaries, no actual device or communication validation.
 
 - [R177 presence and positive summary](RESEARCH_METHOD/LKL_WP05_R177_VITAKKATTIKA_PANHA_PRESENCE_COUNTS.md): 24 independent presence heads, declared30, 24 summary labels; canon unchanged.
+
+- [R178 inverse closure](RESEARCH_METHOD/LKL_WP05_R178_VITAKKATTIKA_PANHA_INVERSE_CLOSURE.md): 35 explicit heads, nonconstant pair sums, exact T7 closure; canon unchanged.

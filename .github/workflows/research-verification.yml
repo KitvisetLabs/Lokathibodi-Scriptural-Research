@@ -427,3 +427,6 @@ jobs:
 
       - name: Verify R177 presence summary
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R177_VITAKKATTIKA_PANHA_PRESENCE_COUNTS.py
+
+      - name: Verify R178 inverse closure
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R178_VITAKKATTIKA_PANHA_INVERSE_CLOSURE.py

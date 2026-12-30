@@ -1,0 +1,9 @@
+# R178 — Vitakkattika Pañhāvāra inverse and closure
+
+Research owner: Kanutsanan Pongpanna. Canon 5 books/94 chapters and owner site unchanged. Continue [R177](LKL_WP05_R177_VITAKKATTIKA_PANHA_PRESENCE_COUNTS.md).
+
+Primary [Bilara Pāli MS T7](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob `1869cac069183d5d4e0a10880bea9798701f4bc7`, Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis.. No emendation/independent manuscript assertion.
+
+T7:594–628 inverse enumeration 35 explicit leading heads, retaining abbreviated condition phrases612–615 and627–628. 629 closure. 630 negative counts root35, object35, co-arising29, presence27. Positive counts R177 root11, object21, co-arising30, presence30; pair sums46,56,59,57, not constant universe complement. Grouped eight negative labels share 35; preserve textual grouping, not full expansion. 633 mixed positive root/negative other: mutuality and association three, dissociation seven; others grouped11. 636 negative-root-positive 23 exact displayed count pairs equal positive summary591 except root omitted. 639 Vitakkattika closure. This comparison tests explicit textual scope, not causal measurement, spiritual ranking, absence of entities, or detectability. 
+
+Literary ethical method: a missing observation is not negative proof; false complement assumption can be corrected using actual source context. [Ghost-camera research crosswalk](GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md) uses separate empirical null controls. Twelve lanes retained; next exact T8 canonical source and edition comparison. Verify `python3 RESEARCH_METHOD/verify_LKL_WP05_R178_VITAKKATTIKA_PANHA_INVERSE_CLOSURE.py`.
