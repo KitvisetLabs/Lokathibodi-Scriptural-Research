@@ -502,3 +502,6 @@ jobs:
 
       - name: Verify R202 T10 kamma CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R202_DASSANENAPAHATABBAHETUKATTIKA_KAMMA.py
+
+      - name: Verify R203 T10 closure CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R203_DASSANENAPAHATABBAHETUKATTIKA_CLOSURE_CST.py

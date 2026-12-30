@@ -469,3 +469,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R201 T10 support and prenascence CST](RESEARCH_METHOD/LKL_WP05_R201_DASSANENAPAHATABBAHETUKATTIKA_SUPPORT.md): 21 support heads, prefix5/12/1/3, five CST comparisons, no empirical SCM claim.
 
 - [R202 T10 kamma CST](RESEARCH_METHOD/LKL_WP05_R202_DASSANENAPAHATABBAHETUKATTIKA_KAMMA.md): 7 kamma heads, dual temporal labeling2; dissociation9 and positive24; textual only.
+
+- [R203 T10 closure CST](RESEARCH_METHOD/LKL_WP05_R203_DASSANENAPAHATABBAHETUKATTIKA_CLOSURE_CST.md): repeated3 labels both editions, explicit omitted-text notes, vectors24/24/19/23 and exact closure.
