@@ -340,3 +340,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-30 WP05 R132 [Predominance and immediate scope](RESEARCH_METHOD/LKL_WP05_R132_PREDOMINANCE_IMMEDIATE_SCOPE.md): exact 3/3/4 tagged distinctions, 7/9 signature subset.
 
 - 2026-12-30 WP05 R133 [Decisive support and pre-nascence](RESEARCH_METHOD/LKL_WP05_R133_SUPPORT_SUBTYPE_SCOPE.md): exact nine headers, 7/7/9 subtype membership, five intersections.
+
+- 2026-12-30 WP05 R134 [Kamma temporal and resultant scope](RESEARCH_METHOD/LKL_WP05_R134_KAMMA_TEMPORAL_AND_RESULTANT.md): nine vs three exact signatures and explicit subtype markers.
