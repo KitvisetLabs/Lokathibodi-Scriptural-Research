@@ -40,5 +40,14 @@
     "site_feasibility": null,
     "peace_efficacy": null,
     "supernatural_efficacy": null
+  },
+  "map_point": {
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "reference_system": "WGS84 geographic latitude/longitude (Google Maps POI)",
+    "place_id": "0x31185d23288c4989:0x5949b38bf2cf9f66",
+    "plus_code": "MXQQ+8W Ban Du Na Pho Buri Ram",
+    "source": "https://maps.app.goo.gl/uof8z2L8Yu5VcW9c8",
+    "scope": "Public map point of interest only; no cadastral, boundary, surveyed precision, legal title or permission evidence."
   }
 }

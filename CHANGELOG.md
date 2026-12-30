@@ -3,6 +3,8 @@
 ## Owner-designated Chulamani terrestrial site (2026-12-30)
 [สวนสาระธรรมวาสนาบารมี — site designation and evidence boundaries](KETSKAEW_CHULAMANI/SITE_DESIGNATION_2026-12-30.md) is owner-designated/วิกัปไว้ as the intended first terrestrial Chulamani construction location in the project premise. Public map describes เทวสถานพระศรีอริยเมตไตรย, ต.บ้านดู่ อ.นาโพธิ์ จ.บุรีรัมย์. Technical feasibility and approvals remain independent in the dedicated KC repository; no universal historical-first or spiritual efficacy proof. Canon 5/94 unchanged.
 
+**พิกัดอ้างอิงแผนที่ (WGS84, POI): 15.6882795° N, 102.9898702° E**; Plus Code `MXQQ+8W Ban Du Na Pho Buri Ram`. Google Maps place ID `0x31185d23288c4989:0x5949b38bf2cf9f66`, from the owner-provided map link. This is a public point of interest, not a cadastral or surveyed location, parcel boundary, title or construction authority.
+
 ## 2026-12-28 — Initial research corpus
 - Established purpose and research integrity framework.
 - Recorded canonical five-book, 94-chapter architecture and 94-slot register.
