@@ -393,3 +393,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R157 mixed polarity and triad closure](RESEARCH_METHOD/LKL_WP05_R157_CST_SANKILITTHATTIKA_CLOSURE.md): 19 mixed differences and 23 inverse numeric matches, first volume closure distinct.
 
 - [R158 Vitakkattika opening](RESEARCH_METHOD/LKL_WP05_R158_VITAKKATTIKA_OPENING.md): 37/21 exact displayed signatures, delimiter counterexample, explicit expansion instruction.
+
+- [R159 Vitakkattika dissociation and counts](RESEARCH_METHOD/LKL_WP05_R159_VITAKKATTIKA_DISSOCIATION_COUNTS.md): 37 same ordered heads, 16 abbreviated, grouped four-label shared count.

@@ -370,3 +370,6 @@ jobs:
 
       - name: Verify R158 Vitakkattika opening source signatures
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R158_VITAKKATTIKA_OPENING.py
+
+      - name: Verify R159 dissociation and grouped count labels
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R159_VITAKKATTIKA_DISSOCIATION_COUNTS.py
