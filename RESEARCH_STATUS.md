@@ -423,3 +423,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R171 dependence abbreviations](RESEARCH_METHOD/LKL_WP05_R171_VITAKKATTIKA_PANHA_DEPENDENCE.md): 17 displayed rows, 20 visible signatures, conditional group sum30; canon unchanged.
 
 - [R172 decisive support](RESEARCH_METHOD/LKL_WP05_R172_VITAKKATTIKA_PANHA_DECISIVE_SUPPORT.md): 25 same ordered heads, 17/8 subtype prefixes; canon unchanged.
+
+- [R173 temporal and repetition](RESEARCH_METHOD/LKL_WP05_R173_VITAKKATTIKA_PANHA_TEMPORAL_REPETITION.md): pre/post five each only one shared, repetition21/support25; canon unchanged.

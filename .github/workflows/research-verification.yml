@@ -412,3 +412,6 @@ jobs:
 
       - name: Verify R172 decisive support
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R172_VITAKKATTIKA_PANHA_DECISIVE_SUPPORT.py
+
+      - name: Verify R173 temporal and repetition
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R173_VITAKKATTIKA_PANHA_TEMPORAL_REPETITION.py
