@@ -326,3 +326,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-30 WP05 R126 [BJT Vipākattika electronic control](RESEARCH_METHOD/LKL_WP05_R126_BJT_VIPAKATTIKA_CONTROL.md): 23/20 clauses corroborated, opening gap and spelling flags not print claims.
 
 - [**ทิศทางวิจัยบูรณาการ สหวิทยาการและ AI model watch (2026-12-30)**](RESEARCH_METHOD/CROSS_DISCIPLINARY_RESEARCH_DIRECTIONS_2026-12-30.md): owner-directed parallel science, social/economic, psychological, scripture and occult historical/interpretive research; official model/version/rights surveillance; canon 5/94 unchanged.
+
+- 2026-12-30 WP05 R127 [Vipākattika mixed condition scope](RESEARCH_METHOD/LKL_WP05_R127_MIXED_CONDITION_SCOPE.md): conditional count 5→2→2 vs 9→3→3, BJT electronic closure check.

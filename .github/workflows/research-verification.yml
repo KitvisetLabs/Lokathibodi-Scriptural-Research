@@ -282,3 +282,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R125_VIPAKATTIKA_NEGATIVE_SCOPE.py
       - name: Verify R126 BJT electronic count control
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R126_BJT_VIPAKATTIKA_CONTROL.py
+      - name: Verify R127 mixed condition scopes
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R127_MIXED_CONDITION_SCOPE.py
