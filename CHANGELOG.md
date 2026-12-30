@@ -351,3 +351,5 @@
 - [R148 Upadinnattika closure](RESEARCH_METHOD/LKL_WP05_R148_UPADINNATTIKA_CLOSURE.md): 24/19 changed counts, 23 inverse numeric matches with retained spelling.
 
 - [R149 Saṅkiliṭṭhattika opening and count scopes](RESEARCH_METHOD/LKL_WP05_R149_SANKILITTHATTIKA_OPENING.md): 9/2/7 opening root signatures, 18/16/11/4 explicit count labels; never expand omissions as zero.
+
+- [R150 object and predominance](RESEARCH_METHOD/LKL_WP05_R150_SANKILITTHATTIKA_OBJECT_PREDOMINANCE.md): 6/8 signatures, 4 dual subtype labels and contrasted review versus attachment wording.

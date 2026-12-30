@@ -343,3 +343,6 @@ jobs:
 
       - name: Verify R149 next triad and partial count scopes
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R149_SANKILITTHATTIKA_OPENING.py
+
+      - name: Verify R150 object and predominance labels
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R150_SANKILITTHATTIKA_OBJECT_PREDOMINANCE.py
