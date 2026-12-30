@@ -327,3 +327,5 @@
 - [R136 mixed polarity closure](RESEARCH_METHOD/LKL_WP05_R136_VIPAKATTIKA_CLOSURE.md): 19 matched negative labels differ; 23 inverse matches and explicit closure.
 
 - [R137 Upadinnattika opening](RESEARCH_METHOD/LKL_WP05_R137_UPADINNATTIKA_OPENING.md): 9/5 exact root header comparison and 23 local count entries.
+
+- [R138 Upadinnattika polarity scope](RESEARCH_METHOD/LKL_WP05_R138_UPADINNATTIKA_POLARITY.md): 23/20 labels and 19 differing matched base terms.

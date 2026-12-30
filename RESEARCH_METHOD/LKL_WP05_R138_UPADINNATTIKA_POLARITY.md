@@ -1,0 +1,8 @@
+# WP05 R138: Upādinnattika polarity scopes and section boundaries
+Research owner Kanutsanan Pongpanna. [Bilara T5 primary](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), blob `d7d4d433abb7038b400708f1158ff544bf07a641`; Mahāsaṅgīti Pāli, SuttaCentral contributors; [pinned license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md), supported translations CC0, other rights separate. Original analysis.
+
+- Compare pure dependent relation count tables35/75: 23 positive versus 20 negative labels. For comparison only strip explicit na/no prefix of negative labels and lowercase. 19 matched base terms, all different counts; positive-only coarising/support/presence/non-disappearance, negative-only post-nascence. Non-display is not zero or logical complement. Negative root five vs positive nine, object six vs three; dissociation three vs nine.
+- 69 explicitly analogizes negative association to negative object. Rows70–72 distinguish formless and other doctrinal contexts; no claim about actual invisible entities. 76/79/82 use abbreviated negative/positive mixed conditions and prior text expansion instructions (not performed).
+- 84 closes dependent frame; 85–87 co-arising frame briefly states likeness, not verified identity of every case; 88 opens Paccayavāra, 90 introduces a distinct directed header. Preserve actual textual section names.
+
+Book I/II philosophy and Book IV satire: absence of a count isn't proof of an entity's absence. Canon 5 books/94 chapters, all12 lane handoffs. No empirical doctrine, spiritual authority or health claim. Next actual source88 onward.

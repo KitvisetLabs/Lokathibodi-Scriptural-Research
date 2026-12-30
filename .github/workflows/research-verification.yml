@@ -307,3 +307,6 @@ jobs:
 
       - name: Verify R137 Upadinnattika opening and root scope
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R137_UPADINNATTIKA_OPENING.py
+
+      - name: Verify R138 Upadinnattika polarity and frame boundary
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R138_UPADINNATTIKA_POLARITY.py
