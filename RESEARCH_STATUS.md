@@ -354,3 +354,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R139 Upadinnattika support scope](RESEARCH_METHOD/LKL_WP05_R139_UPADINNATTIKA_SUPPORT_FRAME.md): 23 changed count pairs and displayed vs stated roots.
 
 - [R140 negative support scope](RESEARCH_METHOD/LKL_WP05_R140_UPADINNATTIKA_NEGATIVE_SUPPORT.md): five changed labels, six negative kamma headers and frame boundary.
+
+- [R141 object/predominance question scope](RESEARCH_METHOD/LKL_WP05_R141_UPADINNATTIKA_OBJECT_PREDOMINANCE.md): 7/6/5 headers and explicit subtype mapping.

@@ -1,0 +1,8 @@
+# WP05 R141: Upādinnattika object and predominance directed questions
+Research owner Kanutsanan Pongpanna. [Bilara T5 primary](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), blob `d7d4d433abb7038b400708f1158ff544bf07a641`; Mahāsaṅgīti Pāli, SuttaCentral contributors; [pinned license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md), supported translations CC0, other rights separate. Original analysis.
+
+- Pañhāvāra root170–176 seven distinct directed headers; object177–182 six, five exact header correspondences and one new direction180. Predominance183–187 five, all exact prefix correspondences to root but distinct bodies. Subtype bold tags: object-only183; both184–186; coarising-only187. No claim of relational identity from shared labels.
+- 177/180 present alternative approaches to sensory material, including observation and enjoyment, desire/discomfort contexts. 179 includes reflection on giving and conduct. These are doctrinal examples, not deterministic behavioral observations; response cannot be inferred from object class alone.
+- 178/179/182 contain extraordinary cognition vocabulary; preserve as doctrinal and historical literary material. No empirical validation, mind-reading, status or control. Nibbāna reference181/185 similarly doctrinal, not measurable substance.
+
+Book I/II conceptual narrative, Book IV social satire: distinguish what an object is from how characters respond; contrasting response can undermine overconfident narrator. Canon5/94 and all12 lanes preserved. Next immediate188 onward, source-local no empirical inference.
