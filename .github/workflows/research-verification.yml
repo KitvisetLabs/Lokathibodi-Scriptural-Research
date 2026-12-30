@@ -397,3 +397,6 @@ jobs:
 
       - name: Verify R167 object and predominance
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R167_VITAKKATTIKA_PANHA_OBJECT_PREDOMINANCE.py
+
+      - name: Verify R168 immediate succession
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R168_VITAKKATTIKA_PANHA_SUCCESSION.py

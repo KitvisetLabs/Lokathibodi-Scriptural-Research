@@ -398,3 +398,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R166 Vitakkattika association/Pañhā opening](RESEARCH_METHOD/LKL_WP05_R166_VITAKKATTIKA_ASSOCIATION_PANHA_ROOT.md): 11/11 heads, seven shared and four each distinct despite identical total.
 
 - [R167 object and predominance](RESEARCH_METHOD/LKL_WP05_R167_VITAKKATTIKA_PANHA_OBJECT_PREDOMINANCE.md): 21/23 displayed heads, 19 shared, exact subtype labels; canon unchanged.
+
+- [R168 succession and similarity](RESEARCH_METHOD/LKL_WP05_R168_VITAKKATTIKA_PANHA_SUCCESSION.md): 25/23 heads, 21 shared and one explicit similarity row; canon unchanged.
