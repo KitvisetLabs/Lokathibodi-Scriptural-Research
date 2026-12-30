@@ -496,3 +496,6 @@ jobs:
 
       - name: Verify R200 T10 Panha object CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R200_DASSANENAPAHATABBAHETUKATTIKA_PANHA_OBJECT.py
+
+      - name: Verify R201 T10 support CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R201_DASSANENAPAHATABBAHETUKATTIKA_SUPPORT.py

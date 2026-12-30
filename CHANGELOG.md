@@ -461,3 +461,5 @@
 - [R199 T10 Saṁsaṭṭha/CST](RESEARCH_METHOD/LKL_WP05_R199_DASSANENAPAHATABBAHETUKATTIKA_SAMSATTHA_CST.md): four count comparisons and actual electronic collation of omissions143/187, no emendation.
 
 - [R200 T10 Pañhā object CST](RESEARCH_METHOD/LKL_WP05_R200_DASSANENAPAHATABBAHETUKATTIKA_PANHA_OBJECT.md): 21 visible object headers; CST four exact passage matches including cognition terms, SCM textual only.
+
+- [R201 T10 support and prenascence CST](RESEARCH_METHOD/LKL_WP05_R201_DASSANENAPAHATABBAHETUKATTIKA_SUPPORT.md): 21 support heads, prefix5/12/1/3, five CST comparisons, no empirical SCM claim.
