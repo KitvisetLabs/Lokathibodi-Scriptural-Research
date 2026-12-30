@@ -1,0 +1,7 @@
+# WP05 R146: Upādinnattika presence counts and bold-label ambiguity
+Research owner Kanutsanan Pongpanna. [Bilara T5 primary](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), blob `d7d4d433abb7038b400708f1158ff544bf07a641`; Mahāsaṅgīti Pāli, SuttaCentral contributors; [pinned license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md), supported translations CC0, other rights separate. Original analysis.
+
+- Presence304–328 has 25 displayed segments, two continuation rows305/306, 23 distinct literal question headers matching count330. Table330 24 labels, presence23, dissociation10, nutriment12, consistent with displayed preceding source-local groups. No full expansion claim.
+- 316/317/319 list co-/post-arising in header but bold body only co-arising label; 317 repeats bold coarising twice, second body refers to previously arisen body. Preserve text and formatting, no silent normalization or manuscript error inference. Compare independent editions before any emendation. 329 explicitly abbreviated other relations and 332 directs careful earlier-frame expansion, not performed here.
+
+Book I/II philosophical conditions and Book IV satire: a heading and body must be examined independently, not blindly averaged. All5/94 canon and12 lanes unchanged, no empirical physiology or supernatural authority. Continue 334 negative extraction and edition collation.

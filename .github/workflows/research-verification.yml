@@ -331,3 +331,6 @@ jobs:
 
       - name: Verify R145 faculty and dissociation scopes
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R145_UPADINNATTIKA_FACULTY_DISSOCIATION.py
+
+      - name: Verify R146 presence counts and literal labels
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R146_UPADINNATTIKA_PRESENCE_COUNTS.py

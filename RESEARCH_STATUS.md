@@ -364,3 +364,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R144 temporal/resultant scope](RESEARCH_METHOD/LKL_WP05_R144_UPADINNATTIKA_TEMPORAL_RESULTANT.md): 9/2/8/6/12 directed headers and explicit formatting contrasts.
 
 - [R145 faculty/dissociation scope](RESEARCH_METHOD/LKL_WP05_R145_UPADINNATTIKA_FACULTY_DISSOCIATION.md): matching headers with distinct bodies, ten dissociation labels.
+
+- [R146 presence/count scope](RESEARCH_METHOD/LKL_WP05_R146_UPADINNATTIKA_PRESENCE_COUNTS.md): 23 headers, 24 count labels and bold-label ambiguity.
