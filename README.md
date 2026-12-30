@@ -327,3 +327,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - 2026-12-30 WP05 R133 [Decisive support and pre-nascence](RESEARCH_METHOD/LKL_WP05_R133_SUPPORT_SUBTYPE_SCOPE.md): exact nine headers, 7/7/9 subtype membership, five intersections.
 
 - 2026-12-30 WP05 R134 [Kamma temporal and resultant scope](RESEARCH_METHOD/LKL_WP05_R134_KAMMA_TEMPORAL_AND_RESULTANT.md): nine vs three exact signatures and explicit subtype markers.
+
+- [R135 dissociation/presence and count scope](RESEARCH_METHOD/LKL_WP05_R135_DISSOCIATION_PRESENCE_COUNTS.md): five/thirteen headers and 24 positive-negative differences.

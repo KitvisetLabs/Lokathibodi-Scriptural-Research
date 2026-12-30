@@ -298,3 +298,6 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R133_SUPPORT_SUBTYPE_SCOPE.py
       - name: Verify R134 kamma temporal and resultant scope
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R134_KAMMA_TEMPORAL_AND_RESULTANT.py
+
+      - name: Verify R135 dissociation presence and count scope
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R135_DISSOCIATION_PRESENCE_COUNTS.py
