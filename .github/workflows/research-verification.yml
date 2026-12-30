@@ -290,3 +290,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R129_MUTUAL_REPETITION_SCOPE.py
       - name: Verify R130 negative and mixed frames
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R130_NEGATIVE_FRAME_COMPARISON.py
+      - name: Verify R131 association and object scope
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R131_ASSOCIATION_AND_OBJECT_SCOPE.py
