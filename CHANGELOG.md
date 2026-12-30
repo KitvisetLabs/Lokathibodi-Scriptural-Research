@@ -339,3 +339,5 @@
 - [R142 immediate/coarising scope](RESEARCH_METHOD/LKL_WP05_R142_UPADINNATTIKA_IMMEDIATE_COARISING.md): 7/9/3 directed headers and support abbreviation distinctions.
 
 - [R143 decisive support/pre-nascence scope](RESEARCH_METHOD/LKL_WP05_R143_UPADINNATTIKA_DECISIVE_PRENASCENCE.md): nine/seven directional headers and explicit subtype formatting.
+
+- [R144 temporal/resultant scope](RESEARCH_METHOD/LKL_WP05_R144_UPADINNATTIKA_TEMPORAL_RESULTANT.md): 9/2/8/6/12 directed headers and explicit formatting contrasts.

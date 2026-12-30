@@ -325,3 +325,6 @@ jobs:
 
       - name: Verify R143 decisive support and pre-nascence scopes
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R143_UPADINNATTIKA_DECISIVE_PRENASCENCE.py
+
+      - name: Verify R144 temporal resultant and nutriment scope
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R144_UPADINNATTIKA_TEMPORAL_RESULTANT.py
