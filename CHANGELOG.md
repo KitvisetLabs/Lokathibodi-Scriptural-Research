@@ -411,3 +411,5 @@
 
 - [R176 association/dissociation](RESEARCH_METHOD/LKL_WP05_R176_VITAKKATTIKA_PANHA_ASSOCIATION_DISSOCIATION.md): 11/9 heads, 3 shared; exact subtype scope, canon unchanged.
 - [Owner-directed ghost detector/camera and purported other-plane communication research](RESEARCH_METHOD/GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md): doctrinal/fictional/empirical boundaries, no actual device or communication validation.
+
+- [R177 presence and positive summary](RESEARCH_METHOD/LKL_WP05_R177_VITAKKATTIKA_PANHA_PRESENCE_COUNTS.md): 24 independent presence heads, declared30, 24 summary labels; canon unchanged.

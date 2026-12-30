@@ -424,3 +424,6 @@ jobs:
 
       - name: Verify R176 association and dissociation
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R176_VITAKKATTIKA_PANHA_ASSOCIATION_DISSOCIATION.py
+
+      - name: Verify R177 presence summary
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R177_VITAKKATTIKA_PANHA_PRESENCE_COUNTS.py
