@@ -1,0 +1,1224 @@
+{
+  "primary_sources": [
+    {
+      "id": "T1",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json",
+      "blob": "fcbd5710cbbf5b351dd450b5465639c12dc562dd",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE.md supported translations CC0; other rights separate, short terms and original paraphrase."
+    },
+    {
+      "id": "T3",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.3_root-pli-ms.json",
+      "blob": "54c71310ea5ff65230bc2fe40ca8e6b291bc57f1",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Supported translations CC0 per pinned LICENSE; other rights separate; short terms, original analysis."
+    },
+    {
+      "id": "T4",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json",
+      "blob": "3a0ceeae8b1330eab891ed1209eaf7c31b711f63",
+      "creator": "Mahāsaṅgīti Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE supported translations CC0; other rights separate; short terms and original analysis."
+    },
+    {
+      "id": "T5",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json",
+      "blob": "d7d4d433abb7038b400708f1158ff544bf07a641",
+      "creator": "Mahāsaṅgīti Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE supported translations CC0; other rights separate; short terms and original analysis."
+    },
+    {
+      "id": "T6",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json",
+      "blob": "03dc14ca2bab3c08465eeeb2ba8dde7849da6fc7",
+      "creator": "Mahāsaṅgīti Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE supported translations CC0; other rights separate; short terms and original analysis."
+    },
+    {
+      "id": "T7",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json",
+      "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis."
+    },
+    {
+      "id": "T8",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.8_root-pli-ms.json",
+      "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis."
+    },
+    {
+      "id": "T9",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.9_root-pli-ms.json",
+      "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "rights": "Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis."
+    }
+  ],
+  "pinned_rows": [
+    {
+      "source": "T9",
+      "segment": "patthana1.9:110.1",
+      "tokens": [
+        "sahajātasadisaṁ"
+      ]
+    },
+    {
+      "source": "T9",
+      "segment": "patthana1.9:120.1",
+      "tokens": [
+        "…pe… nakammapaccayā"
+      ]
+    },
+    {
+      "source": "T9",
+      "segment": "patthana1.9:121.1",
+      "tokens": [
+        "…pe… nakammapaccayā"
+      ]
+    },
+    {
+      "source": "T9",
+      "segment": "patthana1.9:126.1",
+      "tokens": [
+        "paripuṇṇaṁ, paṭisandhi natthi"
+      ]
+    },
+    {
+      "source": "T9",
+      "segment": "patthana1.9:127.1",
+      "tokens": [
+        "Nahetuyā satta",
+        "nakamme satta",
+        "navipāke sattarasa"
+      ]
+    },
+    {
+      "source": "T9",
+      "segment": "patthana1.9:129.1",
+      "tokens": [
+        "Hetupaccayā",
+        "novigate pañca"
+      ]
+    },
+    {
+      "source": "T9",
+      "segment": "patthana1.9:131.1",
+      "tokens": [
+        "Nahetupaccayā",
+        "magge cha"
+      ]
+    },
+    {
+      "source": "T9",
+      "segment": "patthana1.9:132.2",
+      "tokens": [
+        "Paccayavāro"
+      ]
+    },
+    {
+      "source": "T9",
+      "segment": "patthana1.9:133.1",
+      "tokens": [
+        "paccayasadiso kātabbo"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "B1",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "สมการตัดวงจร"
+    },
+    {
+      "id": "B2",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/565a637322833aafff51cec1ce4aad1c4a153b19/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57",
+      "anchor": "ภพภูมิ 31 ภพ"
+    },
+    {
+      "id": "B3",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "Equanimity is not indifference"
+    },
+    {
+      "id": "B4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/febbfefc01e0f3cfa8dabb29ba0ef66d2755ad75/RESEARCH_METHOD/EPISTEMIC_FRAMEWORK.md",
+      "blob": "2eee798ce9c7c7fe1f133aa94b021548d0e1de83",
+      "anchor": "Distinguish correlation, causation, metaphor and analogy"
+    },
+    {
+      "id": "B5",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/72a25d5338fb82894e721f16c5402b17416b18f4/RESEARCH_METHOD/LKL_WP05_R11_CONDITIONS.md",
+      "blob": "1daa3942f6a61eaae55ead8d412c2d539676287f",
+      "anchor": "Actual conditional variants"
+    },
+    {
+      "id": "B8",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/4a85862139c43ab73ced8ad91e7d593e95fa8cd9/RESEARCH/ATHAN_CONTROL_PEACE_THEORY.md",
+      "blob": "2fbb2159e62281bd6972b2ac6054fa5909ddb9e5",
+      "anchor": "สันติภาพของโลกมาก่อนการก่อสร้าง"
+    },
+    {
+      "id": "B9",
+      "url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/fadd7a22e9e2ef421b491c6529ba33de5b32abad/research/architecture/README.md",
+      "blob": "6097620bafe0e5d6818c480d5aaf746aeff34df8",
+      "anchor": "S=0 is undefined"
+    },
+    {
+      "id": "B10",
+      "url": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/2bdf3875bc82a049c3d6acd96565936cc3149fd7/research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md",
+      "blob": "872ff03a74c8c188df5337131a1425b626b7f72d",
+      "anchor": "classification does not authorize acceptance, credit or retry"
+    },
+    {
+      "id": "B11",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4993d27ce8cc7bf72de7588daff79083079498c1/research/integration/CROSS_PROJECT_INTEGRATION_R01.md",
+      "blob": "5288f55b92c322d7d174e030a05898401c4f2be2",
+      "anchor": "Research"
+    },
+    {
+      "id": "B15",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b18c2a99bfc42c6c5e5e06304de4d1bc46ef13d4/research/integration/CROSS_PROJECT_INTEGRATION_R02.md",
+      "blob": "b2a2497b69b3d600907069f1e0fe931c575d72b5",
+      "anchor": "Transfer only the"
+    },
+    {
+      "id": "B99",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/40be610ebf8a753c422219399185f9f8e0be787a/RESEARCH_METHOD/LKL_WP05_R97_INVERSE_ROOT_COUNTS.md",
+      "blob": "fd3857e3c2b790be2ec42f2f21ca3798846e34ff",
+      "anchor": "explicit printed"
+    },
+    {
+      "id": "B102",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/2214fa3ac71b22f0541e04a8adb5e86a5c245e64/RESEARCH_METHOD/LKL_WP05_R98_CST_ALTERNATE_COLLATION.md",
+      "blob": "3f8dbce8abf2ecf03d6465707788d421d2a11d09",
+      "anchor": "Shared irregularities"
+    },
+    {
+      "id": "B103",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2393f33d84935f5c66c41a220d8962a4f5959ec2/research/LM-HIST-REL-R99.md",
+      "blob": "758812bb7b3110c08a8cd0998a2881301ed63731",
+      "anchor": "bounded reporting statement"
+    },
+    {
+      "id": "B104",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/c60a9d63f6887067f288e2744671247b6d6b2e14/RESEARCH_METHOD/LKL_WP05_R100_PTS_ROOT_VARIANT.md",
+      "blob": "d70def33a3342da7179058de0b3cac8f14e4b5fa",
+      "anchor": "full negative tails"
+    },
+    {
+      "id": "B105",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/5ca155c2ed4550a09f23be65270eaf75015e4be2/research/LM-HIST-REL-R100.md",
+      "blob": "cb0b0d522bfdb97f17bd4259559b16cd81c50edf",
+      "anchor": "exact event linkage"
+    },
+    {
+      "id": "B106",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/f802f2ad45ea268bac9ec8eb0f6ede2284d6400b/research/LM-HIST-REL-R101.md",
+      "blob": "5b31eecb6806c6e2dfe6f936a90cea63d4cf7fd8",
+      "anchor": "Nominal equal quantities"
+    },
+    {
+      "id": "B107",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e83afda77d0414ee9686aa88de1940203b3ab691/RESEARCH_METHOD/LKL_WP05_R102_PTS_PRINT_APPARATUS_AND_INVERSE.md",
+      "blob": "fa8c05e7a8a9bf8b5c8b73108171bbc4f720ea6f",
+      "anchor": "K substitutes condition numbers"
+    },
+    {
+      "id": "B108",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/7e319d199462cd4a624ab48c4267ab0299f78dd4/research/LM-HIST-REL-R102.md",
+      "blob": "cc80bb7083b49687e73d11d15c74c6f8f8b61451",
+      "anchor": "Church is location marker"
+    },
+    {
+      "id": "B109",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7806ebcddaa3083ec0d2d955c15b1d1c9f8f6db9/RESEARCH_METHOD/LKL_WP05_R103_PTS_SIGLUM_AND_INVERSE.md",
+      "blob": "673e61a670fe82ed37269067c203e8e209023137",
+      "anchor": "Siamese printed edition"
+    },
+    {
+      "id": "B110",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fd124440569d048f8e53994da4725b0f4adbb78b/research/LM-HIST-REL-R103.md",
+      "blob": "118ccf5dbcb1abfe313b8c5e3e19432a3af81473",
+      "anchor": "Not the actual account"
+    },
+    {
+      "id": "B111",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/819b4b1b96f2b908253734e0ba6c15f624f0a9f4/RESEARCH_METHOD/LKL_WP05_R104_KUSALATTIKA_CLOSURE_VEDANATTIKA.md",
+      "blob": "fcaa4394f614ce372fb6cf10d5a971e8edd08e30",
+      "anchor": "Vedanāttika"
+    },
+    {
+      "id": "B112",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/227a905f198d9a4f1d96c3cd989508f3d6bfc9d2/research/LM-HIST-REL-R104.md",
+      "blob": "a3da91f2ed549c035190a82f127000b2ec7ebf34",
+      "anchor": "not full balance"
+    },
+    {
+      "id": "B113",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/bccfbab6eca07d8f8f9ef949ce46cbc22bcecb69/RESEARCH_METHOD/LKL_WP05_R105_VEDANATTIKA_NEGATIVE_AND_K_CANDIDATE.md",
+      "blob": "59cb28bc18b58ca6d8db614327759e109065cb06",
+      "anchor": "no reliable exact target reading"
+    },
+    {
+      "id": "B114",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4cc955d028b731b675bfcdaff2e917730d96711c/research/LM-HIST-REL-R105.md",
+      "blob": "98038a32f40063b89e68c3d2b53d034f86b9c292",
+      "anchor": "difference½"
+    },
+    {
+      "id": "B115",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/a600c26c9a931b06dd7cf291d1486cdbd7134c79/RESEARCH_METHOD/LKL_WP05_R106_VEDANATTIKA_COUNT_SCOPE.md",
+      "blob": "33e12de6bed8b4b1112e4643c7cd5810c4b1bfd9",
+      "anchor": "negative-positive"
+    },
+    {
+      "id": "Ba1fb4",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/a1fb4dcac5f141c3901654e5c0fbb56d06cab214/RESEARCH_METHOD/LKL_WP05_R114_SIAM_RATH_2470_UPANISSAYA_WITNESS.md",
+      "blob": "1781703c2c3486742c2bfd22df807c39042e01c6",
+      "anchor": "Direct print"
+    },
+    {
+      "id": "B3da31",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/3da3112505927d5facc75d0c9d79bab768556396/RESEARCH_METHOD/LKL_WP05_R113_SIAM_RATH_2470_REPETITION_WITNESS.md",
+      "blob": "68001714c01302d57c3a59467d6e5d8b8116d781",
+      "anchor": "Printed p290"
+    },
+    {
+      "id": "B0414b",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/0414ba9b8ceb6c9539ebdd58c400f6e94d7142a7/RESEARCH_METHOD/LKL_WP05_R110_SIAMESE_REPETITION_ROOT_VARIANT.md",
+      "blob": "602c09a1b996ae859460039cd4606de7d4b4125e",
+      "anchor": "three-way root distinction"
+    }
+  ],
+  "conditions": {
+    "actual_empirical_validation": null,
+    "source_emendation": false,
+    "same_triad": true,
+    "same_enumeration_family": true
+  },
+  "witnesses": [
+    {
+      "id": "PTS",
+      "source": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/c6ff9c6d960a6f5117dc3fe8cd0b1fba373a6137/RESEARCH_METHOD/LKL_WP05_R122_PTS_POSITIVE_PRINT_CONTROL.md",
+      "support": "An-S-K-At-Vg ti 1",
+      "result_count": 1,
+      "reported_K_result_count": 7
+    },
+    {
+      "id": "1893",
+      "source": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/9f0293508de0140287290607e10caef032cac6d6/RESEARCH_METHOD/LKL_WP05_R120_SIAMESE_1893_POSITIVE_ROOT_CONTROL.md",
+      "support": "upanissaya anantara samanantara kamma natthi vigatanti ekaṁ",
+      "result_count": 1,
+      "pages": [
+        {
+          "url": "https://archive.org/download/tipiakama36banguoft/page/n184.jpg",
+          "printed": 163,
+          "sha256": "4aa3b600561db0fa27774ef6c2bec3d8b43a7ba6a07b47cbd682f0be9941ebdc",
+          "bytes": 821816,
+          "location": "last decisive-support compound before purejāta"
+        },
+        {
+          "url": "https://archive.org/download/tipiakama36banguoft/page/n185.jpg",
+          "printed": 164,
+          "sha256": "bebcbddb31cacf79956b58422259d475e6b10996c1e3cb804de6cdc5e904ea1e",
+          "bytes": 888437,
+          "location": "kamma count list vipāke ekaṁ"
+        }
+      ]
+    },
+    {
+      "id": "2470",
+      "source": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/4e9f8537dccd2112de5405c1b8af69e139d676bf/RESEARCH_METHOD/LKL_WP05_R117_SIAM_RATH_POSITIVE_ROOT_COMPARISON.md",
+      "support": "upanissaya anantara samanantara kamma natthi vigatanti ekaṁ",
+      "result_count": 1,
+      "pdf": {
+        "url": "https://www.car.chula.ac.th/rarebook/book2/clra58_0040.pdf",
+        "sha256": "397d7e03483d53c4c724e6041fecd1cbed3a2a7add3055ffe882eafe557fd2c4",
+        "bytes": 217725709,
+        "pages": [
+          208,
+          209
+        ],
+        "indices": [
+          220,
+          221
+        ],
+        "sections": [
+          643,
+          648
+        ]
+      }
+    },
+    {
+      "id": "Bilara",
+      "support": "upanissaya anantara samanantara kamma natthi vigatanti ekaṁ",
+      "result_count": 1
+    }
+  ],
+  "original_reading": null,
+  "exact_K_copy": null,
+  "manuscript_independence": null,
+  "lane_status": [
+    {
+      "lane": 1,
+      "status": "ADVANCED_COMMENTARY_AND_CANONICAL_SOURCE",
+      "next": "T9 Saṁsaṭṭhavāra134 onward actual textual heads. Nissayavāra declared similarity, not independently expanded; print variants unresolved."
+    },
+    {
+      "lane": 2,
+      "status": "ADVANCED_COMMENTARY_AND_CANONICAL_SOURCE",
+      "next": "T9 Saṁsaṭṭhavāra134 onward actual textual heads. Nissayavāra declared similarity, not independently expanded; print variants unresolved."
+    },
+    {
+      "lane": 3,
+      "status": "ADVANCED_COMMENTARY_AND_CANONICAL_SOURCE",
+      "next": "T9 Saṁsaṭṭhavāra134 onward actual textual heads. Nissayavāra declared similarity, not independently expanded; print variants unresolved."
+    },
+    {
+      "lane": 4,
+      "status": "ADVANCED_COMMENTARY_AND_CANONICAL_SOURCE",
+      "next": "T9 Saṁsaṭṭhavāra134 onward actual textual heads. Nissayavāra declared similarity, not independently expanded; print variants unresolved."
+    },
+    {
+      "lane": 5,
+      "status": "ADVANCED_COMMENTARY_AND_CANONICAL_SOURCE",
+      "next": "T9 Saṁsaṭṭhavāra134 onward actual textual heads. Nissayavāra declared similarity, not independently expanded; print variants unresolved."
+    },
+    {
+      "lane": 6,
+      "status": "ADVANCED_COMMENTARY_AND_CANONICAL_SOURCE",
+      "next": "T9 Saṁsaṭṭhavāra134 onward actual textual heads. Nissayavāra declared similarity, not independently expanded; print variants unresolved."
+    },
+    {
+      "lane": 7,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "T9 Saṁsaṭṭhavāra134 onward actual textual heads. Nissayavāra declared similarity, not independently expanded; print variants unresolved."
+    },
+    {
+      "lane": 8,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "T9 Saṁsaṭṭhavāra134 onward actual textual heads. Nissayavāra declared similarity, not independently expanded; print variants unresolved."
+    },
+    {
+      "lane": 9,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "T9 Saṁsaṭṭhavāra134 onward actual textual heads. Nissayavāra declared similarity, not independently expanded; print variants unresolved."
+    },
+    {
+      "lane": 10,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "T9 Saṁsaṭṭhavāra134 onward actual textual heads. Nissayavāra declared similarity, not independently expanded; print variants unresolved."
+    },
+    {
+      "lane": 11,
+      "status": "METHOD_HANDOFF_ONLY",
+      "next": "T9 Saṁsaṭṭhavāra134 onward actual textual heads. Nissayavāra declared similarity, not independently expanded; print variants unresolved."
+    },
+    {
+      "lane": 12,
+      "status": "ADVANCED_COMMENTARY_AND_CANONICAL_SOURCE",
+      "next": "T9 Saṁsaṭṭhavāra134 onward actual textual heads. Nissayavāra declared similarity, not independently expanded; print variants unresolved."
+    }
+  ],
+  "limits": [
+    "Actual CST electronic commentary retrieved and hash verified; distinct from PTS referenced commentary witness, not independent manuscript identification.",
+    "Commentary enumerates grouping scope, not exact disputed adjacent compound count; no original reading claim.",
+    "Vipākattika doctrinal classifications are not measurements, people categories or supernatural proof.",
+    "No expansion of abbreviation, no inference missing condition counts equal zero, no universal complement calculation.",
+    "BJT electronic file direct retrieval, not print scan; potential omission or encoding error not a print finding; shared text lineage unknown.",
+    "BJT catalogue candidate not confirmed print: retrieval returned 406 in current session; no bypass/print claim. Mixed polarity counts are doctrinal rows not causal effects.",
+    "Compare exact displayed subject/outcome signatures, not semantic equivalence or full derivation; named five sense channels are doctrinal vocabulary not experimental measurements.",
+    "Leading mutual row 163 abbreviated; comparison only explicit full subject/outcome signatures; count summary is not proof of equal full case sets or probabilities.",
+    "Abbreviations and heading retained, not universal complement. No person diagnosis or causal efficacy.",
+    "Object-condition mention of extraordinary cognition is doctrinal narrative terminology, not observed or independently measured; no method of control or person diagnosis.",
+    "Tag counts measure visible formatting labels, not probabilities or cognitive mechanisms. Absent displayed signatures not proof of universal impossibility.",
+    "Displayed subtype labels and ethical alternatives are doctrinal, no psychological prediction or instructions for harmful control; no physical/empirical proof.",
+    "Bold marker presence is source formatting only. No karma-as empirical force, person moral status, or causal control.",
+    "R167 exact visible head signatures and bold subtype tags only, not probabilities, cognitive measurement or spiritual control. Mixed heads 295–296/299–300 omit dhammassa; preserve literal boundary rather than silently supply.",
+    "R168 similar-condition one explicit displayed head and declared similarity not independently expanded counts. Succession examples of doctrinal death/rebirth not empirical proof or causal timestamp.",
+    "R169 leading signatures preserve abbreviated bodies and labels; doctrinal rūpa, rebirth and mahābhūta are not empirical biological or physical measurement.",
+    "R170 exact displayed mutuality is a proper head subset of co-arising, not proof full doctrinal subset or empirical reciprocity; same leading A>C differs in body.",
+    "R171 conditional 30 from abbreviated group counts matches co-arising count but only 15 full leading condition heads plus five grouped outcomes visible. No independent reconstruction of ten absent heads, no causal evidence.",
+    "R172 exact same displayed order of 25 heads as immediate succession does not establish equal bodies; subtype prefix tagged scope only, no universal impossibility or empirical causality.",
+    "R173 pre/post head counts equal but intersect only one, repetition proper displayed subset of support; no full semantic expansion or measured time dependence.",
+    "R174 same ordered kamma/root heads and two printed tags per row not same body or empirical karma causality. Resultant grouped count21 conditional vs twelve independently displayed, no inferred missing heads.",
+    "R175 conditional grouped counts assume declared group totals replace independently displayed A/B examples, not independent full expansion. Nutriment/faculty doctrine not nutritional prescription or measurable faculty. Jhāna/path textual scope not empirical meditation effect.",
+    "R176 association/dissociation visible scope not logical complements, doctrinal knowledge terms not actual communication or physical detection. Ghost-camera crosswalk is research question only, unknown ground truth.",
+    "R177 24 positive summary labels are printed declared counts, not universal counts; presence 24 independently displayed vs declared30, six missing; explicit similarity not independent expansion. Duplicate bold labels indicate formatting not extra mechanisms.",
+    "R178 inverse displayed35 unique heads, grouped negative summary not mathematical complement. Negative-root-positive vector matches 23 positive labels except root; not empirical absence or unobserved presence.",
+    "R179 equal 10 root signatures positive/negative do not mean equivalent body; 23 positive labels omit postnascence, no inferred zero. Five similar frames source declaration not independent expansion. Pīti/sukha/upekkhā textual terms not current psychological measurement.",
+    "R180 grouped outcome signatures are visibly named, not independent full condition bodies. Predominance declared prefixes and bold tags differ; no person ranking or psychological/physical causal proof.",
+    "R181 same named outcomes between 13 grouped succession rows and 16 support rows, not independent full succession expansion. Coarising/mutuality/dependence count10 stated, not full bodies. No empirical causal or spiritual communication proof.",
+    "R182 partial kamma headings and declared groups not full printed derivation. Bold tag vs literal unbolded phrase differences retained; no physical karma or psychometric inference. Positive summary absent conditions not zero.",
+    "R183 16 inverse displayed signatures; abbreviated bodies, 24 negative labels each16, 17 positive-root negative labels each10, and 20 negative-root positive labels align previous 21 minus root. No inferred logical complement or empirical state.",
+    "R184 new T9 source D/B/N doctrinal categories, visible positive and negative heads distinct. Mutuality heading but literal co-arising at 25 not silently corrected. Summary missing postnascence not zero; no person diagnosis or empirical efficacy.",
+    "R185 actual CST electronic comparison agrees anomalous condition labels. Repository acknowledges transliteration and ongoing corrections. Separate encoding evidence, not independent manuscript or print witness, no definitive original reading.",
+    "R186 source counts 20/15/21 distinct frames; no inferred zero or full complement. Negative prenascence 7 displayed rows, 3 omit literal condition under abbreviation. Sahajātavāra similarity not full expansion.",
+    "R187 root13 visible vs conditional17, prior9 and five shared, different frame not inclusion. Row108 literal heading D outcome with rūpa body; preserve no correction. Canon not measured physics or cognition.",
+    "R188 direct CST retrieval agrees both frames' exact head contrast and matched adjacent BN control. Electronic sources may share textual lineage. Neither original reading nor print witness established.",
+    "R189 counts same labels across distinct frames but changed six negative and twenty reverse-mixed. Seven prenascence explicit; two kamma outcomes abbreviated, no invented expansion. Paccayavāra closure and Nissayavāra declared similarity only."
+  ],
+  "commentary": {
+    "url": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03a.att.xml",
+    "blob": "091b99bcc994d7cbb48841cd36c83fb9ca909985",
+    "bytes": 2086554,
+    "creator": "Vipassana Research Institute CST electronic Pañcapakaraṇa-aṭṭhakathā, Paṭṭhāna commentary; traditional attribution distinct from modern transcription.",
+    "rights": "Noncommercial use and attribution per pinned README; not open-source; no bulk text copied. Link and original analysis.",
+    "license_url": "https://github.com/VipassanaTech/tipitaka-xml/blob/368198042ea8930862b72d6eff36d6df12444563/README.md",
+    "paragraphs": [
+      {
+        "index": 2384,
+        "n": null,
+        "tokens": [
+          "Pañhāvārassa ghaṭane anulomagaṇanā"
+        ]
+      },
+      {
+        "index": 2407,
+        "n": "466",
+        "tokens": [
+          "satta ghaṭanāni",
+          "anantarūpanissaya",
+          "anantarapakatūpanissaya",
+          "lokiyakusalākusalacetanā",
+          "lokuttarakusalāva"
+        ]
+      },
+      {
+        "index": 2418,
+        "n": "519",
+        "tokens": [
+          "Natthivigatamūlakesu",
+          "upanissayāsevanakammavasena",
+          "tīṇiyeva ghaṭanāni"
+        ]
+      },
+      {
+        "index": 2425,
+        "n": null,
+        "tokens": [
+          "sahajātanānākkhaṇikavasena",
+          "balavadubbalavasena"
+        ]
+      },
+      {
+        "index": 2426,
+        "n": null,
+        "tokens": [
+          "nānākkhaṇiko balavakammapaccayo",
+          "natthipaccayo vigatapaccayo",
+          "ime nava paccayā"
+        ]
+      }
+    ],
+    "specific_count_resolved": null,
+    "identical_to_PTS_commentary": null
+  },
+  "counts": {
+    "hetu": 13,
+    "object": 5,
+    "repetition": 2,
+    "kamma": 13,
+    "resultant": 9,
+    "resultant_root_purejata": 1,
+    "resultant_root_absence": 3,
+    "absence": 5,
+    "non_disappearance": 13
+  },
+  "count_scopes": {
+    "positive": 23,
+    "negative": 20,
+    "negative_root": 10,
+    "negative_object": 5,
+    "negative_prenascence": 12,
+    "negative_kamma": 2,
+    "negative_resultant": 5,
+    "negative_food": 1,
+    "negative_faculty": 1,
+    "negative_presence": 5,
+    "negative_disappearance": 5,
+    "paired_negative_kamma": 1,
+    "paired_negative_resultant": 2,
+    "triple_negative_resultant": 1,
+    "formal_complement_proven": null
+  },
+  "bjt": {
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/3_abh/pattha1u.htm",
+    "sha256": "5e17ffb7c09e040c1732624ee45182e72d7fefb209ca75808f622a16931ab149",
+    "bytes": 1740704,
+    "creator": "Sri Lanka Tripitaka Project input; GRETIL Unicode conversion; BJT and PTS page markers",
+    "rights": "GRETIL file reference purposes only, copyright/terms as source. No copy beyond short terms, original comparison; not open-source claim.",
+    "opening": {
+      "page": 277,
+      "first_visible": "Vipākadhammadhammaṃ",
+      "expected_bilara_row": 4,
+      "missing_electronic_prefix_cases": 3,
+      "printed_omission_confirmed": null
+    },
+    "positive": {
+      "page": 281,
+      "counts": 23,
+      "root": 13,
+      "repetition": 2,
+      "resultant": 9,
+      "unusual_spelling": "athiyo"
+    },
+    "negative": {
+      "page": 288,
+      "counts": 20,
+      "root": 10,
+      "kamma": 2,
+      "resultant": 5,
+      "unusual_spelling": "naivdriye",
+      "samanantara_negative_prefix_visible": false
+    },
+    "printed_edition_identity": null,
+    "independent_manuscript": null
+  },
+  "cst": {
+    "url": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m7.mul.xml",
+    "blob": "49222d5e4554a1ffc4399e4b38d51fb97e13bb65",
+    "bytes": 1850114,
+    "creator": "Vipassana Research Institute (CST electronic edition); VipassanaTech repository",
+    "rights": "VRI terms noncommercial distribution; no third-party text redistribution here, short locator terms and original analysis; not open-source license assertion",
+    "locus": "Saṃkiliṭṭhattika Pañhāvāra mixed and closure p4282–4299, V1.0528–0529 M1.0464 T1.0577",
+    "independent_manuscript": null,
+    "original_reading": null
+  },
+  "mixed": {
+    "positive_root_then_negative_resultant": 5,
+    "positive_two_roots_then_negative_resultant": 2,
+    "positive_three_roots_then_negative_resultant": 2,
+    "negative_root_then_positive_resultant": 9,
+    "negative_two_roots_then_positive_resultant": 3,
+    "negative_six_roots_then_positive_resultant": 3,
+    "coarising_positive_root": 13,
+    "coarising_negative_then_positive_nondisappearance": 10,
+    "full_expansion_proven": null
+  },
+  "bjt_p290": {
+    "anchor": "hetuyā terasa -pe- avigate terasa, na hetuyā dasa",
+    "closure": "Sahajātavāro. Paccayavāro.",
+    "visual_print_verified": false,
+    "retrieval": "Prior R126 actual direct electronic retrieval; same hash; not new direct scan."
+  },
+  "comparison": {
+    "prior_negative": [
+      [
+        "Nahetuyā",
+        3
+      ],
+      [
+        "naārammaṇe",
+        5
+      ],
+      [
+        "naadhipatiyā",
+        9
+      ],
+      [
+        "naanantare",
+        5
+      ],
+      [
+        "nasamanantare",
+        5
+      ],
+      [
+        "naaññamaññe",
+        5
+      ],
+      [
+        "naupanissaye",
+        5
+      ],
+      [
+        "napurejāte",
+        7
+      ],
+      [
+        "napacchājāte",
+        9
+      ],
+      [
+        "naāsevane",
+        9
+      ],
+      [
+        "nakamme",
+        3
+      ],
+      [
+        "navipāke",
+        9
+      ],
+      [
+        "naāhāre",
+        1
+      ],
+      [
+        "naindriye",
+        1
+      ],
+      [
+        "najhāne",
+        1
+      ],
+      [
+        "namagge",
+        1
+      ],
+      [
+        "nasampayutte",
+        5
+      ],
+      [
+        "navippayutte",
+        3
+      ],
+      [
+        "nonatthiyā",
+        5
+      ],
+      [
+        "novigate",
+        5
+      ]
+    ],
+    "negative": [
+      [
+        "Nahetuyā",
+        7
+      ],
+      [
+        "naārammaṇe",
+        5
+      ],
+      [
+        "naadhipatiyā",
+        17
+      ],
+      [
+        "naanantare",
+        5
+      ],
+      [
+        "nasamanantare",
+        5
+      ],
+      [
+        "naaññamaññe",
+        5
+      ],
+      [
+        "naupanissaye",
+        5
+      ],
+      [
+        "napurejāte",
+        7
+      ],
+      [
+        "napacchājāte",
+        17
+      ],
+      [
+        "naāsevane",
+        17
+      ],
+      [
+        "nakamme",
+        7
+      ],
+      [
+        "navipāke",
+        17
+      ],
+      [
+        "naāhāre",
+        1
+      ],
+      [
+        "naindriye",
+        1
+      ],
+      [
+        "najhāne",
+        1
+      ],
+      [
+        "namagge",
+        1
+      ],
+      [
+        "nasampayutte",
+        5
+      ],
+      [
+        "navippayutte",
+        3
+      ],
+      [
+        "nonatthiyā",
+        5
+      ],
+      [
+        "novigate",
+        5
+      ]
+    ],
+    "negative_changed": [
+      [
+        "Nahetuyā",
+        3,
+        7
+      ],
+      [
+        "naadhipatiyā",
+        9,
+        17
+      ],
+      [
+        "napacchājāte",
+        9,
+        17
+      ],
+      [
+        "naāsevane",
+        9,
+        17
+      ],
+      [
+        "nakamme",
+        3,
+        7
+      ],
+      [
+        "navipāke",
+        9,
+        17
+      ]
+    ],
+    "negative_unchanged": 14,
+    "mixed_positive_root": [
+      [
+        "naārammaṇe",
+        5
+      ],
+      [
+        "naadhipatiyā",
+        17
+      ],
+      [
+        "naanantare",
+        5
+      ],
+      [
+        "nasamanantare",
+        5
+      ],
+      [
+        "naaññamaññe",
+        5
+      ],
+      [
+        "naupanissaye",
+        5
+      ],
+      [
+        "napurejāte",
+        7
+      ],
+      [
+        "napacchājāte",
+        17
+      ],
+      [
+        "naāsevane",
+        17
+      ],
+      [
+        "nakamme",
+        7
+      ],
+      [
+        "navipāke",
+        17
+      ],
+      [
+        "nasampayutte",
+        5
+      ],
+      [
+        "navippayutte",
+        3
+      ],
+      [
+        "nonatthiyā",
+        5
+      ],
+      [
+        "novigate",
+        5
+      ]
+    ],
+    "mixed_negative_root": [
+      [
+        "ārammaṇe",
+        7
+      ],
+      [
+        "anantare",
+        7
+      ],
+      [
+        "samanantare",
+        7
+      ],
+      [
+        "sahajāte",
+        7
+      ],
+      [
+        "aññamaññe",
+        7
+      ],
+      [
+        "nissaye",
+        7
+      ],
+      [
+        "upanissaye",
+        7
+      ],
+      [
+        "purejāte",
+        7
+      ],
+      [
+        "āsevane",
+        7
+      ],
+      [
+        "kamme",
+        7
+      ],
+      [
+        "vipāke",
+        1
+      ],
+      [
+        "āhāre",
+        7
+      ],
+      [
+        "indriye",
+        7
+      ],
+      [
+        "jhāne",
+        7
+      ],
+      [
+        "magge",
+        6
+      ],
+      [
+        "sampayutte",
+        7
+      ],
+      [
+        "vippayutte",
+        7
+      ],
+      [
+        "atthiyā",
+        7
+      ],
+      [
+        "natthiyā",
+        7
+      ],
+      [
+        "vigate",
+        7
+      ],
+      [
+        "avigate",
+        7
+      ]
+    ],
+    "prior_reverse": [
+      [
+        "ārammaṇe",
+        3
+      ],
+      [
+        "anantare",
+        3
+      ],
+      [
+        "samanantare",
+        3
+      ],
+      [
+        "sahajāte",
+        3
+      ],
+      [
+        "aññamaññe",
+        3
+      ],
+      [
+        "nissaye",
+        3
+      ],
+      [
+        "upanissaye",
+        3
+      ],
+      [
+        "purejāte",
+        3
+      ],
+      [
+        "āsevane",
+        3
+      ],
+      [
+        "kamme",
+        3
+      ],
+      [
+        "vipāke",
+        1
+      ],
+      [
+        "āhāre",
+        3
+      ],
+      [
+        "indriye",
+        3
+      ],
+      [
+        "jhāne",
+        3
+      ],
+      [
+        "magge",
+        2
+      ],
+      [
+        "sampayutte",
+        3
+      ],
+      [
+        "vippayutte",
+        3
+      ],
+      [
+        "atthiyā",
+        3
+      ],
+      [
+        "natthiyā",
+        3
+      ],
+      [
+        "vigate",
+        3
+      ],
+      [
+        "avigate",
+        3
+      ]
+    ],
+    "reverse_changes": [
+      [
+        "ārammaṇe",
+        3,
+        7
+      ],
+      [
+        "anantare",
+        3,
+        7
+      ],
+      [
+        "samanantare",
+        3,
+        7
+      ],
+      [
+        "sahajāte",
+        3,
+        7
+      ],
+      [
+        "aññamaññe",
+        3,
+        7
+      ],
+      [
+        "nissaye",
+        3,
+        7
+      ],
+      [
+        "upanissaye",
+        3,
+        7
+      ],
+      [
+        "purejāte",
+        3,
+        7
+      ],
+      [
+        "āsevane",
+        3,
+        7
+      ],
+      [
+        "kamme",
+        3,
+        7
+      ],
+      [
+        "vipāke",
+        1,
+        1
+      ],
+      [
+        "āhāre",
+        3,
+        7
+      ],
+      [
+        "indriye",
+        3,
+        7
+      ],
+      [
+        "jhāne",
+        3,
+        7
+      ],
+      [
+        "magge",
+        2,
+        6
+      ],
+      [
+        "sampayutte",
+        3,
+        7
+      ],
+      [
+        "vippayutte",
+        3,
+        7
+      ],
+      [
+        "atthiyā",
+        3,
+        7
+      ],
+      [
+        "natthiyā",
+        3,
+        7
+      ],
+      [
+        "vigate",
+        3,
+        7
+      ],
+      [
+        "avigate",
+        3,
+        7
+      ]
+    ],
+    "reverse_unchanged": 1,
+    "negative_count": 20,
+    "mixed_positive_root_count": 15,
+    "mixed_negative_root_count": 21,
+    "prenascence_explicit": 7,
+    "kamma_visible": 7,
+    "kamma_abbreviated_outcome": [
+      120,
+      121
+    ],
+    "formal_complement_proven": null,
+    "empirical_causality": null
+  },
+  "packet": "LKL_WP05_R189_DASSANENAPAHATABBATTIKA_PACCAYA_NEGATIVE_CLOSURE",
+  "input": "7a84678703eda51f8d793ccd47d18dce78e13bb3",
+  "edition_comparison": {
+    "url": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "bytes": 2076008,
+    "creator": "Vipassana Research Institute, CST electronic edition; VipassanaTech transliteration repository",
+    "license_url": "https://github.com/VipassanaTech/tipitaka-xml/blob/368198042ea8930862b72d6eff36d6df12444563/README.md",
+    "rights": "Noncommercial use, attribution; not an open-source license assertion. Short locator terms only, no bulk text.",
+    "chapter": "8. Dassanenapahātabbattikaṃ",
+    "rows": [
+      {
+        "frame": "Paṭiccavāra",
+        "section": 18,
+        "index": 995,
+        "bilara": 38,
+        "subject": "DN",
+        "outcome": "N",
+        "body": "rūpa",
+        "page_marker": "M2.0141"
+      },
+      {
+        "frame": "Paccayavāra",
+        "section": 49,
+        "index": 1103,
+        "bilara": 108,
+        "subject": "DN",
+        "outcome": "D",
+        "body": "rūpa",
+        "page_marker": "T2.0208"
+      },
+      {
+        "frame": "Paṭiccavāra",
+        "index": 996,
+        "bilara": 39,
+        "subject": "BN",
+        "outcome": "N",
+        "body": "rūpa"
+      },
+      {
+        "frame": "Paccayavāra",
+        "index": 1104,
+        "bilara": 109,
+        "subject": "BN",
+        "outcome": "N",
+        "body": "rūpa"
+      }
+    ],
+    "matches_bilara": true,
+    "independent_manuscript": null,
+    "printed_witness_verified": null,
+    "original_reading": null,
+    "source_emendation": false
+  }
+}

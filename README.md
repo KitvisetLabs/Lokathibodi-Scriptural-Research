@@ -441,3 +441,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R187 T9 Paccayavāra scope](RESEARCH_METHOD/LKL_WP05_R187_DASSANENAPAHATABBATTIKA_PACCAYA_SCOPE.md): root13/17, object7, 22/23 count changes, row108 literal body/head contrast.
 
 - [R188 CST negative-object comparison](RESEARCH_METHOD/LKL_WP05_R188_T9_NEGATIVE_OBJECT_CST_COMPARISON.md): actual electronic DN>N/DN>D contrast and adjacent BN>N controls, no emendation.
+
+- [R189 T9 negative closure](RESEARCH_METHOD/LKL_WP05_R189_DASSANENAPAHATABBATTIKA_PACCAYA_NEGATIVE_CLOSURE.md): six of20 negative changes, twenty of21 reverse changes, Paccayavāra closure.
