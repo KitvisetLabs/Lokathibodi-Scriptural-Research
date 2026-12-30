@@ -1,0 +1,9 @@
+# R179 — Opening Pītittika T8: same headings and different bodies
+
+Research owner: Kanutsanan Pongpanna. Preserve คัมภีร์โลกาธิบดี 5 books/94 chapters, owner site and T7 closure [R178](LKL_WP05_R178_VITAKKATTIKA_PANHA_INVERSE_CLOSURE.md).
+
+New exact primary source [Bilara Pāli MS T8](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.8_root-pli-ms.json), blob `a335a969897b9f3a9fb4021697326207872c2141`, Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis.. No independent print or original-reading assertion.
+
+Pītittika T8:1–10 positive root and14–23 negative root each ten identical ordered leading signatures, P=pītisahagata, S=sukhasahagata, U=upekkhāsahagata. Negative root bodies add ahetukaṁ (rootless) and row20 U>U specifically adds rootless rebirth context and doubt/restlessness/moha terms absent in positive7. Distinguish actual textual doctrine, not psychology/diagnosis. T8:11–12 grouped positive 23 printed labels all10, postnascence not listed, not zero; negative summary32 expressly jhāna two (rows29–30), 36 mixed negative-root-positive path one. T8:38 declares five other frames similar to Paṭiccavāra in one row, not actual complete independently extracted cases. Next Pañhāvāra39.
+
+Literary method: joy/pleasant feeling/equanimity distinctions should remain context-specific, never person rankings or measured spiritual status. A narrator mistakes equal headings for equal body and corrects with actual source evidence. Twelve lanes retained. Ghost-camera investigation remains separately controlled and unvalidated, no doctrinal proof of physical entities. Verify `python3 RESEARCH_METHOD/verify_LKL_WP05_R179_PITITTIKA_T8_OPENING.py`.

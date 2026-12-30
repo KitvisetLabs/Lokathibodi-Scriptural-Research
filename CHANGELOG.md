@@ -415,3 +415,5 @@
 - [R177 presence and positive summary](RESEARCH_METHOD/LKL_WP05_R177_VITAKKATTIKA_PANHA_PRESENCE_COUNTS.md): 24 independent presence heads, declared30, 24 summary labels; canon unchanged.
 
 - [R178 inverse closure](RESEARCH_METHOD/LKL_WP05_R178_VITAKKATTIKA_PANHA_INVERSE_CLOSURE.md): 35 explicit heads, nonconstant pair sums, exact T7 closure; canon unchanged.
+
+- [R179 Pītittika T8 opening](RESEARCH_METHOD/LKL_WP05_R179_PITITTIKA_T8_OPENING.md): new exact source, 10/10 identical heads, unequal body; canon unchanged.
