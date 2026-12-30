@@ -1,0 +1,8 @@
+# WP05 R139: Upādinnattika dependence/support frame and displayed root signatures
+Research owner Kanutsanan Pongpanna. [Bilara T5 primary](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), blob `d7d4d433abb7038b400708f1158ff544bf07a641`; Mahāsaṅgīti Pāli, SuttaCentral contributors; [pinned license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md), supported translations CC0, other rights separate. Original analysis.
+
+- Dependent count35 and support count113 share 23 displayed labels, every value changes: root 9→11, object 3→7, predominance 5→9. Same vocabulary not same relation.
+- Root rows88–96 display nine headers vs stated count11. Normalize only the relation keyword paṭicca→paccayā for comparison: seven displayed prefixes correspond to earlier1–9, two new displayed directional prefixes (90,94). 92/93 explicit abbreviation one/three and 112 directs expansion, not performed. Distinguish stated count from observed displayed rows.
+- 90 physical base term paired with a different target class; 94 mixed source aggregates/base; object97 explicitly sensory condition terms. Negative118/121 include delusion-language context. These are textual categories, not physiological or psychological diagnoses, no proof of causation or invisible control.
+
+Book I/II philosophical logic and Book IV satire: different definitions can change every local count even with unchanged vocabulary. Canon 5/94 and 12-lane handoff unchanged. Next verify exact negative Paccayavāra tables, not expansion by assumption.

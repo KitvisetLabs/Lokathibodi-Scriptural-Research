@@ -310,3 +310,6 @@ jobs:
 
       - name: Verify R138 Upadinnattika polarity and frame boundary
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R138_UPADINNATTIKA_POLARITY.py
+
+      - name: Verify R139 Upadinnattika support frame
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R139_UPADINNATTIKA_SUPPORT_FRAME.py
