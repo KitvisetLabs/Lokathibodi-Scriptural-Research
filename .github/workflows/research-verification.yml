@@ -487,3 +487,6 @@ jobs:
 
       - name: Verify R197 T10 negative and mixed frame
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R197_DASSANENAPAHATABBAHETUKATTIKA_NEGATIVE_MIXED.py
+
+      - name: Verify R198 T10 comparison Paccayavara
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R198_DASSANENAPAHATABBAHETUKATTIKA_PACCAYAVARA.py

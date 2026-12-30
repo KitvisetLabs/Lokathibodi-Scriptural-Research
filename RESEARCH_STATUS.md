@@ -474,3 +474,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R196 T10 opening](RESEARCH_METHOD/LKL_WP05_R196_DASSANENAPAHATABBAHETUKATTIKA_OPENING.md): exact title and root17 vs T9 nine, object9 visible/11 declared, summary23; textual only.
 
 - [R197 T10 negative and mixed](RESEARCH_METHOD/LKL_WP05_R197_DASSANENAPAHATABBAHETUKATTIKA_NEGATIVE_MIXED.md): negative20/mixed15/21, five omitted and fifteen unchanged; immediate conditions5 vs3; textual only.
+
+- [R198 T10 Paccayavāra](RESEARCH_METHOD/LKL_WP05_R198_DASSANENAPAHATABBAHETUKATTIKA_PACCAYAVARA.md): paired vectors23/20/15/21 changes11/1/0/20; literal143 ambiguity and cognition scope.
