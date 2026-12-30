@@ -408,3 +408,6 @@
 - [R174 kamma and resultant](RESEARCH_METHOD/LKL_WP05_R174_VITAKKATTIKA_PANHA_KAMMA_RESULTANT.md): 11 dual-tag kamma heads, resultant12 displayed/conditional21; canon unchanged.
 
 - [R175 nutriment, faculty, jhana, path](RESEARCH_METHOD/LKL_WP05_R175_VITAKKATTIKA_PANHA_NUTRIMENT_FACULTY_JHANA_PATH.md): 6/6 and 11/6 displayed, grouped 11/11/21/16; canon unchanged.
+
+- [R176 association/dissociation](RESEARCH_METHOD/LKL_WP05_R176_VITAKKATTIKA_PANHA_ASSOCIATION_DISSOCIATION.md): 11/9 heads, 3 shared; exact subtype scope, canon unchanged.
+- [Owner-directed ghost detector/camera and purported other-plane communication research](RESEARCH_METHOD/GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md): doctrinal/fictional/empirical boundaries, no actual device or communication validation.
