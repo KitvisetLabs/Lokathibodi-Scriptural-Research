@@ -379,3 +379,6 @@ jobs:
 
       - name: Verify R161 partial negative temporal signatures
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R161_VITAKKATTIKA_NEGATIVE_PREDOMINANCE_PRENASCENCE.py
+
+      - name: Verify R162 negative count and Paṭiccavāra closure
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R162_VITAKKATTIKA_NEGATIVE_COUNTS_CLOSURE.py

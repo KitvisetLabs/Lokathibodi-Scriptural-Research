@@ -386,3 +386,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R160 Vitakkattika negative root/object](RESEARCH_METHOD/LKL_WP05_R160_VITAKKATTIKA_NEGATIVE_ROOT.md): 33/7 displayed signatures, four positive-only root labels and no complement assertion.
 
 - [R161 Vitakkattika negative predominance/prenascence](RESEARCH_METHOD/LKL_WP05_R161_VITAKKATTIKA_NEGATIVE_PREDOMINANCE_PRENASCENCE.md): 10/11 complete heads, 3 partial and one continuation; nine shared.
+
+- [R162 Vitakkattika negative count and closure](RESEARCH_METHOD/LKL_WP05_R162_VITAKKATTIKA_NEGATIVE_COUNTS_CLOSURE.md): seven/ten complete heads,20 negative labels, inverse grouped differences, 199 closure.
