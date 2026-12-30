@@ -457,3 +457,6 @@ jobs:
 
       - name: Verify R187 T9 Paccayavāra
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R187_DASSANENAPAHATABBATTIKA_PACCAYA_SCOPE.py
+
+      - name: Verify R188 CST negative-object comparison
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R188_T9_NEGATIVE_OBJECT_CST_COMPARISON.py
