@@ -362,3 +362,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R143 decisive support/pre-nascence scope](RESEARCH_METHOD/LKL_WP05_R143_UPADINNATTIKA_DECISIVE_PRENASCENCE.md): nine/seven directional headers and explicit subtype formatting.
 
 - [R144 temporal/resultant scope](RESEARCH_METHOD/LKL_WP05_R144_UPADINNATTIKA_TEMPORAL_RESULTANT.md): 9/2/8/6/12 directed headers and explicit formatting contrasts.
+
+- [R145 faculty/dissociation scope](RESEARCH_METHOD/LKL_WP05_R145_UPADINNATTIKA_FACULTY_DISSOCIATION.md): matching headers with distinct bodies, ten dissociation labels.

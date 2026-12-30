@@ -328,3 +328,6 @@ jobs:
 
       - name: Verify R144 temporal resultant and nutriment scope
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R144_UPADINNATTIKA_TEMPORAL_RESULTANT.py
+
+      - name: Verify R145 faculty and dissociation scopes
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R145_UPADINNATTIKA_FACULTY_DISSOCIATION.py

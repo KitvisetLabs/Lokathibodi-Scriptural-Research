@@ -1,0 +1,7 @@
+# WP05 R145: Upādinnattika faculty, path and dissociation scopes
+Research owner Kanutsanan Pongpanna. [Bilara T5 primary](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), blob `d7d4d433abb7038b400708f1158ff544bf07a641`; Mahāsaṅgīti Pāli, SuttaCentral contributors; [pinned license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md), supported translations CC0, other rights separate. Original analysis.
+
+- Faculty270–276, jhāna277–283 and path284–290 each match all seven literal root headers170–176 in order. Distinct bodies: faculty270 includes sensory and material life labels, jhāna277 factor conditions, path284 explicitly abbreviated. Association291–293 matches all three mutuality205–207 prefixes, not identity of relation.
+- Dissociation294–303 ten displayed headers compared with nine post-nascence233–241: all nine post prefixes represented and additional pre-only296. Exact subtype bold labels: all three294/295, pre-only296, post-only297/299/300/301/303, co+post298/302. Count the explicit tags, not inferred missing types. Presence304 begins new scope.
+
+Book I/II conditional philosophy and Book IV satire: repeated subject-target words need separate condition fields; no measured sensory health, spiritual rank or empirical cause. Canon5/94 and all12 lanes preserved. Next actual presence304 onward.
