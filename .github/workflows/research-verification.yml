@@ -313,3 +313,6 @@ jobs:
 
       - name: Verify R139 Upadinnattika support frame
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R139_UPADINNATTIKA_SUPPORT_FRAME.py
+
+      - name: Verify R140 negative support and association scopes
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R140_UPADINNATTIKA_NEGATIVE_SUPPORT.py

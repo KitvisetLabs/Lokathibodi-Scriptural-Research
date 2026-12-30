@@ -352,3 +352,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R138 Upadinnattika polarity scope](RESEARCH_METHOD/LKL_WP05_R138_UPADINNATTIKA_POLARITY.md): 23/20 labels and 19 differing matched base terms.
 
 - [R139 Upadinnattika support scope](RESEARCH_METHOD/LKL_WP05_R139_UPADINNATTIKA_SUPPORT_FRAME.md): 23 changed count pairs and displayed vs stated roots.
+
+- [R140 negative support scope](RESEARCH_METHOD/LKL_WP05_R140_UPADINNATTIKA_NEGATIVE_SUPPORT.md): five changed labels, six negative kamma headers and frame boundary.
