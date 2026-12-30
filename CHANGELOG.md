@@ -353,3 +353,5 @@
 - [R149 Saṅkiliṭṭhattika opening and count scopes](RESEARCH_METHOD/LKL_WP05_R149_SANKILITTHATTIKA_OPENING.md): 9/2/7 opening root signatures, 18/16/11/4 explicit count labels; never expand omissions as zero.
 
 - [R150 object and predominance](RESEARCH_METHOD/LKL_WP05_R150_SANKILITTHATTIKA_OBJECT_PREDOMINANCE.md): 6/8 signatures, 4 dual subtype labels and contrasted review versus attachment wording.
+
+- [R151 temporal and decisive support](RESEARCH_METHOD/LKL_WP05_R151_SANKILITTHATTIKA_TEMPORAL_SUPPORT.md): 7/8/3/3/3 signatures, preserve subtype declarations and distinct temporal frames.

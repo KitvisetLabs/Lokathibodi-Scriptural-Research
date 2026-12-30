@@ -346,3 +346,6 @@ jobs:
 
       - name: Verify R150 object and predominance labels
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R150_SANKILITTHATTIKA_OBJECT_PREDOMINANCE.py
+
+      - name: Verify R151 temporal and decisive support scopes
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R151_SANKILITTHATTIKA_TEMPORAL_SUPPORT.py

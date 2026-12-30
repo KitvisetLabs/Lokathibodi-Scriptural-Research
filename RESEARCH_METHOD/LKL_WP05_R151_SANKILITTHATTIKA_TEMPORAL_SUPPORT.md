@@ -1,0 +1,9 @@
+# R151 — Saṅkiliṭṭhattika immediate and decisive support, before/after and repetition
+
+[Mahāsaṅgīti Pāli, SuttaCentral Bilara contributors, T6 exact revision](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json), blob `03dc14ca2bab3c08465eeeb2ba8dde7849da6fc7`; supported translations CC0 per pinned LICENSE, separate rights. Short terms and original analysis, no chapter changes (5/94).
+
+A/B/C lexical category stems defined in R149. T6:42–48 immediate succession has seven visible signatures AA AB BB BA BC CC CB. T6:49–56 decisive support has these seven plus AC. Row49 is an explicitly abbreviated multi-condition bridge, header counted once; all eight have bold natural support label, five declare three subtypes, two declare two, row51 bold natural support only. Do not expand missing labels or infer impossibility. T6:52/53 shared faith wording has distinct BB/BA doctrinal outcomes; no real psychological or spiritual prediction.
+
+T6:57–59 pre-nascence BB BA BC, 60–62 post-nascence AB BB CB; shared BB only. These are textual temporal relations, not physical time measurements. T6:63–65 repetition AA BB BC, a three-signature subset of immediate, with abbreviated row64. Same header does not guarantee identical body or a universal transition. The separate source groups cannot be pooled into observed outcome counts.
+
+Book IV conditional-cycle literary lens: compare alternative conditions and refuse to infer spiritual power from words. Book II cosmology remains doctrinal. No instruction for harm, control or individual diagnosis. All twelve lanes routed in [register](LKL_WP05_R151_SANKILITTHATTIKA_TEMPORAL_SUPPORT.json). Continue T6:66 karma/resultant timing labels; earlier R147 print uncertainty retained.
