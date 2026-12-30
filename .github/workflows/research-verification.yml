@@ -451,3 +451,6 @@ jobs:
 
       - name: Verify R185 CST mutuality comparison
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R185_T9_MUTUALITY_CST_ELECTRONIC_COMPARISON.py
+
+      - name: Verify R186 T9 negative scope
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R186_DASSANENAPAHATABBATTIKA_NEGATIVE_SCOPE.py

@@ -431,3 +431,5 @@
 - [R184 T9 opening](RESEARCH_METHOD/LKL_WP05_R184_DASSANENAPAHATABBATTIKA_T9_OPENING.md): Dassanenapahātabbattika nine root, positive 23 labels, literal row25 condition mismatch retained.
 
 - [R185 CST electronic mutuality comparison](RESEARCH_METHOD/LKL_WP05_R185_T9_MUTUALITY_CST_ELECTRONIC_COMPARISON.md): actual VRI CST row agrees Bilara mixed condition labels; no independent manuscript or emendation.
+
+- [R186 T9 negative scope](RESEARCH_METHOD/LKL_WP05_R186_DASSANENAPAHATABBATTIKA_NEGATIVE_SCOPE.md): 20/15/21 labels, all 15 shared counts unchanged; Paṭiccavāra closure.
