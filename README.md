@@ -392,3 +392,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R163 Vitakkattika support root](RESEARCH_METHOD/LKL_WP05_R163_VITAKKATTIKA_SUPPORT_ROOT.md): 14/15 complete heads, three explicit support count exceptions.
 
 - [R164 Vitakkattika support negative counts](RESEARCH_METHOD/LKL_WP05_R164_VITAKKATTIKA_SUPPORT_NEGATIVE_COUNTS.md): 20 labels, two differing counts and partial continuation scope.
+
+- [R165 Vitakkattika support closure/association](RESEARCH_METHOD/LKL_WP05_R165_VITAKKATTIKA_SUPPORT_MIXED_CLOSURE.md): three inverse differences, four extra visible labels, eleven association heads.
