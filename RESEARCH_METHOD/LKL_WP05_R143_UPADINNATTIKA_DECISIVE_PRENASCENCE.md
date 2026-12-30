@@ -1,0 +1,8 @@
+# WP05 R143: Upādinnattika decisive support and pre-nascence subtype scopes
+Research owner Kanutsanan Pongpanna. [Bilara T5 primary](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), blob `d7d4d433abb7038b400708f1158ff544bf07a641`; Mahāsaṅgīti Pāli, SuttaCentral contributors; [pinned license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md), supported translations CC0, other rights separate. Original analysis.
+
+- Decisive support217–225 nine displayed directional headers, seven exact immediate matches, two additional rows219/225. Explicit subtype framing: three all object/immediate/natural; four immediate+natural; one natural-only displayed (219); one object+natural (225). All nine show bold natural subtype; unprinted labels not assumed impossible.
+- 217–220 include bodily comfort/discomfort, food and contrasting conduct examples; 218/220 distinguish benevolent and harmful action possibilities. These are doctrinal alternatives, not recommendations or observed causal frequencies. Non-harm and no individual predictive classification.
+- Pre-nascence226–232 seven directed headers: four object+base (226/227/231/232), one base-only228, two object-only229/230. Compound single-bold formatting231/232 differs from two separate tags226/227; compare meaning without silently changing source. Extraordinary perception vocabulary in227/229 doctrinal/literary only, no empirical proof or powers.
+
+Book I/II philosophical causality and Book IV satire can distinguish supporting context from inevitable action; canon5/94 and all12 lanes preserved. Next actual post-nascence233 onward.

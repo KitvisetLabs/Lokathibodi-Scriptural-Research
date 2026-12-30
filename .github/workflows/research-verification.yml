@@ -322,3 +322,6 @@ jobs:
 
       - name: Verify R142 immediate coarising and mutual scopes
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R142_UPADINNATTIKA_IMMEDIATE_COARISING.py
+
+      - name: Verify R143 decisive support and pre-nascence scopes
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R143_UPADINNATTIKA_DECISIVE_PRENASCENCE.py

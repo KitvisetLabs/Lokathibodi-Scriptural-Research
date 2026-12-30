@@ -358,3 +358,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R141 object/predominance question scope](RESEARCH_METHOD/LKL_WP05_R141_UPADINNATTIKA_OBJECT_PREDOMINANCE.md): 7/6/5 headers and explicit subtype mapping.
 
 - [R142 immediate/coarising scope](RESEARCH_METHOD/LKL_WP05_R142_UPADINNATTIKA_IMMEDIATE_COARISING.md): 7/9/3 directed headers and support abbreviation distinctions.
+
+- [R143 decisive support/pre-nascence scope](RESEARCH_METHOD/LKL_WP05_R143_UPADINNATTIKA_DECISIVE_PRENASCENCE.md): nine/seven directional headers and explicit subtype formatting.
