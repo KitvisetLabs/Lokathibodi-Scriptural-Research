@@ -365,3 +365,5 @@
 - [R155 CST root compound count collation](RESEARCH_METHOD/LKL_WP05_R155_CST_ROOT_COMPOUND_COUNTS.md): 24/11/4/5 vector matches, joined morphology preserved.
 
 - [R156 CST negative extraction](RESEARCH_METHOD/LKL_WP05_R156_CST_NEGATIVE_EXTRACTION.md): fourteen matches and pure negative 24 labels, count terms not case cardinality.
+
+- [R157 mixed polarity and triad closure](RESEARCH_METHOD/LKL_WP05_R157_CST_SANKILITTHATTIKA_CLOSURE.md): 19 mixed differences and 23 inverse numeric matches, first volume closure distinct.

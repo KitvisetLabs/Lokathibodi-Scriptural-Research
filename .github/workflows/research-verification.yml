@@ -364,3 +364,6 @@ jobs:
 
       - name: Verify R156 CST negative extraction collation
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R156_CST_NEGATIVE_EXTRACTION.py
+
+      - name: Verify R157 mixed polarity and triad closure
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R157_CST_SANKILITTHATTIKA_CLOSURE.py
