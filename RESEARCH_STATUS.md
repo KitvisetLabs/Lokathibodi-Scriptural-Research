@@ -478,3 +478,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R198 T10 Paccayavāra](RESEARCH_METHOD/LKL_WP05_R198_DASSANENAPAHATABBAHETUKATTIKA_PACCAYAVARA.md): paired vectors23/20/15/21 changes11/1/0/20; literal143 ambiguity and cognition scope.
 
 - [R199 T10 Saṁsaṭṭha/CST](RESEARCH_METHOD/LKL_WP05_R199_DASSANENAPAHATABBAHETUKATTIKA_SAMSATTHA_CST.md): four count comparisons and actual electronic collation of omissions143/187, no emendation.
+
+- [R200 T10 Pañhā object CST](RESEARCH_METHOD/LKL_WP05_R200_DASSANENAPAHATABBAHETUKATTIKA_PANHA_OBJECT.md): 21 visible object headers; CST four exact passage matches including cognition terms, SCM textual only.
