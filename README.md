@@ -313,3 +313,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [**ทิศทางวิจัยบูรณาการ สหวิทยาการและ AI model watch (2026-12-30)**](RESEARCH_METHOD/CROSS_DISCIPLINARY_RESEARCH_DIRECTIONS_2026-12-30.md): owner-directed parallel science, social/economic, psychological, scripture and occult historical/interpretive research; official model/version/rights surveillance; canon 5/94 unchanged.
 
 - 2026-12-30 WP05 R127 [Vipākattika mixed condition scope](RESEARCH_METHOD/LKL_WP05_R127_MIXED_CONDITION_SCOPE.md): conditional count 5→2→2 vs 9→3→3, BJT electronic closure check.
+
+- 2026-12-30 WP05 R128 [Condition frame root and object signatures](RESEARCH_METHOD/LKL_WP05_R128_PACCAYAVARA_ROOT_OBJECT.md): exact 13→17,5→7 signature sets and source scope.
