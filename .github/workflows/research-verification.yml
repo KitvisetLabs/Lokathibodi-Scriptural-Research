@@ -472,3 +472,6 @@ jobs:
 
       - name: Verify R192 T9 Pañhā support
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R192_DASSANENAPAHATABBATTIKA_PANHA_SUPPORT.py
+
+      - name: Verify R193 T9 temporal kamma
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R193_DASSANENAPAHATABBATTIKA_PANHA_TEMPORAL_KAMMA.py

@@ -449,3 +449,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R191 T9 Pañhā root object](RESEARCH_METHOD/LKL_WP05_R191_DASSANENAPAHATABBATTIKA_PANHA_ROOT_OBJECT.md): seven root six complete, eight object, ten predominance; doctrinal cognition terms not detection evidence.
 
 - [R192 T9 Pañhā support](RESEARCH_METHOD/LKL_WP05_R192_DASSANENAPAHATABBATTIKA_PANHA_SUPPORT.md): seven succession, five co-arising, three mutuality, nine dependence, eight decisive support heads.
+
+- [R193 T9 temporal and kamma](RESEARCH_METHOD/LKL_WP05_R193_DASSANENAPAHATABBATTIKA_PANHA_TEMPORAL_KAMMA.md): temporal intersection1, kamma7, dissociation5 with literal 227 contrast; SCM textual only.

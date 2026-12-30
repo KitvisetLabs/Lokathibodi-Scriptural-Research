@@ -1,0 +1,9 @@
+# R193 — T9 Pañhāvāra temporal and kamma/dissociation scope
+
+Pinned [Mahāsaṅgīti Pāli, SuttaCentral Bilara T9](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.9_root-pli-ms.json), blob `5011a9eebab3e034daef13852dde13c4117fd2fb`; rights as pinned LICENSE for CC0 translations, other rights separate, short terms and original analysis.
+
+209–211 prenascence three N>N/N>D/N>B; 212–214 postnascence D>N/B>N/N>N; intersection only N>N. All three prenascence rows state two subtype labels, row210 second label literal unbolded vs 209/211 both bold. 215–217 repetition three same-category heads. Kamma218–224 seven heads, matches six explicit root151–157 heads plus B>B; do not fill previous154 abbreviated outcome. 219 both subtype tags bold,224 co-arising bold but other-time unbolded label. Distinct source formatting not mechanism count. 225 one resultant N>N; 226 nutriment/faculty seven each declared, not independent expansion.
+
+227–231 dissociation five visible heads; 227 literal D>D with rūpa and body condition wording; 228 B>N declares similarity to D, so preserve 227 exactly, not silently edit. 229 three bold subtypes,230–231 lower-case purejātaṁ tags. Independent print/edition comparison next if available.
+
+SCM legitimate textual crosswalk: 209 juxtaposes ordinary sense faculty/object terms and divine-eye/ear doctrinal vocabulary. As in [SCM crosswalk](GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md), no verified spirit signals, device efficacy, physical transducer equivalence, actual extraordinary cognition or authority. Source-based metaphysical literature only; empirical hypothesis requires independent measurement. Preserve canon5/94 and12 lanes/site. Next232 presence and summary. Run `python3 RESEARCH_METHOD/verify_LKL_WP05_R193_DASSANENAPAHATABBATTIKA_PANHA_TEMPORAL_KAMMA.py`.
