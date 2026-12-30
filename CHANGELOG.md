@@ -447,3 +447,5 @@
 - [R192 T9 Pañhā support](RESEARCH_METHOD/LKL_WP05_R192_DASSANENAPAHATABBATTIKA_PANHA_SUPPORT.md): seven succession, five co-arising, three mutuality, nine dependence, eight decisive support heads.
 
 - [R193 T9 temporal and kamma](RESEARCH_METHOD/LKL_WP05_R193_DASSANENAPAHATABBATTIKA_PANHA_TEMPORAL_KAMMA.md): temporal intersection1, kamma7, dissociation5 with literal 227 contrast; SCM textual only.
+
+- [R194 CST dissociation and presence](RESEARCH_METHOD/LKL_WP05_R194_T9_DISSOCIATION_CST_PRESENCE_SUMMARY.md): shared literal contrast, ten visible conditional13, 24 named summary labels.

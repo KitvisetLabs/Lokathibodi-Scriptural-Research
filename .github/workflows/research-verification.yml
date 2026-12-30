@@ -475,3 +475,6 @@ jobs:
 
       - name: Verify R193 T9 temporal kamma
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R193_DASSANENAPAHATABBATTIKA_PANHA_TEMPORAL_KAMMA.py
+
+      - name: Verify R194 CST dissociation and presence
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R194_T9_DISSOCIATION_CST_PRESENCE_SUMMARY.py
