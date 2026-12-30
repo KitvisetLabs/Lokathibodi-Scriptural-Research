@@ -400,3 +400,6 @@ jobs:
 
       - name: Verify R168 immediate succession
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R168_VITAKKATTIKA_PANHA_SUCCESSION.py
+
+      - name: Verify R169 co-arising
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R169_VITAKKATTIKA_PANHA_COARISING.py

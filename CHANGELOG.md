@@ -394,3 +394,5 @@
 - [R167 object and predominance](RESEARCH_METHOD/LKL_WP05_R167_VITAKKATTIKA_PANHA_OBJECT_PREDOMINANCE.md): 21/23 displayed heads, 19 shared, exact subtype labels; canon unchanged.
 
 - [R168 succession and similarity](RESEARCH_METHOD/LKL_WP05_R168_VITAKKATTIKA_PANHA_SUCCESSION.md): 25/23 heads, 21 shared and one explicit similarity row; canon unchanged.
+
+- [R169 co-arising and succession](RESEARCH_METHOD/LKL_WP05_R169_VITAKKATTIKA_PANHA_COARISING.md): 30/25 heads, 20 shared; canon unchanged.
