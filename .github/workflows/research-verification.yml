@@ -301,3 +301,6 @@ jobs:
 
       - name: Verify R135 dissociation presence and count scope
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R135_DISSOCIATION_PRESENCE_COUNTS.py
+
+      - name: Verify R136 mixed polarity and triad closure
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R136_VIPAKATTIKA_CLOSURE.py

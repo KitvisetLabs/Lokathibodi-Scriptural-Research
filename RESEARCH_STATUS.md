@@ -344,3 +344,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-30 WP05 R134 [Kamma temporal and resultant scope](RESEARCH_METHOD/LKL_WP05_R134_KAMMA_TEMPORAL_AND_RESULTANT.md): nine vs three exact signatures and explicit subtype markers.
 
 - [R135 dissociation/presence and count scope](RESEARCH_METHOD/LKL_WP05_R135_DISSOCIATION_PRESENCE_COUNTS.md): five/thirteen headers and 24 positive-negative differences.
+
+- [R136 mixed polarity closure](RESEARCH_METHOD/LKL_WP05_R136_VIPAKATTIKA_CLOSURE.md): 19 matched negative labels differ; 23 inverse matches and explicit closure.

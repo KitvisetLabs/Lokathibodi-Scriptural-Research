@@ -1,0 +1,8 @@
+# WP05 R136: mixed polarity and Vipākattika closure
+Research owner Kanutsanan Pongpanna. [Bilara T4 primary](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), blob `3a0ceeae8b1330eab891ed1209eaf7c31b711f63`; Mahāsaṅgīti Pāli, SuttaCentral contributors; [pinned license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md), supported translations CC0, other rights separate. Original analysis.
+
+- 385–387 negative frame explicitly abbreviates root-negative enumeration and directs expansion by earlier Kusalattika, not performed here.
+- 388 positive root/negative conditions contains 19 displayed labels; other 4 non-root terms in pure negative 384 not displayed (co-arising, support, presence, non-disappearance). All 19 matched labels change count relative to 384. Omitted terms are not zero or impossible, especially with abbreviated 389 compound group.
+- 392 negative root/positive conditions contains exactly the same 23 label/count pairs as pure positive 364 after root removed. Here the identical local enumeration does not establish equivalence of conditional frames. 393 explicitly adds negative object condition, abbreviating the rest; no full expansion claim. 396 closes Vipākattika.
+
+Book I/II condition logic and Book IV satire: a character who confuses coincident counts with identical relations meets explicit contrary frames. Canon 5 books/94 chapters, original literature/philosophy and all 12 lanes preserved. No spiritual score, causal powers or scientific proof. Next verify next actual triad source, do not extrapolate previous frame.
