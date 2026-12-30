@@ -445,3 +445,6 @@ jobs:
 
       - name: Verify R183 inverse closure
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R183_PITITTIKA_PANHA_INVERSE_CLOSURE.py
+
+      - name: Verify R184 new T9 triad
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R184_DASSANENAPAHATABBATTIKA_T9_OPENING.py

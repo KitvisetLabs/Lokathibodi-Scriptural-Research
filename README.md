@@ -431,3 +431,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R182 Pītittika repetition and kamma](RESEARCH_METHOD/LKL_WP05_R182_PITITTIKA_PANHA_REPETITION_KAMMA_SUMMARY.md): ten named repetition, ten visible/16 declared kamma, 21 summary labels; canon unchanged.
 
 - [R183 Pītittika inverse and closure](RESEARCH_METHOD/LKL_WP05_R183_PITITTIKA_PANHA_INVERSE_CLOSURE.md): 16 inverse heads, 24 negative and mixed 17/20 labels; explicit conclusion, no logical complement.
+
+- [R184 T9 opening](RESEARCH_METHOD/LKL_WP05_R184_DASSANENAPAHATABBATTIKA_T9_OPENING.md): Dassanenapahātabbattika nine root, positive 23 labels, literal row25 condition mismatch retained.
