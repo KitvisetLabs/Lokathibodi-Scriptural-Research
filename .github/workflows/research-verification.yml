@@ -436,3 +436,6 @@ jobs:
 
       - name: Verify R180 Pītittika root object predominance
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R180_PITITTIKA_PANHA_ROOT_OBJECT_PREDOMINANCE.py
+
+      - name: Verify R181 Pītittika succession support
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R181_PITITTIKA_PANHA_SUCCESSION_SUPPORT.py

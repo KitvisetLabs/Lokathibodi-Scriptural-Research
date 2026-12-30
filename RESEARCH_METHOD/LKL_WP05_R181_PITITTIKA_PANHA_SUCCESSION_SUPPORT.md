@@ -1,0 +1,9 @@
+# R181 — Pītittika succession, grouped similarity and decisive support
+
+Research owner: Kanutsanan Pongpanna. Canon 5 books/94 chapters and owner site unchanged. Continue [R180](LKL_WP05_R180_PITITTIKA_PANHA_ROOT_OBJECT_PREDOMINANCE.md).
+
+Primary [Bilara Pāli MS T8](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.8_root-pli-ms.json), blob `a335a969897b9f3a9fb4021697326207872c2141`, Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis.. No independent manuscript or emendation claim.
+
+T8:70–83 immediate succession13 displayed leading rows (81 instruction), sixteen visibly named outcomes: 80 two U outcomes, 82 three PS outcomes. 84 one explicit similarity head with declared resemblance to succession, not independent sixteen rows. 85 co-arising one explicit head and ten declared similar Paṭicca cases; 86 joint mutuality/dependence one explicit head with two condition names and ten to do. 87–102 decisive support sixteen independent leading heads matching named succession outcomes in exact order; all sixteen declare three subtype prefixes, each bold Pakatūpanissayo after ellipsis. Same head order not semantic or empirical equivalence. 103 repetition next. P/S/U are textual categories not physical or personal grades.
+
+Method: distinguish a named relationship from independently witnessed mechanism; an abbreviated form cannot prove unseen data. Ghost-camera research independently requires valid ground truth and tests, no claim of spiritual communication. Literary narrative can show empathetic correction. Twelve lanes retained; next repetition/kamma. Verify `python3 RESEARCH_METHOD/verify_LKL_WP05_R181_PITITTIKA_PANHA_SUCCESSION_SUPPORT.py`.

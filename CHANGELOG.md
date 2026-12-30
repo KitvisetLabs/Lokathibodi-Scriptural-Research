@@ -419,3 +419,5 @@
 - [R179 Pītittika T8 opening](RESEARCH_METHOD/LKL_WP05_R179_PITITTIKA_T8_OPENING.md): new exact source, 10/10 identical heads, unequal body; canon unchanged.
 
 - [R180 Pītittika root/object/predominance](RESEARCH_METHOD/LKL_WP05_R180_PITITTIKA_PANHA_ROOT_OBJECT_PREDOMINANCE.md): displayed6/9/16 rows, named10/16/16 outcomes; canon unchanged.
+
+- [R181 Pītittika succession/support](RESEARCH_METHOD/LKL_WP05_R181_PITITTIKA_PANHA_SUCCESSION_SUPPORT.md): 13 rows/16 names vs support16, similarity declared; canon unchanged.
