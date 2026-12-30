@@ -21,7 +21,6 @@ def read(url,blob):
     return raw.decode("utf-8")
 import re
 import sys
-import sys
 sources={r["id"]:json.loads(read(r["url"],r["blob"])) for r in p["primary_sources"]}
 for r in p["pinned_rows"]: assert all(v in sources[r["source"]][r["segment"]] for v in r["tokens"])
 x=sources["T4"]; c=p["comparison"]
@@ -39,7 +38,9 @@ assert groups==c["kamma_temporal_tags"]
 a={i:x[f"patthana1.4:{i}.1"].split(" kammapaccayena")[0] for i in range(319,328)}
 b={x[f"patthana1.4:{i}.1"].split(" vipākapaccayena")[0] for i in range(328,331)}
 assert len(b)==c["resultant_rows"]==3 and [i for i,s in a.items() if s in b]==c["resultant_prefix_matches_kamma_rows"]
+assert a[321] == x["patthana1.4:330.1"].split(" vipākapaccayena")[0] + " dhammassa"
+assert c["resultant_third_header_difference"] == {"kamma_row":321,"resultant_row":330,"kamma_extra_word":"dhammassa","literal_match":False,"category_correspondence":True}
 assert all(c[k] is None for k in ("tag_absence_means_type_absence","empirical_causality","full_expansion_proven"))
 assert not p["conditions"]["source_emendation"] and p["conditions"]["actual_empirical_validation"] is None
 assert {r["lane"] for r in p["lane_status"]}==set(range(1,13))
-print("R134: post/repetition/kamma scope and exact resultant signature subset.")
+print("R134: post/repetition/kamma scope and two literal matches and third documented lexical difference.")

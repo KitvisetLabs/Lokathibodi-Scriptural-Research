@@ -662,11 +662,17 @@
     "resultant_rows": 3,
     "resultant_prefix_matches_kamma_rows": [
       319,
-      320,
-      321
+      320
     ],
     "tag_absence_means_type_absence": null,
     "empirical_causality": null,
-    "full_expansion_proven": null
+    "full_expansion_proven": null,
+    "resultant_third_header_difference": {
+      "kamma_row": 321,
+      "resultant_row": 330,
+      "kamma_extra_word": "dhammassa",
+      "literal_match": false,
+      "category_correspondence": true
+    }
   }
 }
