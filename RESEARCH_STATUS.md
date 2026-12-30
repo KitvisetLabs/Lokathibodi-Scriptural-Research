@@ -397,3 +397,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R158 Vitakkattika opening](RESEARCH_METHOD/LKL_WP05_R158_VITAKKATTIKA_OPENING.md): 37/21 exact displayed signatures, delimiter counterexample, explicit expansion instruction.
 
 - [R159 Vitakkattika dissociation and counts](RESEARCH_METHOD/LKL_WP05_R159_VITAKKATTIKA_DISSOCIATION_COUNTS.md): 37 same ordered heads, 16 abbreviated, grouped four-label shared count.
+
+- [R160 Vitakkattika negative root/object](RESEARCH_METHOD/LKL_WP05_R160_VITAKKATTIKA_NEGATIVE_ROOT.md): 33/7 displayed signatures, four positive-only root labels and no complement assertion.

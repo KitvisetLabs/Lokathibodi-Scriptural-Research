@@ -373,3 +373,6 @@ jobs:
 
       - name: Verify R159 dissociation and grouped count labels
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R159_VITAKKATTIKA_DISSOCIATION_COUNTS.py
+
+      - name: Verify R160 negative root and object signature scope
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R160_VITAKKATTIKA_NEGATIVE_ROOT.py
