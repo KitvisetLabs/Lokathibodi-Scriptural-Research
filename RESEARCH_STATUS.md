@@ -382,3 +382,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R153 dissociation and presence labels](RESEARCH_METHOD/LKL_WP05_R153_SANKILITTHATTIKA_PRESENCE_LABELS.md): 5/13 signatures, repeated post tags and declared pre tags not bold.
 
 - [R154 alternate CST presence collation](RESEARCH_METHOD/LKL_WP05_R154_CST_SANKILITTHATTIKA_PRESENCE_COLLATION.md): 4/4 normalized text matches, lexical repeated labels retained, markup differs.
+
+- [R155 CST root compound count collation](RESEARCH_METHOD/LKL_WP05_R155_CST_ROOT_COMPOUND_COUNTS.md): 24/11/4/5 vector matches, joined morphology preserved.
