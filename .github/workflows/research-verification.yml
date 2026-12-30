@@ -490,3 +490,6 @@ jobs:
 
       - name: Verify R198 T10 comparison Paccayavara
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R198_DASSANENAPAHATABBAHETUKATTIKA_PACCAYAVARA.py
+
+      - name: Verify R199 T10 Samsattha CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R199_DASSANENAPAHATABBAHETUKATTIKA_SAMSATTHA_CST.py
