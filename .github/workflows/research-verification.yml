@@ -288,3 +288,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R128_PACCAYAVARA_ROOT_OBJECT.py
       - name: Verify R129 mutual repetition signatures
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R129_MUTUAL_REPETITION_SCOPE.py
+      - name: Verify R130 negative and mixed frames
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R130_NEGATIVE_FRAME_COMPARISON.py

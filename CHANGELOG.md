@@ -311,3 +311,5 @@
 - 2026-12-30 WP05 R128 [Condition frame root and object signatures](RESEARCH_METHOD/LKL_WP05_R128_PACCAYAVARA_ROOT_OBJECT.md): exact 13→17,5→7 signature sets and source scope.
 
 - 2026-12-30 WP05 R129 [Mutuality and repetition signatures](RESEARCH_METHOD/LKL_WP05_R129_MUTUAL_REPETITION_SCOPE.md): computed source signature differences and 22/23 changed count labels.
+
+- 2026-12-30 WP05 R130 [Negative and mixed frame comparison](RESEARCH_METHOD/LKL_WP05_R130_NEGATIVE_FRAME_COMPARISON.md): exact negative and reverse-mixed label differences; section closures.
