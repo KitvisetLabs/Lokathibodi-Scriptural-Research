@@ -508,3 +508,6 @@ jobs:
 
       - name: Verify R204 T11 opening CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R204_ACAYAGAMITTIKA_OPENING.py
+
+      - name: Verify R205 T11 Paccaya CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R205_ACAYAGAMITTIKA_PACCAYAVARA.py
