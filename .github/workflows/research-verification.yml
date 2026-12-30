@@ -415,3 +415,6 @@ jobs:
 
       - name: Verify R173 temporal and repetition
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R173_VITAKKATTIKA_PANHA_TEMPORAL_REPETITION.py
+
+      - name: Verify R174 kamma and resultant
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R174_VITAKKATTIKA_PANHA_KAMMA_RESULTANT.py

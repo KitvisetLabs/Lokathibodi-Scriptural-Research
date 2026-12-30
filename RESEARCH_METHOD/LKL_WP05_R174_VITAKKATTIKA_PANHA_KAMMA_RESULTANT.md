@@ -1,0 +1,9 @@
+# R174 — Vitakkattika Pañhāvāra kamma and resultant scope
+
+Research owner: Kanutsanan Pongpanna. คัมภีร์โลกาธิบดี canonical structure 5 books/94 chapters and owner site unchanged. Continue [R173](LKL_WP05_R173_VITAKKATTIKA_PANHA_TEMPORAL_REPETITION.md).
+
+Primary [Bilara Pāli MS T7](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob `1869cac069183d5d4e0a10880bea9798701f4bc7`, Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis.. No independent manuscript or source emendation claim.
+
+T7:483–493 kamma11 explicit leading heads in precisely same order as root271–281; all eleven contain both printed subtype prefix sahajātā/nānākkhaṇikā and both bold labels. This is a textual distinction of simultaneous and differing-moment categories, not same body as root or observed causal effect. A/B/C are exact textual indices, not grades of people. Resultant T7:494–507 independently displays 12 leading heads (494,495,497,499–507), and separate group declarations 496 seven A-root questions complete, 498 five B-root questions to do with resultant designation. Conditional scope seven+five+nine remaining=21, nine not independently displayed in this passage. Do not substitute 21 fully printed heads. T7:508 nutriment next.
+
+Literary method: distinguish intention, coexisting conditions and later narrated result; a narrator must not infer measured physical karma or personal blame from textual grouping. Correct overconfident correlations, preserve humane humour/non-harm. Twelve lanes retained; next nutriment/faculty and explicit counts. Verify `python3 RESEARCH_METHOD/verify_LKL_WP05_R174_VITAKKATTIKA_PANHA_KAMMA_RESULTANT.py`.
