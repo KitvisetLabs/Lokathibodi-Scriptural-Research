@@ -292,3 +292,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R130_NEGATIVE_FRAME_COMPARISON.py
       - name: Verify R131 association and object scope
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R131_ASSOCIATION_AND_OBJECT_SCOPE.py
+      - name: Verify R132 predominance and immediate scope
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R132_PREDOMINANCE_IMMEDIATE_SCOPE.py

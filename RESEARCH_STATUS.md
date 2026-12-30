@@ -336,3 +336,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - 2026-12-30 WP05 R130 [Negative and mixed frame comparison](RESEARCH_METHOD/LKL_WP05_R130_NEGATIVE_FRAME_COMPARISON.md): exact negative and reverse-mixed label differences; section closures.
 
 - 2026-12-30 WP05 R131 [Association and object scope](RESEARCH_METHOD/LKL_WP05_R131_ASSOCIATION_AND_OBJECT_SCOPE.md): actual 23/10 label distributions and nine object signatures, doctrinal boundary.
+
+- 2026-12-30 WP05 R132 [Predominance and immediate scope](RESEARCH_METHOD/LKL_WP05_R132_PREDOMINANCE_IMMEDIATE_SCOPE.md): exact 3/3/4 tagged distinctions, 7/9 signature subset.
