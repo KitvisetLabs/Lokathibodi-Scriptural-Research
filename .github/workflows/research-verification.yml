@@ -334,3 +334,6 @@ jobs:
 
       - name: Verify R146 presence counts and literal labels
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R146_UPADINNATTIKA_PRESENCE_COUNTS.py
+
+      - name: Verify R147 alternate CST presence labels
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R147_CST_PRESENCE_LABEL_COLLATION.py

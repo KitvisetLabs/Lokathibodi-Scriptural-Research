@@ -366,3 +366,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R145 faculty/dissociation scope](RESEARCH_METHOD/LKL_WP05_R145_UPADINNATTIKA_FACULTY_DISSOCIATION.md): matching headers with distinct bodies, ten dissociation labels.
 
 - [R146 presence/count scope](RESEARCH_METHOD/LKL_WP05_R146_UPADINNATTIKA_PRESENCE_COUNTS.md): 23 headers, 24 count labels and bold-label ambiguity.
+
+- [R147 CST presence label collation](RESEARCH_METHOD/LKL_WP05_R147_CST_PRESENCE_LABEL_COLLATION.md): four normalized alternate-edition clauses match, formatting differs.
