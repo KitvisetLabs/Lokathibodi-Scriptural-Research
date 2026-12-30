@@ -403,3 +403,6 @@ jobs:
 
       - name: Verify R169 co-arising
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R169_VITAKKATTIKA_PANHA_COARISING.py
+
+      - name: Verify R170 mutuality
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R170_VITAKKATTIKA_PANHA_MUTUALITY.py

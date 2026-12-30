@@ -1,0 +1,9 @@
+# R170 — Vitakkattika Pañhāvāra mutuality and co-arising
+
+Research owner: Kanutsanan Pongpanna. คัมภีร์โลกาธิบดี canon remains 5 books and 94 chapters; owner site unchanged. Continue [R169](LKL_WP05_R169_VITAKKATTIKA_PANHA_COARISING.md).
+
+Primary [Bilara Pāli MS T7](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob `1869cac069183d5d4e0a10880bea9798701f4bc7`, Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis. No independent manuscript or emendation claim.
+
+T7:382–409 mutuality28 unique displayed leading signatures; co-arising30 (352–381). Every mutuality head occurs in co-arising; co-arising-only AC>C (371) and ABC>C (381). Both bodies mention mahābhūtā and generated form; no equivalent full mutuality head printed there. This proper subset is only exact displayed signature comparison, not full doctrinal or empirical subset. A=savitakkasavicāra, B=avitakkavicāramatta, C=avitakkaavicāra as textual indexing. Counterexample to semantic equality: A>C co-arising354 mentions generated form; mutuality384 explicitly rebirth-time and basis. Identical header not identical body or evidence. T7:410 Nissaya heading begins next dependence condition with abbreviated counts satta/pañca in410–411, not expanded here.
+
+Literary method: simultaneous events need not be reciprocal; narrator can correct the category mistake using concrete evidence and humane humour. Doctrinal materiality and rebirth vocabulary is not physics, biology or measured spiritual causation. No real person diagnosis or authority. Twelve lanes retained, next dependence. Verify `python3 RESEARCH_METHOD/verify_LKL_WP05_R170_VITAKKATTIKA_PANHA_MUTUALITY.py`.

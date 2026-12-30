@@ -417,3 +417,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R168 succession and similarity](RESEARCH_METHOD/LKL_WP05_R168_VITAKKATTIKA_PANHA_SUCCESSION.md): 25/23 heads, 21 shared and one explicit similarity row; canon unchanged.
 
 - [R169 co-arising and succession](RESEARCH_METHOD/LKL_WP05_R169_VITAKKATTIKA_PANHA_COARISING.md): 30/25 heads, 20 shared; canon unchanged.
+
+- [R170 mutuality and co-arising](RESEARCH_METHOD/LKL_WP05_R170_VITAKKATTIKA_PANHA_MUTUALITY.md): 28/30 displayed proper subset, same head differing body; canon unchanged.
