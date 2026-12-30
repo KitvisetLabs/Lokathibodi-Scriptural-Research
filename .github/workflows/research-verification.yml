@@ -499,3 +499,6 @@ jobs:
 
       - name: Verify R201 T10 support CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R201_DASSANENAPAHATABBAHETUKATTIKA_SUPPORT.py
+
+      - name: Verify R202 T10 kamma CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R202_DASSANENAPAHATABBAHETUKATTIKA_KAMMA.py

@@ -482,3 +482,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R200 T10 Pañhā object CST](RESEARCH_METHOD/LKL_WP05_R200_DASSANENAPAHATABBAHETUKATTIKA_PANHA_OBJECT.md): 21 visible object headers; CST four exact passage matches including cognition terms, SCM textual only.
 
 - [R201 T10 support and prenascence CST](RESEARCH_METHOD/LKL_WP05_R201_DASSANENAPAHATABBAHETUKATTIKA_SUPPORT.md): 21 support heads, prefix5/12/1/3, five CST comparisons, no empirical SCM claim.
+
+- [R202 T10 kamma CST](RESEARCH_METHOD/LKL_WP05_R202_DASSANENAPAHATABBAHETUKATTIKA_KAMMA.md): 7 kamma heads, dual temporal labeling2; dissociation9 and positive24; textual only.
