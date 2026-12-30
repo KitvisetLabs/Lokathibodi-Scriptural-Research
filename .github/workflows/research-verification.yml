@@ -361,3 +361,6 @@ jobs:
 
       - name: Verify R155 alternate CST root compound count collation
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R155_CST_ROOT_COMPOUND_COUNTS.py
+
+      - name: Verify R156 CST negative extraction collation
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R156_CST_NEGATIVE_EXTRACTION.py

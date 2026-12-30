@@ -363,3 +363,5 @@
 - [R154 alternate CST presence collation](RESEARCH_METHOD/LKL_WP05_R154_CST_SANKILITTHATTIKA_PRESENCE_COLLATION.md): 4/4 normalized text matches, lexical repeated labels retained, markup differs.
 
 - [R155 CST root compound count collation](RESEARCH_METHOD/LKL_WP05_R155_CST_ROOT_COMPOUND_COUNTS.md): 24/11/4/5 vector matches, joined morphology preserved.
+
+- [R156 CST negative extraction](RESEARCH_METHOD/LKL_WP05_R156_CST_NEGATIVE_EXTRACTION.md): fourteen matches and pure negative 24 labels, count terms not case cardinality.
