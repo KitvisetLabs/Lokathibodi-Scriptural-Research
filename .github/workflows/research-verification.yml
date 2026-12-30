@@ -454,3 +454,6 @@ jobs:
 
       - name: Verify R186 T9 negative scope
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R186_DASSANENAPAHATABBATTIKA_NEGATIVE_SCOPE.py
+
+      - name: Verify R187 T9 Paccayavāra
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R187_DASSANENAPAHATABBATTIKA_PACCAYA_SCOPE.py

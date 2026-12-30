@@ -433,3 +433,5 @@
 - [R185 CST electronic mutuality comparison](RESEARCH_METHOD/LKL_WP05_R185_T9_MUTUALITY_CST_ELECTRONIC_COMPARISON.md): actual VRI CST row agrees Bilara mixed condition labels; no independent manuscript or emendation.
 
 - [R186 T9 negative scope](RESEARCH_METHOD/LKL_WP05_R186_DASSANENAPAHATABBATTIKA_NEGATIVE_SCOPE.md): 20/15/21 labels, all 15 shared counts unchanged; Paṭiccavāra closure.
+
+- [R187 T9 Paccayavāra scope](RESEARCH_METHOD/LKL_WP05_R187_DASSANENAPAHATABBATTIKA_PACCAYA_SCOPE.md): root13/17, object7, 22/23 count changes, row108 literal body/head contrast.
