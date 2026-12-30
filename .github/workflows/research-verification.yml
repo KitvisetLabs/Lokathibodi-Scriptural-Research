@@ -382,3 +382,6 @@ jobs:
 
       - name: Verify R162 negative count and Paṭiccavāra closure
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R162_VITAKKATTIKA_NEGATIVE_COUNTS_CLOSURE.py
+
+      - name: Verify R163 support root and count exceptions
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R163_VITAKKATTIKA_SUPPORT_ROOT.py

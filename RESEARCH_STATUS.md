@@ -403,3 +403,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R161 Vitakkattika negative predominance/prenascence](RESEARCH_METHOD/LKL_WP05_R161_VITAKKATTIKA_NEGATIVE_PREDOMINANCE_PRENASCENCE.md): 10/11 complete heads, 3 partial and one continuation; nine shared.
 
 - [R162 Vitakkattika negative count and closure](RESEARCH_METHOD/LKL_WP05_R162_VITAKKATTIKA_NEGATIVE_COUNTS_CLOSURE.md): seven/ten complete heads,20 negative labels, inverse grouped differences, 199 closure.
+
+- [R163 Vitakkattika support root](RESEARCH_METHOD/LKL_WP05_R163_VITAKKATTIKA_SUPPORT_ROOT.md): 14/15 complete heads, three explicit support count exceptions.
