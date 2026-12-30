@@ -439,3 +439,6 @@ jobs:
 
       - name: Verify R181 Pītittika succession support
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R181_PITITTIKA_PANHA_SUCCESSION_SUPPORT.py
+
+      - name: Verify R182 Pītittika repetition kamma
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R182_PITITTIKA_PANHA_REPETITION_KAMMA_SUMMARY.py

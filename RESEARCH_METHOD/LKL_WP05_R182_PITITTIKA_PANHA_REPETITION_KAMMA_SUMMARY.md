@@ -1,0 +1,9 @@
+# R182 — Pītittika repetition, kamma and positive count summary
+
+Research owner: Kanutsanan Pongpanna. Canon 5 books/94 chapters and owner site unchanged. Continue [R181](LKL_WP05_R181_PITITTIKA_PANHA_SUCCESSION_SUPPORT.md).
+
+Primary [Bilara Pāli MS T8](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.8_root-pli-ms.json), blob `a335a969897b9f3a9fb4021697326207872c2141`, Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis.. No independent manuscript/emendation claim.
+
+T8:103–108 repetition6 rows, ten named outcomes. Kamma109–118 ten visible leading heads, eight with explicit condition and 113/118 partial heads S>S and PS>P accompanied by four-case instructions, so conditional16 stated at122 (not sixteen independent printed rows). 109 both bold subtype labels; 110/112 co-arising bold but differing-moment plain;111 differing-moment plain only;114 both prefix and ellipsis;115–117 differing-moment bold only. Exact formatting distinctions not extra mechanisms. Resultant119 one explicit head,120 ten to expand. 121 grouped other conditions. Summary122 21 printed labels, seven16 and fourteen10; absent prenascence/postnascence/dissociation not zero. Earlier grouped counts reconcile without full independent expansion. T8:125 inverse next. P/S/U textual labels not personal grades or empirical measurements.
+
+Literary philosophical method: repeated declared categories don't prove event outcomes; distinguish literal phrase and formatting to avoid false certainty. No spiritual communication proof, causal physics or person diagnosis. Twelve lanes retained. Verify `python3 RESEARCH_METHOD/verify_LKL_WP05_R182_PITITTIKA_PANHA_REPETITION_KAMMA_SUMMARY.py`.

@@ -421,3 +421,5 @@
 - [R180 Pītittika root/object/predominance](RESEARCH_METHOD/LKL_WP05_R180_PITITTIKA_PANHA_ROOT_OBJECT_PREDOMINANCE.md): displayed6/9/16 rows, named10/16/16 outcomes; canon unchanged.
 
 - [R181 Pītittika succession/support](RESEARCH_METHOD/LKL_WP05_R181_PITITTIKA_PANHA_SUCCESSION_SUPPORT.md): 13 rows/16 names vs support16, similarity declared; canon unchanged.
+
+- [R182 Pītittika repetition and kamma](RESEARCH_METHOD/LKL_WP05_R182_PITITTIKA_PANHA_REPETITION_KAMMA_SUMMARY.md): ten named repetition, ten visible/16 declared kamma, 21 summary labels; canon unchanged.
