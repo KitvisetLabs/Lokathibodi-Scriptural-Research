@@ -1,0 +1,9 @@
+# R172 — Vitakkattika Pañhāvāra decisive support and immediate succession
+
+Research owner: Kanutsanan Pongpanna. คัมภีร์โลกาธิบดี canon remains 5 books and 94 chapters, owner site unchanged. Continue [R171](LKL_WP05_R171_VITAKKATTIKA_PANHA_DEPENDENCE.md).
+
+Primary [Bilara Pāli MS T7](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob `1869cac069183d5d4e0a10880bea9798701f4bc7`, Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis.. No independent manuscript or emendation claim.
+
+T7:427–451 decisive support has 25 leading signatures in exactly the same order as immediate succession326–350. Yet the subtype prefixes differ: 17 three-label (ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo) and eight two-label (429,430,434,435,444,445,449,450) that omit object support in visible prefix. These correspond to A/B/BC/AB subjects with C or BC outcomes; all25 include bold Pakatūpanissayo and abbreviated prefix, so equal head order is not equal subtype/body blocks. A=savitakkasavicāra, B=avitakkavicāramatta, C=avitakkaavicāra textual indices. Row427 giving/ethical observance example is doctrinal language, not measured outcome. T7:452 Purejāta heading is next boundary.
+
+Literary/philosophical method: distinguish a repeated category grid from the actual listed conditions; a character can revise an overgeneralized relationship by inspecting the specific prefix rather than assume universal applicability. No empirical causal claim, person grading or supernatural power. Twelve lanes preserved; next actual prenascence/postnascence. Verify `python3 RESEARCH_METHOD/verify_LKL_WP05_R172_VITAKKATTIKA_PANHA_DECISIVE_SUPPORT.py`.
