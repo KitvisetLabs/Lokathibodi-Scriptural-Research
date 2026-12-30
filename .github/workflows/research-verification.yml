@@ -391,3 +391,6 @@ jobs:
 
       - name: Verify R165 mixed closure and association count scope
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R165_VITAKKATTIKA_SUPPORT_MIXED_CLOSURE.py
+
+      - name: Verify R166 association and Pañhā root comparison
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R166_VITAKKATTIKA_ASSOCIATION_PANHA_ROOT.py

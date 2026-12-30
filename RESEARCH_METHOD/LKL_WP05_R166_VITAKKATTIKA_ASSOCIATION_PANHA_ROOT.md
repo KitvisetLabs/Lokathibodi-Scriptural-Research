@@ -1,0 +1,7 @@
+# R166 — Vitakkattika association mixed closure and Pañhāvāra root comparison
+
+[Mahāsaṅgīti Pāli T7 Bilara](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), exact source blob `1869cac069183d5d4e0a10880bea9798701f4bc7`, SuttaCentral contributors; supported translations CC0 per pinned LICENSE, other rights separate. Short terms and original analysis. Literary 5/94 and designated site unchanged.
+
+T7:266 mixed positive-root/negative explicitly abbreviated; T7:268 inverse displays 8 named counts (object6, pre-nascence6, repetition5, kamma6, jhāna6, path3, association6, non-disappearance6); no completion by inference. 269 closes inverse, 270 instruction to elaborate Sampayuttavāra, not full exposition. Pañhāvāra opens 271–281 eleven actual root heads. Compare association root249–259 eleven distinct signatures: seven shared, four association-only (B>A,C>B,BC>B,AB>A), four Pañhā-only (A>C,A>AC,A>BC,A>ABC). Equal total11 is not identical displayed set, a direct counterexample to count-based equivalence. Different syntax and body predicates retained. No empirical cognitive/physical mechanism or spiritual claim.
+
+Method/Book IV: same number can disguise distinct contents; careful comparison, non-harm and revision. Book II canonical cosmology and designated terrestrial site technical evidence remain separate. [Register](LKL_WP05_R166_VITAKKATTIKA_ASSOCIATION_PANHA_ROOT.json) twelve lanes, next actual Pañhā object T7:282 onward.

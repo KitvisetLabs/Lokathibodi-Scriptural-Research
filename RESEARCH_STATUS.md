@@ -409,3 +409,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R164 Vitakkattika support negative counts](RESEARCH_METHOD/LKL_WP05_R164_VITAKKATTIKA_SUPPORT_NEGATIVE_COUNTS.md): 20 labels, two differing counts and partial continuation scope.
 
 - [R165 Vitakkattika support closure/association](RESEARCH_METHOD/LKL_WP05_R165_VITAKKATTIKA_SUPPORT_MIXED_CLOSURE.md): three inverse differences, four extra visible labels, eleven association heads.
+
+- [R166 Vitakkattika association/Pañhā opening](RESEARCH_METHOD/LKL_WP05_R166_VITAKKATTIKA_ASSOCIATION_PANHA_ROOT.md): 11/11 heads, seven shared and four each distinct despite identical total.
