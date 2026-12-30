@@ -394,3 +394,6 @@ jobs:
 
       - name: Verify R166 association and Pañhā root comparison
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R166_VITAKKATTIKA_ASSOCIATION_PANHA_ROOT.py
+
+      - name: Verify R167 object and predominance
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R167_VITAKKATTIKA_PANHA_OBJECT_PREDOMINANCE.py

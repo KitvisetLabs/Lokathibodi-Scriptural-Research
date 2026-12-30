@@ -390,3 +390,5 @@
 - [R165 Vitakkattika support closure/association](RESEARCH_METHOD/LKL_WP05_R165_VITAKKATTIKA_SUPPORT_MIXED_CLOSURE.md): three inverse differences, four extra visible labels, eleven association heads.
 
 - [R166 Vitakkattika association/Pañhā opening](RESEARCH_METHOD/LKL_WP05_R166_VITAKKATTIKA_ASSOCIATION_PANHA_ROOT.md): 11/11 heads, seven shared and four each distinct despite identical total.
+
+- [R167 object and predominance](RESEARCH_METHOD/LKL_WP05_R167_VITAKKATTIKA_PANHA_OBJECT_PREDOMINANCE.md): 21/23 displayed heads, 19 shared, exact subtype labels; canon unchanged.

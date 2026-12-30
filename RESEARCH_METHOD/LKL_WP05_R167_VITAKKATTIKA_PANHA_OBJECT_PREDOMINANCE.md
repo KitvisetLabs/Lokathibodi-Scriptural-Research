@@ -1,0 +1,11 @@
+# R167 — Vitakkattika Pañhāvāra object and predominance conditions
+
+Research owner: Kanutsanan Pongpanna. คัมภีร์โลกาธิบดี canon remains 5 books, 94 chapters; owner site designation unchanged. Continue [R166](LKL_WP05_R166_VITAKKATTIKA_ASSOCIATION_PANHA_ROOT.md).
+
+Primary source: [Bilara Pāli MS Paṭṭhāna T7](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), exact blob `1869cac069183d5d4e0a10880bea9798701f4bc7`. SuttaCentral Bilara contributors, source revision as pinned; Pāli root text public domain as traditional text, digital attribution per source; original comparison only. No new manuscript or original reading claim.
+
+## Exact displayed scope
+
+Use A=savitakkasavicāra, B=avitakkavicāramatta, C=avitakkaavicāra (doctrinal textual categories, never person ratings). T7:282–302 object condition 21 unique leading signatures; T7:303–325 predominance 23; intersection 19. Object-only BC>C and AB>C (297,301). Predominance-only A>AC, A>BC, A>ABC and B>BC (306,307,309,313). The latter four are marked co-arising subtype only. The 23 predominance rows have 5 both subtype labels, 12 object-only and 6 co-arising-only, exact bold labels not inferred omitted categories. E.g. 305 A>C only co-arising, 311 B>A only object, 303 A>A both. Verse 295/296 and 299/300 omit dhammassa; splitting condition marker and plural subject retains exact visible leading signature. No unseen row inferred impossible.
+
+Literary/ethical method: a narrator can mistake an observed subject-object relationship for predominance, then correct on independent contextual evidence; test the scope before claims, keep humour humane, support non-harm. Extra-cognition vocabulary in 284,297,301 is doctrinal narrative, not verified cognition or causal method. No change to chapter structure. Twelve lanes active or explicitly method handoff in JSON. Next T7:326–351 succession and similarity abbreviation; alternate edition if actual access. Reproduce with `python3 RESEARCH_METHOD/verify_LKL_WP05_R167_VITAKKATTIKA_PANHA_OBJECT_PREDOMINANCE.py`. No spiritual efficacy, psychological diagnosis, or empirical proof.
