@@ -1,0 +1,8 @@
+# WP05 R148: Upādinnattika mixed-polarity and closure
+Research owner Kanutsanan Pongpanna. [Bilara T5 primary](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), blob `d7d4d433abb7038b400708f1158ff544bf07a641`; Mahāsaṅgīti Pāli, SuttaCentral contributors; [pinned license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md), supported translations CC0, other rights separate. Original analysis.
+
+- 334–357 negative extraction includes directed cases and repeated relation language; no full expansion. 330 vs358 pure positive/negative tables share 24 positional relation labels, all 24 numeric counts differ; presence23 vs9. Not observed populations or complements.
+- 362 mixed positive-root negative19 displayed non-root labels, all differ from corresponding pure-negative counts; four non-root negative labels not displayed (coarising, support, presence, non-disappearance). Not zero or logical impossibility. 366 inverse23 labels numerically match pure positive330 without root; presence and non-disappearance spelled `tevīsa` in330, `tevīsati` in366, both23. Keep wording separately; equal counts not relational identity.
+- 359/363/367 explicitly abbreviated or refer to earlier Kusalattika expansion; closure369 Upādinnattika. R147 actual alternate-edition lexical ambiguity remains unresolved, no emendation.
+
+Book I/II conceptual and Book IV epistemic satire: a count's scope and wording matter independently, no measured physiology or supernatural authority. Canon5/94 and all12 lanes preserved. Next actual triad source.

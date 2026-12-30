@@ -347,3 +347,5 @@
 - [R146 presence/count scope](RESEARCH_METHOD/LKL_WP05_R146_UPADINNATTIKA_PRESENCE_COUNTS.md): 23 headers, 24 count labels and bold-label ambiguity.
 
 - [R147 CST presence label collation](RESEARCH_METHOD/LKL_WP05_R147_CST_PRESENCE_LABEL_COLLATION.md): four normalized alternate-edition clauses match, formatting differs.
+
+- [R148 Upadinnattika closure](RESEARCH_METHOD/LKL_WP05_R148_UPADINNATTIKA_CLOSURE.md): 24/19 changed counts, 23 inverse numeric matches with retained spelling.

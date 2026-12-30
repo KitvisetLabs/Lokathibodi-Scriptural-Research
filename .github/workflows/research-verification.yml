@@ -337,3 +337,6 @@ jobs:
 
       - name: Verify R147 alternate CST presence labels
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R147_CST_PRESENCE_LABEL_COLLATION.py
+
+      - name: Verify R148 mixture count and triad closure
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R148_UPADINNATTIKA_CLOSURE.py
