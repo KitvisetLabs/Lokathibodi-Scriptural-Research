@@ -346,3 +346,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R135 dissociation/presence and count scope](RESEARCH_METHOD/LKL_WP05_R135_DISSOCIATION_PRESENCE_COUNTS.md): five/thirteen headers and 24 positive-negative differences.
 
 - [R136 mixed polarity closure](RESEARCH_METHOD/LKL_WP05_R136_VIPAKATTIKA_CLOSURE.md): 19 matched negative labels differ; 23 inverse matches and explicit closure.
+
+- [R137 Upadinnattika opening](RESEARCH_METHOD/LKL_WP05_R137_UPADINNATTIKA_OPENING.md): 9/5 exact root header comparison and 23 local count entries.

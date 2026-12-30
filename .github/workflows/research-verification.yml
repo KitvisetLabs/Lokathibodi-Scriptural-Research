@@ -304,3 +304,6 @@ jobs:
 
       - name: Verify R136 mixed polarity and triad closure
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R136_VIPAKATTIKA_CLOSURE.py
+
+      - name: Verify R137 Upadinnattika opening and root scope
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R137_UPADINNATTIKA_OPENING.py
