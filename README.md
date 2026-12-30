@@ -433,3 +433,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R183 Pītittika inverse and closure](RESEARCH_METHOD/LKL_WP05_R183_PITITTIKA_PANHA_INVERSE_CLOSURE.md): 16 inverse heads, 24 negative and mixed 17/20 labels; explicit conclusion, no logical complement.
 
 - [R184 T9 opening](RESEARCH_METHOD/LKL_WP05_R184_DASSANENAPAHATABBATTIKA_T9_OPENING.md): Dassanenapahātabbattika nine root, positive 23 labels, literal row25 condition mismatch retained.
+
+- [R185 CST electronic mutuality comparison](RESEARCH_METHOD/LKL_WP05_R185_T9_MUTUALITY_CST_ELECTRONIC_COMPARISON.md): actual VRI CST row agrees Bilara mixed condition labels; no independent manuscript or emendation.

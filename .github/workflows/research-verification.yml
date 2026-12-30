@@ -448,3 +448,6 @@ jobs:
 
       - name: Verify R184 new T9 triad
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R184_DASSANENAPAHATABBATTIKA_T9_OPENING.py
+
+      - name: Verify R185 CST mutuality comparison
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R185_T9_MUTUALITY_CST_ELECTRONIC_COMPARISON.py

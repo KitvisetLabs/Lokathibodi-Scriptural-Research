@@ -429,3 +429,5 @@
 - R182/R183 count correction: exact T8 source and JSON vectors unchanged; count totals corrected to 8×16/13×10 positive and 8×16/12×10 inverse mixed. R182 CI 52793348270 exposed arithmetic assertion; no guard removed.
 
 - [R184 T9 opening](RESEARCH_METHOD/LKL_WP05_R184_DASSANENAPAHATABBATTIKA_T9_OPENING.md): Dassanenapahātabbattika nine root, positive 23 labels, literal row25 condition mismatch retained.
+
+- [R185 CST electronic mutuality comparison](RESEARCH_METHOD/LKL_WP05_R185_T9_MUTUALITY_CST_ELECTRONIC_COMPARISON.md): actual VRI CST row agrees Bilara mixed condition labels; no independent manuscript or emendation.
