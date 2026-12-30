@@ -478,3 +478,6 @@ jobs:
 
       - name: Verify R194 CST dissociation and presence
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R194_T9_DISSOCIATION_CST_PRESENCE_SUMMARY.py
+
+      - name: Verify R195 T9 inverse closure
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R195_DASSANENAPAHATABBATTIKA_INVERSE_CLOSURE.py
