@@ -451,3 +451,5 @@
 - [R194 CST dissociation and presence](RESEARCH_METHOD/LKL_WP05_R194_T9_DISSOCIATION_CST_PRESENCE_SUMMARY.md): shared literal contrast, ten visible conditional13, 24 named summary labels.
 
 - [R195 T9 inverse closure](RESEARCH_METHOD/LKL_WP05_R195_DASSANENAPAHATABBATTIKA_INVERSE_CLOSURE.md): fourteen inverse heads, negative24 and mixed19/23, explicit conclusion.
+
+- [R196 T10 opening](RESEARCH_METHOD/LKL_WP05_R196_DASSANENAPAHATABBAHETUKATTIKA_OPENING.md): exact title and root17 vs T9 nine, object9 visible/11 declared, summary23; textual only.

@@ -481,3 +481,6 @@ jobs:
 
       - name: Verify R195 T9 inverse closure
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R195_DASSANENAPAHATABBATTIKA_INVERSE_CLOSURE.py
+
+      - name: Verify R196 T10 opening and count scope
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R196_DASSANENAPAHATABBAHETUKATTIKA_OPENING.py
