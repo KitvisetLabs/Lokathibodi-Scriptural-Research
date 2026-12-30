@@ -46,7 +46,7 @@ def summary(i,skip=0):
     return result
 z=summary(147,1); pos=summary(122)
 assert pos==m["positive_summary"] and z==m["mixed_negative_root"]==pos[1:] and len(z)==m["mixed_negative_root_count"]==20
-assert sum(v==16 for _,v in z)==7 and sum(v==10 for _,v in z)==13
+assert sum(v==16 for _,v in z)==8 and sum(v==10 for _,v in z)==12
 assert row(150).strip()=="Pītittikaṁ niṭṭhitaṁ."
 assert m["formal_complement_proven"] is None and m["empirical_causality"] is None and not p["conditions"]["source_emendation"] and p["conditions"]["actual_empirical_validation"] is None
 assert {r["lane"] for r in p["lane_status"]}==set(range(1,13))

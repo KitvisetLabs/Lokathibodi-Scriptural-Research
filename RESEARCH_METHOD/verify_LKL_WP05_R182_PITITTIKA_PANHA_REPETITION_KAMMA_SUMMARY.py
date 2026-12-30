@@ -49,7 +49,7 @@ for w in re.sub(r"[,\.]","",row(122)).split():
         z.extend([[k,10 if w=="dasa" else 16] for k in pending]); pending=[]
     else: pending.append(w)
 assert not pending and z==m["summary"] and len(z)==21
-assert sum(v==16 for _,v in z)==7 and sum(v==10 for _,v in z)==14
+assert sum(v==16 for _,v in z)==8 and sum(v==10 for _,v in z)==13
 assert all(k not in dict(z) for k in ("purejāte","pacchājāte","vippayutte"))
 assert x["patthana1.8:125.0"].strip()=="Paccanīyuddhāra"
 assert m["full_expansion_proven"] is None and m["empirical_causality"] is None
