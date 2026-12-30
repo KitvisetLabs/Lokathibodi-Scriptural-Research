@@ -2,6 +2,9 @@
 
 คัมภีร์โลกาธิบดี | Thai-first, open research corpus | Canonical structure: **5 books, 94 chapters**.
 
+## Owner-designated Chulamani terrestrial site (2026-12-30)
+[สวนสาระธรรมวาสนาบารมี — site designation and evidence boundaries](KETSKAEW_CHULAMANI/SITE_DESIGNATION_2026-12-30.md) is owner-designated/วิกัปไว้ as the intended first terrestrial Chulamani construction location in the project premise. Public map describes เทวสถานพระศรีอริยเมตไตรย, ต.บ้านดู่ อ.นาโพธิ์ จ.บุรีรัมย์. Technical feasibility and approvals remain independent in the dedicated KC repository; no universal historical-first or spiritual efficacy proof. Canon 5/94 unchanged.
+
 ## Purpose
 A durable, source-traceable knowledge base preserving creator-defined concepts and literary architecture so future human researchers and AI collaborators can continue learning without depending on private chat history.
 

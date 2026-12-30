@@ -1,0 +1,44 @@
+{
+  "record": "LKL-KC-SITE-OWNER-2026-12-30",
+  "research_owner": "Kanutsanan Pongpanna",
+  "input_revision": "d80808e5b3421f492c5faf31dd09289126d30cde",
+  "designation_date": "2026-12-30",
+  "evidence_class": "owner_designated_site_and_public_map_label",
+  "owner_site_name": "สวนสาระธรรมวาสนาบารมี",
+  "owner_designation": "วิกัปไว้เป็นสถานที่ก่อสร้างเกศแก้วจุฬามณีบนโลกแห่งแรกตามแนวคิดเจ้าของโครงการ",
+  "map_url": "https://maps.app.goo.gl/uof8z2L8Yu5VcW9c8",
+  "map_label": "เทวสถานพระศรีอริยเมตไตรย",
+  "administrative_location": "ต.บ้านดู่ อ.นาโพธิ์ จ.บุรีรัมย์ 31230",
+  "map_evidence_scope": "Public map label and locality, not parcel/title or construction authority.",
+  "technical_repository": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research",
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "changed": false
+  },
+  "research_lanes": {
+    "primary": [
+      1,
+      3,
+      7,
+      8,
+      12
+    ],
+    "technical_handoff": [
+      9,
+      11
+    ],
+    "all_lanes_preserved": true
+  },
+  "unverified": {
+    "historical_universal_first": null,
+    "land_title": null,
+    "parcel_boundaries": null,
+    "site_ownership": null,
+    "owner_consent_for_land_work": null,
+    "construction_permission": null,
+    "site_feasibility": null,
+    "peace_efficacy": null,
+    "supernatural_efficacy": null
+  }
+}

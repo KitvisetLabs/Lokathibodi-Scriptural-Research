@@ -5,6 +5,9 @@
 **Last updated:** 2026-12-28  
 **Canonical technical repository:** [KitvisetLabs/Ketskaew-Chulamani-Research](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research)
 
+## Owner-designated Chulamani terrestrial site (2026-12-30)
+[สวนสาระธรรมวาสนาบารมี — site designation and evidence boundaries](SITE_DESIGNATION_2026-12-30.md) is owner-designated/วิกัปไว้ as the intended first terrestrial Chulamani construction location in the project premise. Public map describes เทวสถานพระศรีอริยเมตไตรย, ต.บ้านดู่ อ.นาโพธิ์ จ.บุรีรัมย์. Technical feasibility and approvals remain independent in the dedicated KC repository; no universal historical-first or spiritual efficacy proof. Canon 5/94 unchanged.
+
 ## 1. Purpose and relationship to the Scripture
 
 This document preserves the connection between the Ketskaew Chulamani described in *Lokathibodi Scripture* and the separate real-world research programme for translating selected architectural meanings into a safe, buildable facility.

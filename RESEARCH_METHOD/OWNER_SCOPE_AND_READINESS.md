@@ -4,6 +4,9 @@
 **Input revision:** `7dadc9d50a4710bb5e827b75ff824bbecc5fa778`.  
 **Canon:** five books, 94 chapter slots (16 + 18 + 18 + 20 + 22), unchanged. Research baseline: 12 parallel lanes / 36 subfields, distinct from literary canon.
 
+## Owner-designated Chulamani terrestrial site (2026-12-30)
+[สวนสาระธรรมวาสนาบารมี — site designation and evidence boundaries](../KETSKAEW_CHULAMANI/SITE_DESIGNATION_2026-12-30.md) is owner-designated/วิกัปไว้ as the intended first terrestrial Chulamani construction location in the project premise. Public map describes เทวสถานพระศรีอริยเมตไตรย, ต.บ้านดู่ อ.นาโพธิ์ จ.บุรีรัมย์. Technical feasibility and approvals remain independent in the dedicated KC repository; no universal historical-first or spiritual efficacy proof. Canon 5/94 unchanged.
+
 ## 1. Understand the literary, philosophical and ethical purpose
 
 The *คัมภีร์โลกาธิบดี* is a creator-defined literary/philosophical work with a supporting research infrastructure, not a generic systems-engineering or economic prediction manual. The research corpus develops source-traceable knowledge across disciplines to serve the work's narrative, human self-discovery, wisdom, ethics and civilization themes. It must not replace the narrative or imply that the end is victory by wealth, knowledge, technology or power. The final movement is relinquishment, including attachment to identity/knowledge.
