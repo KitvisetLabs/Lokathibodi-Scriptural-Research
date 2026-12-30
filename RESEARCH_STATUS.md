@@ -486,3 +486,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R202 T10 kamma CST](RESEARCH_METHOD/LKL_WP05_R202_DASSANENAPAHATABBAHETUKATTIKA_KAMMA.md): 7 kamma heads, dual temporal labeling2; dissociation9 and positive24; textual only.
 
 - [R203 T10 closure CST](RESEARCH_METHOD/LKL_WP05_R203_DASSANENAPAHATABBAHETUKATTIKA_CLOSURE_CST.md): repeated3 labels both editions, explicit omitted-text notes, vectors24/24/19/23 and exact closure.
+
+- [R204 actual T11 opening](RESEARCH_METHOD/LKL_WP05_R204_ACAYAGAMITTIKA_OPENING.md): Ācayagāmittika vectors23/20/15/21 and CST4 matches, textual only.

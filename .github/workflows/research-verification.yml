@@ -505,3 +505,6 @@ jobs:
 
       - name: Verify R203 T10 closure CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R203_DASSANENAPAHATABBAHETUKATTIKA_CLOSURE_CST.py
+
+      - name: Verify R204 T11 opening CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R204_ACAYAGAMITTIKA_OPENING.py
