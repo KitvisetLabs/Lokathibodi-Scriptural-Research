@@ -433,3 +433,6 @@ jobs:
 
       - name: Verify R179 Pītittika T8 opening
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R179_PITITTIKA_T8_OPENING.py
+
+      - name: Verify R180 Pītittika root object predominance
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R180_PITITTIKA_PANHA_ROOT_OBJECT_PREDOMINANCE.py

@@ -1,0 +1,9 @@
+# R180 — Pītittika Pañhāvāra root, object and predominance
+
+Research owner: Kanutsanan Pongpanna. Canon 5 books/94 chapters and owner site unchanged. Continue [R179](LKL_WP05_R179_PITITTIKA_T8_OPENING.md).
+
+Primary [Bilara Pāli MS T8](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.8_root-pli-ms.json), blob `a335a969897b9f3a9fb4021697326207872c2141`, Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors; Pinned LICENSE supports CC0 translations; other rights separate; short terms and original analysis.. No emendation/independent manuscript claim.
+
+T8:39–44 root six displayed rows, ten visibly named outcomes; 42 contains three abbreviated S outcomes; 44 contains three PS outcomes. T8:45–53 object nine rows, sixteen named outcomes; 49 repeats subject before second outcome, parse as separate explicit outcome not subject token; 53 explicitly abbreviated. Predominance54–69 sixteen displayed leading rows in exactly same outcome order as object grouped names. However ten rows declare both subtype prefixes, only four have both bold tags; six of ten print sole co-arising bold tag with abbreviated object body. Remaining six object-only bold tags, five lower-case (60,63,64,65,68) and one capitalized (56), preserved exact source. Distinguish visible grouped names, full case bodies, prefixes and formatting; equal order not equal meaning. P/S/U textual indices, not psychological metrics. T8:70 Anantara next.
+
+Literary method: characters can mistake a declared condition for independently witnessed fact; correct with context, not spiritual ranking. Ghost-camera research remains independent calibration, no doctrine or inference of entities/communication. Twelve lanes retained. Verify `python3 RESEARCH_METHOD/verify_LKL_WP05_R180_PITITTIKA_PANHA_ROOT_OBJECT_PREDOMINANCE.py`.
