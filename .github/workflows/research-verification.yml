@@ -442,3 +442,6 @@ jobs:
 
       - name: Verify R182 Pītittika repetition kamma
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R182_PITITTIKA_PANHA_REPETITION_KAMMA_SUMMARY.py
+
+      - name: Verify R183 inverse closure
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R183_PITITTIKA_PANHA_INVERSE_CLOSURE.py
