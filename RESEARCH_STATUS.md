@@ -370,3 +370,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R147 CST presence label collation](RESEARCH_METHOD/LKL_WP05_R147_CST_PRESENCE_LABEL_COLLATION.md): four normalized alternate-edition clauses match, formatting differs.
 
 - [R148 Upadinnattika closure](RESEARCH_METHOD/LKL_WP05_R148_UPADINNATTIKA_CLOSURE.md): 24/19 changed counts, 23 inverse numeric matches with retained spelling.
+
+- [R149 Saṅkiliṭṭhattika opening and count scopes](RESEARCH_METHOD/LKL_WP05_R149_SANKILITTHATTIKA_OPENING.md): 9/2/7 opening root signatures, 18/16/11/4 explicit count labels; never expand omissions as zero.

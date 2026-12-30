@@ -340,3 +340,4 @@ jobs:
 
       - name: Verify R148 mixture count and triad closure
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R148_UPADINNATTIKA_CLOSURE.py
+          python RESEARCH_METHOD/verify_LKL_WP05_R149_SANKILITTHATTIKA_OPENING.py
