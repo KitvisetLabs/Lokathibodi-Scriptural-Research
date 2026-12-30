@@ -458,3 +458,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R188 CST negative-object comparison](RESEARCH_METHOD/LKL_WP05_R188_T9_NEGATIVE_OBJECT_CST_COMPARISON.md): actual electronic DN>N/DN>D contrast and adjacent BN>N controls, no emendation.
 
 - [R189 T9 negative closure](RESEARCH_METHOD/LKL_WP05_R189_DASSANENAPAHATABBATTIKA_PACCAYA_NEGATIVE_CLOSURE.md): six of20 negative changes, twenty of21 reverse changes, Paccayavāra closure.
+
+- [R190 T9 Saṁsaṭṭha closure](RESEARCH_METHOD/LKL_WP05_R190_DASSANENAPAHATABBATTIKA_SAMSATTHA_CLOSURE.md): four frame counts23/10/7/21, reverse exact Paṭicca vector, no formal complement.

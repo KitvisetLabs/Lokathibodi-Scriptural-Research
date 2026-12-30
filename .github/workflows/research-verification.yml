@@ -463,3 +463,6 @@ jobs:
 
       - name: Verify R189 T9 negative closure
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R189_DASSANENAPAHATABBATTIKA_PACCAYA_NEGATIVE_CLOSURE.py
+
+      - name: Verify R190 T9 Saṁsaṭṭha closure
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R190_DASSANENAPAHATABBATTIKA_SAMSATTHA_CLOSURE.py
