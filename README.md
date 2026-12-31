@@ -597,3 +597,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R263 T18 support and temporal](RESEARCH_METHOD/LKL_WP05_R263_T18_UPPANNATTIKA_SUPPORT_TEMPORAL_CST.md):10 normalized readings, markup distinctions, next20. Original A.
 
 - [R264 T18 Pañhā summaries](RESEARCH_METHOD/LKL_WP05_R264_T18_UPPANNATTIKA_PANHA_CLOSURE_CST.md):13 exact normalized, vector comparison; next33. Original A.
+
+- [R265 T18 closure/T19 opening](RESEARCH_METHOD/LKL_WP05_R265_T18_CLOSURE_T19_ATITATTIKA_OPENING_CST.md):2 closure and8 opening frames, exact normalized including merged pair. Original A.
