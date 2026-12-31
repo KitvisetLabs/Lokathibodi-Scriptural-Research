@@ -628,3 +628,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R271 T20 mixed and Pañhā root](RESEARCH_METHOD/LKL_WP05_R271_T20_ATITARAMMANATTIKA_MIXED_PANHA_ROOT_CST.md):9 exact normalized, mixed7 labels20; next32. Original A.
 
 - [R272 T20 Pañhā object](RESEARCH_METHOD/LKL_WP05_R272_T20_ATITARAMMANATTIKA_PANHA_OBJECT_CST.md):9 exact normalized, nine unique object frames, next41. Original A.
+
+- [R273 T20 predominance and succession](RESEARCH_METHOD/LKL_WP05_R273_T20_ATITARAMMANATTIKA_PANHA_ADHIPATI_ANANTARA_CST.md):14 exact normalized, markup7; next55. Original A.

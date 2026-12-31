@@ -669,3 +669,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R271_T20_ATITARAMMANATTIKA_MIXED_PANHA_ROOT_CST.py
       - name: Verify R272 T20 object
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R272_T20_ATITARAMMANATTIKA_PANHA_OBJECT_CST.py
+      - name: Verify R273 T20 predominance succession
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R273_T20_ATITARAMMANATTIKA_PANHA_ADHIPATI_ANANTARA_CST.py
