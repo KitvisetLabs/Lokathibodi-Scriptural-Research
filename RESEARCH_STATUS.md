@@ -564,3 +564,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R239: [T14 อนันตระ–อุปนิสสยะ 20 exact, 7 triple/2 double](RESEARCH_METHOD/LKL_WP05_R239_T14_PARITTARAMMANATTIKA_PANHA_SUPPORT_CST.md)
 
 - R240: [T14 อาเสวนะ กรรม สรุป 24 exact, 21/19 labels](RESEARCH_METHOD/LKL_WP05_R240_T14_PARITTARAMMANATTIKA_PANHA_KAMMA_SUMMARY_CST.md)
+
+- R241: [T14 ปิดติกะ 6 exact, mixed visible12/16](RESEARCH_METHOD/LKL_WP05_R241_T14_PARITTARAMMANATTIKA_MIXED_CLOSURE_CST.md)
