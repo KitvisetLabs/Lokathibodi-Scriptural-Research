@@ -1,0 +1,1002 @@
+{
+  "task_id": "LKL-WP05-R276",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "e194c881c1619f13a54ae3aec2c398f21e3184bd",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.20_root-pli-ms.json",
+    "bilara_blob": "f4b76ea0e1dfdf2968d9610d4b1f35a72530db8e",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed",
+    "t11": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "t11_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3",
+    "t12": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.12_root-pli-ms.json",
+    "t12_blob": "85f46a552ca095a7cd6e8e1ced87b4f67611b848",
+    "t13": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.13_root-pli-ms.json",
+    "t13_blob": "2fded00ce007ce1956e52b4565bef492ca85f4f0",
+    "t14": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.14_root-pli-ms.json",
+    "t14_blob": "371f5143c9e61b829717d9a715588349e9fe4fa7",
+    "t6": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json",
+    "t6_blob": "03dc14ca2bab3c08465eeeb2ba8dde7849da6fc7",
+    "t15": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.15_root-pli-ms.json",
+    "t15_blob": "d243dd416a1d86771b6474c1d5b13ae6db7968fd",
+    "t16": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.16_root-pli-ms.json",
+    "t16_blob": "ba55913b2a0ddf3078a80fb4c4d3942de4b07098",
+    "t17": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.17_root-pli-ms.json",
+    "t17_blob": "5501c84dcccf8f491dd8647a15b95aa2c490e41e",
+    "t18": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.18_root-pli-ms.json",
+    "t18_blob": "d6bcf773b8d1298cbed668aecd988f48ec0ba5d3",
+    "t19": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.19_root-pli-ms.json",
+    "t19_blob": "949b4d2f57b702926ccf42be3ec2dd34870d6c8f"
+  },
+  "pairs": [
+    [
+      "81.1",
+      3696
+    ],
+    [
+      "82.1",
+      3697
+    ],
+    [
+      "83.1",
+      3698
+    ],
+    [
+      "84.1",
+      3699
+    ],
+    [
+      "85.1",
+      3700
+    ],
+    [
+      "86.1",
+      3701
+    ],
+    [
+      "87.1",
+      3702
+    ],
+    [
+      "88.1",
+      3703
+    ],
+    [
+      "89.1",
+      3704
+    ],
+    [
+      "91.1",
+      3708
+    ],
+    [
+      "93.1",
+      3712
+    ],
+    [
+      "94.1",
+      3715
+    ],
+    [
+      "95.1",
+      3716
+    ],
+    [
+      "95.2",
+      3717
+    ],
+    [
+      "96.1",
+      3718
+    ]
+  ],
+  "normalized_matches": 15,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "title": "1.20. Atītārammaṇattika",
+  "cst_chapter": "19. Atītārammaṇattikaṃ",
+  "prior_variants": [
+    [
+      "169.1",
+      2682,
+      "vippassati",
+      "vipassati"
+    ],
+    [
+      "158.1",
+      2663,
+      "gaṇatabbaṃ",
+      "gaṇetabbaṃ"
+    ],
+    [
+      "160.1",
+      2666,
+      "avigate eka ",
+      "avigate ekaṃ "
+    ]
+  ],
+  "t14_variant": [
+    "4.1",
+    2836,
+    "saṃkhittaṃ",
+    "saṅkhittaṃ"
+  ],
+  "t15_variant": [
+    "8.1",
+    2982,
+    "saṃkiliṭṭhattika",
+    "saṅkiliṭṭhattika"
+  ],
+  "prior_markup": [
+    "265.1",
+    2791,
+    "Sahajāto",
+    "sahajātaṃ, purejātaṃ"
+  ],
+  "markup": [
+    "143.1",
+    3205,
+    "Sahajāto",
+    "sahajātaṃ, purejātaṃ"
+  ],
+  "original_scope": "A",
+  "t16_variants": [
+    [
+      "10.1",
+      2999,
+      "Saṃkhittaṃ",
+      "Saṅkhittaṃ"
+    ],
+    [
+      "14.1",
+      3009,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "18.1",
+      3015,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "37.1",
+      3047,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "54.1",
+      3078,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "71.1",
+      3110,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "79.1",
+      3122,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ]
+  ],
+  "groups": [
+    3,
+    3,
+    5,
+    3,
+    3
+  ],
+  "summary_labels": 22,
+  "summary_value": 17,
+  "negative_adhipati_frames": 17,
+  "negative_asevana_frames": 9,
+  "negative_counts": [
+    1,
+    17,
+    17,
+    17,
+    9,
+    17,
+    17,
+    1,
+    17
+  ],
+  "mixed_counts": [
+    17,
+    17,
+    17,
+    9,
+    17,
+    17,
+    17
+  ],
+  "object_knowledge_rows": [
+    71,
+    75,
+    77
+  ],
+  "object_garu_rows": [
+    72,
+    73,
+    74,
+    76,
+    78,
+    79
+  ],
+  "adhipati_markup": {
+    "Sahajātādhipati": [
+      80,
+      81,
+      82,
+      83,
+      87,
+      90,
+      92,
+      93,
+      94,
+      95,
+      97,
+      100
+    ],
+    "Ārammaṇādhipati": [
+      84,
+      86,
+      96,
+      99
+    ],
+    "Ārammaṇādhipati/Sahajātādhipati": [
+      85,
+      88,
+      89,
+      91,
+      98
+    ]
+  },
+  "support_markup": [
+    [
+      "111.1",
+      3384,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "112.1",
+      3385,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "113.1",
+      3386,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "114.1",
+      3387,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "Pakatūpanissayo"
+      ]
+    ],
+    [
+      "115.1",
+      3388,
+      [
+        "Ārammaṇūpanissayo"
+      ],
+      [
+        "Ārammaṇūpanissayo"
+      ]
+    ],
+    [
+      "116.1",
+      3389,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "117.1",
+      3390,
+      [
+        "Ārammaṇūpanissayo"
+      ],
+      [
+        "Ārammaṇūpanissayo"
+      ]
+    ],
+    [
+      "118.1",
+      3391,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "Pakatūpanissayo"
+      ]
+    ],
+    [
+      "119.1",
+      3392,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "120.1",
+      3393,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo",
+        "anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "121.1",
+      3394,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "Pakatūpanissayo"
+      ]
+    ],
+    [
+      "122.1",
+      3395,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ]
+  ],
+  "support_end_markup": [
+    [
+      "123.1",
+      3396,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "Pakatūpanissayo"
+      ]
+    ],
+    [
+      "124.1",
+      3397,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "125.1",
+      3398,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "126.1",
+      3399,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "127.1",
+      3400,
+      [
+        "Ārammaṇūpanissayo"
+      ],
+      [
+        "Ārammaṇūpanissayo"
+      ]
+    ],
+    [
+      "128.1",
+      3401,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "Pakatūpanissayo"
+      ]
+    ],
+    [
+      "129.1",
+      3402,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "130.1",
+      3403,
+      [
+        "Ārammaṇūpanissayo"
+      ],
+      [
+        "Ārammaṇūpanissayo"
+      ]
+    ],
+    [
+      "131.1",
+      3404,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "Pakatūpanissayo"
+      ]
+    ]
+  ],
+  "positive_vector": {
+    "Hetuyā": 17,
+    "ārammaṇe": 9,
+    "adhipatiyā": 21,
+    "anantare": 9,
+    "samanantare": 9,
+    "sahajāte": 17,
+    "aññamaññe": 17,
+    "nissaye": 17,
+    "upanissaye": 21,
+    "āsevane": 9,
+    "kamme": 17,
+    "āhāre": 17,
+    "indriye": 17,
+    "jhāne": 17,
+    "magge": 17,
+    "sampayutte": 17,
+    "atthiyā": 17,
+    "natthiyā": 9,
+    "vigate": 9,
+    "avigate": 17
+  },
+  "negative_label_counts": {
+    "Nahetuyā": 21,
+    "naārammaṇe": 17,
+    "naadhipatiyā": 21,
+    "naanantare": 21,
+    "nasamanantare": 21,
+    "nasahajāte": 21,
+    "naaññamaññe": 21,
+    "nanissaye": 21,
+    "naupanissaye": 21,
+    "napurejāte": 21,
+    "napacchājāte": 21,
+    "naāsevane": 21,
+    "nakamme": 21,
+    "navipāke": 21,
+    "naāhāre": 21,
+    "naindriye": 21,
+    "najhāne": 21,
+    "namagge": 21,
+    "nasampayutte": 21,
+    "navippayutte": 21,
+    "noatthiyā": 21,
+    "nonatthiyā": 21,
+    "novigate": 21,
+    "noavigate": 21
+  },
+  "mixed_vectors": {
+    "161": {
+      "naārammaṇe": 17,
+      "naadhipatiyā": 17,
+      "naanantare": 17,
+      "nasamanantare": 17,
+      "naupanissaye": 17,
+      "napurejāte": 17,
+      "napacchājāte": 17,
+      "naāsevane": 17,
+      "nakamme": 17,
+      "navipāke": 17,
+      "naāhāre": 17,
+      "naindriye": 17,
+      "najhāne": 17,
+      "namagge": 17,
+      "navippayutte": 17,
+      "nonatthiyā": 17,
+      "novigate": 17
+    },
+    "163": {
+      "ārammaṇe": 9,
+      "adhipatiyā": 21,
+      "anantare": 9,
+      "samanantare": 9,
+      "sahajāte": 17,
+      "aññamaññe": 17,
+      "nissaye": 17,
+      "upanissaye": 21,
+      "āsevane": 9,
+      "kamme": 17,
+      "āhāre": 17,
+      "indriye": 17,
+      "jhāne": 17,
+      "magge": 17,
+      "sampayutte": 17,
+      "atthiyā": 17,
+      "natthiyā": 9,
+      "vigate": 9,
+      "avigate": 17
+    }
+  },
+  "current_markup": [
+    [
+      "11.1",
+      3473,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "12.1",
+      3474,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "13.1",
+      3475,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "14.1",
+      3477,
+      [
+        "Ārammaṇapurejātaṁ",
+        "Vatthupurejātaṁ"
+      ],
+      [
+        "Ārammaṇapurejātaṃ",
+        "Vatthupurejātaṃ"
+      ]
+    ],
+    [
+      "18.1",
+      3485,
+      [
+        "Kabaḷīkāro āhāro"
+      ],
+      []
+    ]
+  ],
+  "new_vectors": {
+    "23": {
+      "Hetuyā": 1,
+      "ārammaṇe": 3,
+      "adhipatiyā": 3,
+      "sahajāte": 1,
+      "aññamaññe": 1,
+      "nissaye": 1,
+      "upanissaye": 3,
+      "purejāte": 1,
+      "pacchājāte": 1,
+      "kamme": 1,
+      "vipāke": 1,
+      "āhāre": 1,
+      "indriye": 1,
+      "jhāne": 1,
+      "magge": 1,
+      "sampayutte": 1,
+      "vippayutte": 1,
+      "atthiyā": 1,
+      "avigate": 1
+    },
+    "32": {
+      "ārammaṇe": 3,
+      "adhipatiyā": 3,
+      "sahajāte": 1,
+      "aññamaññe": 1,
+      "nissaye": 1,
+      "upanissaye": 3,
+      "purejāte": 1,
+      "pacchājāte": 1,
+      "kamme": 1,
+      "vipāke": 1,
+      "āhāre": 1,
+      "indriye": 1,
+      "jhāne": 1,
+      "magge": 1,
+      "sampayutte": 1,
+      "vippayutte": 1,
+      "atthiyā": 1,
+      "avigate": 1
+    }
+  },
+  "current_variant": [
+    "10.1",
+    3531,
+    "saṃkhittaṃ",
+    "saṅkhittaṃ"
+  ],
+  "t19_positive_visible": {
+    "Hetuyā": 1,
+    "ārammaṇe": 3,
+    "adhipatiyā": 3,
+    "anantare": 1,
+    "samanantare": 1,
+    "sahajāte": 1,
+    "aññamaññe": 1,
+    "nissaye": 1,
+    "upanissaye": 3,
+    "purejāte": 1,
+    "pacchājāte": 1,
+    "āsevane": 1,
+    "kamme": 2,
+    "vipāke": 1,
+    "āhāre": 1,
+    "avigate": 1
+  },
+  "t19_variant2": [
+    "19.1",
+    3546,
+    "paccuppano eko",
+    "paccuppanno eko"
+  ],
+  "current_adhipati": [
+    [
+      "41.1",
+      3645,
+      [
+        "Ārammaṇādhipati",
+        "Sahajātādhipati"
+      ],
+      [
+        "Ārammaṇādhipati",
+        "Sahajātādhipati"
+      ]
+    ],
+    [
+      "42.1",
+      3646,
+      [
+        "Ārammaṇādhipati"
+      ],
+      [
+        "Ārammaṇādhipati"
+      ]
+    ],
+    [
+      "43.1",
+      3647,
+      [
+        "Ārammaṇādhipati",
+        "Sahajātādhipati"
+      ],
+      [
+        "Ārammaṇādhipati",
+        "Sahajātādhipati"
+      ]
+    ],
+    [
+      "44.1",
+      3648,
+      [
+        "Ārammaṇādhipati"
+      ],
+      [
+        "Ārammaṇādhipati"
+      ]
+    ],
+    [
+      "45.1",
+      3649,
+      [
+        "Sahajātādhipati"
+      ],
+      [
+        "Sahajātādhipati"
+      ]
+    ],
+    [
+      "46.1",
+      3650,
+      [
+        "Ārammaṇādhipati"
+      ],
+      [
+        "Ārammaṇādhipati"
+      ]
+    ],
+    [
+      "47.1",
+      3651,
+      [
+        "Ārammaṇādhipati"
+      ],
+      [
+        "Ārammaṇādhipati"
+      ]
+    ]
+  ],
+  "support_markup_current": [
+    [
+      "57.1",
+      3665,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "58.1",
+      3666,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "59.1",
+      3667,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "anantarūpanissayo",
+        "pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "60.1",
+      3668,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "61.1",
+      3669,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "62.1",
+      3670,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "Pakatūpanissayo"
+      ]
+    ],
+    [
+      "63.1",
+      3671,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "64.1",
+      3672,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ],
+    [
+      "65.1",
+      3673,
+      [
+        "Pakatūpanissayo"
+      ],
+      [
+        "ārammaṇūpanissayo, pakatūpanissayo…pe…"
+      ]
+    ]
+  ],
+  "kamma_markup": [
+    [
+      "69.1",
+      3679,
+      [
+        "Sahajātā",
+        "Nānākkhaṇikā"
+      ],
+      [
+        "Sahajātā",
+        "Nānākkhaṇikā"
+      ]
+    ],
+    [
+      "70.1",
+      3680,
+      [
+        "Nānākkhaṇikā"
+      ],
+      [
+        "Nānākkhaṇikā"
+      ]
+    ],
+    [
+      "71.1",
+      3681,
+      [
+        "Nānākkhaṇikā"
+      ],
+      [
+        "Nānākkhaṇikā"
+      ]
+    ],
+    [
+      "72.1",
+      3682,
+      [
+        "Sahajātā",
+        "Nānākkhaṇikā"
+      ],
+      [
+        "Sahajātā",
+        "Nānākkhaṇikā"
+      ]
+    ],
+    [
+      "73.1",
+      3683,
+      [
+        "Nānākkhaṇikā"
+      ],
+      [
+        "Nānākkhaṇikā"
+      ]
+    ],
+    [
+      "74.1",
+      3684,
+      [
+        "Nānākkhaṇikā"
+      ],
+      [
+        "Nānākkhaṇikā"
+      ]
+    ],
+    [
+      "75.1",
+      3685,
+      [
+        "Sahajātā",
+        "Nānākkhaṇikā"
+      ],
+      [
+        "Sahajātā",
+        "nānākkhaṇikā"
+      ]
+    ],
+    [
+      "76.1",
+      3686,
+      [
+        "Nānākkhaṇikā"
+      ],
+      [
+        "Nānākkhaṇikā"
+      ]
+    ],
+    [
+      "77.1",
+      3687,
+      [
+        "Nānākkhaṇikā"
+      ],
+      [
+        "Nānākkhaṇikā"
+      ]
+    ]
+  ],
+  "t20_positive_vector": {
+    "Hetuyā": 3,
+    "ārammaṇe": 9,
+    "adhipatiyā": 7,
+    "anantare": 7,
+    "samanantare": 7,
+    "sahajāte": 3,
+    "aññamaññe": 3,
+    "nissaye": 3,
+    "upanissaye": 9,
+    "āsevane": 3,
+    "kamme": 9,
+    "vipāke": 3,
+    "āhāre": 3,
+    "indriye": 3,
+    "jhāne": 3,
+    "magge": 3,
+    "sampayutte": 3,
+    "atthiyā": 3,
+    "natthiyā": 7,
+    "vigate": 7,
+    "avigate": 3
+  },
+  "current_close_variants": [
+    [
+      "90.1",
+      3707,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "92.1",
+      3711,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ]
+  ]
+}
