@@ -655,3 +655,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R264_T18_UPPANNATTIKA_PANHA_CLOSURE_CST.py
       - name: Verify R265 T19 opening
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R265_T18_CLOSURE_T19_ATITATTIKA_OPENING_CST.py
+      - name: Verify R266 T19 support temporal
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R266_T19_ATITATTIKA_SUPPORT_TEMPORAL_CST.py

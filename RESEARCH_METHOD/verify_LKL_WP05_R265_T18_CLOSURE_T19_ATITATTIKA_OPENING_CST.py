@@ -158,5 +158,5 @@ assert norm(t18["patthana1.18:33.1"])==norm(paras[3510])
 assert norm(t18["patthana1.18:34.1"])==norm(paras[3511])
 assert norm(x["patthana1.19:5.1"]+x["patthana1.19:6.1"])==norm(paras[3523].replace("(1)","",1))
 assert "pubbenivāsānussatiñāṇassa" in x["patthana1.19:2.1"] and "anāgataṁsañāṇassa" in x["patthana1.19:3.1"]
-assert "dibba" in x["patthana1.19:4.1"]
+assert "dibbena cakkhunā" in x["patthana1.19:4.1"] and "dibbāya sotadhātuyā" in x["patthana1.19:4.1"]
 print("R265: T18 closure2, T19 six separate plus merged two frames; electronic text only.")
