@@ -495,3 +495,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R213 actual T12 Sekkhattika opening](RESEARCH_METHOD/LKL_WP05_R213_T12_SEKKHATTIKA_OPENING_CST.md): 17/17 normalized matches, 2/23 count changes, textual only.
 
 - [R214 T12 negative/mixed Paṭicca closure](RESEARCH_METHOD/LKL_WP05_R214_T12_SEKKHATTIKA_NEGATIVE_CLOSURE_CST.md): 28 matches, vector count changes5/4/19, textual only.
+
+- [R215 T12 positive Paccayavāra](RESEARCH_METHOD/LKL_WP05_R215_T12_SEKKHATTIKA_PACCAYA_POSITIVE_CST.md): 24 matches, root11/17, vector scope changes, textual only.
