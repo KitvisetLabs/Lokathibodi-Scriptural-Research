@@ -481,3 +481,5 @@
 - [R208 T11 Pañhā predominance](RESEARCH_METHOD/LKL_WP05_R208_T11_PANHA_PREDOMINANCE_CST.md): ten full normalized matches, marked label groups3/3/4, textual only.
 
 - [R209 T11 succession and decisive support](RESEARCH_METHOD/LKL_WP05_R209_T11_PANHA_SUCCESSION_SUPPORT_CST.md): 13/16 normalized full matches, three literal variants retained, textual only.
+
+- [R210 T11 temporal and kamma scope](RESEARCH_METHOD/LKL_WP05_R210_T11_PANHA_TEMPORAL_KAMMA_CST.md): 18 full matches, temporal labels and rebirth qualifiers retained, textual only.

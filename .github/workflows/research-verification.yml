@@ -526,3 +526,6 @@ jobs:
 
       - name: Verify R209 T11 succession support CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R209_T11_PANHA_SUCCESSION_SUPPORT_CST.py
+
+      - name: Verify R210 T11 temporal kamma CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R210_T11_PANHA_TEMPORAL_KAMMA_CST.py

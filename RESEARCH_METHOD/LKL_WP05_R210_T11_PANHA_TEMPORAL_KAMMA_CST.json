@@ -1,0 +1,123 @@
+{
+  "task_id": "LKL-WP05-R210",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "dd4b051cc760a621b74ccb94ab452c992ae31491",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "bilara_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed"
+  },
+  "pairs": [
+    [
+      176,
+      2057
+    ],
+    [
+      177,
+      2058
+    ],
+    [
+      178,
+      2059
+    ],
+    [
+      179,
+      2061
+    ],
+    [
+      180,
+      2062
+    ],
+    [
+      181,
+      2063
+    ],
+    [
+      182,
+      2065
+    ],
+    [
+      183,
+      2066
+    ],
+    [
+      184,
+      2067
+    ],
+    [
+      185,
+      2069
+    ],
+    [
+      186,
+      2070
+    ],
+    [
+      187,
+      2071
+    ],
+    [
+      188,
+      2072
+    ],
+    [
+      189,
+      2073
+    ],
+    [
+      190,
+      2074
+    ],
+    [
+      191,
+      2075
+    ],
+    [
+      192,
+      2077
+    ],
+    [
+      193,
+      2079
+    ]
+  ],
+  "normalized_matches": 18,
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "visible": {
+    "prenascence": 3,
+    "postnascence": 3,
+    "repetition": 3,
+    "kamma": 7,
+    "resultant": 1,
+    "abbreviated_bridge": 1
+  },
+  "body_scopes": {
+    "dual_prenascence": [
+      176,
+      177
+    ],
+    "post_body": [
+      179,
+      180,
+      181
+    ],
+    "dual_kamma": [
+      186,
+      189
+    ],
+    "rebirth": [
+      191,
+      192
+    ]
+  }
+}
