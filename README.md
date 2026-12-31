@@ -603,3 +603,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R266 T19 support/temporal](RESEARCH_METHOD/LKL_WP05_R266_T19_ATITATTIKA_SUPPORT_TEMPORAL_CST.md):9 normalized exact + one variant; R265 precise inflected lexical guard correction after CI53005007965; next19. Original A.
 
 - [R267 T19 positive summary](RESEARCH_METHOD/LKL_WP05_R267_T19_ATITATTIKA_PANHA_POSITIVE_SUMMARY_CST.md):9 normalized exact +1 explicit spelling variant, extraction3/2/7; next29. Original A.
+
+- [R268 T19 mixed closure](RESEARCH_METHOD/LKL_WP05_R268_T19_ATITATTIKA_MIXED_CLOSURE_CST.md):8 exact normalized, T19 closed; next T20. Original A.
