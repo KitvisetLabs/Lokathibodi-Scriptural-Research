@@ -545,3 +545,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R237: [T14 ปัจจนียะ ปิดปฏิจจวาระ 14 exact, summary 10/7/21](RESEARCH_METHOD/LKL_WP05_R237_T14_PARITTARAMMANATTIKA_NEGATIVE_CLOSURE_CST.md)
 
 - R238: [T14 ปัญหาวาระ 17 exact, อธิปติ 3 dual/4 object-only](RESEARCH_METHOD/LKL_WP05_R238_T14_PARITTARAMMANATTIKA_PANHA_OPENING_CST.md)
+
+- R239: [T14 อนันตระ–อุปนิสสยะ 20 exact, 7 triple/2 double](RESEARCH_METHOD/LKL_WP05_R239_T14_PARITTARAMMANATTIKA_PANHA_SUPPORT_CST.md)
