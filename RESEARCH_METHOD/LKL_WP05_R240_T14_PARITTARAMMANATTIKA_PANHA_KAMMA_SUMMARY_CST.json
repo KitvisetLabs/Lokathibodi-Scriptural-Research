@@ -1,0 +1,334 @@
+{
+  "task_id": "LKL-WP05-R240",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "c702fc22a4a18bc99c53ab8f14f0445ebc531eec",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.14_root-pli-ms.json",
+    "bilara_blob": "371f5143c9e61b829717d9a715588349e9fe4fa7",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed",
+    "t11": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "t11_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3",
+    "t12": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.12_root-pli-ms.json",
+    "t12_blob": "85f46a552ca095a7cd6e8e1ced87b4f67611b848",
+    "t13": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.13_root-pli-ms.json",
+    "t13_blob": "2fded00ce007ce1956e52b4565bef492ca85f4f0"
+  },
+  "pairs": [
+    [
+      "69.1",
+      2929
+    ],
+    [
+      "70.1",
+      2930
+    ],
+    [
+      "71.1",
+      2931
+    ],
+    [
+      "72.1",
+      2932
+    ],
+    [
+      "73.1",
+      2933
+    ],
+    [
+      "74.1",
+      2935
+    ],
+    [
+      "75.1",
+      2936
+    ],
+    [
+      "76.1",
+      2937
+    ],
+    [
+      "77.1",
+      2938
+    ],
+    [
+      "78.1",
+      2939
+    ],
+    [
+      "79.1",
+      2941
+    ],
+    [
+      "80.1",
+      2944
+    ],
+    [
+      "81.1",
+      2945
+    ],
+    [
+      "82.1",
+      2947
+    ],
+    [
+      "83.1",
+      2948
+    ],
+    [
+      "84.1",
+      2949
+    ],
+    [
+      "85.1",
+      2950
+    ],
+    [
+      "86.1",
+      2951
+    ],
+    [
+      "87.1",
+      2952
+    ],
+    [
+      "88.1",
+      2953
+    ],
+    [
+      "89.1",
+      2954
+    ],
+    [
+      "90.1",
+      2955
+    ],
+    [
+      "91.1",
+      2958
+    ],
+    [
+      "92.1",
+      2959
+    ]
+  ],
+  "normalized_matches": 24,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "title": "1.14. Parittārammaṇattika",
+  "cst_chapter": "13. Parittārammaṇattikaṃ",
+  "prior_variants": [
+    [
+      "169.1",
+      2682,
+      "vippassati",
+      "vipassati"
+    ],
+    [
+      "158.1",
+      2663,
+      "gaṇatabbaṃ",
+      "gaṇetabbaṃ"
+    ],
+    [
+      "160.1",
+      2666,
+      "avigate eka ",
+      "avigate ekaṃ "
+    ]
+  ],
+  "variant": [
+    "4.1",
+    2836,
+    "saṃkhittaṃ",
+    "saṅkhittaṃ"
+  ],
+  "prior_markup": [
+    "265.1",
+    2791,
+    "Sahajāto",
+    "sahajātaṃ, purejātaṃ"
+  ],
+  "vectors": [
+    [
+      [
+        "Hetuyā",
+        3
+      ],
+      [
+        "ārammaṇe",
+        7
+      ],
+      [
+        "adhipatiyā",
+        7
+      ],
+      [
+        "anantare",
+        9
+      ],
+      [
+        "samanantare",
+        9
+      ],
+      [
+        "sahajāte",
+        3
+      ],
+      [
+        "aññamaññe",
+        3
+      ],
+      [
+        "nissaye",
+        3
+      ],
+      [
+        "upanissaye",
+        9
+      ],
+      [
+        "āsevane",
+        5
+      ],
+      [
+        "kamme",
+        5
+      ],
+      [
+        "vipāke",
+        3
+      ],
+      [
+        "āhāre",
+        3
+      ],
+      [
+        "indriye",
+        3
+      ],
+      [
+        "jhāne",
+        3
+      ],
+      [
+        "magge",
+        3
+      ],
+      [
+        "sampayutte",
+        3
+      ],
+      [
+        "atthiyā",
+        3
+      ],
+      [
+        "natthiyā",
+        9
+      ],
+      [
+        "vigate",
+        9
+      ],
+      [
+        "avigate",
+        3
+      ]
+    ],
+    [
+      [
+        "Nahetuyā",
+        9
+      ],
+      [
+        "naārammaṇe",
+        9
+      ],
+      [
+        "naadhipatiyā",
+        9
+      ],
+      [
+        "naanantare",
+        9
+      ],
+      [
+        "nasamanantare",
+        9
+      ],
+      [
+        "nasahajāte",
+        9
+      ],
+      [
+        "naaññamaññe",
+        9
+      ],
+      [
+        "nanissaye",
+        9
+      ],
+      [
+        "naupanissaye",
+        7
+      ],
+      [
+        "napurejāte",
+        9
+      ],
+      [
+        "napacchājāte",
+        9
+      ],
+      [
+        "naāsevane",
+        9
+      ],
+      [
+        "namagge",
+        9
+      ],
+      [
+        "nasampayutte",
+        9
+      ],
+      [
+        "navippayutte",
+        9
+      ],
+      [
+        "noatthiyā",
+        9
+      ],
+      [
+        "nonatthiyā",
+        9
+      ],
+      [
+        "novigate",
+        9
+      ],
+      [
+        "noavigate",
+        9
+      ]
+    ]
+  ],
+  "bold_counts": [
+    2,
+    2,
+    1,
+    2,
+    1
+  ],
+  "original_scope": "A"
+}

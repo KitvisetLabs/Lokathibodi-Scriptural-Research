@@ -547,3 +547,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R238: [T14 ปัญหาวาระ 17 exact, อธิปติ 3 dual/4 object-only](RESEARCH_METHOD/LKL_WP05_R238_T14_PARITTARAMMANATTIKA_PANHA_OPENING_CST.md)
 
 - R239: [T14 อนันตระ–อุปนิสสยะ 20 exact, 7 triple/2 double](RESEARCH_METHOD/LKL_WP05_R239_T14_PARITTARAMMANATTIKA_PANHA_SUPPORT_CST.md)
+
+- R240: [T14 อาเสวนะ กรรม สรุป 24 exact, 21/19 labels](RESEARCH_METHOD/LKL_WP05_R240_T14_PARITTARAMMANATTIKA_PANHA_KAMMA_SUMMARY_CST.md)
