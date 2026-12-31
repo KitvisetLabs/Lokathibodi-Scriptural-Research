@@ -574,3 +574,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R244: [T16 negative closure 11/12 exact, 20/15/5 labels](RESEARCH_METHOD/LKL_WP05_R244_T16_MICCHATTANIYATATTIKA_NEGATIVE_CLOSURE_CST.md)
 
 - R245: [T16 Paccaya positive 13/14 exact, root11/17, sum275/139](RESEARCH_METHOD/LKL_WP05_R245_T16_MICCHATTANIYATATTIKA_PACCAYA_POSITIVE_CST.md)
+
+- R246: [T16 Paccaya negative 17/18 exact, 20/15/3 labels](RESEARCH_METHOD/LKL_WP05_R246_T16_MICCHATTANIYATATTIKA_PACCAYA_NEGATIVE_CST.md)
