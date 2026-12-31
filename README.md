@@ -595,3 +595,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R262 T18 opening](RESEARCH_METHOD/LKL_WP05_R262_T18_UPPANNATTIKA_OPENING_CST.md):9 exact normalized readings, doctrinal scope only. Next10, original A.
 
 - [R263 T18 support and temporal](RESEARCH_METHOD/LKL_WP05_R263_T18_UPPANNATTIKA_SUPPORT_TEMPORAL_CST.md):10 normalized readings, markup distinctions, next20. Original A.
+
+- [R264 T18 Pañhā summaries](RESEARCH_METHOD/LKL_WP05_R264_T18_UPPANNATTIKA_PANHA_CLOSURE_CST.md):13 exact normalized, vector comparison; next33. Original A.
