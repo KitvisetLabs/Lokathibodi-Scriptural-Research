@@ -523,3 +523,6 @@ jobs:
 
       - name: Verify R208 T11 Panha predominance CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R208_T11_PANHA_PREDOMINANCE_CST.py
+
+      - name: Verify R209 T11 succession support CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R209_T11_PANHA_SUCCESSION_SUPPORT_CST.py

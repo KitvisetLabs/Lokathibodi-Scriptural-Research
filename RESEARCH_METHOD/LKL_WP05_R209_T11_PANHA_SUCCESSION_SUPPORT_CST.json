@@ -1,0 +1,98 @@
+{
+  "task_id": "LKL-WP05-R209",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "a50833f807cb92ca3a0d820ec727170c5ead24b2",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "bilara_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed"
+  },
+  "pairs": [
+    [
+      160,
+      2038
+    ],
+    [
+      161,
+      2039
+    ],
+    [
+      162,
+      2040
+    ],
+    [
+      163,
+      2041
+    ],
+    [
+      164,
+      2042
+    ],
+    [
+      165,
+      2043
+    ],
+    [
+      166,
+      2045
+    ],
+    [
+      167,
+      2047
+    ],
+    [
+      168,
+      2048
+    ],
+    [
+      169,
+      2049
+    ],
+    [
+      170,
+      2050
+    ],
+    [
+      171,
+      2051
+    ],
+    [
+      172,
+      2052
+    ],
+    [
+      173,
+      2053
+    ],
+    [
+      174,
+      2054
+    ],
+    [
+      175,
+      2055
+    ]
+  ],
+  "normalized_matches": 13,
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "mismatch_segments": [
+    167,
+    171,
+    174
+  ],
+  "visible": {
+    "succession": 6,
+    "abbreviated_bridge": 1,
+    "decisive_support": 9
+  }
+}

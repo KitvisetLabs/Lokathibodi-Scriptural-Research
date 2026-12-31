@@ -498,3 +498,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R207 T11 Pañhā root/object CST](RESEARCH_METHOD/LKL_WP05_R207_T11_PANHA_ROOT_OBJECT_CST.md): twelve normalized matches; lexical counts 12/2/2, textual only.
 
 - [R208 T11 Pañhā predominance](RESEARCH_METHOD/LKL_WP05_R208_T11_PANHA_PREDOMINANCE_CST.md): ten full normalized matches, marked label groups3/3/4, textual only.
+
+- [R209 T11 succession and decisive support](RESEARCH_METHOD/LKL_WP05_R209_T11_PANHA_SUCCESSION_SUPPORT_CST.md): 13/16 normalized full matches, three literal variants retained, textual only.
