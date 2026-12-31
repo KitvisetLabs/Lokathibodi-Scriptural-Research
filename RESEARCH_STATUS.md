@@ -636,3 +636,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R275 T20 Kamma and positive summary](RESEARCH_METHOD/LKL_WP05_R275_T20_ATITARAMMANATTIKA_PANHA_KAMMA_SUMMARY_CST.md):12 exact normalized, kamma9 markup; next81. Original A.
 
 - [R276 T20 mixed closure](RESEARCH_METHOD/LKL_WP05_R276_T20_ATITARAMMANATTIKA_MIXED_CLOSURE_CST.md):15 exact +2 spelling variants, T20 closed. Original A.
+
+- [R277 T21 opening](RESEARCH_METHOD/LKL_WP05_R277_T21_AJJHATTATTIKA_OPENING_CST.md):9 normalized exact, textual internal/external distinctions. Next10, original A.

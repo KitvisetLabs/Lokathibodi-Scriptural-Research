@@ -677,3 +677,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R275_T20_ATITARAMMANATTIKA_PANHA_KAMMA_SUMMARY_CST.py
       - name: Verify R276 T20 closure
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R276_T20_ATITARAMMANATTIKA_MIXED_CLOSURE_CST.py
+      - name: Verify R277 T21 opening
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R277_T21_AJJHATTATTIKA_OPENING_CST.py
