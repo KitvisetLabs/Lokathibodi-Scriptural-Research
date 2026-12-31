@@ -516,3 +516,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R216 T12 negative Paccayavāra](RESEARCH_METHOD/LKL_WP05_R216_T12_SEKKHATTIKA_PACCAYA_NEGATIVE_CST.md): 21 matches, 5/5 count changes, reverse6 visible with abbreviation, textual only.
 
 - [R217 T12 Saṁsaṭṭha closure](RESEARCH_METHOD/LKL_WP05_R217_T12_SEKKHATTIKA_SAMSATTHA_CLOSURE_CST.md): 14 matches, explicit label counts13/10/7/21, no inferred expansion.
+
+- [R218 เสกขัตติกะ ปัญหาวาร](RESEARCH_METHOD/LKL_WP05_R218_T12_SEKKHATTIKA_PANHA_ROOT_OBJECT_CST.md): เทียบตัวบทตรง10/10; ศัพท์6/1/1 ไม่ใช่ผลวัด.
