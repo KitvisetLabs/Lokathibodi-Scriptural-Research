@@ -593,3 +593,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R261 T17 mixed closure](RESEARCH_METHOD/LKL_WP05_R261_T17_MAGGARAMMANATTIKA_MIXED_CLOSURE_CST.md):5 exact normalized readings, reverse19 values same positive except omitted root; next T18. Original A.
 
 - [R262 T18 opening](RESEARCH_METHOD/LKL_WP05_R262_T18_UPPANNATTIKA_OPENING_CST.md):9 exact normalized readings, doctrinal scope only. Next10, original A.
+
+- [R263 T18 support and temporal](RESEARCH_METHOD/LKL_WP05_R263_T18_UPPANNATTIKA_SUPPORT_TEMPORAL_CST.md):10 normalized readings, markup distinctions, next20. Original A.

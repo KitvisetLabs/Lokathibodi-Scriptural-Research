@@ -649,3 +649,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R261_T17_MAGGARAMMANATTIKA_MIXED_CLOSURE_CST.py
       - name: Verify R262 T18 opening
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R262_T18_UPPANNATTIKA_OPENING_CST.py
+      - name: Verify R263 T18 support temporal
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R263_T18_UPPANNATTIKA_SUPPORT_TEMPORAL_CST.py
