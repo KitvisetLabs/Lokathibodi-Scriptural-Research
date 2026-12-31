@@ -631,3 +631,5 @@
 - [R281 T21 Pañhā object](RESEARCH_METHOD/LKL_WP05_R281_T21_AJJHATTATTIKA_PANHA_OBJECT_CST.md):15 exact; next62. Original A.
 
 - [R282 T21 support](RESEARCH_METHOD/LKL_WP05_R282_T21_AJJHATTATTIKA_UPANISSAYA_CST.md):7 exact, markup contrast; next69. Original A.
+
+- [R283 T21 Purejāta](RESEARCH_METHOD/LKL_WP05_R283_T21_AJJHATTATTIKA_PUREJATA_CST.md):10 prospective source comparisons; next79. Original A.
