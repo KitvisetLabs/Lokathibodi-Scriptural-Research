@@ -598,3 +598,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R256 T17 Pañhā opening](RESEARCH_METHOD/LKL_WP05_R256_T17_MAGGARAMMANATTIKA_PANHA_OBJECT_CST.md): 13 normalized readings; five abbreviated sections, root3/17, object9 split3/6. Next80, A only.
 
 - [R257 T17 Adhipati](RESEARCH_METHOD/LKL_WP05_R257_T17_MAGGARAMMANATTIKA_PANHA_ADHIPATI_CST.md):21 exact normalized and markup readings; next101. A only.
+
+- [R258 T17 succession/support](RESEARCH_METHOD/LKL_WP05_R258_T17_MAGGARAMMANATTIKA_PANHA_SUCCESSION_SUPPORT_CST.md):22 normalized readings, 12 support markup comparisons; next123. Original A.
