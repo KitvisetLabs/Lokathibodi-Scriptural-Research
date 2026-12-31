@@ -539,3 +539,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R235: [ปัจจนียุทธาระและปิดติกะ 22 exact, visible vectors 19/12/19](RESEARCH_METHOD/LKL_WP05_R235_T13_PARITTATTIKA_PANHA_CLOSURE_CST.md)
 
 - [หลักการเจ้าของ: 16 สายหลัก, 2 queues, expandable sublanes/agents](RESEARCH_METHOD/OWNER_RESEARCH_PROCESSING_2026-12-31.md) — original scope preserved; no duplicate credit.
+
+- R236: [T14 เปิด 17/18 exact, retained spelling variant](RESEARCH_METHOD/LKL_WP05_R236_T14_PARITTARAMMANATTIKA_OPENING_CST.md)

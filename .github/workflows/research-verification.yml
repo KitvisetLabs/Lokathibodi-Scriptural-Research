@@ -595,3 +595,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R234_T13_PARITTATTIKA_PANHA_PRESENCE_CST.py
       - name: Verify R235 T13 Panha closure CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R235_T13_PARITTATTIKA_PANHA_CLOSURE_CST.py
+      - name: Verify R236 T14 opening CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R236_T14_PARITTARAMMANATTIKA_OPENING_CST.py
