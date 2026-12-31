@@ -603,3 +603,5 @@
 - [R267 T19 positive summary](RESEARCH_METHOD/LKL_WP05_R267_T19_ATITATTIKA_PANHA_POSITIVE_SUMMARY_CST.md):9 normalized exact +1 explicit spelling variant, extraction3/2/7; next29. Original A.
 
 - [R268 T19 mixed closure](RESEARCH_METHOD/LKL_WP05_R268_T19_ATITATTIKA_MIXED_CLOSURE_CST.md):8 exact normalized, T19 closed; next T20. Original A.
+
+- [R269 T20 opening](RESEARCH_METHOD/LKL_WP05_R269_T20_ATITARAMMANATTIKA_OPENING_CST.md):10 exact normalized, local root/negative-root qualifications. Original A.

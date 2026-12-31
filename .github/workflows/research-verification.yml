@@ -661,3 +661,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R267_T19_ATITATTIKA_PANHA_POSITIVE_SUMMARY_CST.py
       - name: Verify R268 T19 closure
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R268_T19_ATITATTIKA_MIXED_CLOSURE_CST.py
+      - name: Verify R269 T20 opening
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R269_T20_ATITARAMMANATTIKA_OPENING_CST.py
