@@ -1,0 +1,110 @@
+{
+  "task_id": "LKL-WP05-R220",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "50579b6045e09ba51339af583958c73e74328a89",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.12_root-pli-ms.json",
+    "bilara_blob": "85f46a552ca095a7cd6e8e1ced87b4f67611b848",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed",
+    "t11": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "t11_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3"
+  },
+  "pairs": [
+    [
+      144,
+      2354
+    ],
+    [
+      145,
+      2356
+    ],
+    [
+      146,
+      2358
+    ],
+    [
+      147,
+      2359
+    ],
+    [
+      148,
+      2360
+    ],
+    [
+      149,
+      2361
+    ],
+    [
+      150,
+      2362
+    ],
+    [
+      151,
+      2363
+    ],
+    [
+      152,
+      2364
+    ],
+    [
+      153,
+      2365
+    ],
+    [
+      154,
+      2367
+    ],
+    [
+      155,
+      2368
+    ],
+    [
+      156,
+      2369
+    ],
+    [
+      157,
+      2371
+    ],
+    [
+      158,
+      2372
+    ],
+    [
+      159,
+      2373
+    ],
+    [
+      160,
+      2375
+    ],
+    [
+      161,
+      2376
+    ]
+  ],
+  "normalized_matches": 17,
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "title": "1.12. Sekkhattika",
+  "cst_chapter": "11. Sekkhattikaṃ",
+  "mismatch_segments": [
+    148
+  ],
+  "visible": {
+    "abbreviated": 2,
+    "decisive_support": 8,
+    "prenascence": 3,
+    "postnascence": 3,
+    "repetition": 2
+  }
+}

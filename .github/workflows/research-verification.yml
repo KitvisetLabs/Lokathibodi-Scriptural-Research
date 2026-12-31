@@ -556,3 +556,6 @@ jobs:
 
       - name: Verify R219 T12 Panha predominance succession CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R219_T12_SEKKHATTIKA_PANHA_PREDOMINANCE_SUCCESSION_CST.py
+
+      - name: Verify R220 T12 Panha support temporal CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R220_T12_SEKKHATTIKA_PANHA_SUPPORT_TEMPORAL_CST.py
