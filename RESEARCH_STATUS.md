@@ -542,3 +542,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R229: [สังสัฏฐวาระ 31/33 exact, retained two variants](RESEARCH_METHOD/LKL_WP05_R229_T13_PARITTATTIKA_SAMSATTHA_CST.md)
 
 - R230: [ปัญหาวาระ เปิด 16/17 exact, predominance 4 dual/3 sole co-arising](RESEARCH_METHOD/LKL_WP05_R230_T13_PARITTATTIKA_PANHA_OPENING_CST.md)
+
+- R231: [อนันตระ สหชาตะ อัญญมัญญะ 28 exact, typed heads 9/11/7](RESEARCH_METHOD/LKL_WP05_R231_T13_PARITTATTIKA_PANHA_SUCCESSION_COARISING_CST.md)

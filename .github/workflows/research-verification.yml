@@ -585,3 +585,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R229_T13_PARITTATTIKA_SAMSATTHA_CST.py
       - name: Verify R230 T13 Panha opening CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R230_T13_PARITTATTIKA_PANHA_OPENING_CST.py
+      - name: Verify R231 T13 Panha succession and coarising CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R231_T13_PARITTATTIKA_PANHA_SUCCESSION_COARISING_CST.py

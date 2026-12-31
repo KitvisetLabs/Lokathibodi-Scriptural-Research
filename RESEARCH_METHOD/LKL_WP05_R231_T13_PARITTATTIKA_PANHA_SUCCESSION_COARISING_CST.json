@@ -1,0 +1,177 @@
+{
+  "task_id": "LKL-WP05-R231",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "aecf2bb608992f2002d153c5a4e8ec1a93c89dd7",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.13_root-pli-ms.json",
+    "bilara_blob": "2fded00ce007ce1956e52b4565bef492ca85f4f0",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed",
+    "t11": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "t11_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3",
+    "t12": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.12_root-pli-ms.json",
+    "t12_blob": "85f46a552ca095a7cd6e8e1ced87b4f67611b848"
+  },
+  "pairs": [
+    [
+      "180.1",
+      2695
+    ],
+    [
+      "181.1",
+      2696
+    ],
+    [
+      "182.1",
+      2697
+    ],
+    [
+      "183.1",
+      2698
+    ],
+    [
+      "184.1",
+      2699
+    ],
+    [
+      "185.1",
+      2700
+    ],
+    [
+      "186.1",
+      2701
+    ],
+    [
+      "187.1",
+      2702
+    ],
+    [
+      "188.1",
+      2703
+    ],
+    [
+      "189.1",
+      2704
+    ],
+    [
+      "190.1",
+      2706
+    ],
+    [
+      "191.1",
+      2707
+    ],
+    [
+      "192.1",
+      2708
+    ],
+    [
+      "193.1",
+      2709
+    ],
+    [
+      "194.1",
+      2710
+    ],
+    [
+      "195.1",
+      2711
+    ],
+    [
+      "196.1",
+      2712
+    ],
+    [
+      "197.1",
+      2713
+    ],
+    [
+      "198.1",
+      2714
+    ],
+    [
+      "199.1",
+      2715
+    ],
+    [
+      "200.1",
+      2716
+    ],
+    [
+      "201.1",
+      2718
+    ],
+    [
+      "202.1",
+      2719
+    ],
+    [
+      "203.1",
+      2720
+    ],
+    [
+      "204.1",
+      2721
+    ],
+    [
+      "205.1",
+      2722
+    ],
+    [
+      "206.1",
+      2723
+    ],
+    [
+      "207.1",
+      2724
+    ]
+  ],
+  "normalized_matches": 28,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "title": "1.13. Parittattika",
+  "cst_chapter": "12. Parittattikaṃ",
+  "prior_variants": [
+    [
+      "169.1",
+      2682,
+      "vippassati",
+      "vipassati"
+    ],
+    [
+      "158.1",
+      2663,
+      "gaṇatabbaṃ",
+      "gaṇetabbaṃ"
+    ],
+    [
+      "160.1",
+      2666,
+      "avigate eka ",
+      "avigate ekaṃ "
+    ]
+  ],
+  "visible": [
+    9,
+    11,
+    7
+  ],
+  "paṭisandhi_explicit": [
+    0,
+    7,
+    6
+  ],
+  "rupa_plural_genitive": [
+    0,
+    7,
+    0
+  ]
+}
