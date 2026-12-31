@@ -611,3 +611,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R242_T15_HINATTIKA_CLOSURE_CST.py
       - name: Verify R243 T16 opening CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R243_T16_MICCHATTANIYATATTIKA_OPENING_CST.py
+      - name: Verify R244 T16 negative closure CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R244_T16_MICCHATTANIYATATTIKA_NEGATIVE_CLOSURE_CST.py

@@ -1,0 +1,7 @@
+# R244 มิจฉัตตนิยตติกะ ปัจจนียะและปิดปฏิจจวาระ
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · original A คัมภีร์เดิม
+
+Bilara T16 15–25 รวม24.2 เทียบ CST §9–13: 11/12 normalized exact. ข้อ18/CST3015 ต่าง saṃkhittaṃ/saṅkhittaṁ แบบเดิม คงรูปฉบับ. อธิปติลบแสดงสามกรอบ; อนันตระลบแสดงหนึ่งกรอบพร้อมข้อความย่อ. สรุป 19/21/23 แสดง 20/15/5 labels รวม82/77/5; สรุปผสม21 ทั้ง15 ตรงค่าร่วมกับ19, ห้าป้ายที่ไม่แสดงไม่ถือเป็นศูนย์. 23 ย่อ. ข้อ25 อ้างสหชาตวาระตามปฏิจจวาระ ไม่ขยายเอง. 
+ไม่ตีความศัพท์ธรรมเป็นเครื่องให้คะแนนคนหรือสิทธิการเงิน; SCM อ้างอิงเชิงคัมภีร์ไม่ใช่ผลพิเศษ/การทดลอง. คง title/variant guards เดิม.
+[Bilara T16](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.16_root-pli-ms.json) blob ba55913b2a0ddf3078a80fb4c4d3942de4b07098; [CST](https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml) blob 91073e0776848cf9f609b02fb159ae798b826a26, 2,076,008 bytes; [Bilara LICENSE](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE) CC0 translations as applicable; [VRI source](https://github.com/VipassanaTech/tipitaka-xml/tree/368198042ea8930862b72d6eff36d6df12444563) noncommercial; no redistribution. [JSON](LKL_WP05_R244_T16_MICCHATTANIYATATTIKA_NEGATIVE_CLOSURE_CST.json), [verifier](verify_LKL_WP05_R244_T16_MICCHATTANIYATATTIKA_NEGATIVE_CLOSURE_CST.py).
+ต่อ 26 Paccayavāra; canon5/94/12 unchanged. No empirical sensing or causal efficacy.

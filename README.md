@@ -555,3 +555,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R242: [T15 หีนติกะ 8/9 exact; T6 cross-reference](RESEARCH_METHOD/LKL_WP05_R242_T15_HINATTIKA_CLOSURE_CST.md)
 
 - R243: [T16 เปิด 12/14 exact, root7/9 object3](RESEARCH_METHOD/LKL_WP05_R243_T16_MICCHATTANIYATATTIKA_OPENING_CST.md)
+
+- R244: [T16 negative closure 11/12 exact, 20/15/5 labels](RESEARCH_METHOD/LKL_WP05_R244_T16_MICCHATTANIYATATTIKA_NEGATIVE_CLOSURE_CST.md)
