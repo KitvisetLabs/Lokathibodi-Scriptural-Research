@@ -524,3 +524,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R220 เสกขัตติกะ อุปนิสสยะ](RESEARCH_METHOD/LKL_WP05_R220_T12_SEKKHATTIKA_PANHA_SUPPORT_TEMPORAL_CST.md): เทียบ17/18; เก็บรูปคำต่างแถว148 เป็นหลักฐานตัวบท.
 
 - [R221 เสกขัตติกะ กัมมะ/วิปากะ/วิปปยุตตะ](RESEARCH_METHOD/LKL_WP05_R221_T12_SEKKHATTIKA_PANHA_KAMMA_DISSOCIATION_CST.md): เทียบ17/17 หลังแยกเลขกำกับท้าย, ตัวบทเท่านั้น.
+
+- [R222 เสกขัตติกะ อัตถิปัจจัยและสรุป](RESEARCH_METHOD/LKL_WP05_R222_T12_SEKKHATTIKA_PANHA_PRESENCE_SUMMARY_CST.md): เทียบ11/11; 10/13 แถว และ24 ชื่อเปลี่ยน10 รายการ.

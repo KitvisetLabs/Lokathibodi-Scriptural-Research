@@ -562,3 +562,6 @@ jobs:
 
       - name: Verify R221 T12 Panha kamma dissociation CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R221_T12_SEKKHATTIKA_PANHA_KAMMA_DISSOCIATION_CST.py
+
+      - name: Verify R222 T12 Panha presence summary CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R222_T12_SEKKHATTIKA_PANHA_PRESENCE_SUMMARY_CST.py

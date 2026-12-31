@@ -1,0 +1,277 @@
+{
+  "task_id": "LKL-WP05-R222",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "bde952501b4ea87d8af1bfdbef5aa1f69334337c",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.12_root-pli-ms.json",
+    "bilara_blob": "85f46a552ca095a7cd6e8e1ced87b4f67611b848",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed",
+    "t11": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "t11_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3"
+  },
+  "pairs": [
+    [
+      179,
+      2399
+    ],
+    [
+      180,
+      2400
+    ],
+    [
+      181,
+      2401
+    ],
+    [
+      182,
+      2402
+    ],
+    [
+      183,
+      2403
+    ],
+    [
+      184,
+      2404
+    ],
+    [
+      185,
+      2405
+    ],
+    [
+      186,
+      2406
+    ],
+    [
+      187,
+      2407
+    ],
+    [
+      188,
+      2408
+    ],
+    [
+      189,
+      2411
+    ]
+  ],
+  "normalized_matches": 11,
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "title": "1.12. Sekkhattika",
+  "cst_chapter": "11. Sekkhattikaṃ",
+  "vectors": [
+    [
+      [
+        "Hetuyā",
+        7
+      ],
+      [
+        "ārammaṇe",
+        7
+      ],
+      [
+        "adhipatiyā",
+        10
+      ],
+      [
+        "anantare",
+        6
+      ],
+      [
+        "samanantare",
+        6
+      ],
+      [
+        "sahajāte",
+        9
+      ],
+      [
+        "aññamaññe",
+        3
+      ],
+      [
+        "nissaye",
+        13
+      ],
+      [
+        "upanissaye",
+        9
+      ],
+      [
+        "purejāte",
+        3
+      ],
+      [
+        "pacchājāte",
+        3
+      ],
+      [
+        "āsevane",
+        3
+      ],
+      [
+        "kamme",
+        7
+      ],
+      [
+        "vipāke",
+        1
+      ],
+      [
+        "āhāre",
+        7
+      ],
+      [
+        "indriye",
+        7
+      ],
+      [
+        "jhāne",
+        7
+      ],
+      [
+        "magge",
+        7
+      ],
+      [
+        "sampayutte",
+        3
+      ],
+      [
+        "vippayutte",
+        5
+      ],
+      [
+        "atthiyā",
+        13
+      ],
+      [
+        "natthiyā",
+        6
+      ],
+      [
+        "vigate",
+        6
+      ],
+      [
+        "avigate",
+        13
+      ]
+    ],
+    [
+      [
+        "Hetuyā",
+        7
+      ],
+      [
+        "ārammaṇe",
+        5
+      ],
+      [
+        "adhipatiyā",
+        9
+      ],
+      [
+        "anantare",
+        8
+      ],
+      [
+        "samanantare",
+        8
+      ],
+      [
+        "sahajāte",
+        9
+      ],
+      [
+        "aññamaññe",
+        3
+      ],
+      [
+        "nissaye",
+        13
+      ],
+      [
+        "upanissaye",
+        8
+      ],
+      [
+        "purejāte",
+        3
+      ],
+      [
+        "pacchājāte",
+        3
+      ],
+      [
+        "āsevane",
+        2
+      ],
+      [
+        "kamme",
+        8
+      ],
+      [
+        "vipāke",
+        7
+      ],
+      [
+        "āhāre",
+        7
+      ],
+      [
+        "indriye",
+        7
+      ],
+      [
+        "jhāne",
+        7
+      ],
+      [
+        "magge",
+        7
+      ],
+      [
+        "sampayutte",
+        3
+      ],
+      [
+        "vippayutte",
+        5
+      ],
+      [
+        "atthiyā",
+        13
+      ],
+      [
+        "natthiyā",
+        8
+      ],
+      [
+        "vigate",
+        8
+      ],
+      [
+        "avigate",
+        13
+      ]
+    ]
+  ],
+  "presence_visible": 10,
+  "presence_declared": 13,
+  "repeated_marked_labels": [
+    "Sahajātā",
+    "Pacchājātā",
+    "Pacchājātā"
+  ]
+}
