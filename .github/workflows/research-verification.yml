@@ -579,3 +579,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R226_T13_PARITTATTIKA_NEGATIVE_CLOSURE_CST.py
       - name: R227 Parittattika Paccaya positive CST comparison
         run: python RESEARCH_METHOD/verify_LKL_WP05_R227_T13_PARITTATTIKA_PACCAYA_POSITIVE_CST.py
+      - name: Verify R228 T13 Paccaya negative CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R228_T13_PARITTATTIKA_PACCAYA_NEGATIVE_CST.py
