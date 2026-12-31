@@ -475,3 +475,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R204 actual T11 opening](RESEARCH_METHOD/LKL_WP05_R204_ACAYAGAMITTIKA_OPENING.md): Ācayagāmittika vectors23/20/15/21 and CST4 matches, textual only.
 
 - [R205 T11 Paccayavāra CST](RESEARCH_METHOD/LKL_WP05_R205_ACAYAGAMITTIKA_PACCAYAVARA.md): same-label vectors changes22/6/5/20, literal added root heads; textual only.
+
+- [R206 T11 Saṁsaṭṭha closure](RESEARCH_METHOD/LKL_WP05_R206_ACAYAGAMITTIKA_SAMSATTHA_CLOSURE.md): 23/10/7/21 labels, 22/7/6/20 changed common counts, explicit omission vs zero; SCM textual only.

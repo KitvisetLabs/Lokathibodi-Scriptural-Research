@@ -511,3 +511,6 @@ jobs:
 
       - name: Verify R205 T11 Paccaya CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R205_ACAYAGAMITTIKA_PACCAYAVARA.py
+
+      - name: Verify R206 T11 Samsattha closure
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R206_ACAYAGAMITTIKA_SAMSATTHA_CLOSURE.py
