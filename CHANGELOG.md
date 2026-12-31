@@ -583,3 +583,5 @@
 - [R257 T17 Adhipati](RESEARCH_METHOD/LKL_WP05_R257_T17_MAGGARAMMANATTIKA_PANHA_ADHIPATI_CST.md):21 exact normalized and markup readings; next101. A only.
 
 - [R258 T17 succession/support](RESEARCH_METHOD/LKL_WP05_R258_T17_MAGGARAMMANATTIKA_PANHA_SUCCESSION_SUPPORT_CST.md):22 normalized readings, 12 support markup comparisons; next123. Original A.
+
+- [R259 T17 positive closure](RESEARCH_METHOD/LKL_WP05_R259_T17_MAGGARAMMANATTIKA_PANHA_POSITIVE_CLOSURE_CST.md):15 exact normalized readings, positive count vector. Next138, original A.
