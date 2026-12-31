@@ -566,3 +566,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R240: [T14 อาเสวนะ กรรม สรุป 24 exact, 21/19 labels](RESEARCH_METHOD/LKL_WP05_R240_T14_PARITTARAMMANATTIKA_PANHA_KAMMA_SUMMARY_CST.md)
 
 - R241: [T14 ปิดติกะ 6 exact, mixed visible12/16](RESEARCH_METHOD/LKL_WP05_R241_T14_PARITTARAMMANATTIKA_MIXED_CLOSURE_CST.md)
+
+- R242: [T15 หีนติกะ 8/9 exact; T6 cross-reference](RESEARCH_METHOD/LKL_WP05_R242_T15_HINATTIKA_CLOSURE_CST.md)

@@ -1,0 +1,113 @@
+{
+  "task_id": "LKL-WP05-R242",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "0e5e83deb2b5cf3297b22cab1bf6d52b3ac2dde5",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.15_root-pli-ms.json",
+    "bilara_blob": "d243dd416a1d86771b6474c1d5b13ae6db7968fd",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed",
+    "t11": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "t11_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3",
+    "t12": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.12_root-pli-ms.json",
+    "t12_blob": "85f46a552ca095a7cd6e8e1ced87b4f67611b848",
+    "t13": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.13_root-pli-ms.json",
+    "t13_blob": "2fded00ce007ce1956e52b4565bef492ca85f4f0",
+    "t14": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.14_root-pli-ms.json",
+    "t14_blob": "371f5143c9e61b829717d9a715588349e9fe4fa7",
+    "t6": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json",
+    "t6_blob": "03dc14ca2bab3c08465eeeb2ba8dde7849da6fc7"
+  },
+  "pairs": [
+    [
+      "1.1",
+      2975
+    ],
+    [
+      "2.1",
+      2976
+    ],
+    [
+      "3.1",
+      2977
+    ],
+    [
+      "4.1",
+      2978
+    ],
+    [
+      "5.1",
+      2979
+    ],
+    [
+      "6.1",
+      2980
+    ],
+    [
+      "7.1",
+      2981
+    ],
+    [
+      "8.1",
+      2982
+    ],
+    [
+      "9.1",
+      2983
+    ]
+  ],
+  "normalized_matches": 8,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "title": "1.15. Hīnattika",
+  "cst_chapter": "14. Hīnattikaṃ",
+  "prior_variants": [
+    [
+      "169.1",
+      2682,
+      "vippassati",
+      "vipassati"
+    ],
+    [
+      "158.1",
+      2663,
+      "gaṇatabbaṃ",
+      "gaṇetabbaṃ"
+    ],
+    [
+      "160.1",
+      2666,
+      "avigate eka ",
+      "avigate ekaṃ "
+    ]
+  ],
+  "t14_variant": [
+    "4.1",
+    2836,
+    "saṃkhittaṃ",
+    "saṅkhittaṃ"
+  ],
+  "prior_markup": [
+    "265.1",
+    2791,
+    "Sahajāto",
+    "sahajātaṃ, purejātaṃ"
+  ],
+  "variant": [
+    "8.1",
+    2982,
+    "saṃkiliṭṭhattika",
+    "saṅkiliṭṭhattika"
+  ],
+  "root_visible": 7,
+  "t6_root_visible": 9,
+  "original_scope": "A"
+}

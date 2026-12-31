@@ -1,0 +1,8 @@
+# R242 หีนติกะ T15 เปิดและปิดติกะ
+
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · ชุด A คัมภีร์เดิม
+
+Bilara T15 1–9 เทียบ CST บท14 §1–5: 8/9 normalized exact. ข้อ 8/CST2982 ต่าง saṅkiliṭṭhattika กับ saṃkiliṭṭhattika; คงข้อความเดิม ไม่แก้ต้นฉบับ. เหตุบวกแสดงเจ็ดกรอบและข้อ5 มี tīṇi; ข้อ8 อ้างขยายตาม Saṅkiliṭṭhattika. ตรวจแหล่ง T6 แยก พบเหตุบวกแสดงเก้ากรอบและสรุป Hetuyā nava. ไม่แทนประเภทธรรมด้วยศัพท์อัตโนมัติหรือถือว่ามีรายการเท่ากัน; ไม่ขยายส่วนย่อเป็นต้นฉบับอิสระ. ข้อ9 ปิดติกะ CST2983, ถัดไป Micchattaniyatattikaṃ.
+SCM เป็นสมมติฐานคัมภีร์ ไม่ใช่การทดลอง หรือผลสาย B; คง prior title/variants.
+[Bilara T15](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.15_root-pli-ms.json) blob d243dd416a1d86771b6474c1d5b13ae6db7968fd; [T6](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json) blob 03dc14ca2bab3c08465eeeb2ba8dde7849da6fc7; [CST](https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml) blob 91073e0776848cf9f609b02fb159ae798b826a26, 2,076,008 bytes; [Bilara LICENSE](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE) CC0 translations as applicable; [VRI source](https://github.com/VipassanaTech/tipitaka-xml/tree/368198042ea8930862b72d6eff36d6df12444563) noncommercial; no redistribution. [JSON](LKL_WP05_R242_T15_HINATTIKA_CLOSURE_CST.json), [verifier](verify_LKL_WP05_R242_T15_HINATTIKA_CLOSURE_CST.py) ตรวจแยก T15/T14/T13/T12/T6.
+ต่อ T16 exact source; 5 เล่ม 94 บท 12 สายเดิม. No empirical sensing or causal efficacy.
