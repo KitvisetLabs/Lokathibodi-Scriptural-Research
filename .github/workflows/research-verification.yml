@@ -673,3 +673,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R273_T20_ATITARAMMANATTIKA_PANHA_ADHIPATI_ANANTARA_CST.py
       - name: Verify R274 T20 support repetition
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R274_T20_ATITARAMMANATTIKA_PANHA_SUPPORT_CST.py
+      - name: Verify R275 T20 kamma summary
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R275_T20_ATITARAMMANATTIKA_PANHA_KAMMA_SUMMARY_CST.py
