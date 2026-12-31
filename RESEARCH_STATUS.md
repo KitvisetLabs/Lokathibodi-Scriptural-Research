@@ -544,3 +544,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R230: [ปัญหาวาระ เปิด 16/17 exact, predominance 4 dual/3 sole co-arising](RESEARCH_METHOD/LKL_WP05_R230_T13_PARITTATTIKA_PANHA_OPENING_CST.md)
 
 - R231: [อนันตระ สหชาตะ อัญญมัญญะ 28 exact, typed heads 9/11/7](RESEARCH_METHOD/LKL_WP05_R231_T13_PARITTATTIKA_PANHA_SUCCESSION_COARISING_CST.md)
+
+- R232: [นิสสยะ อุปนิสสยะ 22 exact, 13/9 heads and markup contrasts](RESEARCH_METHOD/LKL_WP05_R232_T13_PARITTATTIKA_PANHA_SUPPORT_CST.md)
