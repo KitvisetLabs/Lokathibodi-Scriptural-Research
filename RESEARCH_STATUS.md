@@ -596,3 +596,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R255 T17 closure](RESEARCH_METHOD/LKL_WP05_R255_T17_MAGGARAMMANATTIKA_PATICCA_CLOSURE_CST.md): 18 normalized matches; negative9/mixed7 labels sums113/111; next67. Original A only.
 
 - [R256 T17 Pañhā opening](RESEARCH_METHOD/LKL_WP05_R256_T17_MAGGARAMMANATTIKA_PANHA_OBJECT_CST.md): 13 normalized readings; five abbreviated sections, root3/17, object9 split3/6. Next80, A only.
+
+- [R257 T17 Adhipati](RESEARCH_METHOD/LKL_WP05_R257_T17_MAGGARAMMANATTIKA_PANHA_ADHIPATI_CST.md):21 exact normalized and markup readings; next101. A only.
