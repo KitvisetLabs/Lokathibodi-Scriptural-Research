@@ -1,0 +1,188 @@
+{
+  "task_id": "LKL-WP05-R249",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "5a4601bc7b050a42852c28d41bda967da3962da3",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.16_root-pli-ms.json",
+    "bilara_blob": "ba55913b2a0ddf3078a80fb4c4d3942de4b07098",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed",
+    "t11": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "t11_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3",
+    "t12": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.12_root-pli-ms.json",
+    "t12_blob": "85f46a552ca095a7cd6e8e1ced87b4f67611b848",
+    "t13": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.13_root-pli-ms.json",
+    "t13_blob": "2fded00ce007ce1956e52b4565bef492ca85f4f0",
+    "t14": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.14_root-pli-ms.json",
+    "t14_blob": "371f5143c9e61b829717d9a715588349e9fe4fa7",
+    "t6": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json",
+    "t6_blob": "03dc14ca2bab3c08465eeeb2ba8dde7849da6fc7",
+    "t15": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.15_root-pli-ms.json",
+    "t15_blob": "d243dd416a1d86771b6474c1d5b13ae6db7968fd"
+  },
+  "pairs": [
+    [
+      "100.1",
+      3152
+    ],
+    [
+      "101.1",
+      3153
+    ],
+    [
+      "102.1",
+      3154
+    ],
+    [
+      "103.1",
+      3155
+    ],
+    [
+      "104.1",
+      3156
+    ],
+    [
+      "105.1",
+      3158
+    ],
+    [
+      "106.1",
+      3160
+    ],
+    [
+      "107.1",
+      3161
+    ],
+    [
+      "108.1",
+      3162
+    ],
+    [
+      "109.1",
+      3163
+    ],
+    [
+      "110.1",
+      3164
+    ],
+    [
+      "111.1",
+      3165
+    ],
+    [
+      "112.1",
+      3166
+    ]
+  ],
+  "normalized_matches": 13,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "title": "1.16. Micchattaniyatattika",
+  "cst_chapter": "15. Micchattaniyatattikaṃ",
+  "prior_variants": [
+    [
+      "169.1",
+      2682,
+      "vippassati",
+      "vipassati"
+    ],
+    [
+      "158.1",
+      2663,
+      "gaṇatabbaṃ",
+      "gaṇetabbaṃ"
+    ],
+    [
+      "160.1",
+      2666,
+      "avigate eka ",
+      "avigate ekaṃ "
+    ]
+  ],
+  "t14_variant": [
+    "4.1",
+    2836,
+    "saṃkhittaṃ",
+    "saṅkhittaṃ"
+  ],
+  "t15_variant": [
+    "8.1",
+    2982,
+    "saṃkiliṭṭhattika",
+    "saṅkiliṭṭhattika"
+  ],
+  "prior_markup": [
+    "265.1",
+    2791,
+    "Sahajāto",
+    "sahajātaṃ, purejātaṃ"
+  ],
+  "variants": [
+    [
+      "10.1",
+      2999,
+      "Saṃkhittaṃ",
+      "Saṅkhittaṃ"
+    ],
+    [
+      "14.1",
+      3009,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "18.1",
+      3015,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "37.1",
+      3047,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "54.1",
+      3078,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "71.1",
+      3110,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "79.1",
+      3122,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ]
+  ],
+  "groups": {
+    "same_markup": [
+      106,
+      108
+    ],
+    "double": [
+      107,
+      111
+    ],
+    "triple": [
+      109,
+      110,
+      112
+    ]
+  },
+  "original_scope": "A"
+}
