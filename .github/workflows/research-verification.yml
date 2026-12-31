@@ -538,3 +538,6 @@ jobs:
 
       - name: Verify R213 actual T12 Sekkhattika CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R213_T12_SEKKHATTIKA_OPENING_CST.py
+
+      - name: Verify R214 T12 negative mixed closure CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R214_T12_SEKKHATTIKA_NEGATIVE_CLOSURE_CST.py

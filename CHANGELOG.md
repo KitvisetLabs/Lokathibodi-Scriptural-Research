@@ -489,3 +489,5 @@
 - [R212 T11 inverse closure](RESEARCH_METHOD/LKL_WP05_R212_T11_PANHA_INVERSE_CLOSURE_CST.md): 19/19 normalized matches, count vectors24/24/19/23, no formal complement; textual only.
 
 - [R213 actual T12 Sekkhattika opening](RESEARCH_METHOD/LKL_WP05_R213_T12_SEKKHATTIKA_OPENING_CST.md): 17/17 normalized matches, 2/23 count changes, textual only.
+
+- [R214 T12 negative/mixed Paṭicca closure](RESEARCH_METHOD/LKL_WP05_R214_T12_SEKKHATTIKA_NEGATIVE_CLOSURE_CST.md): 28 matches, vector count changes5/4/19, textual only.
