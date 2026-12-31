@@ -21,7 +21,7 @@ def read(url,blob):
 x=json.loads(read(s["bilara"],s["bilara_blob"])); raw=read(s["cst"],s["cst_blob"]);assert len(raw)==s["cst_bytes"]
 paras=re.findall(r"<p\b[^>]*>[\s\S]*?</p>",raw.decode("utf-16"))
 def norm(z):
-    z=re.sub(r"<note>[\\s\\S]*?</note>","",z)
+    z=re.sub(r"<note>[\s\S]*?</note>","",z)
     z=re.sub(r'<hi rend="paranum">.*?</hi><hi rend="dot">.*?</hi>',"",z)
     z=re.sub(r"<[^>]+>","",z)
     z=re.sub(r"\(\d+\)\s*$","",z)
