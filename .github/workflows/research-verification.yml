@@ -695,3 +695,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R284_T21_AJJHATTATTIKA_KAMMA_AHARA_CST.py
       - name: Verify R285 T21 Atthi
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R285_T21_AJJHATTATTIKA_ATTHI_CST.py
+      - name: Verify R286 T21 closure
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R286_T21_AJJHATTATTIKA_CLOSURE_CST.py
