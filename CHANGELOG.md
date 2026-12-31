@@ -523,3 +523,5 @@
 - R228: [ปริตตติกะ ปัจจยวาระ ปัจจนียะ 22/23 exact, retained digit 53](RESEARCH_METHOD/LKL_WP05_R228_T13_PARITTATTIKA_PACCAYA_NEGATIVE_CST.md)
 
 - R229: [สังสัฏฐวาระ 31/33 exact, retained two variants](RESEARCH_METHOD/LKL_WP05_R229_T13_PARITTATTIKA_SAMSATTHA_CST.md)
+
+- R230: [ปัญหาวาระ เปิด 16/17 exact, predominance 4 dual/3 sole co-arising](RESEARCH_METHOD/LKL_WP05_R230_T13_PARITTATTIKA_PANHA_OPENING_CST.md)
