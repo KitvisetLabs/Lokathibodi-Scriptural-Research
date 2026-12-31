@@ -1,0 +1,64 @@
+{
+  "task_id": "LKL-WP05-R206B",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "acf3256cc3acae77d91b20f98ab737cd72a194e4",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "bilara_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed"
+  },
+  "pairs": [
+    [
+      121,
+      1977
+    ],
+    [
+      122,
+      1978
+    ],
+    [
+      123,
+      1979
+    ],
+    [
+      125,
+      1985
+    ],
+    [
+      127,
+      1990
+    ],
+    [
+      128,
+      1991
+    ],
+    [
+      131,
+      1998
+    ],
+    [
+      133,
+      2001
+    ],
+    [
+      135,
+      2004
+    ],
+    [
+      137,
+      2008
+    ]
+  ],
+  "normalized_matches": 10,
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  }
+}

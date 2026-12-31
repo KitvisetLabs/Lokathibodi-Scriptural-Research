@@ -514,3 +514,6 @@ jobs:
 
       - name: Verify R206 T11 Samsattha closure
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R206_ACAYAGAMITTIKA_SAMSATTHA_CLOSURE.py
+
+      - name: Verify R206B actual CST collation
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R206B_T11_SAMSATTHA_CST_COLLATION.py
