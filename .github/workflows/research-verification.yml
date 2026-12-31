@@ -591,3 +591,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R232_T13_PARITTATTIKA_PANHA_SUPPORT_CST.py
       - name: Verify R233 T13 Panha temporal kamma CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R233_T13_PARITTATTIKA_PANHA_TEMPORAL_KAMMA_CST.py
+      - name: Verify R234 T13 Panha presence CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R234_T13_PARITTATTIKA_PANHA_PRESENCE_CST.py
