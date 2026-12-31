@@ -479,3 +479,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R206 T11 Saṁsaṭṭha closure](RESEARCH_METHOD/LKL_WP05_R206_ACAYAGAMITTIKA_SAMSATTHA_CLOSURE.md): 23/10/7/21 labels, 22/7/6/20 changed common counts, explicit omission vs zero; SCM textual only.
 
 - [R206B CST follow-up](RESEARCH_METHOD/LKL_WP05_R206B_T11_SAMSATTHA_CST_COLLATION.md): 10 normalized full passages match; shared electronic reading, no independent manuscript.
+
+- [R207 T11 Pañhā root/object CST](RESEARCH_METHOD/LKL_WP05_R207_T11_PANHA_ROOT_OBJECT_CST.md): twelve normalized matches; lexical counts 12/2/2, textual only.

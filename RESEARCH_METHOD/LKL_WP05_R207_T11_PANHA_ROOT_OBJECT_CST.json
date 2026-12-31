@@ -1,0 +1,149 @@
+{
+  "task_id": "LKL-WP05-R207",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "01a6d53682c335671d9fa60073d94c8b88b1e80e",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "bilara_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed"
+  },
+  "pairs": [
+    [
+      138,
+      2013
+    ],
+    [
+      139,
+      2014
+    ],
+    [
+      140,
+      2015
+    ],
+    [
+      141,
+      2016
+    ],
+    [
+      142,
+      2017
+    ],
+    [
+      143,
+      2019
+    ],
+    [
+      144,
+      2020
+    ],
+    [
+      145,
+      2021
+    ],
+    [
+      146,
+      2022
+    ],
+    [
+      147,
+      2023
+    ],
+    [
+      148,
+      2024
+    ],
+    [
+      149,
+      2025
+    ]
+  ],
+  "normalized_matches": 12,
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "root_visible": 5,
+  "object_visible": 7,
+  "lexical_counts": [
+    [
+      138,
+      0,
+      0,
+      0
+    ],
+    [
+      139,
+      0,
+      0,
+      0
+    ],
+    [
+      140,
+      0,
+      0,
+      0
+    ],
+    [
+      141,
+      0,
+      0,
+      0
+    ],
+    [
+      142,
+      0,
+      0,
+      0
+    ],
+    [
+      143,
+      2,
+      0,
+      0
+    ],
+    [
+      144,
+      2,
+      0,
+      0
+    ],
+    [
+      145,
+      2,
+      0,
+      0
+    ],
+    [
+      146,
+      2,
+      0,
+      0
+    ],
+    [
+      147,
+      2,
+      1,
+      1
+    ],
+    [
+      148,
+      2,
+      1,
+      1
+    ],
+    [
+      149,
+      0,
+      0,
+      0
+    ]
+  ],
+  "cst_variant_note_paragraph": 2013
+}
