@@ -559,3 +559,6 @@ jobs:
 
       - name: Verify R220 T12 Panha support temporal CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R220_T12_SEKKHATTIKA_PANHA_SUPPORT_TEMPORAL_CST.py
+
+      - name: Verify R221 T12 Panha kamma dissociation CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R221_T12_SEKKHATTIKA_PANHA_KAMMA_DISSOCIATION_CST.py
