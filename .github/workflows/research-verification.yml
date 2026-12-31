@@ -599,3 +599,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R236_T14_PARITTARAMMANATTIKA_OPENING_CST.py
       - name: Verify R237 T14 negative closure CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R237_T14_PARITTARAMMANATTIKA_NEGATIVE_CLOSURE_CST.py
+      - name: Verify R238 T14 Panha opening CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R238_T14_PARITTARAMMANATTIKA_PANHA_OPENING_CST.py

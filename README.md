@@ -543,3 +543,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R236: [T14 เปิด 17/18 exact, retained spelling variant](RESEARCH_METHOD/LKL_WP05_R236_T14_PARITTARAMMANATTIKA_OPENING_CST.md)
 
 - R237: [T14 ปัจจนียะ ปิดปฏิจจวาระ 14 exact, summary 10/7/21](RESEARCH_METHOD/LKL_WP05_R237_T14_PARITTARAMMANATTIKA_NEGATIVE_CLOSURE_CST.md)
+
+- R238: [T14 ปัญหาวาระ 17 exact, อธิปติ 3 dual/4 object-only](RESEARCH_METHOD/LKL_WP05_R238_T14_PARITTARAMMANATTIKA_PANHA_OPENING_CST.md)
