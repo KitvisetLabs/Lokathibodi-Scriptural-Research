@@ -616,3 +616,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R265 T18 closure/T19 opening](RESEARCH_METHOD/LKL_WP05_R265_T18_CLOSURE_T19_ATITATTIKA_OPENING_CST.md):2 closure and8 opening frames, exact normalized including merged pair. Original A.
 
 - [R266 T19 support/temporal](RESEARCH_METHOD/LKL_WP05_R266_T19_ATITATTIKA_SUPPORT_TEMPORAL_CST.md):9 normalized exact + one variant; R265 precise inflected lexical guard correction after CI53005007965; next19. Original A.
+
+- [R267 T19 positive summary](RESEARCH_METHOD/LKL_WP05_R267_T19_ATITATTIKA_PANHA_POSITIVE_SUMMARY_CST.md):9 normalized exact +1 explicit spelling variant, extraction3/2/7; next29. Original A.
