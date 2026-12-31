@@ -642,3 +642,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R278 T21 negative frame](RESEARCH_METHOD/LKL_WP05_R278_T21_AJJHATTATTIKA_NEGATIVE_CST.md):14 normalized exact; next24. Original A.
 
 - [R279 T21 Paṭicca closure](RESEARCH_METHOD/LKL_WP05_R279_T21_AJJHATTATTIKA_PATICCA_CLOSURE_CST.md):11 normalized exact +1 spelling variant. Next35. Original A.
+
+- [R280 T21 Paccaya](RESEARCH_METHOD/LKL_WP05_R280_T21_AJJHATTATTIKA_PACCAYA_CST.md):12 exact; next47. Original A.
