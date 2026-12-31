@@ -586,3 +586,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R250: [T16 temporal/Kamma 18 exact, 3/3/3/7/1/1 visible](RESEARCH_METHOD/LKL_WP05_R250_T16_MICCHATTANIYATATTIKA_PANHA_TEMPORAL_KAMMA_CST.md)
 
 - R251: [T16 Vippayutta/Atthi 17 exact, labels24 sum151](RESEARCH_METHOD/LKL_WP05_R251_T16_MICCHATTANIYATATTIKA_PANHA_PRESENCE_CST.md)
+
+- R252: [T16 closure 20 exact, 22/11/23 visible labels](RESEARCH_METHOD/LKL_WP05_R252_T16_MICCHATTANIYATATTIKA_PANHA_CLOSURE_CST.md)
