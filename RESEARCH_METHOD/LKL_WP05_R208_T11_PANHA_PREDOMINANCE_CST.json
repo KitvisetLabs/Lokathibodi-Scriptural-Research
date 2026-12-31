@@ -1,0 +1,134 @@
+{
+  "task_id": "LKL-WP05-R208",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "b4d20cc2a043c74a1bd7cba6fd604970fe1bb5ab",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "bilara_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed"
+  },
+  "pairs": [
+    [
+      150,
+      2027
+    ],
+    [
+      151,
+      2028
+    ],
+    [
+      152,
+      2029
+    ],
+    [
+      153,
+      2030
+    ],
+    [
+      154,
+      2031
+    ],
+    [
+      155,
+      2032
+    ],
+    [
+      156,
+      2033
+    ],
+    [
+      157,
+      2034
+    ],
+    [
+      158,
+      2035
+    ],
+    [
+      159,
+      2036
+    ]
+  ],
+  "normalized_matches": 10,
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "marked_labels": [
+    [
+      150,
+      [
+        "Ārammaṇādhipati",
+        "Sahajātādhipati"
+      ]
+    ],
+    [
+      151,
+      [
+        "Sahajātādhipati"
+      ]
+    ],
+    [
+      152,
+      [
+        "Sahajātādhipati"
+      ]
+    ],
+    [
+      153,
+      [
+        "Sahajātādhipati"
+      ]
+    ],
+    [
+      154,
+      [
+        "Ārammaṇādhipati"
+      ]
+    ],
+    [
+      155,
+      [
+        "Ārammaṇādhipati",
+        "Sahajātādhipati"
+      ]
+    ],
+    [
+      156,
+      [
+        "Sahajātādhipati"
+      ]
+    ],
+    [
+      157,
+      [
+        "Ārammaṇādhipati",
+        "Sahajātādhipati"
+      ]
+    ],
+    [
+      158,
+      [
+        "Ārammaṇādhipati"
+      ]
+    ],
+    [
+      159,
+      [
+        "Ārammaṇādhipati"
+      ]
+    ]
+  ],
+  "group_counts": {
+    "both": 3,
+    "object_only": 3,
+    "coarising_only": 4
+  }
+}

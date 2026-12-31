@@ -520,3 +520,6 @@ jobs:
 
       - name: Verify R207 actual T11 Panha root object CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R207_T11_PANHA_ROOT_OBJECT_CST.py
+
+      - name: Verify R208 T11 Panha predominance CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R208_T11_PANHA_PREDOMINANCE_CST.py

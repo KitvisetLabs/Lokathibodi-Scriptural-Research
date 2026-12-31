@@ -481,3 +481,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R206B CST follow-up](RESEARCH_METHOD/LKL_WP05_R206B_T11_SAMSATTHA_CST_COLLATION.md): 10 normalized full passages match; shared electronic reading, no independent manuscript.
 
 - [R207 T11 Pañhā root/object CST](RESEARCH_METHOD/LKL_WP05_R207_T11_PANHA_ROOT_OBJECT_CST.md): twelve normalized matches; lexical counts 12/2/2, textual only.
+
+- [R208 T11 Pañhā predominance](RESEARCH_METHOD/LKL_WP05_R208_T11_PANHA_PREDOMINANCE_CST.md): ten full normalized matches, marked label groups3/3/4, textual only.
