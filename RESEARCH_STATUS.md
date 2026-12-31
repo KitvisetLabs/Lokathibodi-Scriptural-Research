@@ -514,3 +514,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R215 T12 positive Paccayavāra](RESEARCH_METHOD/LKL_WP05_R215_T12_SEKKHATTIKA_PACCAYA_POSITIVE_CST.md): 24 matches, root11/17, vector scope changes, textual only.
 
 - [R216 T12 negative Paccayavāra](RESEARCH_METHOD/LKL_WP05_R216_T12_SEKKHATTIKA_PACCAYA_NEGATIVE_CST.md): 21 matches, 5/5 count changes, reverse6 visible with abbreviation, textual only.
+
+- [R217 T12 Saṁsaṭṭha closure](RESEARCH_METHOD/LKL_WP05_R217_T12_SEKKHATTIKA_SAMSATTHA_CLOSURE_CST.md): 14 matches, explicit label counts13/10/7/21, no inferred expansion.
