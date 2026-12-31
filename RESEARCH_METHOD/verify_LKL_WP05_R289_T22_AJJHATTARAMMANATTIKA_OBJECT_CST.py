@@ -399,6 +399,14 @@ last289=3946
 for key289 in p["t22_object_keys"]:
     target289=norm(t22[f"patthana1.22:{key289}"])
     hits289=[j for j in range(last289+1,min(last289+16,4010)) if norm(paras[j-1])==target289]
+    if not hits289 and key289=="29.1":
+        from difflib import SequenceMatcher
+        # Short changed tokens only, no full source reproduction. Exact assertion remains.
+        for j in range(last289+1,last289+5):
+            candidate=norm(paras[j-1])
+            seq=SequenceMatcher(None,candidate,target289,autojunk=False)
+            if seq.ratio()>0.8:
+                print("R289 diagnostic",j,seq.ratio(),[(tag,candidate[a:b][:30],target289[c:d][:30]) for tag,a,b,c,d in seq.get_opcodes() if tag!="equal"])
     assert hits289,(key289,last289)
     last289=hits289[0]
     print("R289 source",key289,last289,"exact")

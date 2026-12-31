@@ -645,3 +645,5 @@
 - [R288 T22 negative/closure](RESEARCH_METHOD/LKL_WP05_R288_T22_AJJHATTARAMMANATTIKA_NEGATIVE_CST.md):13 prospective checks; prior R287 8 exact+2 spelling. Original A.
 
 - [R289 T22 object](RESEARCH_METHOD/LKL_WP05_R289_T22_AJJHATTARAMMANATTIKA_OBJECT_CST.md):12 proposed ordered checks; prior R288 13 exact. Original A.
+
+Original CI53039075547 job164233794749 at 72cdea89e9da0e567b704203d2712a610bf49b88 failed R289 29.1 after six exact pairs; original verifier7227159865575d0e07d4efc2f8acee8827a11922. Diagnostic exact assertion retained; do not accept variant pending source diff.
