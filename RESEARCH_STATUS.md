@@ -638,3 +638,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R276 T20 mixed closure](RESEARCH_METHOD/LKL_WP05_R276_T20_ATITARAMMANATTIKA_MIXED_CLOSURE_CST.md):15 exact +2 spelling variants, T20 closed. Original A.
 
 - [R277 T21 opening](RESEARCH_METHOD/LKL_WP05_R277_T21_AJJHATTATTIKA_OPENING_CST.md):9 normalized exact, textual internal/external distinctions. Next10, original A.
+
+- [R278 T21 negative frame](RESEARCH_METHOD/LKL_WP05_R278_T21_AJJHATTATTIKA_NEGATIVE_CST.md):14 normalized exact; next24. Original A.
