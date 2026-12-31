@@ -1,0 +1,287 @@
+{
+  "task_id": "LKL-WP05-R213",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "a8708cad30720f57a295cb7b4f7ee22564a247a5",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.12_root-pli-ms.json",
+    "bilara_blob": "85f46a552ca095a7cd6e8e1ced87b4f67611b848",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed",
+    "t11": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "t11_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3"
+  },
+  "pairs": [
+    [
+      1,
+      2137
+    ],
+    [
+      2,
+      2138
+    ],
+    [
+      3,
+      2139
+    ],
+    [
+      4,
+      2140
+    ],
+    [
+      5,
+      2141
+    ],
+    [
+      6,
+      2142
+    ],
+    [
+      7,
+      2143
+    ],
+    [
+      8,
+      2144
+    ],
+    [
+      9,
+      2145
+    ],
+    [
+      10,
+      2147
+    ],
+    [
+      11,
+      2148
+    ],
+    [
+      12,
+      2149
+    ],
+    [
+      13,
+      2150
+    ],
+    [
+      14,
+      2151
+    ],
+    [
+      15,
+      2152
+    ],
+    [
+      16,
+      2154
+    ],
+    [
+      17,
+      2158
+    ]
+  ],
+  "normalized_matches": 17,
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "title": "1.12. Sekkhattika",
+  "cst_chapter": "11. Sekkhattikaṃ",
+  "positive_vectors": [
+    [
+      [
+        "Hetuyā",
+        9
+      ],
+      [
+        "ārammaṇe",
+        3
+      ],
+      [
+        "adhipatiyā",
+        9
+      ],
+      [
+        "anantare",
+        3
+      ],
+      [
+        "samanantare",
+        3
+      ],
+      [
+        "sahajāte",
+        9
+      ],
+      [
+        "aññamaññe",
+        3
+      ],
+      [
+        "nissaye",
+        9
+      ],
+      [
+        "upanissaye",
+        3
+      ],
+      [
+        "purejāte",
+        3
+      ],
+      [
+        "āsevane",
+        3
+      ],
+      [
+        "kamme",
+        9
+      ],
+      [
+        "vipāke",
+        1
+      ],
+      [
+        "āhāre",
+        9
+      ],
+      [
+        "indriye",
+        9
+      ],
+      [
+        "jhāne",
+        9
+      ],
+      [
+        "magge",
+        9
+      ],
+      [
+        "sampayutte",
+        3
+      ],
+      [
+        "vippayutte",
+        9
+      ],
+      [
+        "atthiyā",
+        9
+      ],
+      [
+        "natthiyā",
+        3
+      ],
+      [
+        "vigate",
+        3
+      ],
+      [
+        "avigate",
+        9
+      ]
+    ],
+    [
+      [
+        "Hetuyā",
+        9
+      ],
+      [
+        "ārammaṇe",
+        3
+      ],
+      [
+        "adhipatiyā",
+        9
+      ],
+      [
+        "anantare",
+        3
+      ],
+      [
+        "samanantare",
+        3
+      ],
+      [
+        "sahajāte",
+        9
+      ],
+      [
+        "aññamaññe",
+        3
+      ],
+      [
+        "nissaye",
+        9
+      ],
+      [
+        "upanissaye",
+        3
+      ],
+      [
+        "purejāte",
+        3
+      ],
+      [
+        "āsevane",
+        2
+      ],
+      [
+        "kamme",
+        9
+      ],
+      [
+        "vipāke",
+        9
+      ],
+      [
+        "āhāre",
+        9
+      ],
+      [
+        "indriye",
+        9
+      ],
+      [
+        "jhāne",
+        9
+      ],
+      [
+        "magge",
+        9
+      ],
+      [
+        "sampayutte",
+        3
+      ],
+      [
+        "vippayutte",
+        9
+      ],
+      [
+        "atthiyā",
+        9
+      ],
+      [
+        "natthiyā",
+        3
+      ],
+      [
+        "vigate",
+        3
+      ],
+      [
+        "avigate",
+        9
+      ]
+    ]
+  ],
+  "root_displayed": 9
+}

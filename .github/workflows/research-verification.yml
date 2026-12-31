@@ -535,3 +535,6 @@ jobs:
 
       - name: Verify R212 T11 inverse closure CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R212_T11_PANHA_INVERSE_CLOSURE_CST.py
+
+      - name: Verify R213 actual T12 Sekkhattika CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R213_T12_SEKKHATTIKA_OPENING_CST.py

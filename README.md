@@ -491,3 +491,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R211 T11 dissociation and presence](RESEARCH_METHOD/LKL_WP05_R211_T11_PANHA_DISSOCIATION_PRESENCE_CST.md): 16 matches, presence10/13, 24 labels, repeated literal labels retained; textual only.
 
 - [R212 T11 inverse closure](RESEARCH_METHOD/LKL_WP05_R212_T11_PANHA_INVERSE_CLOSURE_CST.md): 19/19 normalized matches, count vectors24/24/19/23, no formal complement; textual only.
+
+- [R213 actual T12 Sekkhattika opening](RESEARCH_METHOD/LKL_WP05_R213_T12_SEKKHATTIKA_OPENING_CST.md): 17/17 normalized matches, 2/23 count changes, textual only.
