@@ -1,0 +1,339 @@
+{
+  "task_id": "LKL-WP05-R247",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "8d8689fe8aa9d39de531a9b48d6d8e9c748879b2",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.16_root-pli-ms.json",
+    "bilara_blob": "ba55913b2a0ddf3078a80fb4c4d3942de4b07098",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed",
+    "t11": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "t11_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3",
+    "t12": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.12_root-pli-ms.json",
+    "t12_blob": "85f46a552ca095a7cd6e8e1ced87b4f67611b848",
+    "t13": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.13_root-pli-ms.json",
+    "t13_blob": "2fded00ce007ce1956e52b4565bef492ca85f4f0",
+    "t14": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.14_root-pli-ms.json",
+    "t14_blob": "371f5143c9e61b829717d9a715588349e9fe4fa7",
+    "t6": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json",
+    "t6_blob": "03dc14ca2bab3c08465eeeb2ba8dde7849da6fc7",
+    "t15": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.15_root-pli-ms.json",
+    "t15_blob": "d243dd416a1d86771b6474c1d5b13ae6db7968fd"
+  },
+  "pairs": [
+    [
+      "57.1",
+      3087
+    ],
+    [
+      "58.1",
+      3088
+    ],
+    [
+      "59.1",
+      3089
+    ],
+    [
+      "60.1",
+      3091
+    ],
+    [
+      "61.1",
+      3094
+    ],
+    [
+      "62.1",
+      3095
+    ],
+    [
+      "63.1",
+      3099
+    ],
+    [
+      "64.1",
+      3101
+    ],
+    [
+      "65.1",
+      3102
+    ],
+    [
+      "66.1",
+      3103
+    ],
+    [
+      "67.1",
+      3105
+    ],
+    [
+      "68.1",
+      3106
+    ],
+    [
+      "69.1",
+      3107
+    ],
+    [
+      "70.1",
+      3109
+    ],
+    [
+      "71.1",
+      3110
+    ],
+    [
+      "72.1",
+      3111
+    ],
+    [
+      "73.1",
+      3112
+    ],
+    [
+      "74.1",
+      3113
+    ],
+    [
+      "75.1",
+      3116
+    ],
+    [
+      "76.1",
+      3117
+    ],
+    [
+      "77.1",
+      3119
+    ],
+    [
+      "78.1",
+      3120
+    ],
+    [
+      "79.1",
+      3122
+    ],
+    [
+      "80.1",
+      3123
+    ],
+    [
+      "80.2",
+      3124
+    ],
+    [
+      "81.1",
+      3126
+    ]
+  ],
+  "normalized_matches": 24,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "title": "1.16. Micchattaniyatattika",
+  "cst_chapter": "15. Micchattaniyatattikaṃ",
+  "prior_variants": [
+    [
+      "169.1",
+      2682,
+      "vippassati",
+      "vipassati"
+    ],
+    [
+      "158.1",
+      2663,
+      "gaṇatabbaṃ",
+      "gaṇetabbaṃ"
+    ],
+    [
+      "160.1",
+      2666,
+      "avigate eka ",
+      "avigate ekaṃ "
+    ]
+  ],
+  "t14_variant": [
+    "4.1",
+    2836,
+    "saṃkhittaṃ",
+    "saṅkhittaṃ"
+  ],
+  "t15_variant": [
+    "8.1",
+    2982,
+    "saṃkiliṭṭhattika",
+    "saṅkiliṭṭhattika"
+  ],
+  "prior_markup": [
+    "265.1",
+    2791,
+    "Sahajāto",
+    "sahajātaṃ, purejātaṃ"
+  ],
+  "variants": [
+    [
+      "10.1",
+      2999,
+      "Saṃkhittaṃ",
+      "Saṅkhittaṃ"
+    ],
+    [
+      "14.1",
+      3009,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "18.1",
+      3015,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "37.1",
+      3047,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "54.1",
+      3078,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "71.1",
+      3110,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ],
+    [
+      "79.1",
+      3122,
+      "saṃkhittaṃ",
+      "saṅkhittaṃ"
+    ]
+  ],
+  "vectors": [
+    [
+      [
+        "Hetuyā",
+        3
+      ],
+      [
+        "ārammaṇe",
+        3
+      ],
+      [
+        "kamme",
+        3
+      ],
+      [
+        "vipāke",
+        1
+      ],
+      [
+        "āhāre",
+        3
+      ],
+      [
+        "avigate",
+        3
+      ]
+    ],
+    [
+      [
+        "Nahetuyā",
+        1
+      ],
+      [
+        "naadhipatiyā",
+        3
+      ],
+      [
+        "napurejāte",
+        2
+      ],
+      [
+        "napacchājāte",
+        3
+      ],
+      [
+        "naāsevane",
+        1
+      ],
+      [
+        "nakamme",
+        3
+      ],
+      [
+        "navipāke",
+        3
+      ],
+      [
+        "najhāne",
+        1
+      ],
+      [
+        "namagge",
+        1
+      ],
+      [
+        "navippayutte",
+        2
+      ]
+    ],
+    [
+      [
+        "naadhipatiyā",
+        3
+      ],
+      [
+        "napurejāte",
+        2
+      ],
+      [
+        "napacchājāte",
+        3
+      ],
+      [
+        "naāsevane",
+        1
+      ],
+      [
+        "nakamme",
+        3
+      ],
+      [
+        "navipāke",
+        3
+      ],
+      [
+        "navippayutte",
+        2
+      ]
+    ],
+    [
+      [
+        "ārammaṇe",
+        1
+      ],
+      [
+        "anantare",
+        1
+      ],
+      [
+        "avigate",
+        1
+      ]
+    ]
+  ],
+  "original_scope": "A"
+}
