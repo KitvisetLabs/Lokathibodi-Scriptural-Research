@@ -652,3 +652,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R283 T21 Purejāta](RESEARCH_METHOD/LKL_WP05_R283_T21_AJJHATTATTIKA_PUREJATA_CST.md):10 prospective source comparisons; next79. Original A.
 
 - [R284 T21 Kamma/Āhāra](RESEARCH_METHOD/LKL_WP05_R284_T21_AJJHATTATTIKA_KAMMA_AHARA_CST.md):9 prospective source comparisons; next88. Original A.
+
+- [R285 T21 Atthi](RESEARCH_METHOD/LKL_WP05_R285_T21_AJJHATTATTIKA_ATTHI_CST.md):8 prospective matches + abbreviation spelling check; next97. Original A.
