@@ -32,10 +32,9 @@ for i,j in p["pairs"]:
 assert all(matches) and len(matches)==p["normalized_matches"]==29
 assert all(f'n="{n}"' in paras[i-1] for n,i in [(1,2447),(2,2450),(3,2453),(4,2456),(5,2461),(6,2467),(7,2474),(8,2477),(9,2480)])
 assert p["canon"]=={"books":5,"chapters":94,"lanes":12} and p["independent_manuscript"] is None and p["empirical_sensing"] is None
-assert x["patthana1.12:0.3"].strip()==p["title"] and p["cst_chapter"] in paras[2131]
-y=json.loads(read(s["t11"],s["t11_blob"]))
 assert x["patthana1.13:0.3"].strip()==p["title"] and p["cst_chapter"] in paras[2441]
 prior=json.loads(read(s["t12"],s["t12_blob"]))
+assert prior["patthana1.12:0.3"].strip()=="1.12. Sekkhattika" and "11. Sekkhattikaṃ" in paras[2131]
 nums={"nava":9,"tīṇi":3,"dve":2,"terasa":13,"pañca":5,"satta":7}
 def parse(z):
     a=[];pending=[]

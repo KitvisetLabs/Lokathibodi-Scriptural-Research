@@ -32,10 +32,9 @@ for i,j in p["pairs"]:
 assert all(matches) and len(matches)==p["normalized_matches"]==27
 assert all(f'n="{n}"' in paras[i-1] for n,i in [(10,2485),(11,2487),(12,2493),(13,2496),(14,2499),(15,2504),(16,2506),(17,2510)])
 assert p["canon"]=={"books":5,"chapters":94,"lanes":12} and p["independent_manuscript"] is None and p["empirical_sensing"] is None
-assert x["patthana1.12:0.3"].strip()==p["title"] and p["cst_chapter"] in paras[2131]
-y=json.loads(read(s["t11"],s["t11_blob"]))
 assert x["patthana1.13:0.3"].strip()==p["title"] and p["cst_chapter"] in paras[2441]
 prior=json.loads(read(s["t12"],s["t12_blob"]))
+assert prior["patthana1.12:0.3"].strip()=="1.12. Sekkhattika" and "11. Sekkhattikaṃ" in paras[2131]
 rows={i:x[f"patthana1.13:{i}.1"] for i,j in p["pairs"]}
 assert [i for i,z in rows.items() if "paṭisandhikkhaṇe" in z.lower()]==p["rebirth_rows"]
 assert len([i for i in rows if 37<=i<=46])==p["visible"]["negative_predominance"]==10

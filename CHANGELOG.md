@@ -513,3 +513,5 @@
 - [R224 ปริตตัตติกะ เปิดหมวด](RESEARCH_METHOD/LKL_WP05_R224_T13_PARITTATTIKA_OPENING_CST.md): เทียบ29/29; เหตุ/อารัมมณะ/อธิปติ13/5/9; ตัวบทเท่านั้น.
 
 - [R225 ปริตตัตติกะ ปัจจัยฝ่ายปฏิเสธ](RESEARCH_METHOD/LKL_WP05_R225_T13_PARITTATTIKA_NEGATIVE_OPENING_CST.md): เทียบ27/27; แยกบริบทศัพท์เฉพาะตัวบท.
+
+- R224/R225 verifier correction: stale T12 title lookup incorrectly used current T13 source (failed run52943004249). Verify T12 title against its pinned prior source and T13 against current source; all body/count/variant and exact source guards retained.
