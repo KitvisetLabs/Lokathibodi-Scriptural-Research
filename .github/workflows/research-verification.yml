@@ -565,3 +565,6 @@ jobs:
 
       - name: Verify R222 T12 Panha presence summary CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R222_T12_SEKKHATTIKA_PANHA_PRESENCE_SUMMARY_CST.py
+
+      - name: Verify R223 T12 inverse closure CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R223_T12_SEKKHATTIKA_PANHA_INVERSE_CLOSURE_CST.py
