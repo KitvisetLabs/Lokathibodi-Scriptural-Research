@@ -701,3 +701,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R287_T22_AJJHATTARAMMANATTIKA_OPENING_CST.py
       - name: Verify R288 T22 negative and closure
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R288_T22_AJJHATTARAMMANATTIKA_NEGATIVE_CST.py
+      - name: Verify R289 T22 object and succession
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R289_T22_AJJHATTARAMMANATTIKA_OBJECT_CST.py

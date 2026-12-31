@@ -643,3 +643,5 @@
 - [R287 T22 opening](RESEARCH_METHOD/LKL_WP05_R287_T22_AJJHATTARAMMANATTIKA_OPENING_CST.md):10 proposed ordered source comparisons; T21 closure verified 14 exact +2 spelling. Original A.
 
 - [R288 T22 negative/closure](RESEARCH_METHOD/LKL_WP05_R288_T22_AJJHATTARAMMANATTIKA_NEGATIVE_CST.md):13 prospective checks; prior R287 8 exact+2 spelling. Original A.
+
+- [R289 T22 object](RESEARCH_METHOD/LKL_WP05_R289_T22_AJJHATTARAMMANATTIKA_OBJECT_CST.md):12 proposed ordered checks; prior R288 13 exact. Original A.
