@@ -537,3 +537,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R234: [อาหาร–อัตถิ 20 exact, 24 labels total183 and one markup contrast](RESEARCH_METHOD/LKL_WP05_R234_T13_PARITTATTIKA_PANHA_PRESENCE_CST.md)
 
 - R235: [ปัจจนียุทธาระและปิดติกะ 22 exact, visible vectors 19/12/19](RESEARCH_METHOD/LKL_WP05_R235_T13_PARITTATTIKA_PANHA_CLOSURE_CST.md)
+
+- [หลักการเจ้าของ: 16 สายหลัก, 2 queues, expandable sublanes/agents](RESEARCH_METHOD/OWNER_RESEARCH_PROCESSING_2026-12-31.md) — original scope preserved; no duplicate credit.
