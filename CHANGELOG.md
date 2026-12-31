@@ -589,3 +589,5 @@
 - [R260 T17 negative extraction](RESEARCH_METHOD/LKL_WP05_R260_T17_MAGGARAMMANATTIKA_PANHA_NEGATIVE_CST.md):23 exact normalized readings, extraction21. Next161, original A.
 
 - [R261 T17 mixed closure](RESEARCH_METHOD/LKL_WP05_R261_T17_MAGGARAMMANATTIKA_MIXED_CLOSURE_CST.md):5 exact normalized readings, reverse19 values same positive except omitted root; next T18. Original A.
+
+- [R262 T18 opening](RESEARCH_METHOD/LKL_WP05_R262_T18_UPPANNATTIKA_OPENING_CST.md):9 exact normalized readings, doctrinal scope only. Next10, original A.
