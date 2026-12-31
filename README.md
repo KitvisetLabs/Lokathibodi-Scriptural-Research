@@ -579,3 +579,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R254 T17 negative frames](RESEARCH_METHOD/LKL_WP05_R254_T17_MAGGARAMMANATTIKA_NEGATIVE_FRAME_CST.md): 27 normalized matches; negative predominance17 and repetition9; next49. Original A only.
 
 - [R255 T17 closure](RESEARCH_METHOD/LKL_WP05_R255_T17_MAGGARAMMANATTIKA_PATICCA_CLOSURE_CST.md): 18 normalized matches; negative9/mixed7 labels sums113/111; next67. Original A only.
+
+- [R256 T17 Pañhā opening](RESEARCH_METHOD/LKL_WP05_R256_T17_MAGGARAMMANATTIKA_PANHA_OBJECT_CST.md): 13 normalized readings; five abbreviated sections, root3/17, object9 split3/6. Next80, A only.
