@@ -663,3 +663,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R268_T19_ATITATTIKA_MIXED_CLOSURE_CST.py
       - name: Verify R269 T20 opening
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R269_T20_ATITARAMMANATTIKA_OPENING_CST.py
+      - name: Verify R270 T20 negative frames
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R270_T20_ATITARAMMANATTIKA_NEGATIVE_CST.py

@@ -622,3 +622,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R268 T19 mixed closure](RESEARCH_METHOD/LKL_WP05_R268_T19_ATITATTIKA_MIXED_CLOSURE_CST.md):8 exact normalized, T19 closed; next T20. Original A.
 
 - [R269 T20 opening](RESEARCH_METHOD/LKL_WP05_R269_T20_ATITARAMMANATTIKA_OPENING_CST.md):10 exact normalized, local root/negative-root qualifications. Original A.
+
+- [R270 T20 negative frames](RESEARCH_METHOD/LKL_WP05_R270_T20_ATITARAMMANATTIKA_NEGATIVE_CST.md):13 exact normalized, ten visible summary labels. Next24, original A.
