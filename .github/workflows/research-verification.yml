@@ -581,3 +581,5 @@ jobs:
         run: python RESEARCH_METHOD/verify_LKL_WP05_R227_T13_PARITTATTIKA_PACCAYA_POSITIVE_CST.py
       - name: Verify R228 T13 Paccaya negative CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R228_T13_PARITTATTIKA_PACCAYA_NEGATIVE_CST.py
+      - name: Verify R229 T13 Samsattha CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R229_T13_PARITTATTIKA_SAMSATTHA_CST.py

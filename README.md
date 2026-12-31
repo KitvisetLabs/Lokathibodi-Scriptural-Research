@@ -523,3 +523,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R227: [ปริตตติกะ ปัจจยวาระ อนุโลม; 16 exact matches, 13/17 and 1/7 visible/declared, 293/213/288](RESEARCH_METHOD/LKL_WP05_R227_T13_PARITTATTIKA_PACCAYA_POSITIVE_CST.md)
 
 - R228: [ปริตตติกะ ปัจจยวาระ ปัจจนียะ 22/23 exact, retained digit 53](RESEARCH_METHOD/LKL_WP05_R228_T13_PARITTATTIKA_PACCAYA_NEGATIVE_CST.md)
+
+- R229: [สังสัฏฐวาระ 31/33 exact, retained two variants](RESEARCH_METHOD/LKL_WP05_R229_T13_PARITTATTIKA_SAMSATTHA_CST.md)
