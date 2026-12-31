@@ -546,3 +546,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R231: [อนันตระ สหชาตะ อัญญมัญญะ 28 exact, typed heads 9/11/7](RESEARCH_METHOD/LKL_WP05_R231_T13_PARITTATTIKA_PANHA_SUCCESSION_COARISING_CST.md)
 
 - R232: [นิสสยะ อุปนิสสยะ 22 exact, 13/9 heads and markup contrasts](RESEARCH_METHOD/LKL_WP05_R232_T13_PARITTATTIKA_PANHA_SUPPORT_CST.md)
+
+- R233: [ปุเรชาตะ–วิบาก 20 exact; visible 3/3/4/7/3](RESEARCH_METHOD/LKL_WP05_R233_T13_PARITTATTIKA_PANHA_TEMPORAL_KAMMA_CST.md)
