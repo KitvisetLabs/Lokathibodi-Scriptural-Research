@@ -513,3 +513,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R222 เสกขัตติกะ อัตถิปัจจัยและสรุป](RESEARCH_METHOD/LKL_WP05_R222_T12_SEKKHATTIKA_PANHA_PRESENCE_SUMMARY_CST.md): เทียบ11/11; 10/13 แถว และ24 ชื่อเปลี่ยน10 รายการ.
 
 - [R223 เสกขัตติกะ ปิดหมวด](RESEARCH_METHOD/LKL_WP05_R223_T12_SEKKHATTIKA_PANHA_INVERSE_CLOSURE_CST.md): เทียบ18/18; เวกเตอร์24/24/19/23 ไม่ถือการละเป็นศูนย์.
+
+- [R224 ปริตตัตติกะ เปิดหมวด](RESEARCH_METHOD/LKL_WP05_R224_T13_PARITTATTIKA_OPENING_CST.md): เทียบ29/29; เหตุ/อารัมมณะ/อธิปติ13/5/9; ตัวบทเท่านั้น.

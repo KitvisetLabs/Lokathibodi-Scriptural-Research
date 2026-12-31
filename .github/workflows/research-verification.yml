@@ -568,3 +568,6 @@ jobs:
 
       - name: Verify R223 T12 inverse closure CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R223_T12_SEKKHATTIKA_PANHA_INVERSE_CLOSURE_CST.py
+
+      - name: Verify R224 T13 Parittattika opening CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R224_T13_PARITTATTIKA_OPENING_CST.py
