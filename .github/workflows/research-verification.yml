@@ -685,3 +685,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R279_T21_AJJHATTATTIKA_PATICCA_CLOSURE_CST.py
       - name: Verify R280 T21 Paccaya
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R280_T21_AJJHATTATTIKA_PACCAYA_CST.py
+      - name: Verify R281 T21 Pañhā object
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R281_T21_AJJHATTATTIKA_PANHA_OBJECT_CST.py
