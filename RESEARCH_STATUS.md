@@ -502,3 +502,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R209 T11 succession and decisive support](RESEARCH_METHOD/LKL_WP05_R209_T11_PANHA_SUCCESSION_SUPPORT_CST.md): 13/16 normalized full matches, three literal variants retained, textual only.
 
 - [R210 T11 temporal and kamma scope](RESEARCH_METHOD/LKL_WP05_R210_T11_PANHA_TEMPORAL_KAMMA_CST.md): 18 full matches, temporal labels and rebirth qualifiers retained, textual only.
+
+- [R211 T11 dissociation and presence](RESEARCH_METHOD/LKL_WP05_R211_T11_PANHA_DISSOCIATION_PRESENCE_CST.md): 16 matches, presence10/13, 24 labels, repeated literal labels retained; textual only.

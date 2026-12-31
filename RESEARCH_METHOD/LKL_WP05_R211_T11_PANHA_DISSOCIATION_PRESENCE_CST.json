@@ -1,0 +1,196 @@
+{
+  "task_id": "LKL-WP05-R211",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "parent": "a7ab10db83262e6c7425add4f5f36dc51c1e0ead",
+  "source": {
+    "bilara": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.11_root-pli-ms.json",
+    "bilara_blob": "ca4f4029d02807006e8f08ab482729d12a099bc3",
+    "cst": "https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml",
+    "cst_blob": "91073e0776848cf9f609b02fb159ae798b826a26",
+    "cst_bytes": 2076008,
+    "cst_rights": "VRI noncommercial source-specific attribution; no source text distributed"
+  },
+  "pairs": [
+    [
+      194,
+      2081
+    ],
+    [
+      195,
+      2082
+    ],
+    [
+      196,
+      2083
+    ],
+    [
+      197,
+      2084
+    ],
+    [
+      198,
+      2085
+    ],
+    [
+      199,
+      2087
+    ],
+    [
+      200,
+      2088
+    ],
+    [
+      201,
+      2089
+    ],
+    [
+      202,
+      2090
+    ],
+    [
+      203,
+      2091
+    ],
+    [
+      204,
+      2092
+    ],
+    [
+      205,
+      2093
+    ],
+    [
+      206,
+      2094
+    ],
+    [
+      207,
+      2095
+    ],
+    [
+      208,
+      2096
+    ],
+    [
+      209,
+      2100
+    ]
+  ],
+  "normalized_matches": 16,
+  "independent_manuscript": null,
+  "empirical_sensing": null,
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "visible": {
+    "dissociation": 5,
+    "presence": 10,
+    "presence_declared": 13
+  },
+  "positive_vector": [
+    [
+      "Hetuyā",
+      7
+    ],
+    [
+      "ārammaṇe",
+      7
+    ],
+    [
+      "adhipatiyā",
+      10
+    ],
+    [
+      "anantare",
+      6
+    ],
+    [
+      "samanantare",
+      6
+    ],
+    [
+      "sahajāte",
+      9
+    ],
+    [
+      "aññamaññe",
+      3
+    ],
+    [
+      "nissaye",
+      13
+    ],
+    [
+      "upanissaye",
+      9
+    ],
+    [
+      "purejāte",
+      3
+    ],
+    [
+      "pacchājāte",
+      3
+    ],
+    [
+      "āsevane",
+      3
+    ],
+    [
+      "kamme",
+      7
+    ],
+    [
+      "vipāke",
+      1
+    ],
+    [
+      "āhāre",
+      7
+    ],
+    [
+      "indriye",
+      7
+    ],
+    [
+      "jhāne",
+      7
+    ],
+    [
+      "magge",
+      7
+    ],
+    [
+      "sampayutte",
+      3
+    ],
+    [
+      "vippayutte",
+      5
+    ],
+    [
+      "atthiyā",
+      13
+    ],
+    [
+      "natthiyā",
+      6
+    ],
+    [
+      "vigate",
+      6
+    ],
+    [
+      "avigate",
+      13
+    ]
+  ],
+  "repeated_marked_labels_207": [
+    "Sahajātā",
+    "Pacchājātā",
+    "Pacchājātā"
+  ]
+}
