@@ -604,3 +604,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R259 T17 positive closure](RESEARCH_METHOD/LKL_WP05_R259_T17_MAGGARAMMANATTIKA_PANHA_POSITIVE_CLOSURE_CST.md):15 exact normalized readings, positive count vector. Next138, original A.
 
 - [R260 T17 negative extraction](RESEARCH_METHOD/LKL_WP05_R260_T17_MAGGARAMMANATTIKA_PANHA_NEGATIVE_CST.md):23 exact normalized readings, extraction21. Next161, original A.
+
+- [R261 T17 mixed closure](RESEARCH_METHOD/LKL_WP05_R261_T17_MAGGARAMMANATTIKA_MIXED_CLOSURE_CST.md):5 exact normalized readings, reverse19 values same positive except omitted root; next T18. Original A.

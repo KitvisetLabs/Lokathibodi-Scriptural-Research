@@ -645,3 +645,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R259_T17_MAGGARAMMANATTIKA_PANHA_POSITIVE_CLOSURE_CST.py
       - name: Verify R260 T17 negative extraction
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R260_T17_MAGGARAMMANATTIKA_PANHA_NEGATIVE_CST.py
+      - name: Verify R261 T17 closure
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R261_T17_MAGGARAMMANATTIKA_MIXED_CLOSURE_CST.py
