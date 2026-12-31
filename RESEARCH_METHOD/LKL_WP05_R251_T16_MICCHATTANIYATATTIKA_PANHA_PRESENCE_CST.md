@@ -1,0 +1,7 @@
+# R251 มิจฉัตตนิยตติกะ ปัญหาวาระ วิปปยุตตะ–อัตถิ
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · original A คัมภีร์เดิม
+
+Bilara T16 131–147 เทียบ CST §55–58: 17/17 normalized exact. วิปปยุตตะแสดง5/กำกับ5; อัตถิแสดง10/กำกับ13, ข้อ139 และ145 อ้างกรอบ 3 และ 2 ตามลำดับ ไม่เติมเอง. สรุป146 มี24 labels ผลรวม151. ตัวหนา 131–145 ตรง14/15 หลังปรับ ṃ/ṁ; 143/CST3205 Bilara เน้น Sahajāto, CST เน้น sahajātaṃ, purejātaṃ ตอนต้น. รักษา markup ไม่ตีความเป็นผลต่างเชิงประจักษ์.
+SCM เป็นข้อความคัมภีร์ ไม่ใช่ผลงานสาย B/การวัดจริง. ไม่ใช้ศัพท์ธรรมกำหนดสิทธิหรือคะแนนมนุษย์. 
+[Bilara T16](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.16_root-pli-ms.json) blob ba55913b2a0ddf3078a80fb4c4d3942de4b07098; [CST](https://raw.githubusercontent.com/VipassanaTech/tipitaka-xml/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m8.mul.xml) blob 91073e0776848cf9f609b02fb159ae798b826a26, 2,076,008 bytes; [Bilara LICENSE](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE) CC0 translations as applicable; [VRI source](https://github.com/VipassanaTech/tipitaka-xml/tree/368198042ea8930862b72d6eff36d6df12444563) noncommercial; no redistribution. [JSON](LKL_WP05_R251_T16_MICCHATTANIYATATTIKA_PANHA_PRESENCE_CST.json), [verifier](verify_LKL_WP05_R251_T16_MICCHATTANIYATATTIKA_PANHA_PRESENCE_CST.py) prior guards retained.
+ต่อ 148 Paccanīyuddhāra; canon5/94/12 คงเดิม. No empirical efficacy.

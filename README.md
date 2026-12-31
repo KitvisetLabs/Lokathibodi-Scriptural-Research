@@ -569,3 +569,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R249: [T16 support 13 exact, 2 same/2 double/3 triple markup contrast](RESEARCH_METHOD/LKL_WP05_R249_T16_MICCHATTANIYATATTIKA_PANHA_SUPPORT_CST.md)
 
 - R250: [T16 temporal/Kamma 18 exact, 3/3/3/7/1/1 visible](RESEARCH_METHOD/LKL_WP05_R250_T16_MICCHATTANIYATATTIKA_PANHA_TEMPORAL_KAMMA_CST.md)
+
+- R251: [T16 Vippayutta/Atthi 17 exact, labels24 sum151](RESEARCH_METHOD/LKL_WP05_R251_T16_MICCHATTANIYATATTIKA_PANHA_PRESENCE_CST.md)
