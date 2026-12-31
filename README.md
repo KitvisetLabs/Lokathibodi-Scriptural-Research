@@ -517,3 +517,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R224 ปริตตัตติกะ เปิดหมวด](RESEARCH_METHOD/LKL_WP05_R224_T13_PARITTATTIKA_OPENING_CST.md): เทียบ29/29; เหตุ/อารัมมณะ/อธิปติ13/5/9; ตัวบทเท่านั้น.
 
 - [R225 ปริตตัตติกะ ปัจจัยฝ่ายปฏิเสธ](RESEARCH_METHOD/LKL_WP05_R225_T13_PARITTATTIKA_NEGATIVE_OPENING_CST.md): เทียบ27/27; แยกบริบทศัพท์เฉพาะตัวบท.
+
+- [R226 ปริตตัตติกะ ปิดฝ่ายปฏิเสธ](RESEARCH_METHOD/LKL_WP05_R226_T13_PARITTATTIKA_NEGATIVE_CLOSURE_CST.md): ตรง30+2 หน่วยตัวบท; กรอบย้อนพิมพ์4 ชื่อไม่เติมคำย่อ.
