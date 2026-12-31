@@ -541,3 +541,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [หลักการเจ้าของ: 16 สายหลัก, 2 queues, expandable sublanes/agents](RESEARCH_METHOD/OWNER_RESEARCH_PROCESSING_2026-12-31.md) — original scope preserved; no duplicate credit.
 
 - R236: [T14 เปิด 17/18 exact, retained spelling variant](RESEARCH_METHOD/LKL_WP05_R236_T14_PARITTARAMMANATTIKA_OPENING_CST.md)
+
+- R237: [T14 ปัจจนียะ ปิดปฏิจจวาระ 14 exact, summary 10/7/21](RESEARCH_METHOD/LKL_WP05_R237_T14_PARITTARAMMANATTIKA_NEGATIVE_CLOSURE_CST.md)
