@@ -609,3 +609,5 @@
 - [R270 T20 negative frames](RESEARCH_METHOD/LKL_WP05_R270_T20_ATITARAMMANATTIKA_NEGATIVE_CST.md):13 exact normalized, ten visible summary labels. Next24, original A.
 
 - [R271 T20 mixed and Pañhā root](RESEARCH_METHOD/LKL_WP05_R271_T20_ATITARAMMANATTIKA_MIXED_PANHA_ROOT_CST.md):9 exact normalized, mixed7 labels20; next32. Original A.
+
+- [R272 T20 Pañhā object](RESEARCH_METHOD/LKL_WP05_R272_T20_ATITARAMMANATTIKA_PANHA_OBJECT_CST.md):9 exact normalized, nine unique object frames, next41. Original A.

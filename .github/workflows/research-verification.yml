@@ -667,3 +667,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R270_T20_ATITARAMMANATTIKA_NEGATIVE_CST.py
       - name: Verify R271 T20 mixed root
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R271_T20_ATITARAMMANATTIKA_MIXED_PANHA_ROOT_CST.py
+      - name: Verify R272 T20 object
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R272_T20_ATITARAMMANATTIKA_PANHA_OBJECT_CST.py
