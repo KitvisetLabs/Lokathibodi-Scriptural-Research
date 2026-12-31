@@ -534,3 +534,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R225 ปริตตัตติกะ ปัจจัยฝ่ายปฏิเสธ](RESEARCH_METHOD/LKL_WP05_R225_T13_PARITTATTIKA_NEGATIVE_OPENING_CST.md): เทียบ27/27; แยกบริบทศัพท์เฉพาะตัวบท.
 
 - [R226 ปริตตัตติกะ ปิดฝ่ายปฏิเสธ](RESEARCH_METHOD/LKL_WP05_R226_T13_PARITTATTIKA_NEGATIVE_CLOSURE_CST.md): ตรง30+2 หน่วยตัวบท; กรอบย้อนพิมพ์4 ชื่อไม่เติมคำย่อ.
+
+- R227: [ปริตตติกะ ปัจจยวาระ อนุโลม; 16 exact matches, 13/17 and 1/7 visible/declared, 293/213/288](RESEARCH_METHOD/LKL_WP05_R227_T13_PARITTATTIKA_PACCAYA_POSITIVE_CST.md)

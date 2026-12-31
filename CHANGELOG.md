@@ -517,3 +517,5 @@
 - R224/R225 verifier correction: stale T12 title lookup incorrectly used current T13 source (failed run52943004249). Verify T12 title against its pinned prior source and T13 against current source; all body/count/variant and exact source guards retained.
 
 - [R226 ปริตตัตติกะ ปิดฝ่ายปฏิเสธ](RESEARCH_METHOD/LKL_WP05_R226_T13_PARITTATTIKA_NEGATIVE_CLOSURE_CST.md): ตรง30+2 หน่วยตัวบท; กรอบย้อนพิมพ์4 ชื่อไม่เติมคำย่อ.
+
+- R227: [ปริตตติกะ ปัจจยวาระ อนุโลม; 16 exact matches, 13/17 and 1/7 visible/declared, 293/213/288](RESEARCH_METHOD/LKL_WP05_R227_T13_PARITTATTIKA_PACCAYA_POSITIVE_CST.md)
