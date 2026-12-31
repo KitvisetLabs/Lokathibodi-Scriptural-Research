@@ -550,3 +550,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R233: [ปุเรชาตะ–วิบาก 20 exact; visible 3/3/4/7/3](RESEARCH_METHOD/LKL_WP05_R233_T13_PARITTATTIKA_PANHA_TEMPORAL_KAMMA_CST.md)
 
 - R234: [อาหาร–อัตถิ 20 exact, 24 labels total183 and one markup contrast](RESEARCH_METHOD/LKL_WP05_R234_T13_PARITTATTIKA_PANHA_PRESENCE_CST.md)
+
+- R235: [ปัจจนียุทธาระและปิดติกะ 22 exact, visible vectors 19/12/19](RESEARCH_METHOD/LKL_WP05_R235_T13_PARITTATTIKA_PANHA_CLOSURE_CST.md)
