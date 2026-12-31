@@ -532,3 +532,6 @@ jobs:
 
       - name: Verify R211 T11 dissociation presence CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R211_T11_PANHA_DISSOCIATION_PRESENCE_CST.py
+
+      - name: Verify R212 T11 inverse closure CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R212_T11_PANHA_INVERSE_CLOSURE_CST.py

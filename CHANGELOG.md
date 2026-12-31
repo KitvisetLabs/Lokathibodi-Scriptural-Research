@@ -485,3 +485,5 @@
 - [R210 T11 temporal and kamma scope](RESEARCH_METHOD/LKL_WP05_R210_T11_PANHA_TEMPORAL_KAMMA_CST.md): 18 full matches, temporal labels and rebirth qualifiers retained, textual only.
 
 - [R211 T11 dissociation and presence](RESEARCH_METHOD/LKL_WP05_R211_T11_PANHA_DISSOCIATION_PRESENCE_CST.md): 16 matches, presence10/13, 24 labels, repeated literal labels retained; textual only.
+
+- [R212 T11 inverse closure](RESEARCH_METHOD/LKL_WP05_R212_T11_PANHA_INVERSE_CLOSURE_CST.md): 19/19 normalized matches, count vectors24/24/19/23, no formal complement; textual only.
