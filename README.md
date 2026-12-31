@@ -575,3 +575,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R252: [T16 closure 20 exact, 22/11/23 visible labels](RESEARCH_METHOD/LKL_WP05_R252_T16_MICCHATTANIYATATTIKA_PANHA_CLOSURE_CST.md)
 
 - [R253 T17 opening](RESEARCH_METHOD/LKL_WP05_R253_T17_MAGGARAMMANATTIKA_OPENING_CST.md): 21 exact normalized readings; 17 root frames, 22 summary labels; next22. Original A, no empirical SCM.
+
+- [R254 T17 negative frames](RESEARCH_METHOD/LKL_WP05_R254_T17_MAGGARAMMANATTIKA_NEGATIVE_FRAME_CST.md): 27 normalized matches; negative predominance17 and repetition9; next49. Original A only.

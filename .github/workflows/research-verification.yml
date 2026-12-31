@@ -631,3 +631,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R252_T16_MICCHATTANIYATATTIKA_PANHA_CLOSURE_CST.py
       - name: Verify R253 T17 opening
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R253_T17_MAGGARAMMANATTIKA_OPENING_CST.py
+      - name: Verify R254 T17 negative frames
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R254_T17_MAGGARAMMANATTIKA_NEGATIVE_FRAME_CST.py
