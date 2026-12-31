@@ -553,3 +553,6 @@ jobs:
 
       - name: Verify R218 T12 Panha root object CST
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R218_T12_SEKKHATTIKA_PANHA_ROOT_OBJECT_CST.py
+
+      - name: Verify R219 T12 Panha predominance succession CST
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R219_T12_SEKKHATTIKA_PANHA_PREDOMINANCE_SUCCESSION_CST.py

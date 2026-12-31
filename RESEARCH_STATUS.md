@@ -518,3 +518,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R217 T12 Saṁsaṭṭha closure](RESEARCH_METHOD/LKL_WP05_R217_T12_SEKKHATTIKA_SAMSATTHA_CLOSURE_CST.md): 14 matches, explicit label counts13/10/7/21, no inferred expansion.
 
 - [R218 เสกขัตติกะ ปัญหาวาร](RESEARCH_METHOD/LKL_WP05_R218_T12_SEKKHATTIKA_PANHA_ROOT_OBJECT_CST.md): เทียบตัวบทตรง10/10; ศัพท์6/1/1 ไม่ใช่ผลวัด.
+
+- [R219 เสกขัตติกะ อธิปติและอนันตรปัจจัย](RESEARCH_METHOD/LKL_WP05_R219_T12_SEKKHATTIKA_PANHA_PREDOMINANCE_SUCCESSION_CST.md): เทียบ17/17; กลุ่มศัพท์3/2/4 และ8 แถวต่อเนื่อง เป็นตัวบทเท่านั้น.
