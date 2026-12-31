@@ -578,3 +578,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R246: [T16 Paccaya negative 17/18 exact, 20/15/3 labels](RESEARCH_METHOD/LKL_WP05_R246_T16_MICCHATTANIYATATTIKA_PACCAYA_NEGATIVE_CST.md)
 
 - R247: [T16 Saṁsaṭṭha 24/26 exact, 6/10/7/3 labels](RESEARCH_METHOD/LKL_WP05_R247_T16_MICCHATTANIYATATTIKA_SAMSATTHA_CST.md)
+
+- R248: [T16 Pañhā opening 18 exact, predominance 5 co-only/1 object-only/2 dual](RESEARCH_METHOD/LKL_WP05_R248_T16_MICCHATTANIYATATTIKA_PANHA_OPENING_CST.md)
