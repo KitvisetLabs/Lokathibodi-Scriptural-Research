@@ -399,19 +399,23 @@ last289=3946
 for key289 in p["t22_object_keys"]:
     target289=norm(t22[f"patthana1.22:{key289}"])
     hits289=[j for j in range(last289+1,min(last289+16,4010)) if norm(paras[j-1])==target289]
-    if not hits289 and key289=="29.1":
+    if key289=="29.1":
         from difflib import SequenceMatcher
-        # Short changed tokens only, no full source reproduction. Exact assertion remains.
-        for j in range(last289+1,last289+5):
-            candidate=norm(paras[j-1])
-            seq=SequenceMatcher(None,candidate,target289,autojunk=False)
-            if seq.ratio()>0.8:
-                print("R289 diagnostic",j,seq.ratio(),[(tag,candidate[a:b][:30],target289[c:d][:30]) for tag,a,b,c,d in seq.get_opcodes() if tag!="equal"])
-    assert hits289,(key289,last289)
-    last289=hits289[0]
-    print("R289 source",key289,last289,"exact")
+        # Diagnostic CI53039684289 job164235818014: CST3955 abbreviates pe, Bilara expands paccavekkhati.
+        c289=norm(paras[3955-1])
+        assert last289==3954 and not hits289 and c289!=target289
+        edits289=[(tag,c289[a:b],target289[c:d]) for tag,a,b,c,d in SequenceMatcher(None,c289,target289,autojunk=False).get_opcodes() if tag!="equal"]
+        assert edits289==[("insert","","accav"),("insert","","kkhati")]
+        positions289=[m.start() for m in re.finditer("pe",c289) if c289[:m.start()]+"paccavekkhati"+c289[m.end():]==target289]
+        assert len(positions289)==1
+        last289=3955
+        print("R289 source",key289,last289,"abbreviation pe vs paccavekkhati",positions289[0])
+    else:
+        assert hits289,(key289,last289)
+        last289=hits289[0]
+        print("R289 source",key289,last289,"exact")
 assert len(set(t22[f"patthana1.22:{i}.1"].split(" ārammaṇapaccayena")[0] for i in range(23,27)))==4
 assert [re.findall(r"<b>(.*?)</b>",t22[f"patthana1.22:{i}.1"]) for i in range(27,30)]==[["Ārammaṇādhipati","Sahajātādhipati"],["Sahajātādhipati"],["Ārammaṇādhipati"]]
 assert [i for i in range(30,34) if "cuticittaṁ" in t22[f"patthana1.22:{i}.1"]]==[31,33]
 assert all(z in t22["patthana1.22:34.1"] for z in ("samanantarapaccayena","sahajātapaccayena","aññamaññapaccayena","nissayapaccayena"))
-print("R289:12 ordered comparisons, object/predominance/succession.")
+print("R289:11 exact plus 1 abbreviation variant, object/predominance/succession.")
