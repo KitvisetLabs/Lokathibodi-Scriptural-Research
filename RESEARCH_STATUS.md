@@ -658,3 +658,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R286 T21 closure](RESEARCH_METHOD/LKL_WP05_R286_T21_AJJHATTATTIKA_CLOSURE_CST.md):16 prospective ordered source checks, positive vector24/70; next T22. Original A.
 
 - [R287 T22 opening](RESEARCH_METHOD/LKL_WP05_R287_T22_AJJHATTARAMMANATTIKA_OPENING_CST.md):10 proposed ordered source comparisons; T21 closure verified 14 exact +2 spelling. Original A.
+
+- [R288 T22 negative/closure](RESEARCH_METHOD/LKL_WP05_R288_T22_AJJHATTARAMMANATTIKA_NEGATIVE_CST.md):13 prospective checks; prior R287 8 exact+2 spelling. Original A.
