@@ -639,3 +639,5 @@
 - [R285 T21 Atthi](RESEARCH_METHOD/LKL_WP05_R285_T21_AJJHATTATTIKA_ATTHI_CST.md):8 prospective matches + abbreviation spelling check; next97. Original A.
 
 - [R286 T21 closure](RESEARCH_METHOD/LKL_WP05_R286_T21_AJJHATTATTIKA_CLOSURE_CST.md):16 prospective ordered source checks, positive vector24/70; next T22. Original A.
+
+- [R287 T22 opening](RESEARCH_METHOD/LKL_WP05_R287_T22_AJJHATTARAMMANATTIKA_OPENING_CST.md):10 proposed ordered source comparisons; T21 closure verified 14 exact +2 spelling. Original A.
