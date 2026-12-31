@@ -624,3 +624,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R269 T20 opening](RESEARCH_METHOD/LKL_WP05_R269_T20_ATITARAMMANATTIKA_OPENING_CST.md):10 exact normalized, local root/negative-root qualifications. Original A.
 
 - [R270 T20 negative frames](RESEARCH_METHOD/LKL_WP05_R270_T20_ATITARAMMANATTIKA_NEGATIVE_CST.md):13 exact normalized, ten visible summary labels. Next24, original A.
+
+- [R271 T20 mixed and Pañhā root](RESEARCH_METHOD/LKL_WP05_R271_T20_ATITARAMMANATTIKA_MIXED_PANHA_ROOT_CST.md):9 exact normalized, mixed7 labels20; next32. Original A.

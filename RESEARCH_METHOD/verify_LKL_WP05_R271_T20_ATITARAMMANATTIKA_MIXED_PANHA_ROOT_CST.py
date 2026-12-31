@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""Read exact Bilara and CST bytes and compare normalized electronic readings."""
+import json,hashlib,re
+from pathlib import Path
+from urllib.request import urlopen
+from urllib.error import HTTPError,URLError
+from time import sleep
+p=json.loads(Path(__file__).with_name("LKL_WP05_R271_T20_ATITARAMMANATTIKA_MIXED_PANHA_ROOT_CST.json").read_text(encoding="utf-8"));s=p["source"]
+def read(url,blob):
+    for attempt in range(5):
+        try:
+            with urlopen(url,timeout=30) as f: raw=f.read()
+            break
+        except HTTPError as e:
+            if e.code not in (429,500,502,503,504) or attempt==4: raise
+        except (URLError,TimeoutError):
+            if attempt==4: raise
+        sleep(2**attempt)
+    assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==blob
+    return raw
+x=json.loads(read(s["bilara"],s["bilara_blob"])); raw=read(s["cst"],s["cst_blob"]);assert len(raw)==s["cst_bytes"]
+paras=re.findall(r"<p\b[^>]*>[\s\S]*?</p>",raw.decode("utf-16"))
+def norm(z):
+    z=re.sub(r"<note>[\s\S]*?</note>","",z)
+    z=re.sub(r'<hi rend="paranum">.*?</hi><hi rend="dot">.*?</hi>',"",z)
+    z=re.sub(r"<[^>]+>","",z)
+    z=re.sub(r"\(\d+\)\.?\s*$","",z)
+    return re.sub(r"[\s.,—–…()]","",z.replace("ṃ","ṁ")).lower()
+t16=json.loads(read(s["t16"],s["t16_blob"]))
+t17=json.loads(read(s["t17"],s["t17_blob"]))
+t18=json.loads(read(s["t18"],s["t18_blob"]))
+t19=json.loads(read(s["t19"],s["t19_blob"]))
+matches=[]
+for i,j in p["pairs"]:
+    matches.append(norm(x[f"patthana1.20:{i}"])==norm(paras[j-1]))
+assert all(matches) and len(matches)==p["normalized_matches"]==9
+for i,j,a,b in p["t16_variants"]:
+    assert a in paras[j-1] and norm(t16[f"patthana1.16:{i}"])==norm(paras[j-1].replace(a,b,1))
+t15=json.loads(read(s["t15"],s["t15_blob"]))
+t14=json.loads(read(s["t14"],s["t14_blob"]))
+i,j,a,b=p["t15_variant"]; assert a in paras[j-1] and norm(t15[f"patthana1.15:{i}"])==norm(paras[j-1].replace(a,b,1))
+i,j,a,b=p["t14_variant"]; assert a in paras[j-1] and norm(t14[f"patthana1.14:{i}"])==norm(paras[j-1].replace(a,b,1))
+t13=json.loads(read(s["t13"],s["t13_blob"]))
+for i,j,old,new in p["prior_variants"]:
+    assert old in paras[j-1] and norm(t13[f"patthana1.13:{i}"])==norm(paras[j-1].replace(old,new,1))
+assert "53asaññasattānaṃ" in paras[2589]
+assert norm(t13["patthana1.13:111.1"])==norm(paras[2589].replace("53asaññasattānaṃ","asaññasattānaṃ",1))
+assert all(f'n="{n}"' in paras[i-1] for n,i in [(59,3213),(60,3219),(61,3228),(62,3232),(63,3236)])
+assert p["canon"]=={"books":5,"chapters":94,"lanes":12} and p["independent_manuscript"] is None and p["empirical_sensing"] is None
+assert x["patthana1.20:0.3"].strip()==p["title"] and p["cst_chapter"] in paras[3573]
+assert t19["patthana1.19:0.3"].strip()=="1.19. Atītattika" and "18. Atītattikaṃ" in paras[3512]
+assert t18["patthana1.18:0.3"].strip()=="1.18. Uppannattika" and "17. Uppannattikaṃ" in paras[3451]
+assert t17["patthana1.17:0.3"].strip()=="1.17. Maggārammaṇattika" and "16. Maggārammaṇattikaṃ" in paras[3238]
+assert t16["patthana1.16:0.3"].strip()=="1.16. Micchattaniyatattika" and "15. Micchattaniyatattikaṃ" in paras[2983]
+assert t15["patthana1.15:0.3"].strip()=="1.15. Hīnattika" and "14. Hīnattikaṃ" in paras[2969]
+assert t14["patthana1.14:0.3"].strip()=="1.14. Parittārammaṇattika" and "13. Parittārammaṇattikaṃ" in paras[2826]
+assert t13["patthana1.13:0.3"].strip()=="1.13. Parittattika" and "12. Parittattikaṃ" in paras[2441]
+prior=json.loads(read(s["t12"],s["t12_blob"]))
+assert prior["patthana1.12:0.3"].strip()=="1.12. Sekkhattika" and "11. Sekkhattikaṃ" in paras[2131]
+assert [len(list(range(a,b+1))) for a,b in [(1,3),(4,6),(7,11),(12,14),(15,17)]]==p["groups"]
+assert [int(re.search(r'n="(\d+)"',paras[j-1]).group(1)) for j in (3244,3247,3250,3255,3258)]==[1,2,3,4,5]
+z=t17["patthana1.17:19.1"].split(" (")[0].replace(",","").replace(".","").split()
+assert z.count("sattarasa")==2 and len(z)-2==p["summary_labels"]==22 and p["summary_value"]==17
+assert "ahetukaṁ" in t17["patthana1.17:21.1"] and "ahetukaṁ" not in t17["patthana1.17:1.1"]
+i,j,a,b=p["markup"];assert re.findall(r"<b>(.*?)</b>",t16[f"patthana1.16:{i}"])==[a]
+assert re.findall(r'<hi rend="bold">(.*?)</hi>',paras[j-1])==[b]
+i,j,a,b=p["prior_markup"];assert re.findall(r"<b>(.*?)</b>",t13[f"patthana1.13:{i}"])==[a]
+assert re.findall(r'<hi rend="bold">(.*?)</hi>',paras[j-1])==[b]
+def head(i):return t17[f"patthana1.17:{i}.1"].split(" uppajj")[0]
+assert [head(i) for i in range(1,18)]==[head(i) for i in range(22,39)]
+assert len({head(i) for i in range(40,49)})==p["negative_asevana_frames"]==9
+assert set(head(i) for i in range(40,49))<set(head(i) for i in range(22,39))
+assert "Paripuṇṇā dvepi" in t17["patthana1.17:39.1"]
+assert "maggahetukādhipati" in t17["patthana1.17:25.1"] and "maggahetukādhipati" not in t17["patthana1.17:4.1"]
+nums={"ekaṁ":1,"sattarasa":17,"nava":9}
+def counts(i,skip):
+    out=[];pending=[]
+    for w in t17[f"patthana1.17:{i}.1"].split(" (")[0].replace(",","").replace(".","").split()[skip:]:
+        if w in nums:out.extend((k,nums[w]) for k in pending);pending=[]
+        else:pending.append(w)
+    assert not pending
+    return out
+a,b=counts(61,0),counts(63,1)
+assert [n for _,n in a]==p["negative_counts"] and [n for _,n in b]==p["mixed_counts"]
+assert sum(n for _,n in a)==113 and sum(n for _,n in b)==111
+assert dict(b)=={k:n for k,n in a if k not in ("Nahetuyā","namagge")}
+assert sum([3,3,5,3,3])==17 and sum("cetanā" in t17[f"patthana1.17:{i}.1"] for i in range(49,58))==7
+assert "…pe…" in t17["patthana1.17:65.1"] and "arūpanti" in t17["patthana1.17:60.1"]
+assert all(k in t17["patthana1.17:67.1"] for k in ("Sahajātavāropi","paccayavāropi","nissayavāropi","saṁsaṭṭhavāropi","sampayuttavāropi","paṭiccavārasadiso"))
+assert "sattarasa pañhā" in t17["patthana1.17:70.1"]
+assert [i for i in range(71,80) if "cetopariyañāṇena" in t17[f"patthana1.17:{i}.1"]]==p["object_knowledge_rows"]
+assert [i for i in range(71,80) if "garuṁ" in t17[f"patthana1.17:{i}.1"]]==p["object_garu_rows"]
+assert all("pubbenivāsānussatiñāṇassa" in t17[f"patthana1.17:{i}.1"] and "anāgataṁsañāṇassa" in t17[f"patthana1.17:{i}.1"] for i in p["object_knowledge_rows"])
+groups={}
+for i,j in [(f"{n}.1",3350+n-80) for n in range(80,101)]:
+    a=re.findall(r"<b>(.*?)</b>",t17[f"patthana1.17:{i}"])
+    b=re.findall(r'<hi rend="bold">(.*?)</hi>',paras[j-1])
+    assert a==b
+    groups.setdefault("/".join(a),[]).append(int(i.split(".")[0]))
+assert groups==p["adhipati_markup"]
+assert "maggāhetukānañca" in t17["patthana1.17:92.1"] and "maggāhetukānañca" in paras[3361]
+assert [i for i in range(101,110) if "Āvajjanā" in t17[f"patthana1.17:{i}.1"]]==[101,102,103]
+assert "Tīsupi sattarasa" in t17["patthana1.17:110.1"]
+for i,j,a,b in p["support_markup"]:
+    assert re.findall(r"<b>(.*?)</b>",t17[f"patthana1.17:{i}"])==a
+    assert re.findall(r'<hi rend="bold">(.*?)</hi>',paras[j-1])==b
+assert sum(a==b for i,j,a,b in p["support_markup"])==5
+for i,j,a,b in p["support_end_markup"]:
+    assert re.findall(r"<b>(.*?)</b>",t17[f"patthana1.17:{i}"])==a
+    assert re.findall(r'<hi rend="bold">(.*?)</hi>',paras[j-1])==b
+assert sum(a==b for i,j,a,b in p["support_end_markup"])==5
+nums={"sattarasa":17,"nava":9,"ekavīsa":21};d={};pending=[]
+for w in t17["patthana1.17:136.1"].split(" (")[0].replace(",","").replace(".","").split():
+    if w in nums:d.update({k:nums[w] for k in pending});pending=[]
+    else:pending.append(w)
+assert not pending and d==p["positive_vector"]
+assert "āvajjanā na kātabbā" in t17["patthana1.17:133.1"] and "Nānākkhaṇikā natthi" in t17["patthana1.17:134.1"]
+def dh_head(i):
+    return re.split(r" (?:sahajāta|ārammaṇa|upanissaya|adhipati)paccayena",t17[f"patthana1.17:{i}.1"],maxsplit=1)[0]
+assert [i for i in range(138,159) if dh_head(i)!=dh_head(i-58)]==[149]
+assert dh_head(149).removesuffix(" dhammassa")==dh_head(91)
+assert all("upanissayapaccayena" in t17[f"patthana1.17:{i}.1"] for i in range(138,159))
+assert "…pe…" not in t17["patthana1.17:157.1"] and "sahajātapaccayena" not in t17["patthana1.17:157.1"] and "ārammaṇapaccayena" not in t17["patthana1.17:157.1"]
+dn={};pending=[]
+for w in re.sub(r"\([^)]*\)","",t17["patthana1.17:159.1"]).replace(",","").replace(".","").split():
+    if w in nums:dn.update({k:nums[w] for k in pending});pending=[]
+    else:pending.append(w)
+assert not pending and dn==p["negative_label_counts"]
+assert "dvepi chijjanti" in t17["patthana1.17:159.1"]
+for i in (161,163):
+    d={};pending=[]
+    for w in t17[f"patthana1.17:{i}.1"].split(" (")[0].replace(",","").replace(".","").split()[1:]:
+        if w in nums:d.update({k:nums[w] for k in pending});pending=[]
+        else:pending.append(w)
+    assert not pending and d==p["mixed_vectors"][str(i)]
+assert p["mixed_vectors"]["163"]=={k:n for k,n in p["positive_vector"].items() if k!="Hetuyā"}
+assert "Maggārammaṇattikaṁ niṭṭhitaṁ" in t17["patthana1.17:165.1"] and "17. Uppannattikaṃ" in paras[3451]
+assert "7. Pañhāvāro" in paras[3452]
+assert "Paṭisandhikkhaṇe" in t18["patthana1.18:1.1"]
+assert "Dibbena cakkhunā" in t18["patthana1.18:2.1"]
+assert all("cetopariyañāṇassa" in t18[f"patthana1.18:{i}.1"] for i in (3,4))
+for i,j in [(5,3463),(6,3464),(7,3465)]:
+    assert re.findall(r"<b>(.*?)</b>",t18[f"patthana1.18:{i}.1"])==re.findall(r'<hi rend="bold">(.*?)</hi>',paras[j-1])
+for i,j,a,b in p["current_markup"]:
+    assert re.findall(r"<b>(.*?)</b>",t18[f"patthana1.18:{i}"])==a
+    assert re.findall(r'<hi rend="bold">(.*?)</hi>',paras[j-1])==b
+assert "pacchājātā" in t18["patthana1.18:15.1"] and "purejātassa" in t18["patthana1.18:15.1"]
+for i,skip in ((23,0),(32,1)):
+    d={};pending=[]
+    for w in t18[f"patthana1.18:{i}.1"].split(" (")[0].replace(",","").replace(".","").split()[skip:]:
+        if w in ("ekaṁ","tīṇi"):d.update({k:{"ekaṁ":1,"tīṇi":3}[w] for k in pending});pending=[]
+        else:pending.append(w)
+    assert not pending and d==p["new_vectors"][str(i)]
+assert p["new_vectors"]["32"]=={k:n for k,n in p["new_vectors"]["23"].items() if k!="Hetuyā"}
+assert "…pe…" in t18["patthana1.18:28.1"] and "…pe…" in t18["patthana1.18:30.1"]
+for i,j,n in [(20,3489,3),(21,3491,5)]:
+    a=re.findall(r"<b>(.*?)</b>",t18[f"patthana1.18:{i}.1"]);b=re.findall(r'<hi rend="bold">(.*?)</hi>',paras[j-1])
+    assert len(a)==len(b)==n and [norm(z) for z in a]==[norm(z) for z in b]
+assert norm(t18["patthana1.18:33.1"])==norm(paras[3510])
+assert norm(t18["patthana1.18:34.1"])==norm(paras[3511])
+assert norm(t19["patthana1.19:5.1"]+t19["patthana1.19:6.1"])==norm(paras[3523].replace("(1)","",1))
+assert "pubbenivāsānussatiñāṇassa" in t19["patthana1.19:2.1"] and "anāgataṁsañāṇassa" in t19["patthana1.19:3.1"]
+assert "dibbena cakkhunā" in t19["patthana1.19:4.1"] and "dibbāya sotadhātuyā" in t19["patthana1.19:4.1"]
+i,j,a,b=p["current_variant"]
+assert a in paras[j-1] and norm(t19[f"patthana1.19:{i}"])==norm(paras[j-1].replace(a,b,1))
+assert norm(t19[f"patthana1.19:{i}"])!=norm(paras[j-1])
+for i,j in [(11,3533),(12,3534),(13,3535)]:
+    assert re.findall(r"<b>(.*?)</b>",t19[f"patthana1.19:{i}.1"])==["Pakatūpanissayo"]
+    assert "pak atūpanissayo".replace(" ","") in paras[j-1]
+assert "Nānākkhaṇikā" in t19["patthana1.19:17.1"] and "Paṭisandhikkhaṇe" in t19["patthana1.19:18.1"]
+d={};pending=[]
+for w in t19["patthana1.19:24.1"].split(" (")[0].replace(",","").replace(".","").split():
+    if w=="…pe…":continue
+    if w in ("ekaṁ","dve","tīṇi"):d.update({k:{"ekaṁ":1,"dve":2,"tīṇi":3}[w] for k in pending});pending=[]
+    else:pending.append(w)
+assert not pending and d==p["t19_positive_visible"]
+assert "Uppannattike atthisadisaṁ" in t19["patthana1.19:21.1"]
+assert [len(re.findall(r"paccayena",t19[f"patthana1.19:{i}.1"])) for i in (26,27,28)]==[3,2,7]
+assert "…pe…" in t19["patthana1.19:24.1"]
+i,j,a,b=p["t19_variant2"];assert a in paras[j-1] and norm(t19[f"patthana1.19:{i}"])==norm(paras[j-1].replace(a,b,1))
+assert norm(t19[f"patthana1.19:{i}"])!=norm(paras[j-1])
+def visible(i,skip):
+    d={};pending=[]
+    z=re.sub(r"\([^)]*\)","",t19[f"patthana1.19:{i}.1"])
+    for w in z.replace(",","").replace(".","").split()[skip:]:
+        if w=="…pe…":continue
+        if w in ("ekaṁ","dve","tīṇi"):d.update({k:{"ekaṁ":1,"dve":2,"tīṇi":3}[w] for k in pending});pending=[]
+        else:pending.append(w)
+    assert not pending
+    return d
+negative,mixed,reverse=visible(29,0),visible(31,1),visible(33,1)
+assert (len(negative),sum(negative.values()),len(mixed),sum(mixed.values()),len(reverse),sum(reverse.values()))==(10,28,10,10,14,21)
+assert all(p["t19_positive_visible"][k]==n for k,n in reverse.items())
+assert set(p["t19_positive_visible"])-set(reverse)=={"Hetuyā","āhāre"}
+assert "…pe…" in t19["patthana1.19:29.1"] and "…pe…" in t19["patthana1.19:33.1"]
+assert "19. Atītārammaṇattikaṃ" in paras[3573]
+assert [i for i in (1,2,3) if "Paṭisandhikkhaṇe" in x[f"patthana1.20:{i}.1"]]==[1,3]
+assert [i for i in (7,8,9) if "ahetukapaṭisandhikkhaṇe" in x[f"patthana1.20:{i}.1"]]==[7,9]
+assert "adhipatiyā paṭisandhi natthi" in x["patthana1.20:4.1"] and "purejātepi āsevanepi paṭisandhi natthi" in x["patthana1.20:4.1"]
+assert "(sabbattha tīṇi)" in x["patthana1.20:5.1"]
+assert [i for i in (11,12,13) if "arūpe" in x[f"patthana1.20:{i}.1"]]==[11,12]
+assert [i for i in (11,12,13) if "paṭisandhikkhaṇe" in x[f"patthana1.20:{i}.1"]]==[11,13]
+assert all("cetanā" in x[f"patthana1.20:{i}.1"] for i in (14,15,16))
+assert "Navipāke paṭisandhi natthi" in x["patthana1.20:17.1"] and "moho natthi" in x["patthana1.20:19.1"]
+d={};pending=[]
+for w in x["patthana1.20:22.1"].split(" (")[0].replace(",","").replace(".","").split():
+    if w in ("tīṇi","ekaṁ","dve"):d.update({k:{"tīṇi":3,"ekaṁ":1,"dve":2}[w] for k in pending});pending=[]
+    else:pending.append(w)
+assert not pending and len(d)==10 and sum(d.values())==27
+d2={};pending=[]
+for w in x["patthana1.20:24.1"].split(" (")[0].replace(",","").replace(".","").split()[1:]:
+    if w in ("tīṇi","dve"):d2.update({k:{"tīṇi":3,"dve":2}[w] for k in pending});pending=[]
+    else:pending.append(w)
+assert not pending and len(d2)==7 and sum(d2.values())==20
+assert all(d[k]==n for k,n in d2.items())
+assert set(d)-set(d2)=={"Nahetuyā","najhāne","namagge"}
+assert "(sabbattha tīṇi)" in x["patthana1.20:26.1"]
+assert all(k in x["patthana1.20:28.1"] for k in ("Sahajātavāropi","paccayavāropi","nissayavāropi","saṁsaṭṭhavāropi","sampayuttavāropi"))
+assert [i for i in (29,30,31) if "Paṭisandhikkhaṇe" in x[f"patthana1.20:{i}.1"]]==[29,31]
+print("R271:9 normalized exact, mixed7 labels20 and five abbreviated sections, Panha root3.")
