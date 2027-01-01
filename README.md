@@ -867,3 +867,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R358: [Duka2:136–148](RESEARCH_METHOD/LKL_WP05_R358_DUKA2_SAPPATIGHA_PACCAYA_CST.md); twelve exact one variant, next149.
 
 - [Ethics R32 narrative light scope](PHILOSOPHY/PARAMI_LIGHT_NARRATIVE_SCOPE_TEXTUAL_R32.md).
+
+- R359: [Duka2:149–162](RESEARCH_METHOD/LKL_WP05_R359_DUKA2_SAPPATIGHA_PANHA_CST.md); twelve exact two variants, next163.
+
+- [Ethics R33 teaching and conceit](PHILOSOPHY/PARAMI_TEACHING_CONCEIT_TEXTUAL_R33.md).

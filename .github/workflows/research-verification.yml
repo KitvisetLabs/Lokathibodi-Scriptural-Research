@@ -996,3 +996,9 @@ jobs:
 
       - name: Verify ethics R32
         run: python PHILOSOPHY/verify_PARAMI_LIGHT_NARRATIVE_SCOPE_TEXTUAL_R32.py
+
+      - name: Verify R359 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R359_DUKA2_SAPPATIGHA_PANHA_CST.py
+
+      - name: Verify ethics R33
+        run: python PHILOSOPHY/verify_PARAMI_TEACHING_CONCEIT_TEXTUAL_R33.py

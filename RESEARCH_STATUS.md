@@ -800,3 +800,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R357: [Duka2:121–135](RESEARCH_METHOD/LKL_WP05_R357_DUKA2_SAPPATIGHA_TAIL_VARIANT_CST.md); fourteen exact one non-equivalent tail, next136.
 
 - R358: [Duka2:136–148](RESEARCH_METHOD/LKL_WP05_R358_DUKA2_SAPPATIGHA_PACCAYA_CST.md); twelve exact one variant, next149.
+
+- R359: [Duka2:149–162](RESEARCH_METHOD/LKL_WP05_R359_DUKA2_SAPPATIGHA_PANHA_CST.md); twelve exact two variants, next163.
