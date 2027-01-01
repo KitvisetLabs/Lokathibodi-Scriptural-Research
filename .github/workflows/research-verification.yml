@@ -746,3 +746,6 @@ jobs:
 
       - name: Verify R307 Duka negative source scope
         run: python RESEARCH_METHOD/verify_LKL_WP05_R307_DUKA_HETUGOCCHAKA_OBJECT_NEGATIVE_CST.py
+
+      - name: Verify R308 Duka negative counts
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R308_DUKA_HETUGOCCHAKA_NEGATIVE_COUNTS_CST.py
