@@ -1026,3 +1026,9 @@ jobs:
 
       - name: Verify ethics R37
         run: python PHILOSOPHY/verify_PARAMI_SPEECH_CATEGORY_TEXTUAL_R37.py
+
+      - name: Verify R364 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R364_DUKA2_RUPI_PACCAYA_CST.py
+
+      - name: Verify ethics R38
+        run: python PHILOSOPHY/verify_PARAMI_LEARNING_CATEGORIES_TEXTUAL_R38.py

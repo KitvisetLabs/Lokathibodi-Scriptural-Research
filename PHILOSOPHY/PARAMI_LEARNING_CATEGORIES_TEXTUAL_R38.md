@@ -1,0 +1,2 @@
+# R38 Ugghaṭitaññūsutta AN4.133 learning categories
+The source enumerates four labels (immediate recognition, elaborated explanation, guidance and word-limited understanding as working glosses, not a psychological diagnostic or fixed rank). No mapping to wealth, authority, coercion or retaliation. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.133_root-pli-ms.json) CC0 where applicable. Next independent textual comparison with Puggalapaññatti definition if source located.
