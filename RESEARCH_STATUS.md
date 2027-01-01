@@ -772,3 +772,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R343: [Duka483–495](RESEARCH_METHOD/LKL_WP05_R343_DUKA_NAHETU_PANHA_CST.md); thirteen exact, next496.
 
 - R344: [Duka496–509](RESEARCH_METHOD/LKL_WP05_R344_DUKA_NAHETU_PANHA_SUPPORT_CST.md); fourteen exact, next510.
+
+- R345: [Duka510–521](RESEARCH_METHOD/LKL_WP05_R345_DUKA_NAHETU_PANHA_RESULT_CST.md); twelve exact, next522.

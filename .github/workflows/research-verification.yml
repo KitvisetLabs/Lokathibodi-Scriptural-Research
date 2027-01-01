@@ -911,3 +911,9 @@ jobs:
 
       - name: Verify ethics R18
         run: python PHILOSOPHY/verify_PARAMI_GIVING_RECIPROCITY_TEXTUAL_R18.py
+
+      - name: Verify R345 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R345_DUKA_NAHETU_PANHA_RESULT_CST.py
+
+      - name: Verify ethics R19
+        run: python PHILOSOPHY/verify_PARAMI_GIVING_HIRI_TEXTUAL_R19.py
