@@ -767,3 +767,6 @@ jobs:
 
       - name: Verify R314 Duka negative
         run: python RESEARCH_METHOD/verify_LKL_WP05_R314_DUKA_HETUGOCCHAKA_NEGATIVE_CST.py
+
+      - name: Verify R315 Duka Sahetuka root object
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R315_DUKA_SAHETUKA_ROOT_OBJECT_CST.py
