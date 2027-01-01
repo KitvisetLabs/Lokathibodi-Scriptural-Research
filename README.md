@@ -875,3 +875,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R360: [Duka2:163–179](RESEARCH_METHOD/LKL_WP05_R360_DUKA2_SAPPATIGHA_SUPPORT_CST.md); seventeen exact, next180.
 
 - [Ethics R34 Ānanda speech/silence](PHILOSOPHY/PARAMI_ANANDA_SPEECH_SILENCE_TEXTUAL_R34.md).
+
+- R361: [Duka2:180–194](RESEARCH_METHOD/LKL_WP05_R361_DUKA2_SAPPATIGHA_PRESENCE_VARIANTS_CST.md); twelve exact three variants, next195.
+
+- [Ethics R35 parallel speech/silence](PHILOSOPHY/PARAMI_SPEECH_AUDIENCE_PARALLEL_TEXTUAL_R35.md).

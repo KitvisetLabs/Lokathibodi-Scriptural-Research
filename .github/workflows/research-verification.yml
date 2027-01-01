@@ -1008,3 +1008,9 @@ jobs:
 
       - name: Verify ethics R34
         run: python PHILOSOPHY/verify_PARAMI_ANANDA_SPEECH_SILENCE_TEXTUAL_R34.py
+
+      - name: Verify R361 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R361_DUKA2_SAPPATIGHA_PRESENCE_VARIANTS_CST.py
+
+      - name: Verify ethics R35
+        run: python PHILOSOPHY/verify_PARAMI_SPEECH_AUDIENCE_PARALLEL_TEXTUAL_R35.py
