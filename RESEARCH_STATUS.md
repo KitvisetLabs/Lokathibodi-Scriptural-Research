@@ -812,3 +812,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R363: [Duka2 Rūpi Paṭicca](RESEARCH_METHOD/LKL_WP05_R363_DUKA2_RUPI_PATICCA_CST.md); next230.
 
 - R364: [Duka2 Rūpi Paccaya](RESEARCH_METHOD/LKL_WP05_R364_DUKA2_RUPI_PACCAYA_CST.md); next249.
+
+- R365: [Duka2 Rūpi Pañhā](RESEARCH_METHOD/LKL_WP05_R365_DUKA2_RUPI_PANHA_CST.md); next272.

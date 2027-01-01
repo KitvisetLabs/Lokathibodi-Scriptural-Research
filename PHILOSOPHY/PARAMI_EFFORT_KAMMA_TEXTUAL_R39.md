@@ -1,0 +1,2 @@
+# R39 Uṭṭhānaphalasutta AN4.134 effort and kamma
+Four doctrinal combinations of subsistence by effort-result and kamma-result: first only, second only, both, neither. This lexical taxonomy does not identify causation of anyone's wealth, blame poverty, guarantee finances or justify coercion. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.134_root-pli-ms.json) CC0 where applicable. Next independent text.
