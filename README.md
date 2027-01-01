@@ -649,3 +649,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R289 T22 object](RESEARCH_METHOD/LKL_WP05_R289_T22_AJJHATTARAMMANATTIKA_OBJECT_CST.md):12 proposed ordered checks; prior R288 13 exact. Original A.
 
 - [R290 T22 support](RESEARCH_METHOD/LKL_WP05_R290_T22_AJJHATTARAMMANATTIKA_SUPPORT_CST.md):11 proposed ordered checks. R289 corrected CI success. Original A.
+
+- [R291 T22 closure](RESEARCH_METHOD/LKL_WP05_R291_T22_AJJHATTARAMMANATTIKA_CLOSURE_CST.md):15 proposed ordered checks, count vectors visible only. Original A.

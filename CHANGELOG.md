@@ -651,3 +651,5 @@ Original CI53039075547 job164233794749 at 72cdea89e9da0e567b704203d2712a610bf49b
 Correction: diagnostic CI53039684289 job164235818014 at 3a589b088d18fea6aff5035a576bd08baf1ce0cf exact CST3955 vs Bilara T22:29.1 reports only insertions accav and kkhati. Retain normalized mismatch and require exact one-location expansion pe → paccavekkhati, plus exact insertion vector and source paragraph number. No blanket normalization. Prior original failed CI and verifier retained; 11 expected exact +1 explicit abbreviation. Full new CI pending.
 
 - [R290 T22 support](RESEARCH_METHOD/LKL_WP05_R290_T22_AJJHATTARAMMANATTIKA_SUPPORT_CST.md):11 proposed ordered checks. R289 corrected CI success. Original A.
+
+- [R291 T22 closure](RESEARCH_METHOD/LKL_WP05_R291_T22_AJJHATTARAMMANATTIKA_CLOSURE_CST.md):15 proposed ordered checks, count vectors visible only. Original A.
