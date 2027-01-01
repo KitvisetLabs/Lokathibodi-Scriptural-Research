@@ -799,3 +799,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R341: [Duka459–469](RESEARCH_METHOD/LKL_WP05_R341_DUKA_NAHETU_PACCAYA_CST.md); eleven exact, next470 variant.
 
 - [Ethics R15 gift-role distinctions](PHILOSOPHY/PARAMI_GIFT_ROLE_DISTINCTIONS_TEXTUAL_R15.md).
+
+- R342: [Duka470–482](RESEARCH_METHOD/LKL_WP05_R342_DUKA_NAHETU_PACCAYA_VARIANT_CST.md); twelve exact one variant; next483.
+
+- [Ethics R16 gift timing](PHILOSOPHY/PARAMI_GIFT_TIMING_TEXTUAL_R16.md).

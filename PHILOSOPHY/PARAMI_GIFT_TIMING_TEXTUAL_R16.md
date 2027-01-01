@@ -1,0 +1,2 @@
+# R16 temporal motivation and recipient factors
+Kanutsanan Pongpanna · [AN6.37](https://suttacentral.net/an6.37/pli/ms) three donor factors before/during/after generosity and three recipient factors doctrinally distinct. Subjective mental qualities not measurement of worth, creditworthiness, financial rights or automatic reward. CC0 electronic text [pinned source](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an6/an6.37_root-pli-ms.json), citation-only. Next AN8.33 motivations for giving.

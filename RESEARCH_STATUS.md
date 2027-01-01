@@ -766,3 +766,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R340: [Duka452–458](RESEARCH_METHOD/LKL_WP05_R340_DUKA_NAHETU_PATICCA_VARIANTS_CST.md); four exact three variants, next459.
 
 - R341: [Duka459–469](RESEARCH_METHOD/LKL_WP05_R341_DUKA_NAHETU_PACCAYA_CST.md); eleven exact, next470 variant.
+
+- R342: [Duka470–482](RESEARCH_METHOD/LKL_WP05_R342_DUKA_NAHETU_PACCAYA_VARIANT_CST.md); twelve exact one variant; next483.
