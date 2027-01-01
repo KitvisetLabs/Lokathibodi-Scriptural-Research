@@ -734,3 +734,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R324: [Duka257–271 Pañhā root/object CST](RESEARCH_METHOD/LKL_WP05_R324_DUKA_SAHETUKA_PANHA_ROOT_OBJECT_CST.md); 15 exact, next272, original A only.
 
 - R325: [Duka272–285 Pañhā predominance CST](RESEARCH_METHOD/LKL_WP05_R325_DUKA_SAHETUKA_PANHA_PREDOMINANCE_CST.md); 14 exact, next286, original A only.
+
+- R326: [Duka286–297 Pañhā support CST](RESEARCH_METHOD/LKL_WP05_R326_DUKA_SAHETUKA_PANHA_SUPPORT_CST.md); 12 exact, next298, original A only.

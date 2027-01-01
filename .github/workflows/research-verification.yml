@@ -800,3 +800,6 @@ jobs:
 
       - name: Verify R325 Duka Sahetuka Panha predominance
         run: python RESEARCH_METHOD/verify_LKL_WP05_R325_DUKA_SAHETUKA_PANHA_PREDOMINANCE_CST.py
+
+      - name: Verify R326 Duka Sahetuka Panha support
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R326_DUKA_SAHETUKA_PANHA_SUPPORT_CST.py
