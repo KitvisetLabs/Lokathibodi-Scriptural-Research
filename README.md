@@ -663,3 +663,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R296 T23 negative root/object](RESEARCH_METHOD/LKL_WP05_R296_T23_SANIDASSANASAPPATIGHATTIKA_NEGATIVE_ROOT_CST.md):12 prospective checks. Original A.
 
 - [R297 T23 negative closure](RESEARCH_METHOD/LKL_WP05_R297_T23_SANIDASSANASAPPATIGHATTIKA_NEGATIVE_CLOSURE_CST.md):16 prospective ordered checks. Original A.
+
+- [R298 T23 Pañhā root/object](RESEARCH_METHOD/LKL_WP05_R298_T23_SANIDASSANASAPPATIGHATTIKA_PANHA_OBJECT_CST.md):11 prospective checks. Original A.
