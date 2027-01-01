@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'RESEARCH_METHOD/**'
+      - 'PHILOSOPHY/**'
       - '.github/workflows/research-verification.yml'
   workflow_dispatch:
 
