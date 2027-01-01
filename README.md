@@ -859,3 +859,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R356: [Duka2:109–120](RESEARCH_METHOD/LKL_WP05_R356_DUKA2_ANIDASSANA_CLOSURE_CST.md); twelve exact, next121 variant.
 
 - [Ethics R30 four brahmavihāra](PHILOSOPHY/PARAMI_BRAHMAVIHARA_SCOPE_TEXTUAL_R30.md).
+
+- R357: [Duka2:121–135](RESEARCH_METHOD/LKL_WP05_R357_DUKA2_SAPPATIGHA_TAIL_VARIANT_CST.md); fourteen exact one non-equivalent tail, next136.
+
+- [Ethics R31 brahmavihāra insight](PHILOSOPHY/PARAMI_BRAHMAVIHARA_INSIGHT_TEXTUAL_R31.md).
