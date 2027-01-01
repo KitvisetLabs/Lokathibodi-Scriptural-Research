@@ -879,3 +879,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R361: [Duka2:180–194](RESEARCH_METHOD/LKL_WP05_R361_DUKA2_SAPPATIGHA_PRESENCE_VARIANTS_CST.md); twelve exact three variants, next195.
 
 - [Ethics R35 parallel speech/silence](PHILOSOPHY/PARAMI_SPEECH_AUDIENCE_PARALLEL_TEXTUAL_R35.md).
+
+- R362: [Duka2:195–209](RESEARCH_METHOD/LKL_WP05_R362_DUKA2_SAPPATIGHA_NEGATIVE_CST.md); fourteen exact one variant, next210.
+
+- [Ethics R36 fetter categories](PHILOSOPHY/PARAMI_FETTER_CATEGORIES_TEXTUAL_R36.md).

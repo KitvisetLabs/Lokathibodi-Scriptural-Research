@@ -1,0 +1,2 @@
+# R36 doctrinal fetter categories
+Kanutsanan Pongpanna · [AN4.131](https://suttacentral.net/an4.131/pli/ms) four textual patterns of abandoning three fetter classes. Categorical doctrinal statements, not diagnosis or measurement of human value, actual status, financial rights or entitlement. Freedom of belief and noncoercion unchanged. CC0 electronic text [pinned source](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.131_root-pli-ms.json) citation-only. Next AN4.132 alternate doctrinal classification.

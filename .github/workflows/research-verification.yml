@@ -1014,3 +1014,9 @@ jobs:
 
       - name: Verify ethics R35
         run: python PHILOSOPHY/verify_PARAMI_SPEECH_AUDIENCE_PARALLEL_TEXTUAL_R35.py
+
+      - name: Verify R362 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R362_DUKA2_SAPPATIGHA_NEGATIVE_CST.py
+
+      - name: Verify ethics R36
+        run: python PHILOSOPHY/verify_PARAMI_FETTER_CATEGORIES_TEXTUAL_R36.py
