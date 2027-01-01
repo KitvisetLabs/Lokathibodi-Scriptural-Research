@@ -791,3 +791,6 @@ jobs:
 
       - name: Verify R322 Duka Sahetuka Samsattha
         run: python RESEARCH_METHOD/verify_LKL_WP05_R322_DUKA_SAHETUKA_SAMSATTHA_CST.py
+
+      - name: Verify R323 Duka Sahetuka Samsattha counts
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R323_DUKA_SAHETUKA_SAMSATTHA_COUNTS_CST.py
