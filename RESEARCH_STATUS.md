@@ -680,3 +680,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R297 T23 negative closure](RESEARCH_METHOD/LKL_WP05_R297_T23_SANIDASSANASAPPATIGHATTIKA_NEGATIVE_CLOSURE_CST.md):16 prospective ordered checks. Original A.
 
 - [R298 T23 Pañhā root/object](RESEARCH_METHOD/LKL_WP05_R298_T23_SANIDASSANASAPPATIGHATTIKA_PANHA_OBJECT_CST.md):11 prospective checks. Original A.
+
+- [R299 T23 support/prenascence](RESEARCH_METHOD/LKL_WP05_R299_T23_SANIDASSANASAPPATIGHATTIKA_SUPPORT_PRENASCENCE_CST.md):12 prospective checks. Original A.
