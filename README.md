@@ -783,3 +783,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R337: [Duka423–431](RESEARCH_METHOD/LKL_WP05_R337_DUKA_SAHETUKA_NEGATIVE_CST.md); nine exact; next432 variant.
 
 - [Ethics R11 balanced livelihood](PHILOSOPHY/PARAMI_BALANCED_LIVELIHOOD_TEXTUAL_R11.md).
+
+- R338: [Duka432–439](RESEARCH_METHOD/LKL_WP05_R338_DUKA_SAHETUKA_CLOSURE_CST.md); six exact two scoped variants, next440.
+
+- [Ethics R12 blameless welfare](PHILOSOPHY/PARAMI_BLAMELESS_WELFARE_TEXTUAL_R12.md).

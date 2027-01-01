@@ -869,3 +869,9 @@ jobs:
 
       - name: Verify ethics R11
         run: python PHILOSOPHY/verify_PARAMI_BALANCED_LIVELIHOOD_TEXTUAL_R11.py
+
+      - name: Verify R338 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R338_DUKA_SAHETUKA_CLOSURE_CST.py
+
+      - name: Verify ethics R12
+        run: python PHILOSOPHY/verify_PARAMI_BLAMELESS_WELFARE_TEXTUAL_R12.py

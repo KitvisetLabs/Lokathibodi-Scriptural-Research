@@ -758,3 +758,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R336: [Duka413–422](RESEARCH_METHOD/LKL_WP05_R336_DUKA_SAHETUKA_PANHA_COUNTS_CST.md); ten exact, next423.
 
 - R337: [Duka423–431](RESEARCH_METHOD/LKL_WP05_R337_DUKA_SAHETUKA_NEGATIVE_CST.md); nine exact; next432 variant.
+
+- R338: [Duka432–439](RESEARCH_METHOD/LKL_WP05_R338_DUKA_SAHETUKA_CLOSURE_CST.md); six exact two scoped variants, next440.
