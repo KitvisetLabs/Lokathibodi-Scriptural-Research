@@ -671,16 +671,26 @@ assert "sahajātaṁ, purejātaṁ" in t23["patthana1.23:155.1"]
 assert t23["patthana1.23:161.1"].count("paccayena")==2
 print("R304:17 ordered reverse mixed comparisons.")
 
+assert len(paras)==4241
 last305=4217
 for key305 in p["t23_closure_keys"]:
     target305=norm(t23[f"patthana1.23:{key305}"])
-    hits305=[j for j in range(last305+1,min(last305+16,4300)) if norm(paras[j-1])==target305]
-    assert hits305,(key305,last305)
-    last305=hits305[0];print("R305 source",key305,last305,"exact")
+    if key305 in ("167.1","168.1"):
+        from difflib import SequenceMatcher
+        j,expected305={"167.1":(4231,[('delete', 4, 5, 4, 4, '-', ''), ('delete', 13, 14, 12, 12, '-', ''), ('delete', 21, 22, 19, 19, '-', ''), ('delete', 27, 28, 24, 24, '-', ''), ('replace', 112, 113, 108, 109, 'ṁ', 'ṅ')]),"168.1":(4232,[('delete', 4, 5, 4, 4, '-', ''), ('delete', 13, 14, 12, 12, '-', ''), ('delete', 23, 24, 21, 21, '-', ''), ('delete', 31, 32, 28, 28, '-', ''), ('delete', 37, 38, 33, 33, '-', '')])}[key305]
+        base305=norm(paras[j-1])
+        edits305=[(tag,a,b,c,d,base305[a:b],target305[c:d]) for tag,a,b,c,d in SequenceMatcher(None,base305,target305,autojunk=False).get_opcodes() if tag!="equal"]
+        assert j>last305 and edits305==expected305
+        last305=j;print("R305 source",key305,j,"explicit edition differences",len(edits305))
+    else:
+        hits305=[j for j in range(last305+1,min(last305+16,len(paras)+1)) if norm(paras[j-1])==target305]
+        assert hits305,(key305,last305)
+        last305=hits305[0];print("R305 source",key305,last305,"exact")
+assert last305==4240 and norm(paras[4240])=="dutiyobhāgoniṭṭhito"
 num305={"pañcavīsa":25,"dvāvīsa":22,"bāvīsa":22,"dvādasa":12,"catuvīsa":24,"nava":9,"tevīsa":23,"satta":7,"tīṇi":3,"ekaṁ":1,"ekavīsa":21,"cha":6,"aṭṭha":8}
 def counts305(key):
     return [num305[z.split()[-1]] for z in t23[f"patthana1.23:{key}"].split(" (")[0].strip().rstrip(".").split(", ")]
 assert len(counts305("162.1"))==24 and sum(counts305("162.1"))==525
 assert len(counts305("170.1"))==23 and sum(counts305("170.1"))==184
 assert [t23[f"patthana1.23:{i}"].strip() for i in ("171.2","172.1","173.1")]==["Pañhāvāro niṭṭhito.","Sanidassanasappaṭighattikaṁ niṭṭhitaṁ.","Dhammānulome tikapaṭṭhānaṁ niṭṭhitaṁ."]
-print("R305:13 ordered T23 closure comparisons; printed counts 24/525 and23/184.")
+print("R305:11 exact closure comparisons, two explicit edition differences; printed counts 24/525 and23/184; separate CST tail.")
