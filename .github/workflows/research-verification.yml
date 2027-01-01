@@ -776,3 +776,6 @@ jobs:
 
       - name: Verify R317 Duka Sahetuka negative
         run: python RESEARCH_METHOD/verify_LKL_WP05_R317_DUKA_SAHETUKA_NEGATIVE_CST.py
+
+      - name: Verify R318 Duka Sahetuka negative dissociation
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R318_DUKA_SAHETUKA_NEGATIVE_DISSOCIATION_CST.py
