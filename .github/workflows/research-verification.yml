@@ -845,3 +845,9 @@ jobs:
 
       - name: Verify Parami impermanence and conceit
         run: python PHILOSOPHY/verify_PARAMI_IMPERMANENCE_CONCEIT_TEXTUAL_R07.py
+
+      - name: Verify R334 Duka next Panha
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R334_DUKA_SAHETUKA_NEXT_PANHA_CST.py
+
+      - name: Verify Parami anger loving-kindness/equanimity
+        run: python PHILOSOPHY/verify_PARAMI_ANGER_LOVING_KINDNESS_EQUANIMITY_TEXTUAL_R08.py

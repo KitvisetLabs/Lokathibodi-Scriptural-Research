@@ -767,3 +767,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R333: [Duka376–387 exact CST](RESEARCH_METHOD/LKL_WP05_R333_DUKA_SAHETUKA_NEXT_PANHA_CST.md), next388.
 
 - [SN22.102 impermanence and conceit](PHILOSOPHY/PARAMI_IMPERMANENCE_CONCEIT_TEXTUAL_R07.md) independent ethics text.
+
+- R334: [Duka388–400 exact CST](RESEARCH_METHOD/LKL_WP05_R334_DUKA_SAHETUKA_NEXT_PANHA_CST.md), next401.
+
+- [AN5.161 loving-kindness/equanimity](PHILOSOPHY/PARAMI_ANGER_LOVING_KINDNESS_EQUANIMITY_TEXTUAL_R08.md) independent supplement.

@@ -750,3 +750,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R332: [Duka362–375 CST](RESEARCH_METHOD/LKL_WP05_R332_DUKA_SAHETUKA_COUNT_NEGATIVE_CST.md); 13 exact, one local nasal variant, next376.
 
 - R333: [Duka376–387 exact CST](RESEARCH_METHOD/LKL_WP05_R333_DUKA_SAHETUKA_NEXT_PANHA_CST.md), next388.
+
+- R334: [Duka388–400 exact CST](RESEARCH_METHOD/LKL_WP05_R334_DUKA_SAHETUKA_NEXT_PANHA_CST.md), next401.
