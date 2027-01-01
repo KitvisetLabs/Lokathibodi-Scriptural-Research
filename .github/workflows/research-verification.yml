@@ -713,3 +713,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R293_T23_SANIDASSANASAPPATIGHATTIKA_ROOT_CST.py
       - name: Verify R294 T23 predominance and co-arising
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R294_T23_SANIDASSANASAPPATIGHATTIKA_ADHIPATI_CST.py
+      - name: Verify R295 T23 mutuality
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R295_T23_SANIDASSANASAPPATIGHATTIKA_MUTUALITY_CST.py

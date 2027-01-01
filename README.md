@@ -657,3 +657,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R293 T23 root](RESEARCH_METHOD/LKL_WP05_R293_T23_SANIDASSANASAPPATIGHATTIKA_ROOT_CST.md):12 proposed checks; next23. Original A.
 
 - [R294 T23 predominance/co-arising](RESEARCH_METHOD/LKL_WP05_R294_T23_SANIDASSANASAPPATIGHATTIKA_ADHIPATI_CST.md):13 proposed ordered checks; corrected R293 CI success. Original A.
+
+- [R295 T23 mutuality](RESEARCH_METHOD/LKL_WP05_R295_T23_SANIDASSANASAPPATIGHATTIKA_MUTUALITY_CST.md):9 prospective checks; visible vector23/288. Original A.
