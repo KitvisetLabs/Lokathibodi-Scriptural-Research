@@ -822,3 +822,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R368: [Duka2 Lokiya Paṭicca](RESEARCH_METHOD/LKL_WP05_R368_DUKA2_LOKIYA_PATICCA_CST.md); next322.
 
 - R369: [Duka2 Lokiya Paccaya](RESEARCH_METHOD/LKL_WP05_R369_DUKA2_LOKIYA_PACCAYA_CST.md); next344.
+
+- R370: [Duka2 Lokiya Pañhā](RESEARCH_METHOD/LKL_WP05_R370_DUKA2_LOKIYA_PANHA_CST.md); next368.

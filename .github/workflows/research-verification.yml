@@ -1062,3 +1062,9 @@ jobs:
 
       - name: Verify ethics R43
         run: python PHILOSOPHY/verify_PARAMI_SECLUSION_NONHARM_TEXTUAL_R43.py
+
+      - name: Verify R370 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R370_DUKA2_LOKIYA_PANHA_CST.py
+
+      - name: Verify ethics R44
+        run: python PHILOSOPHY/verify_PARAMI_SPEECH_AUDIENCE_TEXTUAL_R44.py

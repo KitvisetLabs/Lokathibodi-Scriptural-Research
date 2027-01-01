@@ -1,0 +1,2 @@
+# R44 Dhammakathikasutta AN4.139 speech and audience
+Four paired textual patterns: short/long speech crossed with connected/unconnected discourse; audience discernment covaries with the latter in these four stated examples (not an exhaustive causal model). Length is not a sufficient criterion of helpfulness. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.139_root-pli-ms.json) CC0 where applicable. No rank or authority conferred; next independent textual comparison.
