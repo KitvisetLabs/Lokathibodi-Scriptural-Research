@@ -682,3 +682,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R298 T23 Pañhā root/object](RESEARCH_METHOD/LKL_WP05_R298_T23_SANIDASSANASAPPATIGHATTIKA_PANHA_OBJECT_CST.md):11 prospective checks. Original A.
 
 - [R299 T23 support/prenascence](RESEARCH_METHOD/LKL_WP05_R299_T23_SANIDASSANASAPPATIGHATTIKA_SUPPORT_PRENASCENCE_CST.md):12 prospective checks. Original A.
+
+- [R300 T23 temporal/kamma](RESEARCH_METHOD/LKL_WP05_R300_T23_SANIDASSANASAPPATIGHATTIKA_TEMPORAL_KAMMA_CST.md):13 prospective checks. Original A.
