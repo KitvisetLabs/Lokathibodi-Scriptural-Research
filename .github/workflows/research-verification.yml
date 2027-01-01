@@ -752,3 +752,6 @@ jobs:
 
       - name: Verify R309 Duka Panha root object scope
         run: python RESEARCH_METHOD/verify_LKL_WP05_R309_DUKA_HETUGOCCHAKA_PANHA_OBJECT_CST.py
+
+      - name: Verify R310 Duka predominance proximity
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R310_DUKA_HETUGOCCHAKA_PREDOMINANCE_PROXIMITY_CST.py

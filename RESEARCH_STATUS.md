@@ -702,3 +702,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R308 [Duka Hetugocchaka25–39](RESEARCH_METHOD/LKL_WP05_R308_DUKA_HETUGOCCHAKA_NEGATIVE_COUNTS_CST.md): 15 exact ordered, next40 variant.
 
 - R309 [Duka40–52](RESEARCH_METHOD/LKL_WP05_R309_DUKA_HETUGOCCHAKA_PANHA_OBJECT_CST.md): 12 exact plus local quotation variant; next53.
+
+- R310 [Duka53–70](RESEARCH_METHOD/LKL_WP05_R310_DUKA_HETUGOCCHAKA_PREDOMINANCE_PROXIMITY_CST.md): 16 exact and two local nasal variants; next71.
