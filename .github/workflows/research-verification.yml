@@ -770,3 +770,6 @@ jobs:
 
       - name: Verify R315 Duka Sahetuka root object
         run: python RESEARCH_METHOD/verify_LKL_WP05_R315_DUKA_SAHETUKA_ROOT_OBJECT_CST.py
+
+      - name: Verify R316 Duka Sahetuka predominance
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R316_DUKA_SAHETUKA_PREDOMINANCE_CST.py

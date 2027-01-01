@@ -715,3 +715,5 @@ Correction: diagnostic CI53106716251 job164451425265 at e33fad382cf29f1d17a21bc8
 - R314: [Duka117–130 direct CST textual comparison](RESEARCH_METHOD/LKL_WP05_R314_DUKA_HETUGOCCHAKA_NEGATIVE_CST.md); 13 exact, one explicit non-equivalent clause, next131, original A only.
 
 - R315: [Duka131–145 exact CST root/object](RESEARCH_METHOD/LKL_WP05_R315_DUKA_SAHETUKA_ROOT_OBJECT_CST.md); 15 exact, next146, original A only.
+
+- R316: [Duka146–164 direct CST predominance](RESEARCH_METHOD/LKL_WP05_R316_DUKA_SAHETUKA_PREDOMINANCE_CST.md); 18 exact one explicit nasal variant; next165, original A only.
