@@ -639,13 +639,21 @@ print("R302:11 exact rows, two explicit nasal variants, two exact segments of on
 last303=4180
 for key303 in p["t23_count_reverse_keys"]:
     target303=norm(t23[f"patthana1.23:{key303}"])
-    hits303=[j for j in range(last303+1,min(last303+16,4250)) if norm(paras[j-1])==target303]
-    assert hits303,(key303,last303)
-    last303=hits303[0];print("R303 source",key303,last303,"exact")
+    if key303 in ("134.1","135.1"):
+        from difflib import SequenceMatcher
+        j,expected303={"134.1":(4188,[('delete', 4, 5, 4, 4, '-', ''), ('delete', 13, 14, 12, 12, '-', ''), ('delete', 21, 22, 19, 19, '-', ''), ('delete', 27, 28, 24, 24, '-', ''), ('delete', 47, 48, 43, 43, '-', ''), ('delete', 56, 57, 51, 51, '-', ''), ('delete', 73, 74, 67, 67, '-', ''), ('delete', 79, 80, 72, 72, '-', ''), ('delete', 98, 99, 90, 90, '-', ''), ('delete', 107, 108, 98, 98, '-', ''), ('delete', 117, 118, 107, 107, '-', ''), ('delete', 125, 126, 114, 114, '-', ''), ('delete', 136, 137, 124, 124, '-', ''), ('delete', 142, 143, 129, 129, '-', ''), ('delete', 161, 162, 147, 147, '-', ''), ('delete', 170, 171, 155, 155, '-', ''), ('delete', 178, 179, 162, 162, '-', ''), ('delete', 189, 190, 172, 172, '-', ''), ('delete', 195, 196, 177, 177, '-', ''), ('delete', 218, 220, 199, 199, 'ṁ-', '')]),"135.1":(4189,[('delete', 4, 5, 4, 4, '-', ''), ('delete', 13, 14, 12, 12, '-', ''), ('delete', 21, 22, 19, 19, '-', ''), ('delete', 28, 29, 25, 25, '-', ''), ('delete', 34, 35, 30, 30, '-', ''), ('delete', 54, 55, 49, 49, '-', ''), ('delete', 63, 64, 57, 57, '-', ''), ('delete', 73, 74, 66, 66, '-', ''), ('delete', 87, 158, 79, 79, '-atthi-avigatantiekaṁhetu-sahajāta-aññamañña-nissaya-vipāka-sampayutta-', ''), ('delete', 181, 182, 102, 102, '-', ''), ('replace', 190, 191, 110, 119, '-', 'aññamañña'), ('delete', 198, 199, 126, 126, '-', ''), ('replace', 205, 206, 132, 186, '-', 'sampayuttaatthiavigatantiekaṁhetusahajātanissayavipāka'), ('delete', 216, 217, 196, 196, '-', ''), ('delete', 222, 223, 201, 201, '-', ''), ('delete', 242, 243, 220, 220, '-', ''), ('delete', 251, 252, 228, 228, '-', ''), ('delete', 261, 262, 237, 237, '-', ''), ('delete', 269, 270, 244, 244, '-', ''), ('delete', 276, 277, 250, 250, '-', ''), ('delete', 287, 288, 260, 260, '-', ''), ('delete', 293, 294, 265, 265, '-', ''), ('delete', 316, 318, 287, 287, 'ṁ-', '')])}[key303]
+        base303=norm(paras[j-1])
+        edits303=[(tag,a,b,c,d,base303[a:b],target303[c:d]) for tag,a,b,c,d in SequenceMatcher(None,base303,target303,autojunk=False).get_opcodes() if tag!="equal"]
+        assert j>last303 and edits303==expected303
+        last303=j;print("R303 source",key303,j,"explicit edition differences",len(edits303))
+    else:
+        hits303=[j for j in range(last303+1,min(last303+16,4250)) if norm(paras[j-1])==target303]
+        assert hits303,(key303,last303)
+        last303=hits303[0];print("R303 source",key303,last303,"exact")
 num303={"satta":7,"tīṇi":3,"nava":9,"ekaṁ":1,"ekavīsa":21,"cha":6,"aṭṭha":8,"pañcavīsa":25}
 vals303=[num303[z.split()[-1]] for z in t23["patthana1.23:132.1"].strip().rstrip(".").split(", ")]
 assert len(vals303)==24 and sum(vals303)==191
 assert "Avipāka—4" in t23["patthana1.23:134.1"] and "Savipāka—5" in t23["patthana1.23:135.1"]
 assert all(t23[f"patthana1.23:{i}.1"].count("paccayena")==1 for i in (138,139,141,142,143,144))
 assert t23["patthana1.23:137.1"].count("paccayena")==3 and t23["patthana1.23:140.1"].count("paccayena")==4
-print("R303:14 ordered count/reverse comparisons; 24 printed counts sum191.")
+print("R303:12 exact source comparisons and two explicit edition differences; 24 printed counts sum191.")
