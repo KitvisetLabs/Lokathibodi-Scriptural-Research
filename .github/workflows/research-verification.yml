@@ -764,3 +764,6 @@ jobs:
 
       - name: Verify R313 Duka dissociation
         run: python RESEARCH_METHOD/verify_LKL_WP05_R313_DUKA_HETUGOCCHAKA_DISSOCIATION_CST.py
+
+      - name: Verify R314 Duka negative
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R314_DUKA_HETUGOCCHAKA_NEGATIVE_CST.py

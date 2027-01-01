@@ -710,3 +710,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R312 [Duka84–98](RESEARCH_METHOD/LKL_WP05_R312_DUKA_HETUGOCCHAKA_TEMPORAL_FACULTY_CST.md): 15 exact temporal/faculty rows; next99.
 
 - R313: [Duka99–116 direct CST textual comparison](RESEARCH_METHOD/LKL_WP05_R313_DUKA_HETUGOCCHAKA_DISSOCIATION_CST.md); 18 exact, next117, original A only.
+
+- R314: [Duka117–130 direct CST textual comparison](RESEARCH_METHOD/LKL_WP05_R314_DUKA_HETUGOCCHAKA_NEGATIVE_CST.md); 13 exact, one explicit non-equivalent clause, next131, original A only.
