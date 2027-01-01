@@ -775,3 +775,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R335: [Duka401–412 CST](RESEARCH_METHOD/LKL_WP05_R335_DUKA_SAHETUKA_PANHA_VARIANT_CST.md), next413.
 
 - [AN4.95 mutual welfare](PHILOSOPHY/PARAMI_SELF_OTHER_WELFARE_TEXTUAL_R09.md) independent ethical text.
+
+- R336: [Duka413–422](RESEARCH_METHOD/LKL_WP05_R336_DUKA_SAHETUKA_PANHA_COUNTS_CST.md); ten exact, next423.
+
+- [Ethics R10 self-care and nonharm](PHILOSOPHY/PARAMI_SELF_CARE_NONHARM_TEXTUAL_R10.md).

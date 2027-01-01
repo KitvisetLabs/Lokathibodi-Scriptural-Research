@@ -1,0 +1,2 @@
+# R10: Self-care as reason for non-harm
+Kanutsanan Pongpanna · independent A ethics. [SN3.8](https://suttacentral.net/sn3.8/pli/ms) dialogue about self-dearness leads to the verse's recognition of others' self-dearness and prohibition on harming them. This is not a social-rank metric, proof of retaliation, or empirical supernatural effect. CC0 electronic text, pinned [Bilara](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/sn/sn3/sn3.8_root-pli-ms.json), citation only. Next compare Ud5.1 distinct textual context.

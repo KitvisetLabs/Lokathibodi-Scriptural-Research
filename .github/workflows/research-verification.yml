@@ -857,3 +857,9 @@ jobs:
 
       - name: Verify Parami mutual welfare
         run: python PHILOSOPHY/verify_PARAMI_SELF_OTHER_WELFARE_TEXTUAL_R09.py
+
+      - name: Verify R336 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R336_DUKA_SAHETUKA_PANHA_COUNTS_CST.py
+
+      - name: Verify ethics R10
+        run: python PHILOSOPHY/verify_PARAMI_SELF_CARE_NONHARM_TEXTUAL_R10.py
