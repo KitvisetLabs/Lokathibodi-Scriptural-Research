@@ -747,3 +747,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R328: [Duka313–325 Pañhā faculty CST](RESEARCH_METHOD/LKL_WP05_R328_DUKA_SAHETUKA_PANHA_FACULTY_CST.md); 12 exact and one punctuation variant, next326, original A only.
 
 - [Independent pāramī appropriate speech / quiet refusal](PHILOSOPHY/PARAMI_QUIET_REFUSAL_APPROPRIATE_SPEECH_TEXTUAL_R02.md), source-scoped six cases and five factors.
+
+- R329: [Duka326–333 availability CST](RESEARCH_METHOD/LKL_WP05_R329_DUKA_SAHETUKA_AVAILABILITY_CST.md); seven exact, localized punctuation, next334.
+
+- [MN21 patience/protected speech](PHILOSOPHY/PARAMI_PATIENCE_PROTECTED_SPEECH_TEXTUAL_R03.md) independent textual supplement.

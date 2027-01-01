@@ -815,3 +815,9 @@ jobs:
 
       - name: Verify additive Parami appropriate speech
         run: python PHILOSOPHY/verify_PARAMI_QUIET_REFUSAL_APPROPRIATE_SPEECH_TEXTUAL_R02.py
+
+      - name: Verify R329 Duka availability
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R329_DUKA_SAHETUKA_AVAILABILITY_CST.py
+
+      - name: Verify Parami patience protected speech
+        run: python PHILOSOPHY/verify_PARAMI_PATIENCE_PROTECTED_SPEECH_TEXTUAL_R03.py
