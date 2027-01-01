@@ -1,5 +1,8 @@
 # Owner scope and source-first handoff / ขอบเขตตามต้นฉบับ
 
+**งานข้ามเล่มที่ต้องอ่านร่วมกัน** [“หนักนะ เอาไหม” • ลมหายใจ ความไม่ข้อง และสิทธิที่จะเงียบ](../PHILOSOPHY/PARAMI_BREATH_AND_SILENCE_2027-01-01.md) เก็บกรณีที่ใจยังข้อง ไม่มีผลตอบแทน หรือไม่ได้ตำแหน่ง แยกการรักษาเจตนาของตนจากการคาดเดาเจตนาผู้อื่น
+
+
 **Task:** LKL-SCOPE-2026-12-29 | **Status:** canonical and cross-corpus read-only audit completed; no new experimental finding.  
 **Input revision:** `7dadc9d50a4710bb5e827b75ff824bbecc5fa778`.  
 **Canon:** five books, 94 chapter slots (16 + 18 + 18 + 20 + 22), unchanged. Research baseline: 12 parallel lanes / 36 subfields, distinct from literary canon.

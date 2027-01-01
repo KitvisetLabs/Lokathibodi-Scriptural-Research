@@ -1,5 +1,8 @@
 # “ไม่ข้อง”: Non-attachment and Contemplative Practice
 
+[“หนักนะ เอาไหม” • ลมหายใจ ความไม่ข้อง และสิทธิที่จะเงียบ](../PHILOSOPHY/PARAMI_BREATH_AND_SILENCE_2027-01-01.md) • เมื่อใจไม่ต้องชนะการโต้เถียง เรายังเลือกพูดเพื่อปกป้องผู้อื่นได้หรือไม่
+
+
 ## Account preserved from project-owner discussions
 - Establish mindfulness with one primary object, especially the breath.
 - As attention remains with the breath, entanglement with other objects and self-referential identification may diminish.

@@ -1,5 +1,9 @@
 # Lokathibodi Scripture — Research Repository
 
+> **หลักบารมีสำคัญสูงสุดทั้ง 5 เล่ม** • [“หนักนะ เอาไหม” • ลมหายใจ ความไม่ข้อง และสิทธิที่จะเงียบ](PHILOSOPHY/PARAMI_BREATH_AND_SILENCE_2027-01-01.md)  
+> จากการตามรู้ลมหายใจทีละขณะ สู่การสำรวมกาย วาจา ใจ และการขึ้นสู่ความรับผิดชอบโดยไม่แก่งแย่ง อ่านข้อเสนอเรื่องผลของเจตนาทั้งสองทางควบคู่กับขอบเขตหลักฐาน
+
+
 คัมภีร์โลกาธิบดี | Thai-first, open research corpus | Canonical structure: **5 books, 94 chapters**.
 
 ## Owner-designated Chulamani terrestrial site (2026-12-30)
