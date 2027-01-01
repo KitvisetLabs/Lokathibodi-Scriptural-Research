@@ -727,3 +727,5 @@ Correction: diagnostic CI53106716251 job164451425265 at e33fad382cf29f1d17a21bc8
 - R320: [Duka213–223 exact Paccaya predominance CST](RESEARCH_METHOD/LKL_WP05_R320_DUKA_SAHETUKA_PACCAYA_PREDOMINANCE_CST.md); 11 exact, next224, original A only.
 
 - R321: [Duka224–233 Paccaya negative CST](RESEARCH_METHOD/LKL_WP05_R321_DUKA_SAHETUKA_PACCAYA_NEGATIVE_CST.md); nine exact and one explicit nasal variant; next234, original A only.
+
+- R322: [Duka234–245 exact Saṁsaṭṭha CST](RESEARCH_METHOD/LKL_WP05_R322_DUKA_SAHETUKA_SAMSATTHA_CST.md); 12 exact, next246, original A only.

@@ -788,3 +788,6 @@ jobs:
 
       - name: Verify R321 Duka Sahetuka Paccaya negative
         run: python RESEARCH_METHOD/verify_LKL_WP05_R321_DUKA_SAHETUKA_PACCAYA_NEGATIVE_CST.py
+
+      - name: Verify R322 Duka Sahetuka Samsattha
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R322_DUKA_SAHETUKA_SAMSATTHA_CST.py
