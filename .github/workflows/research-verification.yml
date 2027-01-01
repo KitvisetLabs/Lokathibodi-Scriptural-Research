@@ -851,3 +851,9 @@ jobs:
 
       - name: Verify Parami anger loving-kindness/equanimity
         run: python PHILOSOPHY/verify_PARAMI_ANGER_LOVING_KINDNESS_EQUANIMITY_TEXTUAL_R08.py
+
+      - name: Verify R335 Duka Panha variant
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R335_DUKA_SAHETUKA_PANHA_VARIANT_CST.py
+
+      - name: Verify Parami mutual welfare
+        run: python PHILOSOPHY/verify_PARAMI_SELF_OTHER_WELFARE_TEXTUAL_R09.py

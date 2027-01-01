@@ -771,3 +771,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R334: [Duka388–400 exact CST](RESEARCH_METHOD/LKL_WP05_R334_DUKA_SAHETUKA_NEXT_PANHA_CST.md), next401.
 
 - [AN5.161 loving-kindness/equanimity](PHILOSOPHY/PARAMI_ANGER_LOVING_KINDNESS_EQUANIMITY_TEXTUAL_R08.md) independent supplement.
+
+- R335: [Duka401–412 CST](RESEARCH_METHOD/LKL_WP05_R335_DUKA_SAHETUKA_PANHA_VARIANT_CST.md), next413.
+
+- [AN4.95 mutual welfare](PHILOSOPHY/PARAMI_SELF_OTHER_WELFARE_TEXTUAL_R09.md) independent ethical text.
