@@ -972,3 +972,9 @@ jobs:
 
       - name: Verify ethics R28
         run: python PHILOSOPHY/verify_PARAMI_SIX_RELEASES_TEXTUAL_R28.py
+
+      - name: Verify R355 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R355_DUKA2_ANIDASSANA_PRESENCE_VARIANTS_CST.py
+
+      - name: Verify ethics R29
+        run: python PHILOSOPHY/verify_PARAMI_SIX_RELEASES_CROSS_TEXTUAL_R29.py

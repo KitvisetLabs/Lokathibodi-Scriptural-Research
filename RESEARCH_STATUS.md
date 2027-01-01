@@ -792,3 +792,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R353: [Duka2:69–81](RESEARCH_METHOD/LKL_WP05_R353_DUKA2_ANIDASSANA_PANHA_CST.md); thirteen exact, next82.
 
 - R354: [Duka2:82–96](RESEARCH_METHOD/LKL_WP05_R354_DUKA2_ANIDASSANA_TEMPORAL_CST.md); fifteen exact, next97 variant.
+
+- R355: [Duka2:97–108](RESEARCH_METHOD/LKL_WP05_R355_DUKA2_ANIDASSANA_PRESENCE_VARIANTS_CST.md); ten exact two variants, next109.
