@@ -833,3 +833,9 @@ jobs:
 
       - name: Verify Parami intention and action
         run: python PHILOSOPHY/verify_PARAMI_INTENTION_AND_ACTION_TEXTUAL_R05.py
+
+      - name: Verify R332 Duka count negative
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R332_DUKA_SAHETUKA_COUNT_NEGATIVE_CST.py
+
+      - name: Verify Parami conceit
+        run: python PHILOSOPHY/verify_PARAMI_CONCEIT_SELF_IMPORTANCE_TEXTUAL_R06.py
