@@ -20,7 +20,7 @@ def read(url,blob):
     return raw
 
 a=json.loads(read(p["source"][0]["url"],p["source"][0]["blob"]))
-for r,w in (("1.9","mettācetovimutti"),("2.7","karuṇācetovimutti"),("3.7","muditācetovimutti"),("4.7","upekkhācetovimutti"),("5.7","animittācetovimutti"),("6.7","mānasamugghāto")):
-    assert w in a["an6.13:"+r]
+for r,w in (("1.9","mettācetovimuttī"),("2.7","karuṇācetovimuttī"),("3.7","muditācetovimuttī"),("4.7","upekkhācetovimuttī"),("5.7","animittācetovimuttī"),("6.7","mānasamugghāto")):
+    assert w in a["an6.13:"+r],(r,w)
 assert p["empirical_scm"] is p["automatic_rank"] is p["retaliation_claim"] is None
 print("PARAMI TEXT R28: six textual release anchors, not clinical outcomes.")
