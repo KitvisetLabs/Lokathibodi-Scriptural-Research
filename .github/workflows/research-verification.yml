@@ -755,3 +755,6 @@ jobs:
 
       - name: Verify R310 Duka predominance proximity
         run: python RESEARCH_METHOD/verify_LKL_WP05_R310_DUKA_HETUGOCCHAKA_PREDOMINANCE_PROXIMITY_CST.py
+
+      - name: Verify R311 Duka support prenascence
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R311_DUKA_HETUGOCCHAKA_SUPPORT_PRENASCENCE_CST.py
