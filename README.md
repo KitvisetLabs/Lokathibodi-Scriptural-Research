@@ -787,3 +787,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R338: [Duka432–439](RESEARCH_METHOD/LKL_WP05_R338_DUKA_SAHETUKA_CLOSURE_CST.md); six exact two scoped variants, next440.
 
 - [Ethics R12 blameless welfare](PHILOSOPHY/PARAMI_BLAMELESS_WELFARE_TEXTUAL_R12.md).
+
+- R339: [Duka440–451](RESEARCH_METHOD/LKL_WP05_R339_DUKA_NAHETU_PATICCA_CST.md); twelve exact, next452 variant.
+
+- [Ethics R13 giving nonharm](PHILOSOPHY/PARAMI_GIVING_NONHARM_TEXTUAL_R13.md).
