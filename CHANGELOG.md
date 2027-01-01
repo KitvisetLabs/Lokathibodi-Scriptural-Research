@@ -685,3 +685,5 @@ Correction: diagnostic CI53106716251 job164451425265 at e33fad382cf29f1d17a21bc8
 - R304 [T23 145–161](RESEARCH_METHOD/LKL_WP05_R304_T23_SANIDASSANASAPPATIGHATTIKA_REVERSE_MIXED_CST.md): seventeen prospective source checks, next162. R303 correction passed.
 
 - R305 [T23 162–173](RESEARCH_METHOD/LKL_WP05_R305_T23_SANIDASSANASAPPATIGHATTIKA_CLOSURE_CST.md): thirteen prospective source checks, verify next canonical index. R304 passed.
+
+- R306 [Duka Hetugocchaka boundary and nine rows](RESEARCH_METHOD/LKL_WP05_R306_DUKA_HETUGOCCHAKA_CST_BOUNDARY.md): separate source-volume pins; next11. R305 correction passed.

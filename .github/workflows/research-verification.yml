@@ -740,3 +740,6 @@ jobs:
 
       - name: Verify R305 T23 closure
         run: python RESEARCH_METHOD/verify_LKL_WP05_R305_T23_SANIDASSANASAPPATIGHATTIKA_CLOSURE_CST.py
+
+      - name: Verify R306 canonical Duka source boundary
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R306_DUKA_HETUGOCCHAKA_CST_BOUNDARY.py
