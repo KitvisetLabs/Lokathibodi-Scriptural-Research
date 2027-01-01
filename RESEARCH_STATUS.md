@@ -742,3 +742,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R328: [Duka313–325 Pañhā faculty CST](RESEARCH_METHOD/LKL_WP05_R328_DUKA_SAHETUKA_PANHA_FACULTY_CST.md); 12 exact and one punctuation variant, next326, original A only.
 
 - R329: [Duka326–333 availability CST](RESEARCH_METHOD/LKL_WP05_R329_DUKA_SAHETUKA_AVAILABILITY_CST.md); seven exact, localized punctuation, next334.
+
+- R330: [Duka334–348 exact CST](RESEARCH_METHOD/LKL_WP05_R330_DUKA_SAHETUKA_NEGATIVE_CST.md), next349.

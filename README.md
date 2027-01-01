@@ -751,3 +751,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R329: [Duka326–333 availability CST](RESEARCH_METHOD/LKL_WP05_R329_DUKA_SAHETUKA_AVAILABILITY_CST.md); seven exact, localized punctuation, next334.
 
 - [MN21 patience/protected speech](PHILOSOPHY/PARAMI_PATIENCE_PROTECTED_SPEECH_TEXTUAL_R03.md) independent textual supplement.
+
+- R330: [Duka334–348 exact CST](RESEARCH_METHOD/LKL_WP05_R330_DUKA_SAHETUKA_NEGATIVE_CST.md), next349.
+
+- [MN61 speech reflection](PHILOSOPHY/PARAMI_REFLECTIVE_SPEECH_TEXTUAL_R04.md) independent supplement.

@@ -821,3 +821,9 @@ jobs:
 
       - name: Verify Parami patience protected speech
         run: python PHILOSOPHY/verify_PARAMI_PATIENCE_PROTECTED_SPEECH_TEXTUAL_R03.py
+
+      - name: Verify R330 Duka negative
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R330_DUKA_SAHETUKA_NEGATIVE_CST.py
+
+      - name: Verify Parami reflective speech
+        run: python PHILOSOPHY/verify_PARAMI_REFLECTIVE_SPEECH_TEXTUAL_R04.py
