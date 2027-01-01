@@ -1,0 +1,2 @@
+# R41 Paṭhamasīlasutta AN4.136 three trainings
+Four nested doctrinal descriptions of fulfillment of sīla, samādhi and paññā: none, ethics alone, ethics and concentration, all three. Not a diagnostic scale, automatic promotion, wealth promise, or sanction against others. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.136_root-pli-ms.json) CC0 where applicable. Compare next AN4.137; independent of canonical Paṭṭhāna progression.

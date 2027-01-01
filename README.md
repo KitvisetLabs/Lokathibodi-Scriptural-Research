@@ -899,3 +899,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R366: [Duka2 Rūpi Atthi](RESEARCH_METHOD/LKL_WP05_R366_DUKA2_RUPI_ATTHI_CST.md); next295.
 
 - [Ethics R40](PHILOSOPHY/PARAMI_BODY_SPEECH_MIND_TEXTUAL_R40.md)
+
+- R367: [Duka2 Rūpi closure](RESEARCH_METHOD/LKL_WP05_R367_DUKA2_RUPI_CLOSURE_CST.md); next308 Lokiya.
+
+- [Ethics R41](PHILOSOPHY/PARAMI_THREE_TRAININGS_TEXTUAL_R41.md)

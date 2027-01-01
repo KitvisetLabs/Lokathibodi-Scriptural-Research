@@ -1044,3 +1044,9 @@ jobs:
 
       - name: Verify ethics R40
         run: python PHILOSOPHY/verify_PARAMI_BODY_SPEECH_MIND_TEXTUAL_R40.py
+
+      - name: Verify R367 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R367_DUKA2_RUPI_CLOSURE_CST.py
+
+      - name: Verify ethics R41
+        run: python PHILOSOPHY/verify_PARAMI_THREE_TRAININGS_TEXTUAL_R41.py
