@@ -674,3 +674,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R294 T23 predominance/co-arising](RESEARCH_METHOD/LKL_WP05_R294_T23_SANIDASSANASAPPATIGHATTIKA_ADHIPATI_CST.md):13 proposed ordered checks; corrected R293 CI success. Original A.
 
 - [R295 T23 mutuality](RESEARCH_METHOD/LKL_WP05_R295_T23_SANIDASSANASAPPATIGHATTIKA_MUTUALITY_CST.md):9 prospective checks; visible vector23/288. Original A.
+
+- [R296 T23 negative root/object](RESEARCH_METHOD/LKL_WP05_R296_T23_SANIDASSANASAPPATIGHATTIKA_NEGATIVE_ROOT_CST.md):12 prospective checks. Original A.
