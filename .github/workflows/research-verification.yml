@@ -899,3 +899,9 @@ jobs:
 
       - name: Verify ethics R16
         run: python PHILOSOPHY/verify_PARAMI_GIFT_TIMING_TEXTUAL_R16.py
+
+      - name: Verify R343 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R343_DUKA_NAHETU_PANHA_CST.py
+
+      - name: Verify ethics R17
+        run: python PHILOSOPHY/verify_PARAMI_GIVING_FEARS_MOTIVES_TEXTUAL_R17.py

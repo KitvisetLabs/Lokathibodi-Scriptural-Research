@@ -803,3 +803,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R342: [Duka470–482](RESEARCH_METHOD/LKL_WP05_R342_DUKA_NAHETU_PACCAYA_VARIANT_CST.md); twelve exact one variant; next483.
 
 - [Ethics R16 gift timing](PHILOSOPHY/PARAMI_GIFT_TIMING_TEXTUAL_R16.md).
+
+- R343: [Duka483–495](RESEARCH_METHOD/LKL_WP05_R343_DUKA_NAHETU_PANHA_CST.md); thirteen exact, next496.
+
+- [Ethics R17 giving and fear](PHILOSOPHY/PARAMI_GIVING_FEARS_MOTIVES_TEXTUAL_R17.md).
