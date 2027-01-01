@@ -827,3 +827,9 @@ jobs:
 
       - name: Verify Parami reflective speech
         run: python PHILOSOPHY/verify_PARAMI_REFLECTIVE_SPEECH_TEXTUAL_R04.py
+
+      - name: Verify R331 Duka next Panha
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R331_DUKA_SAHETUKA_NEXT_PANHA_CST.py
+
+      - name: Verify Parami intention and action
+        run: python PHILOSOPHY/verify_PARAMI_INTENTION_AND_ACTION_TEXTUAL_R05.py

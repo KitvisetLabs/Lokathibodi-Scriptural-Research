@@ -755,3 +755,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R330: [Duka334–348 exact CST](RESEARCH_METHOD/LKL_WP05_R330_DUKA_SAHETUKA_NEGATIVE_CST.md), next349.
 
 - [MN61 speech reflection](PHILOSOPHY/PARAMI_REFLECTIVE_SPEECH_TEXTUAL_R04.md) independent supplement.
+
+- R331: [Duka349–361 exact CST](RESEARCH_METHOD/LKL_WP05_R331_DUKA_SAHETUKA_NEXT_PANHA_CST.md), next362.
+
+- [AN6.63 intention/action](PHILOSOPHY/PARAMI_INTENTION_AND_ACTION_TEXTUAL_R05.md) independent supplement.

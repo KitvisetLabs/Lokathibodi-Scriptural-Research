@@ -744,3 +744,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R329: [Duka326–333 availability CST](RESEARCH_METHOD/LKL_WP05_R329_DUKA_SAHETUKA_AVAILABILITY_CST.md); seven exact, localized punctuation, next334.
 
 - R330: [Duka334–348 exact CST](RESEARCH_METHOD/LKL_WP05_R330_DUKA_SAHETUKA_NEGATIVE_CST.md), next349.
+
+- R331: [Duka349–361 exact CST](RESEARCH_METHOD/LKL_WP05_R331_DUKA_SAHETUKA_NEXT_PANHA_CST.md), next362.
