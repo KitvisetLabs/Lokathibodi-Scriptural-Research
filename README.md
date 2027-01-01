@@ -819,3 +819,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R346: [Duka522–537](RESEARCH_METHOD/LKL_WP05_R346_DUKA_NAHETU_PANHA_PRESENCE_CST.md); sixteen exact, next538 variant.
 
 - [Ethics R20 field simile](PHILOSOPHY/PARAMI_FIELD_SIMILE_TEXTUAL_R20.md).
+
+- R347: [Duka1 closure](RESEARCH_METHOD/LKL_WP05_R347_DUKA_HETUGOCCHAKA_CLOSURE_CST.md); five exact two variants and separate closure, next Duka2 source.
+
+- [Ethics R21 giving aspiration](PHILOSOPHY/PARAMI_GIVING_ASPIRATION_TEXTUAL_R21.md).

@@ -776,3 +776,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R345: [Duka510–521](RESEARCH_METHOD/LKL_WP05_R345_DUKA_NAHETU_PANHA_RESULT_CST.md); twelve exact, next522.
 
 - R346: [Duka522–537](RESEARCH_METHOD/LKL_WP05_R346_DUKA_NAHETU_PANHA_PRESENCE_CST.md); sixteen exact, next538 variant.
+
+- R347: [Duka1 closure](RESEARCH_METHOD/LKL_WP05_R347_DUKA_HETUGOCCHAKA_CLOSURE_CST.md); five exact two variants and separate closure, next Duka2 source.

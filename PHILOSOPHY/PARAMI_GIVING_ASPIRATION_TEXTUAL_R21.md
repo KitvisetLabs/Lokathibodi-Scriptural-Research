@@ -1,0 +1,2 @@
+# R21 aspiration in giving and source limits
+Kanutsanan Pongpanna · [AN8.35](https://suttacentral.net/an8.35/pli/ms) describes expectation and strengthened aspiration and explicitly qualifies doctrinal rebirth statements by virtue, and final case by dispassion. No measured wealth/rebirth guarantee or authority or criterion for eligibility. CC0 electronic text [pinned source](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an8/an8.35_root-pli-ms.json), citation-only. Next AN8.36 bases of merit.

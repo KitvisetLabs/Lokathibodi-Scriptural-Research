@@ -923,3 +923,9 @@ jobs:
 
       - name: Verify ethics R20
         run: python PHILOSOPHY/verify_PARAMI_FIELD_SIMILE_TEXTUAL_R20.py
+
+      - name: Verify R347 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R347_DUKA_HETUGOCCHAKA_CLOSURE_CST.py
+
+      - name: Verify ethics R21
+        run: python PHILOSOPHY/verify_PARAMI_GIVING_ASPIRATION_TEXTUAL_R21.py
