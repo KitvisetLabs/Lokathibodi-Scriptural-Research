@@ -614,11 +614,24 @@ print("R301:10 ordered faculty/dissociation comparisons.")
 last302=4165
 for key302 in p["t23_presence_keys"]:
     target302=norm(t23[f"patthana1.23:{key302}"])
-    hits302=[j for j in range(last302+1,min(last302+16,4250)) if norm(paras[j-1])==target302]
-    assert hits302,(key302,last302)
-    last302=hits302[0];print("R302 source",key302,last302,"exact")
+    if key302 in ("126.1","127.1"):
+        j,pos={"126.1":(4175,230),"127.1":(4176,104)}[key302]
+        base302=norm(paras[j-1])
+        assert j>last302 and base302[pos]=="ṁ" and target302[pos]=="ṅ" and base302[:pos]+"ṅ"+base302[pos+1:]==target302
+        last302=j;print("R302 source",key302,j,"explicit nasal spelling at",pos)
+    elif key302=="128.1":
+        j=4177; base302=norm(paras[j-1]); tail302=norm(t23["patthana1.23:128.2"])
+        assert j>last302 and len(target302)==351 and base302==target302+"3"+tail302
+        last302=j;print("R302 source",key302,j,"exact first segment; literal3 boundary")
+    elif key302=="128.2":
+        assert last302==4177 and norm(paras[last302-1])[352:]==target302
+        print("R302 source",key302,last302,"exact second segment after literal3")
+    else:
+        hits302=[j for j in range(last302+1,min(last302+16,4250)) if norm(paras[j-1])==target302]
+        assert hits302,(key302,last302)
+        last302=hits302[0];print("R302 source",key302,last302,"exact")
 assert "dibbena cakkhunā" in t23["patthana1.23:118.1"]
 assert "nissayapaccayasadisaṁ" in t23["patthana1.23:121.1"]
 assert re.findall(r"<b>(.*?)</b>",t23["patthana1.23:124.1"])==["Sahajāto","Purejātaṁ","Pacchājātā","Kabaḷīkāro āhāro","Rūpajīvitindriyaṁ"]
 assert all(x in t23["patthana1.23:131.1"] for x in ("Natthivigatapaccayaṁ","anantarasadisaṁ","Avigatapaccayaṁ","atthisadisaṁ"))
-print("R302:15 ordered presence/mixed comparisons.")
+print("R302:11 exact rows, two explicit nasal variants, two exact segments of one CST paragraph with literal3 boundary.")
