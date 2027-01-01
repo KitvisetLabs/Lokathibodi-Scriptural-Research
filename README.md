@@ -677,3 +677,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R303 [T23 132–144](RESEARCH_METHOD/LKL_WP05_R303_T23_SANIDASSANASAPPATIGHATTIKA_COUNT_REVERSE_CST.md): fourteen source-scoped checks, next145. R302 correction passed.
 
 - R304 [T23 145–161](RESEARCH_METHOD/LKL_WP05_R304_T23_SANIDASSANASAPPATIGHATTIKA_REVERSE_MIXED_CST.md): seventeen prospective source checks, next162. R303 correction passed.
+
+- R305 [T23 162–173](RESEARCH_METHOD/LKL_WP05_R305_T23_SANIDASSANASAPPATIGHATTIKA_CLOSURE_CST.md): thirteen prospective source checks, verify next canonical index. R304 passed.

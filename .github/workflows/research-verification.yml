@@ -737,3 +737,6 @@ jobs:
 
       - name: Verify R304 T23 reverse mixed
         run: python RESEARCH_METHOD/verify_LKL_WP05_R304_T23_SANIDASSANASAPPATIGHATTIKA_REVERSE_MIXED_CST.py
+
+      - name: Verify R305 T23 closure
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R305_T23_SANIDASSANASAPPATIGHATTIKA_CLOSURE_CST.py
