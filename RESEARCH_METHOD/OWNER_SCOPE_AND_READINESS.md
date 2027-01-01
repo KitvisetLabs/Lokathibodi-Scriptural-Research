@@ -76,3 +76,5 @@ The creator directed Abhidhamma integration across all research repositories, ap
 
 ## Creator clarification — method, not citations only
 Abhidhamma is an actual research approach integrated with the entire portfolio. [R10](LKL_WP05_R10_METHOD.md) defines conditions/categories, counterexample/reverse-claim review, actual evidence and revision plus non-harm boundaries. No replacement of discipline-specific measurement, no canon change.
+
+- Owner supplementary priority: [กายวาจาใจ อานาปานสติ และการวาง](../PHILOSOPHY/PARAMI_BODY_SPEECH_MIND_PRACTICE_2027-01-01.md); retain source distinctions, autonomy, no spiritual or financial promise, no real-person assessment.

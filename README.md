@@ -13,6 +13,10 @@
 
 [แนววิจัยหลักตามเจ้าของ: บารมีผ่านการยับยั้งตน ขันติ เมตตาและการลดมานะ](PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) มีแหล่งพระสูตรที่ตรวจแล้วและกรอบความสงบไม่ตอบโต้. แนวคิดผลสะท้อนเจตนาและบันไดทางสังคมเป็นอุปมาวรรณกรรม/สมมติฐาน ไม่รับรองการลงโทษ สถานะ อำนาจ หรือผลเหนือธรรมชาติ; ไม่ใช้จัดอันดับบุคคล. โครงสร้าง 5/94 เดิม.
 
+
+## แนววิจัยเพิ่มเติมตามเจ้าของ: สำรวมกายวาจาใจและอานาปานสติ (2027-01-01)
+[สำรวมกายวาจาใจ อานาปานสติ ศีลสมาธิปัญญา และการปฏิเสธอย่างสงบ](PHILOSOPHY/PARAMI_BODY_SPEECH_MIND_PRACTICE_2027-01-01.md) — แหล่งพระสูตรปฐมภูมิที่ตรวจแล้ว, เมตตากรุณามุทิตาอุเบกขา, ลดมานะและไม่เบียดเบียน. ข้อเสนอเหนือธรรมชาติ/ทรัพย์/อำนาจเป็นวรรณกรรมหรือสมมติฐาน ไม่รับรองผลจริง. Canon 5/94 ไม่เปลี่ยน.
+
 ## Purpose
 A durable, source-traceable knowledge base preserving creator-defined concepts and literary architecture so future human researchers and AI collaborators can continue learning without depending on private chat history.
 

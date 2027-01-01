@@ -57,3 +57,6 @@
 - [dhp179-196_root-pli-ms.json](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/kn/dhp/dhp179-196_root-pli-ms.json) — blob `dfb1c0028f6cf1d804ee66857314804827706e18`.
 - [dhp179-196_translation-en-sujato.json](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/translation/en/sujato/sutta/kn/dhp/dhp179-196_translation-en-sujato.json) — blob `d72e2440d8b91e3075e8ba99e6b807b583b8a023`.
 แหล่ง SuttaCentral ระบุผู้แปล Bhikkhu Sujato; การอ้างอิงต้นฉบับและคำแปลใช้ตามสิทธิ์ที่แหล่งกำหนด (CC0 ตามที่ใช้ได้). ไม่คัดลอกต้นฉบับทั้งฉบับ; สรุปเชิงวิเคราะห์และลิงก์เท่านั้น.
+
+## คำอธิบายเพิ่มเติมของเจ้าของ (17:15 ICT)
+[สำรวมกายวาจาใจ อานาปานสติ ศีลสมาธิปัญญา พรหมวิหารและการปฏิเสธอย่างสงบ](PARAMI_BODY_SPEECH_MIND_PRACTICE_2027-01-01.md): primary MN61/MN118/MN10/MN44/MN21/SN22.89/Dhp5, owner literary hypotheses explicitly distinct from observations and outcomes.
