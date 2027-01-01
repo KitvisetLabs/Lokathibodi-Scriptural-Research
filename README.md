@@ -719,3 +719,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R315: [Duka131–145 exact CST root/object](RESEARCH_METHOD/LKL_WP05_R315_DUKA_SAHETUKA_ROOT_OBJECT_CST.md); 15 exact, next146, original A only.
 
 - R316: [Duka146–164 direct CST predominance](RESEARCH_METHOD/LKL_WP05_R316_DUKA_SAHETUKA_PREDOMINANCE_CST.md); 18 exact one explicit nasal variant; next165, original A only.
+
+- R317: [Duka165–183 direct negative CST](RESEARCH_METHOD/LKL_WP05_R317_DUKA_SAHETUKA_NEGATIVE_CST.md); 18 exact one explicit non-equivalent phrase/count variant; next184, original A only.

@@ -773,3 +773,6 @@ jobs:
 
       - name: Verify R316 Duka Sahetuka predominance
         run: python RESEARCH_METHOD/verify_LKL_WP05_R316_DUKA_SAHETUKA_PREDOMINANCE_CST.py
+
+      - name: Verify R317 Duka Sahetuka negative
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R317_DUKA_SAHETUKA_NEGATIVE_CST.py
