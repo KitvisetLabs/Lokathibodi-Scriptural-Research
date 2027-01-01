@@ -835,3 +835,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R350: [Duka2:32–40](RESEARCH_METHOD/LKL_WP05_R350_DUKA2_SANKHATA_ANIDASSANA_CST.md); nine exact, next41 variant.
 
 - [Ethics R24 communal concord](PHILOSOPHY/PARAMI_COMMUNAL_CONCORD_TEXTUAL_R24.md).
+
+- R351: [Duka2:41–51](RESEARCH_METHOD/LKL_WP05_R351_DUKA2_ANIDASSANA_VARIANTS_CST.md); nine exact and two scoped variants, next52.
+
+- [Ethics R25 concord context](PHILOSOPHY/PARAMI_COMMUNAL_CONCORD_CONTEXT_TEXTUAL_R25.md).
