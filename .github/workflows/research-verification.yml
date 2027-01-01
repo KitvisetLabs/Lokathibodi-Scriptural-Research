@@ -809,3 +809,9 @@ jobs:
 
       - name: Verify additive Parami nonretaliation text
         run: python PHILOSOPHY/verify_PARAMI_NONRETALIATION_SN7_2_SN11_4_TEXTUAL_R01.py
+
+      - name: Verify R328 Duka Sahetuka Panha faculty
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R328_DUKA_SAHETUKA_PANHA_FACULTY_CST.py
+
+      - name: Verify additive Parami appropriate speech
+        run: python PHILOSOPHY/verify_PARAMI_QUIET_REFUSAL_APPROPRIATE_SPEECH_TEXTUAL_R02.py

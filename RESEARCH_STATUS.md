@@ -738,3 +738,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R326: [Duka286–297 Pañhā support CST](RESEARCH_METHOD/LKL_WP05_R326_DUKA_SAHETUKA_PANHA_SUPPORT_CST.md); 12 exact, next298, original A only.
 
 - R327: [Duka298–312 Pañhā temporal CST](RESEARCH_METHOD/LKL_WP05_R327_DUKA_SAHETUKA_PANHA_TEMPORAL_CST.md); 15 exact, next313, original A only.
+
+- R328: [Duka313–325 Pañhā faculty CST](RESEARCH_METHOD/LKL_WP05_R328_DUKA_SAHETUKA_PANHA_FACULTY_CST.md); 12 exact and one punctuation variant, next326, original A only.

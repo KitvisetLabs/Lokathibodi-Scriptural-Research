@@ -1,0 +1,46 @@
+{
+  "task": "LKL-PARAMI-TEXT-R02",
+  "source": [
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/mn/mn58_root-pli-ms.json",
+      "blob": "d5fa78042a91a7d2ca4d6c03e93137cddc7b8ad9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an5/an5.198_root-pli-ms.json",
+      "blob": "d31e53afaec6b9e7a0ab245e39177efa8be13474"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/sn/sn7/sn7.2_root-pli-ms.json",
+      "blob": "90c2c1cda99747b7a3ade2e6118a6a579574699b"
+    }
+  ],
+  "mn58_rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "appropriate": [
+    3,
+    6
+  ],
+  "not_spoken": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "an5_factors": [
+    "Kālena",
+    "saccā",
+    "saṇhā",
+    "atthasaṁhitā",
+    "mettacittena"
+  ],
+  "empirical_scm": null,
+  "automatic_rank": null,
+  "retaliation_claim": null,
+  "next": "MN21 patience and safe boundaries"
+}

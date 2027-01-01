@@ -743,3 +743,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R327: [Duka298–312 Pañhā temporal CST](RESEARCH_METHOD/LKL_WP05_R327_DUKA_SAHETUKA_PANHA_TEMPORAL_CST.md); 15 exact, next313, original A only.
 
 - [Independent pāramī non-retaliation textual comparison](PHILOSOPHY/PARAMI_NONRETALIATION_SN7_2_SN11_4_TEXTUAL_R01.md), 11 exact + quote punctuation; ethical not causal rank.
+
+- R328: [Duka313–325 Pañhā faculty CST](RESEARCH_METHOD/LKL_WP05_R328_DUKA_SAHETUKA_PANHA_FACULTY_CST.md); 12 exact and one punctuation variant, next326, original A only.
+
+- [Independent pāramī appropriate speech / quiet refusal](PHILOSOPHY/PARAMI_QUIET_REFUSAL_APPROPRIATE_SPEECH_TEXTUAL_R02.md), source-scoped six cases and five factors.
