@@ -1,6 +1,6 @@
 # Ketskaew Chulamani — Real-World Architecture and Construction Research Bridge
 
-> **ภารกิจสันติภาพ** จาก [หลักบารมี](../PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) สู่ [P-007](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) ออกแบบทางร้องเรียนที่ผู้มีอำนาจแทรกแซงไม่ได้และทางออกจากวงไกล่เกลี่ยอย่างปลอดภัย แยกเป้าหมายนี้จากผลตรวจทางวิศวกรรม
+> **ภารกิจสันติภาพ** จาก [หลักบารมี](../PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) สู่ [P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) ออกแบบทางร้องเรียนที่ผู้มีอำนาจแทรกแซงไม่ได้และทางออกจากวงไกล่เกลี่ยอย่างปลอดภัย แยกเป้าหมายนี้จากผลตรวจทางวิศวกรรม
 
 
 **Document ID:** KC-BRIDGE-REAL-01  

@@ -20,7 +20,7 @@
 
 **ข้อจำกัดของหลักฐาน** ลำดับข้างต้นเป็นคำอธิบายของเจ้าของ ยังยืนยันไม่ได้ว่าเกิดกับพระโพธิสัตว์ทุกเรื่องหรือมนุษย์ทุกคน ตัวบทที่ตรวจไม่ได้ระบุตัวคูณวิบากหรือรับประกันการได้ตำแหน่ง ห้ามอนุมานเจตนาร้ายจากการเห็นต่าง หรือย้อนตัดสินคุณธรรมจากยศ ความสำเร็จและความทุกข์
 
-อ่าน [วิภังค์ เจตนา และเรื่องพญากระบือสองสำนวน](../research/external-sources/parami-mana-intention-buffalo-2027-01-01.md) · [P-007 สันติภาพกับการใช้อำนาจที่จุฬามณี](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) · [การวิจัยอาถรรพ์คอนโทรลข้ามโครงการ](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/main/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md)
+อ่าน [วิภังค์ เจตนา และเรื่องพญากระบือสองสำนวน](../research/external-sources/parami-mana-intention-buffalo-2027-01-01.md) · [P-008 สันติภาพกับการใช้อำนาจที่จุฬามณี](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) · [การวิจัยอาถรรพ์คอนโทรลข้ามโครงการ](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/main/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md)
 
 ## 1. หลักการนำทางของเจ้าของงาน
 บารมีมิใช่สิทธิที่จะอยู่เหนือผู้อื่น แต่เป็นความสามารถที่จะลดความสำคัญของตน ยับยั้งแรงผลักที่เบียดเบียน อดทนต่อความขัดแย้ง และเลือกการกระทำที่เอื้อประโยชน์ร่วมด้วยเมตตากรุณา แม้มีโอกาสใช้อำนาจก็ไม่ควรทำร้ายผู้อื่น การลดมานะไม่เท่ากับละทิ้งศักดิ์ศรี สิทธิ หรือการตั้งขอบเขตที่ปลอดภัย; อุเบกขาไม่ใช่การเพิกเฉยต่อความทุกข์
