@@ -941,3 +941,9 @@ jobs:
 
       - name: Verify ethics R23
         run: python PHILOSOPHY/verify_PARAMI_MERIT_BASES_CROSS_TEXTUAL_R23.py
+
+      - name: Verify R350 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R350_DUKA2_SANKHATA_ANIDASSANA_CST.py
+
+      - name: Verify ethics R24
+        run: python PHILOSOPHY/verify_PARAMI_COMMUNAL_CONCORD_TEXTUAL_R24.py

@@ -831,3 +831,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R349: [Duka2:16–31](RESEARCH_METHOD/LKL_WP05_R349_DUKA2_SAPPACCAYA_PANHA_CST.md); sixteen exact, next32.
 
 - [Ethics R23 merit bases cross-text](PHILOSOPHY/PARAMI_MERIT_BASES_CROSS_TEXTUAL_R23.md).
+
+- R350: [Duka2:32–40](RESEARCH_METHOD/LKL_WP05_R350_DUKA2_SANKHATA_ANIDASSANA_CST.md); nine exact, next41 variant.
+
+- [Ethics R24 communal concord](PHILOSOPHY/PARAMI_COMMUNAL_CONCORD_TEXTUAL_R24.md).

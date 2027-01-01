@@ -783,3 +783,5 @@ Correction: diagnostic CI53106716251 job164451425265 at e33fad382cf29f1d17a21bc8
 - R348: [Duka2 opening](RESEARCH_METHOD/LKL_WP05_R348_DUKA2_CULANTARA_OPENING_CST.md); thirteen exact two variants, next16.
 
 - R349: [Duka2:16–31](RESEARCH_METHOD/LKL_WP05_R349_DUKA2_SAPPACCAYA_PANHA_CST.md); sixteen exact, next32.
+
+- R350: [Duka2:32–40](RESEARCH_METHOD/LKL_WP05_R350_DUKA2_SANKHATA_ANIDASSANA_CST.md); nine exact, next41 variant.
