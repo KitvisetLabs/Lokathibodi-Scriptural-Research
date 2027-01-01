@@ -1,0 +1,2 @@
+# R34 Ānanda speech and silence narrative
+Kanutsanan Pongpanna · [AN4.129](https://suttacentral.net/an4.129/pli/ms) four assemblies of monks, nuns, laymen and laywomen delighted by presence/speech, then Ānanda falls silent. Textual context, not technique to gain followers/rank, coercion or guarantee of authority; refusal/silence voluntary. CC0 electronic text [pinned source](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.129_root-pli-ms.json) citation-only. Next AN4.130 compare distinct narrative.

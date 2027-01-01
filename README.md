@@ -871,3 +871,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R359: [Duka2:149–162](RESEARCH_METHOD/LKL_WP05_R359_DUKA2_SAPPATIGHA_PANHA_CST.md); twelve exact two variants, next163.
 
 - [Ethics R33 teaching and conceit](PHILOSOPHY/PARAMI_TEACHING_CONCEIT_TEXTUAL_R33.md).
+
+- R360: [Duka2:163–179](RESEARCH_METHOD/LKL_WP05_R360_DUKA2_SAPPATIGHA_SUPPORT_CST.md); seventeen exact, next180.
+
+- [Ethics R34 Ānanda speech/silence](PHILOSOPHY/PARAMI_ANANDA_SPEECH_SILENCE_TEXTUAL_R34.md).

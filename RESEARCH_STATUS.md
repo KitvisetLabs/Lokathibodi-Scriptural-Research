@@ -802,3 +802,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R358: [Duka2:136–148](RESEARCH_METHOD/LKL_WP05_R358_DUKA2_SAPPATIGHA_PACCAYA_CST.md); twelve exact one variant, next149.
 
 - R359: [Duka2:149–162](RESEARCH_METHOD/LKL_WP05_R359_DUKA2_SAPPATIGHA_PANHA_CST.md); twelve exact two variants, next163.
+
+- R360: [Duka2:163–179](RESEARCH_METHOD/LKL_WP05_R360_DUKA2_SAPPATIGHA_SUPPORT_CST.md); seventeen exact, next180.
