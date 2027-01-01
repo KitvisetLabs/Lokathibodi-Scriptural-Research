@@ -1,5 +1,8 @@
 # Master Research Plan — 12-Lane Collaborative Programme
 
+> **ลำดับสูงสุดร่วมทุกสาย** อ่าน [บารมีกับบททดสอบสามระดับ](PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) ก่อนกำหนดคำถาม แยกตัวบท ความหมายในเรื่อง และข้อสังเกตทางสังคม ส่งต่อทั้งกรณีได้และไม่ได้รับอำนาจหลังถูกทดสอบ
+
+
 **Status:** living research plan  
 **Canonical work:** 5 books / 94 chapters (fixed unless the creator explicitly approves a change)  
 **Recommended starting structure:** **12 parallel research lanes, 36 named subfields**, plus cross-cutting methods and review functions.

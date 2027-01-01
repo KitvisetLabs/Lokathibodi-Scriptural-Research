@@ -19,3 +19,7 @@ Equanimity is not indifference, impunity or silence before injustice.
 In the story it is a symbolic celestial center. A real-world counterpart could be an open center for meditation, rest, philosophy and Abhidhamma study, peacebuilding, mediation and evidence-based wellbeing research. Access should be fair and not limited to wealthy patrons or rulers.
 
 Do not promise supernatural powers, karmic retaliation, healing or control over others as real-world outcomes. “เราเป็นแค่เพียงผู้มีสติเป็นปกติเฉย ๆ” captures the desired stance.
+
+## อำนาจเมื่อผ่านบททดสอบ
+
+[หลักบารมีและบันไดสามระดับ](PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) ชวนพิจารณาสองช่วงแยกกัน เมื่อถูกกดดัน บุคคลนั้นสำรวมได้เพียงใด และเมื่อได้รับความไว้วางใจ เขายังคุ้มครองสิทธิของผู้ที่เคยคัดค้านหรือไม่

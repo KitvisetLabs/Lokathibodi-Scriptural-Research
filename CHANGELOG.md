@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-01 • บารมีและบททดสอบสามระดับ
+
+เพิ่มกรณีเทียบพระอภิธรรม ชาดก และจริยาปิฎก เชื่อมแนวคำถามลงในโครงร่างทั้งห้าเล่ม คงสารบัญและจำนวนบทเดิม
+
+
 ## Owner-designated Chulamani terrestrial site (2026-12-30)
 [สวนสาระธรรมวาสนาบารมี — site designation and evidence boundaries](KETSKAEW_CHULAMANI/SITE_DESIGNATION_2026-12-30.md) is owner-designated/วิกัปไว้ as the intended first terrestrial Chulamani construction location in the project premise. Public map describes เทวสถานพระศรีอริยเมตไตรย, ต.บ้านดู่ อ.นาโพธิ์ จ.บุรีรัมย์. Technical feasibility and approvals remain independent in the dedicated KC repository; no universal historical-first or spiritual efficacy proof. Canon 5/94 unchanged.
 

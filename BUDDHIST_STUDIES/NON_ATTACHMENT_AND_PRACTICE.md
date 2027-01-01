@@ -16,3 +16,7 @@ Identify contemplative accounts as first-person reports. Cite doctrinal interpre
 “อาถรรพ์คอนโทรล” is project vocabulary and may function as a metaphor for consequences of intention and disciplined non-response. There is no established scientific evidence that thoughts are supernaturally reflected as punishment or that proximity to a building grants control over others.
 
 Practice should be voluntary. Avoid coercion, guarantees of attainment, medical claims, or discouraging appropriate care.
+
+## ความสำคัญตนกับการฝึกบารมี
+
+เมื่อลดความคิดว่าเหนือกว่าผู้อื่นแล้ว ยังยึดว่าต้องเท่าหรือด้อยกว่าเขาหรือไม่ ดู [วิภังค์และกรณีรักษาศีลของพญากระบือ](../research/external-sources/parami-mana-intention-buffalo-2027-01-01.md) และ [การตีความในโลกาธิบดี](../PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md)
