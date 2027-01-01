@@ -761,3 +761,6 @@ jobs:
 
       - name: Verify R312 Duka temporal faculty
         run: python RESEARCH_METHOD/verify_LKL_WP05_R312_DUKA_HETUGOCCHAKA_TEMPORAL_FACULTY_CST.py
+
+      - name: Verify R313 Duka dissociation
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R313_DUKA_HETUGOCCHAKA_DISSOCIATION_CST.py

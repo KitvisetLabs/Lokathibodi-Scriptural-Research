@@ -711,3 +711,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R311 [Duka71–83](RESEARCH_METHOD/LKL_WP05_R311_DUKA_HETUGOCCHAKA_SUPPORT_PRENASCENCE_CST.md): 13 exact decisive support/prenascence rows; next84.
 
 - R312 [Duka84–98](RESEARCH_METHOD/LKL_WP05_R312_DUKA_HETUGOCCHAKA_TEMPORAL_FACULTY_CST.md): 15 exact temporal/faculty rows; next99.
+
+- R313: [Duka99–116 direct CST textual comparison](RESEARCH_METHOD/LKL_WP05_R313_DUKA_HETUGOCCHAKA_DISSOCIATION_CST.md); 18 exact, next117, original A only.
