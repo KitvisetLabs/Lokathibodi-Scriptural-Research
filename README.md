@@ -807,3 +807,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R343: [Duka483–495](RESEARCH_METHOD/LKL_WP05_R343_DUKA_NAHETU_PANHA_CST.md); thirteen exact, next496.
 
 - [Ethics R17 giving and fear](PHILOSOPHY/PARAMI_GIVING_FEARS_MOTIVES_TEXTUAL_R17.md).
+
+- R344: [Duka496–509](RESEARCH_METHOD/LKL_WP05_R344_DUKA_NAHETU_PANHA_SUPPORT_CST.md); fourteen exact, next510.
+
+- [Ethics R18 gift reciprocity](PHILOSOPHY/PARAMI_GIVING_RECIPROCITY_TEXTUAL_R18.md).
