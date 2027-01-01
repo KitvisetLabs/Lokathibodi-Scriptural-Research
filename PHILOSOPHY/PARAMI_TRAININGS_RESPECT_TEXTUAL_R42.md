@@ -1,0 +1,2 @@
+# R42 Dutiyasīlasutta AN4.137 respect for three trainings
+Compare R41 fulfillment (AN4.136) with R42 respect/priority (garu/adhipateyya) and six lexical terms across four nested patterns. Priority given to ethical training is not entitlement to rule or control others. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.137_root-pli-ms.json) CC0 where applicable; no causal wealth/rank/retribution claim. Next independent text.

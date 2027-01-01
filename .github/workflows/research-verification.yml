@@ -1050,3 +1050,9 @@ jobs:
 
       - name: Verify ethics R41
         run: python PHILOSOPHY/verify_PARAMI_THREE_TRAININGS_TEXTUAL_R41.py
+
+      - name: Verify R368 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R368_DUKA2_LOKIYA_PATICCA_CST.py
+
+      - name: Verify ethics R42
+        run: python PHILOSOPHY/verify_PARAMI_TRAININGS_RESPECT_TEXTUAL_R42.py
