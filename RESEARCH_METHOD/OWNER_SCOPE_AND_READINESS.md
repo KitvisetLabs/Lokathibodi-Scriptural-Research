@@ -9,6 +9,9 @@
 
 **พิกัดอ้างอิงแผนที่ (WGS84, POI): 15.6882795° N, 102.9898702° E**; Plus Code `MXQQ+8W Ban Du Na Pho Buri Ram`. Google Maps place ID `0x31185d23288c4989:0x5949b38bf2cf9f66`, from the owner-provided map link. This is a public point of interest, not a cadastral or surveyed location, parcel boundary, title or construction authority.
 
+## Owner-priority cross-cutting research (2027-01-01)
+Read [บารมี ลดมานะ และไม่เบียดเบียน](../PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) before extending philosophy, doctrine, power, peace or literary karmic themes. Preserve owner interpretation as hypothesis/metaphor, source-text boundaries, non-retaliation and no real-person rank or status claims. Canon 5/94/12 unchanged; independent additive inquiry.
+
 ## 1. Understand the literary, philosophical and ethical purpose
 
 The *คัมภีร์โลกาธิบดี* is a creator-defined literary/philosophical work with a supporting research infrastructure, not a generic systems-engineering or economic prediction manual. The research corpus develops source-traceable knowledge across disciplines to serve the work's narrative, human self-discovery, wisdom, ethics and civilization themes. It must not replace the narrative or imply that the end is victory by wealth, knowledge, technology or power. The final movement is relinquishment, including attachment to identity/knowledge.

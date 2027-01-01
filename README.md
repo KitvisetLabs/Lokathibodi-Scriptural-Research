@@ -7,6 +7,9 @@
 
 **พิกัดอ้างอิงแผนที่ (WGS84, POI): 15.6882795° N, 102.9898702° E**; Plus Code `MXQQ+8W Ban Du Na Pho Buri Ram`. Google Maps place ID `0x31185d23288c4989:0x5949b38bf2cf9f66`, from the owner-provided map link. This is a public point of interest, not a cadastral or surveyed location, parcel boundary, title or construction authority.
 
+## งานวิจัยสำคัญข้ามเล่ม: บารมี ลดมานะ และไม่เบียดเบียน (2027-01-01)
+[แนววิจัยหลักตามเจ้าของ: บารมีผ่านการยับยั้งตน ขันติ เมตตาและการลดมานะ](PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) มีแหล่งพระสูตรที่ตรวจแล้วและกรอบความสงบไม่ตอบโต้. แนวคิดผลสะท้อนเจตนาและบันไดทางสังคมเป็นอุปมาวรรณกรรม/สมมติฐาน ไม่รับรองการลงโทษ สถานะ อำนาจ หรือผลเหนือธรรมชาติ; ไม่ใช้จัดอันดับบุคคล. โครงสร้าง 5/94 เดิม.
+
 ## Purpose
 A durable, source-traceable knowledge base preserving creator-defined concepts and literary architecture so future human researchers and AI collaborators can continue learning without depending on private chat history.
 

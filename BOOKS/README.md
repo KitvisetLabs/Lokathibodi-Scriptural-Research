@@ -9,3 +9,6 @@
 | V | รุ่งอรุณสุวรรณภูมิและยุคศิวิไลซ์ | 22 | Regeneration, biomass, digital public goods, new civilization, emptiness |
 
 Total: **94 chapters**. Do not invent missing chapter titles.
+
+## แนววิจัยข้ามทั้งห้าเล่ม (สำคัญ)
+[บารมี ลดมานะ ไม่เบียดเบียนและขันติ](../PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) — งานวิจัยข้ามเล่มตามเจ้าของ ไม่มีการเพิ่มบทหรือเปลี่ยนสารบัญ 5/94; การสะท้อนเจตนาและบันไดสังคมเป็นอุปมาวรรณกรรม มิใช่กฎเชิงประจักษ์หรือการจัดอันดับคนจริง.

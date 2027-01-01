@@ -6,3 +6,5 @@
 4. **Equanimity in complex systems.** Equanimity is not indifference to suffering or avoidance of responsibility; it supports careful compassionate action without reactive capture.
 5. **Technology is a means.** The final book imagines technological and social transformation but ends by relinquishing attachment and returning to emptiness.
 6. **Plural inquiry.** Buddhist studies, philosophy, cognitive science, history, economics, political science, literature and engineering contribute through distinct methods.
+
+7. **บารมีและการยับยั้งตน (owner priority).** [Cross-book research note](PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md): ลดมานะ ฝึกขันติ ไม่เบียดเบียน เคารพสิทธิและการอุทธรณ์; no retaliation or guaranteed rank, no assessment of real persons.
