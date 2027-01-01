@@ -785,3 +785,6 @@ jobs:
 
       - name: Verify R320 Duka Sahetuka Paccaya predominance
         run: python RESEARCH_METHOD/verify_LKL_WP05_R320_DUKA_SAHETUKA_PACCAYA_PREDOMINANCE_CST.py
+
+      - name: Verify R321 Duka Sahetuka Paccaya negative
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R321_DUKA_SAHETUKA_PACCAYA_NEGATIVE_CST.py
