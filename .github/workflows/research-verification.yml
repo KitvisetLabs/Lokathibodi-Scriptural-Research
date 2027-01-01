@@ -797,3 +797,6 @@ jobs:
 
       - name: Verify R324 Duka Sahetuka Panha root object
         run: python RESEARCH_METHOD/verify_LKL_WP05_R324_DUKA_SAHETUKA_PANHA_ROOT_OBJECT_CST.py
+
+      - name: Verify R325 Duka Sahetuka Panha predominance
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R325_DUKA_SAHETUKA_PANHA_PREDOMINANCE_CST.py

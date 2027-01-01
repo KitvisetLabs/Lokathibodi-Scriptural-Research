@@ -733,3 +733,5 @@ Correction: diagnostic CI53106716251 job164451425265 at e33fad382cf29f1d17a21bc8
 - R323: [Duka246–256 Saṁsaṭṭha counts CST](RESEARCH_METHOD/LKL_WP05_R323_DUKA_SAHETUKA_SAMSATTHA_COUNTS_CST.md); 10 exact and one explicit nasal variant, next257, original A only.
 
 - R324: [Duka257–271 Pañhā root/object CST](RESEARCH_METHOD/LKL_WP05_R324_DUKA_SAHETUKA_PANHA_ROOT_OBJECT_CST.md); 15 exact, next272, original A only.
+
+- R325: [Duka272–285 Pañhā predominance CST](RESEARCH_METHOD/LKL_WP05_R325_DUKA_SAHETUKA_PANHA_PREDOMINANCE_CST.md); 14 exact, next286, original A only.
