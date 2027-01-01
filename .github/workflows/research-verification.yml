@@ -728,3 +728,6 @@ jobs:
 
       - name: Verify R301 T23 faculty dissociation
         run: python RESEARCH_METHOD/verify_LKL_WP05_R301_T23_SANIDASSANASAPPATIGHATTIKA_FACULTY_DISSOCIATION_CST.py
+
+      - name: Verify R302 T23 presence
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R302_T23_SANIDASSANASAPPATIGHATTIKA_PRESENCE_CST.py

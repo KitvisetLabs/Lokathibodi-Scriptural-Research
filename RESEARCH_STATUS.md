@@ -686,3 +686,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - [R300 T23 temporal/kamma](RESEARCH_METHOD/LKL_WP05_R300_T23_SANIDASSANASAPPATIGHATTIKA_TEMPORAL_KAMMA_CST.md):13 prospective checks. Original A.
 
 - R301 [T23 108–117](RESEARCH_METHOD/LKL_WP05_R301_T23_SANIDASSANASAPPATIGHATTIKA_FACULTY_DISSOCIATION_CST.md): ten source-scoped checks, next118.
+
+- R302 [T23 118–131](RESEARCH_METHOD/LKL_WP05_R302_T23_SANIDASSANASAPPATIGHATTIKA_PRESENCE_CST.md): fifteen source-scoped checks, next132.
