@@ -700,3 +700,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R307 [Duka Hetugocchaka 11–24 source scope](RESEARCH_METHOD/LKL_WP05_R307_DUKA_HETUGOCCHAKA_OBJECT_NEGATIVE_CST.md): 13 exact+one local nasal variant, next25.
 
 - R308 [Duka Hetugocchaka25–39](RESEARCH_METHOD/LKL_WP05_R308_DUKA_HETUGOCCHAKA_NEGATIVE_COUNTS_CST.md): 15 exact ordered, next40 variant.
+
+- R309 [Duka40–52](RESEARCH_METHOD/LKL_WP05_R309_DUKA_HETUGOCCHAKA_PANHA_OBJECT_CST.md): 12 exact plus local quotation variant; next53.

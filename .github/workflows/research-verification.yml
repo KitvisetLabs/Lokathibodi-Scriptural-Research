@@ -749,3 +749,6 @@ jobs:
 
       - name: Verify R308 Duka negative counts
         run: python RESEARCH_METHOD/verify_LKL_WP05_R308_DUKA_HETUGOCCHAKA_NEGATIVE_COUNTS_CST.py
+
+      - name: Verify R309 Duka Panha root object scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R309_DUKA_HETUGOCCHAKA_PANHA_OBJECT_CST.py
