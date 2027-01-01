@@ -803,3 +803,9 @@ jobs:
 
       - name: Verify R326 Duka Sahetuka Panha support
         run: python RESEARCH_METHOD/verify_LKL_WP05_R326_DUKA_SAHETUKA_PANHA_SUPPORT_CST.py
+
+      - name: Verify R327 Duka Sahetuka Panha temporal
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R327_DUKA_SAHETUKA_PANHA_TEMPORAL_CST.py
+
+      - name: Verify additive Parami nonretaliation text
+        run: python PHILOSOPHY/verify_PARAMI_NONRETALIATION_SN7_2_SN11_4_TEXTUAL_R01.py

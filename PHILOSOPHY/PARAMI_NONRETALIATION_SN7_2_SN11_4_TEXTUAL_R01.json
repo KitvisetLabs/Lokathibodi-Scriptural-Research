@@ -1,0 +1,31 @@
+{
+  "task": "LKL-PARAMI-TEXT-R01",
+  "source": [
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/sn/sn7/sn7.2_root-pli-ms.json",
+      "blob": "90c2c1cda99747b7a3ade2e6118a6a579574699b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/sn/sn11/sn11.4_root-pli-ms.json",
+      "blob": "026e0eacd942deda07fbbce53e50288cf315bb71"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.77_root-pli-ms.json",
+      "blob": "d37ddd453e40679cb4d3aaf3bbfc0b961475ed17"
+    }
+  ],
+  "exact": 11,
+  "punctuation_variant": [
+    "sn7.2:7.4",
+    "sn11.4:12.4"
+  ],
+  "canon": {
+    "books": 5,
+    "chapters": 94,
+    "lanes": 12
+  },
+  "empirical_scm": null,
+  "automatic_rank": null,
+  "retaliation_claim": null,
+  "next": "source-based quiet refusal vs protected speech"
+}
