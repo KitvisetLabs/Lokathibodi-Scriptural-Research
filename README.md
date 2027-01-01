@@ -847,3 +847,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R353: [Duka2:69–81](RESEARCH_METHOD/LKL_WP05_R353_DUKA2_ANIDASSANA_PANHA_CST.md); thirteen exact, next82.
 
 - [Ethics R27 AN6 parallel concord](PHILOSOPHY/PARAMI_COMMUNAL_CONCORD_AN611_TEXTUAL_R27.md).
+
+- R354: [Duka2:82–96](RESEARCH_METHOD/LKL_WP05_R354_DUKA2_ANIDASSANA_TEMPORAL_CST.md); fifteen exact, next97 variant.
+
+- [Ethics R28 six doctrinal releases](PHILOSOPHY/PARAMI_SIX_RELEASES_TEXTUAL_R28.md).
