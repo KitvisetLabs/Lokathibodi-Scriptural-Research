@@ -786,3 +786,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R350: [Duka2:32–40](RESEARCH_METHOD/LKL_WP05_R350_DUKA2_SANKHATA_ANIDASSANA_CST.md); nine exact, next41 variant.
 
 - R351: [Duka2:41–51](RESEARCH_METHOD/LKL_WP05_R351_DUKA2_ANIDASSANA_VARIANTS_CST.md); nine exact and two scoped variants, next52.
+
+- R352: [Duka2:52–68](RESEARCH_METHOD/LKL_WP05_R352_DUKA2_ANIDASSANA_PACCAYA_CST.md); fifteen exact two variants, next69.

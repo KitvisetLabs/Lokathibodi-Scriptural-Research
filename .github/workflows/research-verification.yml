@@ -953,3 +953,9 @@ jobs:
 
       - name: Verify ethics R25
         run: python PHILOSOPHY/verify_PARAMI_COMMUNAL_CONCORD_CONTEXT_TEXTUAL_R25.py
+
+      - name: Verify R352 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R352_DUKA2_ANIDASSANA_PACCAYA_CST.py
+
+      - name: Verify ethics R26
+        run: python PHILOSOPHY/verify_PARAMI_COMMUNAL_CONCORD_AN6_TEXTUAL_R26.py
