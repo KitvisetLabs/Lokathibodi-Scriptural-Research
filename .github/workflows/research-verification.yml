@@ -782,3 +782,6 @@ jobs:
 
       - name: Verify R319 Duka Sahetuka Paccaya root object
         run: python RESEARCH_METHOD/verify_LKL_WP05_R319_DUKA_SAHETUKA_PACCAYA_ROOT_OBJECT_CST.py
+
+      - name: Verify R320 Duka Sahetuka Paccaya predominance
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R320_DUKA_SAHETUKA_PACCAYA_PREDOMINANCE_CST.py
