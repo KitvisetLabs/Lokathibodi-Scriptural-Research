@@ -731,3 +731,6 @@ jobs:
 
       - name: Verify R302 T23 presence
         run: python RESEARCH_METHOD/verify_LKL_WP05_R302_T23_SANIDASSANASAPPATIGHATTIKA_PRESENCE_CST.py
+
+      - name: Verify R303 T23 count and reverse
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R303_T23_SANIDASSANASAPPATIGHATTIKA_COUNT_REVERSE_CST.py
