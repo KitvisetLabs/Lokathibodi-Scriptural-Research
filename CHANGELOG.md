@@ -653,3 +653,5 @@ Correction: diagnostic CI53039684289 job164235818014 at 3a589b088d18fea6aff5035a
 - [R290 T22 support](RESEARCH_METHOD/LKL_WP05_R290_T22_AJJHATTARAMMANATTIKA_SUPPORT_CST.md):11 proposed ordered checks. R289 corrected CI success. Original A.
 
 - [R291 T22 closure](RESEARCH_METHOD/LKL_WP05_R291_T22_AJJHATTARAMMANATTIKA_CLOSURE_CST.md):15 proposed ordered checks, count vectors visible only. Original A.
+
+- [R292 T23 opening](RESEARCH_METHOD/LKL_WP05_R292_T23_SANIDASSANASAPPATIGHATTIKA_OPENING_CST.md):10 proposed ordered checks. Prior T22 complete, original A.
