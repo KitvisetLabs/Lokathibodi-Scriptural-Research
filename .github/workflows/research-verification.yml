@@ -19,6 +19,8 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
+      - name: Diagnose R305 exact bounded source end
+        run: python RESEARCH_METHOD/diagnose_R305_source.py
       - name: Validate JSON and Python syntax
         run: |
           python3 - <<'PY'
