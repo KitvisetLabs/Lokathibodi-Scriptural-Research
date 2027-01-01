@@ -887,3 +887,9 @@ jobs:
 
       - name: Verify ethics R14
         run: python PHILOSOPHY/verify_PARAMI_GIVING_MOTIVATION_TEXTUAL_R14.py
+
+      - name: Verify R341 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R341_DUKA_NAHETU_PACCAYA_CST.py
+
+      - name: Verify ethics R15
+        run: python PHILOSOPHY/verify_PARAMI_GIFT_ROLE_DISTINCTIONS_TEXTUAL_R15.py

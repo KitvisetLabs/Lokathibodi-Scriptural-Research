@@ -795,3 +795,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R340: [Duka452–458](RESEARCH_METHOD/LKL_WP05_R340_DUKA_NAHETU_PATICCA_VARIANTS_CST.md); four exact three variants, next459.
 
 - [Ethics R14 giving motivation](PHILOSOPHY/PARAMI_GIVING_MOTIVATION_TEXTUAL_R14.md).
+
+- R341: [Duka459–469](RESEARCH_METHOD/LKL_WP05_R341_DUKA_NAHETU_PACCAYA_CST.md); eleven exact, next470 variant.
+
+- [Ethics R15 gift-role distinctions](PHILOSOPHY/PARAMI_GIFT_ROLE_DISTINCTIONS_TEXTUAL_R15.md).

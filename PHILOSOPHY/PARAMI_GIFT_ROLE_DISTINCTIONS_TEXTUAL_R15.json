@@ -1,0 +1,18 @@
+{
+  "source": [
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/mn/mn142_root-pli-ms.json",
+      "blob": "33a3e36b4ed468e95fec439edab98dfcf53771dc"
+    }
+  ],
+  "rows": [
+    "9.1",
+    "9.3",
+    "9.4",
+    "9.5",
+    "9.6"
+  ],
+  "empirical_scm": null,
+  "automatic_rank": null,
+  "retaliation_claim": null
+}
