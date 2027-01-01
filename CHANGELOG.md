@@ -657,3 +657,5 @@ Correction: diagnostic CI53039684289 job164235818014 at 3a589b088d18fea6aff5035a
 - [R292 T23 opening](RESEARCH_METHOD/LKL_WP05_R292_T23_SANIDASSANASAPPATIGHATTIKA_OPENING_CST.md):10 proposed ordered checks. Prior T22 complete, original A.
 
 - [R293 T23 root](RESEARCH_METHOD/LKL_WP05_R293_T23_SANIDASSANASAPPATIGHATTIKA_ROOT_CST.md):12 proposed checks; next23. Original A.
+
+Original CI53106364740 job164450342269 at 431fe7a80fbf3f5297caf46df0e55258a790d136 failed R293 19.1 after eight exact pairs; original verifier e7a4d2ea02c9470ee18c219a950483740d631114. Diagnostic original exact assertion retained; no accepted variant pending source diff.

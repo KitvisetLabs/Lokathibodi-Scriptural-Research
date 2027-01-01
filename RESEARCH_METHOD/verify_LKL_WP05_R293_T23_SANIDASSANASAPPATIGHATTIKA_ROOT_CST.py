@@ -479,6 +479,12 @@ last293=4015
 for key293 in p["t23_root_keys"]:
     target293=norm(t23[f"patthana1.23:{key293}"])
     hits293=[j for j in range(last293+1,min(last293+16,4070)) if norm(paras[j-1])==target293]
+    if not hits293:
+        from difflib import SequenceMatcher
+        for j in range(last293+1,last293+5):
+            candidate=norm(paras[j-1]);seq=SequenceMatcher(None,candidate,target293,autojunk=False)
+            if seq.ratio()>0.8:
+                print("R293 diagnostic",key293,j,seq.ratio(),[(tag,a,b,c,d,candidate[a:b][:30],target293[c:d][:30]) for tag,a,b,c,d in seq.get_opcodes() if tag!="equal"])
     assert hits293,(key293,last293)
     last293=hits293[0];print("R293 source",key293,last293,"exact")
 assert all(t23[f"patthana1.23:{i}.1"].startswith("Anidassanaappaṭighaṁ") for i in range(11,15))
