@@ -779,3 +779,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R336: [Duka413–422](RESEARCH_METHOD/LKL_WP05_R336_DUKA_SAHETUKA_PANHA_COUNTS_CST.md); ten exact, next423.
 
 - [Ethics R10 self-care and nonharm](PHILOSOPHY/PARAMI_SELF_CARE_NONHARM_TEXTUAL_R10.md).
+
+- R337: [Duka423–431](RESEARCH_METHOD/LKL_WP05_R337_DUKA_SAHETUKA_NEGATIVE_CST.md); nine exact; next432 variant.
+
+- [Ethics R11 balanced livelihood](PHILOSOPHY/PARAMI_BALANCED_LIVELIHOOD_TEXTUAL_R11.md).
