@@ -762,3 +762,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R338: [Duka432–439](RESEARCH_METHOD/LKL_WP05_R338_DUKA_SAHETUKA_CLOSURE_CST.md); six exact two scoped variants, next440.
 
 - R339: [Duka440–451](RESEARCH_METHOD/LKL_WP05_R339_DUKA_NAHETU_PATICCA_CST.md); twelve exact, next452 variant.
+
+- R340: [Duka452–458](RESEARCH_METHOD/LKL_WP05_R340_DUKA_NAHETU_PATICCA_VARIANTS_CST.md); four exact three variants, next459.

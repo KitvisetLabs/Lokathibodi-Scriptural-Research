@@ -791,3 +791,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R339: [Duka440–451](RESEARCH_METHOD/LKL_WP05_R339_DUKA_NAHETU_PATICCA_CST.md); twelve exact, next452 variant.
 
 - [Ethics R13 giving nonharm](PHILOSOPHY/PARAMI_GIVING_NONHARM_TEXTUAL_R13.md).
+
+- R340: [Duka452–458](RESEARCH_METHOD/LKL_WP05_R340_DUKA_NAHETU_PATICCA_VARIANTS_CST.md); four exact three variants, next459.
+
+- [Ethics R14 giving motivation](PHILOSOPHY/PARAMI_GIVING_MOTIVATION_TEXTUAL_R14.md).

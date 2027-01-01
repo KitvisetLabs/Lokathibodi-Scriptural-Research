@@ -881,3 +881,9 @@ jobs:
 
       - name: Verify ethics R13
         run: python PHILOSOPHY/verify_PARAMI_GIVING_NONHARM_TEXTUAL_R13.py
+
+      - name: Verify R340 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R340_DUKA_NAHETU_PATICCA_VARIANTS_CST.py
+
+      - name: Verify ethics R14
+        run: python PHILOSOPHY/verify_PARAMI_GIVING_MOTIVATION_TEXTUAL_R14.py
