@@ -763,3 +763,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R332: [Duka362–375 CST](RESEARCH_METHOD/LKL_WP05_R332_DUKA_SAHETUKA_COUNT_NEGATIVE_CST.md); 13 exact, one local nasal variant, next376.
 
 - [SN22.89 conceit](PHILOSOPHY/PARAMI_CONCEIT_SELF_IMPORTANCE_TEXTUAL_R06.md) independent ethical text.
+
+- R333: [Duka376–387 exact CST](RESEARCH_METHOD/LKL_WP05_R333_DUKA_SAHETUKA_NEXT_PANHA_CST.md), next388.
+
+- [SN22.102 impermanence and conceit](PHILOSOPHY/PARAMI_IMPERMANENCE_CONCEIT_TEXTUAL_R07.md) independent ethics text.

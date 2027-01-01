@@ -839,3 +839,9 @@ jobs:
 
       - name: Verify Parami conceit
         run: python PHILOSOPHY/verify_PARAMI_CONCEIT_SELF_IMPORTANCE_TEXTUAL_R06.py
+
+      - name: Verify R333 Duka next Panha
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R333_DUKA_SAHETUKA_NEXT_PANHA_CST.py
+
+      - name: Verify Parami impermanence and conceit
+        run: python PHILOSOPHY/verify_PARAMI_IMPERMANENCE_CONCEIT_TEXTUAL_R07.py
