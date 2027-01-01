@@ -827,3 +827,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R348: [Duka2 opening](RESEARCH_METHOD/LKL_WP05_R348_DUKA2_CULANTARA_OPENING_CST.md); thirteen exact two variants, next16.
 
 - [Ethics R22 three merit bases](PHILOSOPHY/PARAMI_MERIT_THREE_BASES_TEXTUAL_R22.md).
+
+- R349: [Duka2:16–31](RESEARCH_METHOD/LKL_WP05_R349_DUKA2_SAPPACCAYA_PANHA_CST.md); sixteen exact, next32.
+
+- [Ethics R23 merit bases cross-text](PHILOSOPHY/PARAMI_MERIT_BASES_CROSS_TEXTUAL_R23.md).

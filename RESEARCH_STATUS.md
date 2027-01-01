@@ -780,3 +780,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R347: [Duka1 closure](RESEARCH_METHOD/LKL_WP05_R347_DUKA_HETUGOCCHAKA_CLOSURE_CST.md); five exact two variants and separate closure, next Duka2 source.
 
 - R348: [Duka2 opening](RESEARCH_METHOD/LKL_WP05_R348_DUKA2_CULANTARA_OPENING_CST.md); thirteen exact two variants, next16.
+
+- R349: [Duka2:16–31](RESEARCH_METHOD/LKL_WP05_R349_DUKA2_SAPPACCAYA_PANHA_CST.md); sixteen exact, next32.
