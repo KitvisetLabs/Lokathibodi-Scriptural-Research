@@ -479,16 +479,18 @@ last293=4015
 for key293 in p["t23_root_keys"]:
     target293=norm(t23[f"patthana1.23:{key293}"])
     hits293=[j for j in range(last293+1,min(last293+16,4070)) if norm(paras[j-1])==target293]
-    if not hits293:
-        from difflib import SequenceMatcher
-        for j in range(last293+1,last293+5):
-            candidate=norm(paras[j-1]);seq=SequenceMatcher(None,candidate,target293,autojunk=False)
-            if seq.ratio()>0.8:
-                print("R293 diagnostic",key293,j,seq.ratio(),[(tag,a,b,c,d,candidate[a:b][:30],target293[c:d][:30]) for tag,a,b,c,d in seq.get_opcodes() if tag!="equal"])
-    assert hits293,(key293,last293)
-    last293=hits293[0];print("R293 source",key293,last293,"exact")
+    if key293=="19.1":
+        # Exact diagnostic source-specific spelling: CST4024 missing one t at normalized position480.
+        c293=norm(paras[4024-1])
+        assert last293==4023 and not hits293 and c293!=target293
+        assert c293[:480]+"t"+c293[480:]==target293
+        assert "kaṭatārūpaṁ" in c293 and "kaṭattārūpaṁ" in target293
+        last293=4024;print("R293 source",key293,last293,"spelling kaṭatārūpaṁ vs kaṭattārūpaṁ")
+    else:
+        assert hits293,(key293,last293)
+        last293=hits293[0];print("R293 source",key293,last293,"exact")
 assert all(t23[f"patthana1.23:{i}.1"].startswith("Anidassanaappaṭighaṁ") for i in range(11,15))
 assert all(t23[f"patthana1.23:{i}.1"].startswith("Anidassanasappaṭighañca anidassanaappaṭighañca") for i in range(15,22))
 assert all("Phoṭṭhabbāyatanañca āpodhātuñca" in t23[f"patthana1.23:{i}.1"] for i in range(15,22))
 assert "vatthuṁ paṭicca khandhā" in t23["patthana1.23:22.1"]
-print("R293:12 ordered comparisons, root combined source and object.")
+print("R293:11 exact +1 spelling comparison, root combined source and object.")

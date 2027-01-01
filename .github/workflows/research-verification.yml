@@ -19,8 +19,6 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
-      - name: Diagnose exact R293 textual variant (assertion retained)
-        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R293_T23_SANIDASSANASAPPATIGHATTIKA_ROOT_CST.py
       - name: Validate JSON and Python syntax
         run: |
           python3 - <<'PY'

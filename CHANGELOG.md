@@ -659,3 +659,5 @@ Correction: diagnostic CI53039684289 job164235818014 at 3a589b088d18fea6aff5035a
 - [R293 T23 root](RESEARCH_METHOD/LKL_WP05_R293_T23_SANIDASSANASAPPATIGHATTIKA_ROOT_CST.md):12 proposed checks; next23. Original A.
 
 Original CI53106364740 job164450342269 at 431fe7a80fbf3f5297caf46df0e55258a790d136 failed R293 19.1 after eight exact pairs; original verifier e7a4d2ea02c9470ee18c219a950483740d631114. Diagnostic original exact assertion retained; no accepted variant pending source diff.
+
+Correction: diagnostic CI53106716251 job164451425265 at e33fad382cf29f1d17a21bc8cd82246bcd5556f5 found exactly one inserted t (normalized position480) from CST4024 to Bilara19.1. Require non-equality, exact position insertion, and literal kaṭatārūpaṁ/kaṭattārūpaṁ words; no normalization relaxation. Original and diagnostic failures retained; other 11 require exact. Full corrected CI pending.
