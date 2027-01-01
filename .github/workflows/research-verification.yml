@@ -917,3 +917,9 @@ jobs:
 
       - name: Verify ethics R19
         run: python PHILOSOPHY/verify_PARAMI_GIVING_HIRI_TEXTUAL_R19.py
+
+      - name: Verify R346 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R346_DUKA_NAHETU_PANHA_PRESENCE_CST.py
+
+      - name: Verify ethics R20
+        run: python PHILOSOPHY/verify_PARAMI_FIELD_SIMILE_TEXTUAL_R20.py

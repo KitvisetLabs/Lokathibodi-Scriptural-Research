@@ -815,3 +815,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R345: [Duka510–521](RESEARCH_METHOD/LKL_WP05_R345_DUKA_NAHETU_PANHA_RESULT_CST.md); twelve exact, next522.
 
 - [Ethics R19 giving conscience](PHILOSOPHY/PARAMI_GIVING_HIRI_TEXTUAL_R19.md).
+
+- R346: [Duka522–537](RESEARCH_METHOD/LKL_WP05_R346_DUKA_NAHETU_PANHA_PRESENCE_CST.md); sixteen exact, next538 variant.
+
+- [Ethics R20 field simile](PHILOSOPHY/PARAMI_FIELD_SIMILE_TEXTUAL_R20.md).
