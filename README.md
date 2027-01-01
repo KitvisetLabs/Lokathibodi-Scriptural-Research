@@ -647,3 +647,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [R288 T22 negative/closure](RESEARCH_METHOD/LKL_WP05_R288_T22_AJJHATTARAMMANATTIKA_NEGATIVE_CST.md):13 prospective checks; prior R287 8 exact+2 spelling. Original A.
 
 - [R289 T22 object](RESEARCH_METHOD/LKL_WP05_R289_T22_AJJHATTARAMMANATTIKA_OBJECT_CST.md):12 proposed ordered checks; prior R288 13 exact. Original A.
+
+- [R290 T22 support](RESEARCH_METHOD/LKL_WP05_R290_T22_AJJHATTARAMMANATTIKA_SUPPORT_CST.md):11 proposed ordered checks. R289 corrected CI success. Original A.

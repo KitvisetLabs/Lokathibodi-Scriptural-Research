@@ -703,3 +703,5 @@ jobs:
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R288_T22_AJJHATTARAMMANATTIKA_NEGATIVE_CST.py
       - name: Verify R289 T22 object and succession
         run: python3 RESEARCH_METHOD/verify_LKL_WP05_R289_T22_AJJHATTARAMMANATTIKA_OBJECT_CST.py
+      - name: Verify R290 T22 support
+        run: python3 RESEARCH_METHOD/verify_LKL_WP05_R290_T22_AJJHATTARAMMANATTIKA_SUPPORT_CST.py
