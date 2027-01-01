@@ -1,0 +1,23 @@
+{
+  "source": [
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an6/an6.11_root-pli-ms.json",
+      "blob": "ab8d40c4848498cbbfca58075302d685db7b2351"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an6/an6.12_root-pli-ms.json",
+      "blob": "e70660684c6915347dc66319ce00a8efb2c4adba"
+    }
+  ],
+  "rows": [
+    "1.3",
+    "2.1",
+    "3.1",
+    "4.1",
+    "5.1",
+    "6.1"
+  ],
+  "empirical_scm": null,
+  "automatic_rank": null,
+  "retaliation_claim": null
+}

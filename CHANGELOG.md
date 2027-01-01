@@ -789,3 +789,5 @@ Correction: diagnostic CI53106716251 job164451425265 at e33fad382cf29f1d17a21bc8
 - R351: [Duka2:41–51](RESEARCH_METHOD/LKL_WP05_R351_DUKA2_ANIDASSANA_VARIANTS_CST.md); nine exact and two scoped variants, next52.
 
 - R352: [Duka2:52–68](RESEARCH_METHOD/LKL_WP05_R352_DUKA2_ANIDASSANA_PACCAYA_CST.md); fifteen exact two variants, next69.
+
+- R353: [Duka2:69–81](RESEARCH_METHOD/LKL_WP05_R353_DUKA2_ANIDASSANA_PANHA_CST.md); thirteen exact, next82.
