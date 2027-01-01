@@ -883,3 +883,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R362: [Duka2:195–209](RESEARCH_METHOD/LKL_WP05_R362_DUKA2_SAPPATIGHA_NEGATIVE_CST.md); fourteen exact one variant, next210.
 
 - [Ethics R36 fetter categories](PHILOSOPHY/PARAMI_FETTER_CATEGORIES_TEXTUAL_R36.md).
+
+- R363: [Duka2 Rūpi Paṭicca](RESEARCH_METHOD/LKL_WP05_R363_DUKA2_RUPI_PATICCA_CST.md); next230.
+
+- [Ethics R37](PHILOSOPHY/PARAMI_SPEECH_CATEGORY_TEXTUAL_R37.md)

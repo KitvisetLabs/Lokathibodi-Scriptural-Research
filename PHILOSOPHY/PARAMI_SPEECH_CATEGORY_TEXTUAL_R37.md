@@ -1,0 +1,2 @@
+# R37 Paṭibhānasutta AN4.132 speech-category patterns
+Four combinations of yutta and mutta paṭibhāna (textual characterization, not scoring): first only, second only, both, neither. This taxonomy is not a guarantee of rank or wealth, nor a rule requiring silence. Distinguish AN4.131 fetter categories. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.132_root-pli-ms.json) CC0 where applicable; no empirical SCM. Next independent textual speech context.
