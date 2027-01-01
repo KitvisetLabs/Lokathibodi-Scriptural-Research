@@ -696,3 +696,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R305 [T23 162–173](RESEARCH_METHOD/LKL_WP05_R305_T23_SANIDASSANASAPPATIGHATTIKA_CLOSURE_CST.md): thirteen prospective source checks, verify next canonical index. R304 passed.
 
 - R306 [Duka Hetugocchaka boundary and nine rows](RESEARCH_METHOD/LKL_WP05_R306_DUKA_HETUGOCCHAKA_CST_BOUNDARY.md): separate source-volume pins; next11. R305 correction passed.
+
+- R307 [Duka Hetugocchaka 11–24 source scope](RESEARCH_METHOD/LKL_WP05_R307_DUKA_HETUGOCCHAKA_OBJECT_NEGATIVE_CST.md): 13 exact+one local nasal variant, next25.
