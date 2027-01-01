@@ -44,3 +44,6 @@ Read exact Pali and Bhikkhu Sujato English translations at Bilara revision `9954
 - [sn22.89_translation-en-sujato.json](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/translation/en/sujato/sutta/sn/sn22/sn22.89_translation-en-sujato.json) — blob `b3176e534c3ae124cd5770f83444eb9cba62eb7f`.
 - [dhp1-20_root-pli-ms.json](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/kn/dhp/dhp1-20_root-pli-ms.json) — blob `4815d2ccc074f62495382f75beed6a12bf0f0e7d`.
 - [dhp1-20_translation-en-sujato.json](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/translation/en/sujato/sutta/kn/dhp/dhp1-20_translation-en-sujato.json) — blob `d63d1a563a69c73a74a22cd877c8e57d95480818`.
+
+## เจ้าของกำหนด: ไม่ครอบงำ ไม่เอารัดเอาเปรียบ และศักดิ์ศรีมนุษย์ (17:29 ICT)
+[กรอบวิจัยจริยธรรมสำคัญ](OWNER_NONCOERCION_DIGNITY_2027-01-01.md) · [ต้นทางที่ตรึง revision](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). ไม่ผูกสิทธิหรือคุณค่ามนุษย์กับความเชื่อ/สถานะ; ไม่รับรองกลไกเหนือธรรมชาติหรือการตอบแทน. แยกหลักฐานจากอนุมานเจตนา.

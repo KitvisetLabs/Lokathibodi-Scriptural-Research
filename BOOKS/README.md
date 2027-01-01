@@ -14,3 +14,6 @@ Total: **94 chapters**. Do not invent missing chapter titles.
 [บารมี ลดมานะ ไม่เบียดเบียนและขันติ](../PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) — งานวิจัยข้ามเล่มตามเจ้าของ ไม่มีการเพิ่มบทหรือเปลี่ยนสารบัญ 5/94; การสะท้อนเจตนาและบันไดสังคมเป็นอุปมาวรรณกรรม มิใช่กฎเชิงประจักษ์หรือการจัดอันดับคนจริง.
 
 - [สำรวมกายวาจาใจ อานาปานสติ และการวาง](../PHILOSOPHY/PARAMI_BODY_SPEECH_MIND_PRACTICE_2027-01-01.md) — supplement ข้ามห้าเล่ม, 5/94 เดิม.
+
+## เจ้าของกำหนด: ไม่ครอบงำ ไม่เอารัดเอาเปรียบ และศักดิ์ศรีมนุษย์ (17:29 ICT)
+[กรอบวิจัยจริยธรรมสำคัญ](../PHILOSOPHY/OWNER_NONCOERCION_DIGNITY_2027-01-01.md) · [ต้นทางที่ตรึง revision](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). ไม่ผูกสิทธิหรือคุณค่ามนุษย์กับความเชื่อ/สถานะ; ไม่รับรองกลไกเหนือธรรมชาติหรือการตอบแทน. แยกหลักฐานจากอนุมานเจตนา.

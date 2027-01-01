@@ -21,6 +21,10 @@
 ## แนววิจัยเพิ่มเติมตามเจ้าของ: สำรวมกายวาจาใจและอานาปานสติ (2027-01-01)
 [สำรวมกายวาจาใจ อานาปานสติ ศีลสมาธิปัญญา และการปฏิเสธอย่างสงบ](PHILOSOPHY/PARAMI_BODY_SPEECH_MIND_PRACTICE_2027-01-01.md) — แหล่งพระสูตรปฐมภูมิที่ตรวจแล้ว, เมตตากรุณามุทิตาอุเบกขา, ลดมานะและไม่เบียดเบียน. ข้อเสนอเหนือธรรมชาติ/ทรัพย์/อำนาจเป็นวรรณกรรมหรือสมมติฐาน ไม่รับรองผลจริง. Canon 5/94 ไม่เปลี่ยน.
 
+
+## เจ้าของกำหนด: ไม่ครอบงำ ไม่เอารัดเอาเปรียบ และศักดิ์ศรีมนุษย์ (17:29 ICT)
+[กรอบวิจัยจริยธรรมสำคัญ](PHILOSOPHY/OWNER_NONCOERCION_DIGNITY_2027-01-01.md) · [ต้นทางที่ตรึง revision](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). ไม่ผูกสิทธิหรือคุณค่ามนุษย์กับความเชื่อ/สถานะ; ไม่รับรองกลไกเหนือธรรมชาติหรือการตอบแทน. แยกหลักฐานจากอนุมานเจตนา.
+
 ## Purpose
 A durable, source-traceable knowledge base preserving creator-defined concepts and literary architecture so future human researchers and AI collaborators can continue learning without depending on private chat history.
 
