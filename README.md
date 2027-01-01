@@ -709,3 +709,5 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R310 [Duka53–70](RESEARCH_METHOD/LKL_WP05_R310_DUKA_HETUGOCCHAKA_PREDOMINANCE_PROXIMITY_CST.md): 16 exact and two local nasal variants; next71.
 
 - R311 [Duka71–83](RESEARCH_METHOD/LKL_WP05_R311_DUKA_HETUGOCCHAKA_SUPPORT_PRENASCENCE_CST.md): 13 exact decisive support/prenascence rows; next84.
+
+- R312 [Duka84–98](RESEARCH_METHOD/LKL_WP05_R312_DUKA_HETUGOCCHAKA_TEMPORAL_FACULTY_CST.md): 15 exact temporal/faculty rows; next99.

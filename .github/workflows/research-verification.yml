@@ -758,3 +758,6 @@ jobs:
 
       - name: Verify R311 Duka support prenascence
         run: python RESEARCH_METHOD/verify_LKL_WP05_R311_DUKA_HETUGOCCHAKA_SUPPORT_PRENASCENCE_CST.py
+
+      - name: Verify R312 Duka temporal faculty
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R312_DUKA_HETUGOCCHAKA_TEMPORAL_FACULTY_CST.py
