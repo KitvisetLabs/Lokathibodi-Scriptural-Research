@@ -863,3 +863,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R357: [Duka2:121–135](RESEARCH_METHOD/LKL_WP05_R357_DUKA2_SAPPATIGHA_TAIL_VARIANT_CST.md); fourteen exact one non-equivalent tail, next136.
 
 - [Ethics R31 brahmavihāra insight](PHILOSOPHY/PARAMI_BRAHMAVIHARA_INSIGHT_TEXTUAL_R31.md).
+
+- R358: [Duka2:136–148](RESEARCH_METHOD/LKL_WP05_R358_DUKA2_SAPPATIGHA_PACCAYA_CST.md); twelve exact one variant, next149.
+
+- [Ethics R32 narrative light scope](PHILOSOPHY/PARAMI_LIGHT_NARRATIVE_SCOPE_TEXTUAL_R32.md).
