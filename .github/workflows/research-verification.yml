@@ -779,3 +779,6 @@ jobs:
 
       - name: Verify R318 Duka Sahetuka negative dissociation
         run: python RESEARCH_METHOD/verify_LKL_WP05_R318_DUKA_SAHETUKA_NEGATIVE_DISSOCIATION_CST.py
+
+      - name: Verify R319 Duka Sahetuka Paccaya root object
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R319_DUKA_SAHETUKA_PACCAYA_ROOT_OBJECT_CST.py

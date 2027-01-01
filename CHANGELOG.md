@@ -721,3 +721,5 @@ Correction: diagnostic CI53106716251 job164451425265 at e33fad382cf29f1d17a21bc8
 - R317: [Duka165–183 direct negative CST](RESEARCH_METHOD/LKL_WP05_R317_DUKA_SAHETUKA_NEGATIVE_CST.md); 18 exact one explicit non-equivalent phrase/count variant; next184, original A only.
 
 - R318: [Duka184–196 exact negative dissociation CST](RESEARCH_METHOD/LKL_WP05_R318_DUKA_SAHETUKA_NEGATIVE_DISSOCIATION_CST.md); 13 exact, next197, original A only.
+
+- R319: [Duka197–212 exact Paccaya CST](RESEARCH_METHOD/LKL_WP05_R319_DUKA_SAHETUKA_PACCAYA_ROOT_OBJECT_CST.md); 16 exact, next213, original A only.
