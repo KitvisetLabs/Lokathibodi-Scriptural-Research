@@ -1,0 +1,2 @@
+# R22 three merit bases
+Kanutsanan Pongpanna · [AN8.36](https://suttacentral.net/an8.36/pli/ms) three textual bases generosity, ethical conduct, mental cultivation; subsequent comparative descriptions and destinations doctrinal, not measured wealth or social entitlement. No scoring people, coercive eligibility, or causal supernatural assertion. CC0 electronic text [pinned source](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an8/an8.36_root-pli-ms.json) citation-only. Next DN33 three bases textual comparator.

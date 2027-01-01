@@ -929,3 +929,9 @@ jobs:
 
       - name: Verify ethics R21
         run: python PHILOSOPHY/verify_PARAMI_GIVING_ASPIRATION_TEXTUAL_R21.py
+
+      - name: Verify R348 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R348_DUKA2_CULANTARA_OPENING_CST.py
+
+      - name: Verify ethics R22
+        run: python PHILOSOPHY/verify_PARAMI_MERIT_THREE_BASES_TEXTUAL_R22.py

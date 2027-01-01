@@ -823,3 +823,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R347: [Duka1 closure](RESEARCH_METHOD/LKL_WP05_R347_DUKA_HETUGOCCHAKA_CLOSURE_CST.md); five exact two variants and separate closure, next Duka2 source.
 
 - [Ethics R21 giving aspiration](PHILOSOPHY/PARAMI_GIVING_ASPIRATION_TEXTUAL_R21.md).
+
+- R348: [Duka2 opening](RESEARCH_METHOD/LKL_WP05_R348_DUKA2_CULANTARA_OPENING_CST.md); thirteen exact two variants, next16.
+
+- [Ethics R22 three merit bases](PHILOSOPHY/PARAMI_MERIT_THREE_BASES_TEXTUAL_R22.md).
