@@ -880,3 +880,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R397: [Duka4 dissociation](RESEARCH_METHOD/LKL_WP05_R397_DUKA4_SANNOJANASAMPAYUTTA_DISSOCIATION_CST.md); next225.
 
 - R398: [Duka4 combined](RESEARCH_METHOD/LKL_WP05_R398_DUKA4_SANNOJANA_COMBINED_CST.md); next250.
+
+- R399: [Duka4 combined associated](RESEARCH_METHOD/LKL_WP05_R399_DUKA4_COMBINED_ASSOCIATED_CST.md); next275.
