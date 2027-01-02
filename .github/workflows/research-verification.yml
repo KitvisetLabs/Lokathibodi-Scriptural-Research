@@ -1266,3 +1266,9 @@ jobs:
 
       - name: Verify ethics R77
         run: python PHILOSOPHY/verify_PARAMI_QUESTIONING_DISCERNMENT_TEXTUAL_R77.py
+
+      - name: Verify R404 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R404_DUKA5_GANTHA_DISSOCIATION_CST.py
+
+      - name: Verify ethics R78
+        run: python PHILOSOPHY/verify_PARAMI_EPISTEMIC_RESTRAINT_TEXTUAL_R78.py
