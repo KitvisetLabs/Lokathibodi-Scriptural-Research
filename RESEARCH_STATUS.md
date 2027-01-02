@@ -948,3 +948,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R431: [Duka10 Sārammaṇaduka](RESEARCH_METHOD/LKL_WP05_R431_DUKA10_SARAMMANA_PACCAYA_CST.md); next51.
 
 - R432: [Duka10 Saṁsaṭṭha/Pañhā](RESEARCH_METHOD/LKL_WP05_R432_DUKA10_SAMSATTHA_PANHA_CST.md); next76.
+
+- R433: [Duka10 dissociation and presence](RESEARCH_METHOD/LKL_WP05_R433_DUKA10_VIPPAYUTTA_ATTHI_CST.md); next101.
