@@ -1458,3 +1458,9 @@ jobs:
 
       - name: Verify ethics R109
         run: python PHILOSOPHY/verify_PARAMI_TEN_CONDUCT_MIND_SCOPE_TEXTUAL_R109.py
+
+      - name: Verify R436 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R436_DUKA10_CITTA_SAMSATTHA_CST.py
+
+      - name: Verify ethics R110
+        run: python PHILOSOPHY/verify_PARAMI_EIGHT_PATH_VOLUNTARY_TEXTUAL_R110.py

@@ -954,3 +954,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R434: [Duka10 Cittaduka opening](RESEARCH_METHOD/LKL_WP05_R434_DUKA10_CITTA_OPEN_CST.md); next126.
 
 - R435: [Duka10 Cittaduka Paccaya](RESEARCH_METHOD/LKL_WP05_R435_DUKA10_CITTA_PACCAYA_CST.md); next151.
+
+- R436: [Duka10 Saṁsaṭṭha](RESEARCH_METHOD/LKL_WP05_R436_DUKA10_CITTA_SAMSATTHA_CST.md); next176.
