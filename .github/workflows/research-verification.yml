@@ -1398,3 +1398,9 @@ jobs:
 
       - name: Verify ethics R99
         run: python PHILOSOPHY/verify_PARAMI_FOUR_PURIFICATIONS_TEXTUAL_R99.py
+
+      - name: Verify R426 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R426_DUKA9_PARAMASA_ASSOC_CST.py
+
+      - name: Verify ethics R100
+        run: python PHILOSOPHY/verify_PARAMI_DIALOGUE_EQUANIMITY_TEXTUAL_R100.py
