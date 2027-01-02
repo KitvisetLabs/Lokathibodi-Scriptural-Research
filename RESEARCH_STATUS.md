@@ -958,3 +958,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R436: [Duka10 Saṁsaṭṭha](RESEARCH_METHOD/LKL_WP05_R436_DUKA10_CITTA_SAMSATTHA_CST.md); next176.
 
 - R437: [Duka10 Cittaduka Pacchājāta](RESEARCH_METHOD/LKL_WP05_R437_DUKA10_CITTA_PACCHAJATA_CST.md); next201.
+
+- R438: [Duka10 Cittaduka dissociation](RESEARCH_METHOD/LKL_WP05_R438_DUKA10_CITTA_VIPPAYUTTA_CST.md); next226.
