@@ -21,7 +21,7 @@ def read(url,blob):
 
 a=json.loads(read(p["source"][0]["url"],p["source"][0]["blob"]))
 for i,term in enumerate(p["rows"],1):
-    assert "kappo "+term in a[f"an4.156:{i}.1"] and "na sukaraṁ saṅkhātuṁ" in a[f"an4.156:{i}.1"]
-    assert all(k in a[f"an4.156:{i}.2"] for k in ("vassānīti","vassasatānīti","vassasahassānīti","vassasatasahassānīti"))
+    assert "kappo "+term in a[f"an4.156:{i}.{3 if i==1 else 1}"] and "na sukaraṁ saṅkhātuṁ" in a[f"an4.156:{i}.{3 if i==1 else 1}"]
+    assert all(k in a[f"an4.156:{i}.{4 if i==1 else 2}"] for k in ("vassānīti","vassasatānīti","vassasahassānīti","vassasatasahassānīti"))
 assert p["empirical_scm"] is p["automatic_rank"] is p["retaliation_claim"] is None
 print("PARAMI TEXT R61: four doctrinal temporal phases, no measured cosmology.")
