@@ -1140,3 +1140,9 @@ jobs:
 
       - name: Verify ethics R56
         run: python PHILOSOPHY/verify_PARAMI_FOUR_FACULTIES_TEXTUAL_R56.py
+
+      - name: Verify R383 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R383_DUKA3_ASAVASAMPAYUTTA_TEMPORAL_CST.py
+
+      - name: Verify ethics R57
+        run: python PHILOSOPHY/verify_PARAMI_FOUR_STRENGTHS_TEXTUAL_R57.py

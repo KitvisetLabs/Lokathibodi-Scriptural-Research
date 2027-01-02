@@ -1039,3 +1039,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R382: [Duka3 Āsavasampayutta Pañhā](RESEARCH_METHOD/LKL_WP05_R382_DUKA3_ASAVASAMPAYUTTA_PANHA_CST.md); next226.
 
 - [Ethics R56](PHILOSOPHY/PARAMI_FOUR_FACULTIES_TEXTUAL_R56.md)
+
+- R383: [Duka3 Āsavasampayutta temporal](RESEARCH_METHOD/LKL_WP05_R383_DUKA3_ASAVASAMPAYUTTA_TEMPORAL_CST.md); next251.
+
+- [Ethics R57](PHILOSOPHY/PARAMI_FOUR_STRENGTHS_TEXTUAL_R57.md)

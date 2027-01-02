@@ -1,0 +1,2 @@
+# R57 Saddhābalasutta AN4.152 four strengths
+Faith/confidence, energy, mindfulness and concentration in the same order as R56 faculties but bala compounds instead of indriya. Ethical strength does not mean coercive power, wealth, actual authority or rank. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.152_root-pli-ms.json) CC0 where applicable. Next independent text.
