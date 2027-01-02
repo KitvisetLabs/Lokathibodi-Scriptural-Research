@@ -1380,3 +1380,9 @@ jobs:
 
       - name: Verify ethics R96
         run: python PHILOSOPHY/verify_PARAMI_LEARNING_RECOLLECTION_TEXTUAL_R96.py
+
+      - name: Verify R423 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R423_DUKA9_PARAMASA_PACCAYA_CST.py
+
+      - name: Verify ethics R97
+        run: python PHILOSOPHY/verify_PARAMI_LONG_OBSERVATION_TEXTUAL_R97.py
