@@ -943,3 +943,5 @@ Correction: diagnostic CI53106716251 job164451425265 at e33fad382cf29f1d17a21bc8
 - R345 ethics R101 correction: exact contracted livelihood form, retain source pin and original failed CI53322965879 job165135751389; no relaxed guard.
 
 - R428: [Duka9 Atthi](RESEARCH_METHOD/LKL_WP05_R428_DUKA9_PARAMASA_ATTHI_CST.md); next161.
+
+- R429: [Duka9 closure](RESEARCH_METHOD/LKL_WP05_R429_DUKA9_PARAMASA_CLOSURE_CST.md); next Duka10:1.
