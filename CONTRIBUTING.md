@@ -1,5 +1,8 @@
 # Contributing
 
+> **หลักร่วมในการส่งต่องาน** อ่าน [บารมีตลอดห้าเล่ม](PHILOSOPHY/PARAMI_FROM_BREATH_TO_LEADERSHIP_2027-01-02.md) ในงานที่เกี่ยวข้องให้แยกคำบอกเล่า ตัวบท การตีความ ฉากที่แต่งเพิ่มและผลที่ตรวจได้ ระบุด้วยว่ามีกรณีใดขัดกับสิ่งที่คาดไว้
+
+
 Read [README](README.md), [Master Research Plan](MASTER_RESEARCH_PLAN.md), [Research Roadmap](RESEARCH_ROADMAP.md), the relevant book outline and the glossary before starting.
 
 ## Choose a lane and task
