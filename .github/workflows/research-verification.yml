@@ -1218,3 +1218,9 @@ jobs:
 
       - name: Verify ethics R69
         run: python PHILOSOPHY/verify_PARAMI_PATIENCE_NONRETALIATION_TEXTUAL_R69.py
+
+      - name: Verify R396 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R396_DUKA4_SANNOJANASAMPAYUTTA_TEMPORAL_CST.py
+
+      - name: Verify ethics R70
+        run: python PHILOSOPHY/verify_PARAMI_PATIENCE_SCOPE_TEXTUAL_R70.py

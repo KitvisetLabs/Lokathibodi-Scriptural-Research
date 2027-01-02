@@ -874,3 +874,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R394: [Duka4 associated support](RESEARCH_METHOD/LKL_WP05_R394_DUKA4_SANNOJANASAMPAYUTTA_PACCAYA_CST.md); next150.
 
 - R395: [Duka4 Pañhā](RESEARCH_METHOD/LKL_WP05_R395_DUKA4_SANNOJANASAMPAYUTTA_PANHA_CST.md); next175.
+
+- R396: [Duka4 temporal](RESEARCH_METHOD/LKL_WP05_R396_DUKA4_SANNOJANASAMPAYUTTA_TEMPORAL_CST.md); next200.
