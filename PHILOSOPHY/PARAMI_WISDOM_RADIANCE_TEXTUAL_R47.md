@@ -1,0 +1,2 @@
+# R47 Pabhāsutta AN4.142 radiance terminology
+Four categories align in order with R46 Ābhāsutta, but ābhā and pabhā compound forms differ. Wisdom is singled out in this source too; no inference about measurable optical radiation, supernatural sensing, leadership or material yield. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.142_root-pli-ms.json) CC0 where applicable. Next AN4.143 distinct lexical comparison.

@@ -1080,3 +1080,9 @@ jobs:
 
       - name: Verify ethics R46
         run: python PHILOSOPHY/verify_PARAMI_WISDOM_LIGHT_TEXTUAL_R46.py
+
+      - name: Verify R373 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R373_DUKA2_CLOSURE_DUKA3_OPEN_CST.py
+
+      - name: Verify ethics R47
+        run: python PHILOSOPHY/verify_PARAMI_WISDOM_RADIANCE_TEXTUAL_R47.py

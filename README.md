@@ -999,3 +999,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R372: [Duka2 Lokiya closure and Viññeyya](RESEARCH_METHOD/LKL_WP05_R372_DUKA2_LOKIYA_CLOSURE_VINNEYYA_CST.md); next419.
 
 - [Ethics R46](PHILOSOPHY/PARAMI_WISDOM_LIGHT_TEXTUAL_R46.md)
+
+- R373: [Duka2 closure and Duka3 opening](RESEARCH_METHOD/LKL_WP05_R373_DUKA2_CLOSURE_DUKA3_OPEN_CST.md); next Duka3:9.
+
+- [Ethics R47](PHILOSOPHY/PARAMI_WISDOM_RADIANCE_TEXTUAL_R47.md)

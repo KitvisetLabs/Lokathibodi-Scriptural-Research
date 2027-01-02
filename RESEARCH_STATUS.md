@@ -828,3 +828,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R371: [Duka2 Lokiya Atthi](RESEARCH_METHOD/LKL_WP05_R371_DUKA2_LOKIYA_ATTHI_CST.md); next393.
 
 - R372: [Duka2 Lokiya closure and Viññeyya](RESEARCH_METHOD/LKL_WP05_R372_DUKA2_LOKIYA_CLOSURE_VINNEYYA_CST.md); next419.
+
+- R373: [Duka2 closure and Duka3 opening](RESEARCH_METHOD/LKL_WP05_R373_DUKA2_CLOSURE_DUKA3_OPEN_CST.md); next Duka3:9.
