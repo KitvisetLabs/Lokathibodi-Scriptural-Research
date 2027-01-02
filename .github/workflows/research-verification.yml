@@ -1242,3 +1242,9 @@ jobs:
 
       - name: Verify ethics R73
         run: python PHILOSOPHY/verify_PARAMI_PATH_NARRATIVE_SARIPUTTA_TEXTUAL_R73.py
+
+      - name: Verify R400 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R400_DUKA4_SANNOJANA_GOCCHAKA_CLOSURE_CST.py
+
+      - name: Verify ethics R74
+        run: python PHILOSOPHY/verify_PARAMI_DOCTRINAL_TIME_SCOPE_TEXTUAL_R74.py

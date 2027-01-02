@@ -882,3 +882,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R398: [Duka4 combined](RESEARCH_METHOD/LKL_WP05_R398_DUKA4_SANNOJANA_COMBINED_CST.md); next250.
 
 - R399: [Duka4 combined associated](RESEARCH_METHOD/LKL_WP05_R399_DUKA4_COMBINED_ASSOCIATED_CST.md); next275.
+
+- R400: [Duka4 closure](RESEARCH_METHOD/LKL_WP05_R400_DUKA4_SANNOJANA_GOCCHAKA_CLOSURE_CST.md); next Duka5.
