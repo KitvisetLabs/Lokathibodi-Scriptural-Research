@@ -1,0 +1,2 @@
+# R60 Paṭisaṅkhānabalasutta AN4.155 reflection/cultivation strengths
+Four strengths: reflection, cultivation, blamelessness, support. Last two shared with R58/R59; distinct first two reinforce textual plural categories, not universal scoring or rank. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.155_root-pli-ms.json) CC0 where applicable. No authority, wealth or actual retaliation. Next independent text.
