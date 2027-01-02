@@ -1206,3 +1206,9 @@ jobs:
 
       - name: Verify ethics R67
         run: python PHILOSOPHY/verify_PARAMI_FACULTY_PATH_TEXTUAL_R67.py
+
+      - name: Verify R394 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R394_DUKA4_SANNOJANASAMPAYUTTA_PACCAYA_CST.py
+
+      - name: Verify ethics R68
+        run: python PHILOSOPHY/verify_PARAMI_TRAINING_STRENGTHS_TEXTUAL_R68.py

@@ -1,0 +1,2 @@
+# R68 พละ อินทรีย์ และอุเบกขา
+AN4.163 names five trainee strengths separately from five faculties, and equanimity/mindfulness in its third and fourth jhāna prose. The hard/easy path categories are monastic doctrine, not clinical instructions on body, nutrition, death or social worth. [Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.163_root-pli-ms.json) blob 673582540a8fb5de40a8314ab88be5e0bccff541; CC0 where applicable. Next AN4.164. Research-owner: Kanutsanan Pongpanna.
