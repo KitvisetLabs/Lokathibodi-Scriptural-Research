@@ -1,0 +1,2 @@
+# R63 ความเสื่อมและไม่เสื่อมของกุศล
+AN4.158 Parihānisutta compares increase vs thinning of greed, hatred and delusion with discernment, self-observation by monks/nuns, not social ranking or supernatural efficacy. [Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.158_root-pli-ms.json) blob 8ca8e5e05419c64a1245d225bae7ec9aae1429a2; CC0 where applicable. Next AN4.159. Research-owner: Kanutsanan Pongpanna.
