@@ -939,3 +939,5 @@ Correction: diagnostic CI53106716251 job164451425265 at e33fad382cf29f1d17a21bc8
 - R426: [Duka9 association](RESEARCH_METHOD/LKL_WP05_R426_DUKA9_PARAMASA_ASSOC_CST.md); next111.
 
 - R427: [Duka9 Pañhā continuation](RESEARCH_METHOD/LKL_WP05_R427_DUKA9_PARAMASA_PANHA_CONT_CST.md); next136.
+
+- R345 ethics R101 correction: exact contracted livelihood form, retain source pin and original failed CI53322965879 job165135751389; no relaxed guard.

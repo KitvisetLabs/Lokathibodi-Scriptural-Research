@@ -21,7 +21,8 @@ def read(url,blob):
 
 a=json.loads(read(p["source"][0]["url"],p["source"][0]["blob"]))
 for k,prefix in (("3.3","aparisuddha"),("7.2","parisuddha")):
-    for term in ("kāyasamācārā","vacīsamācārā","manosamācārā","ājīvā"): assert prefix+term in a["an4.196:"+k]
+    for term in ("kāyasamācārā","vacīsamācārā","manosamācārā"): assert prefix+term in a["an4.196:"+k]
+    assert prefix[:-1]+"ājīvā" in a["an4.196:"+k]
 assert "anto avisuddhā" in a["an4.196:5.5"] and "anto suvisuddhā" in a["an4.196:9.5"]
 for k in ("11.3","11.7"): assert "netaṁ mama, nesohamasmi, na meso attā" in a["an4.196:"+k]
 assert "dukkhanirodhagāminī paṭipadā" in a["an4.196:12.3"] and "avijjākkhandhaṁ" in a["an4.196:13.3"]
