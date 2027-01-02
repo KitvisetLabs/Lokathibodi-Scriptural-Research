@@ -1476,3 +1476,9 @@ jobs:
 
       - name: Verify ethics R112
         run: python PHILOSOPHY/verify_PARAMI_NONHARM_MORAL_LABELS_TEXTUAL_R112.py
+
+      - name: Verify R439 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R439_DUKA10_CETASIKA_OPEN_CST.py
+
+      - name: Verify ethics R113
+        run: python PHILOSOPHY/verify_PARAMI_KNOWLEDGE_LABELS_COMPARISON_TEXTUAL_R113.py
