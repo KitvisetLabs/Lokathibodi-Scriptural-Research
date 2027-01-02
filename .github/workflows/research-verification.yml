@@ -1182,3 +1182,9 @@ jobs:
 
       - name: Verify ethics R63
         run: python PHILOSOPHY/verify_PARAMI_DECLINE_NONGREED_TEXTUAL_R63.py
+
+      - name: Verify R390 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R390_DUKA4_SANNOJANA_PACCAYA_CST.py
+
+      - name: Verify ethics R64
+        run: python PHILOSOPHY/verify_PARAMI_MANA_RESTRAINT_TEXTUAL_R64.py

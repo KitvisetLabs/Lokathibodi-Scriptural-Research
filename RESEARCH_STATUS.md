@@ -862,3 +862,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R388: [Duka3 closure](RESEARCH_METHOD/LKL_WP05_R388_DUKA3_ASAVA_CLOSURE_CST.md); next Duka4 opening.
 
 - R389: [Duka4 opening](RESEARCH_METHOD/LKL_WP05_R389_DUKA4_SANNOJANA_OPENING_CST.md); next25.
+
+- R390: [Duka4 Paccaya](RESEARCH_METHOD/LKL_WP05_R390_DUKA4_SANNOJANA_PACCAYA_CST.md); next50.

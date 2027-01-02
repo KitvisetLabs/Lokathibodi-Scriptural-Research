@@ -1,0 +1,2 @@
+# R64 ละมานะและสำรวมในอนาคต
+AN4.159 Bhikkhunīsutta describes conceit-dependent relinquishment of conceit and recognizes a transgression, rectification and future restraint. Literary monastic context, not a promise of social ascent or reason to avoid food, medical care or rights. [Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.159_root-pli-ms.json) blob 6ada1b9b3ba2f7a99ce756ffc07fe834a74084ea; CC0 where applicable. Next AN4.160. Research-owner: Kanutsanan Pongpanna.
