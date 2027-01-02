@@ -857,3 +857,5 @@ Correction: diagnostic CI53106716251 job164451425265 at e33fad382cf29f1d17a21bc8
 - R385: [Duka3 Āsava/Sāsava combinations](RESEARCH_METHOD/LKL_WP05_R385_DUKA3_ASAVA_SASAVA_CST.md); next301.
 
 - R386: [Duka3 Āsava combined categories](RESEARCH_METHOD/LKL_WP05_R386_DUKA3_ASAVA_COMBINED_CST.md); next326.
+
+- R387: [Duka3 Āsava combined closure](RESEARCH_METHOD/LKL_WP05_R387_DUKA3_ASAVA_ASAVASAMPAYUTTA_CLOSURE_CST.md); next351.
