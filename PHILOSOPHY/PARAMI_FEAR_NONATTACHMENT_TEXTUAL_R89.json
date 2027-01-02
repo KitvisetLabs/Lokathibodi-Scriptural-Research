@@ -1,0 +1,29 @@
+{
+  "source": [
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.184_root-pli-ms.json",
+      "blob": "f2e191e02817a7e5f12b62f578b592e359cba20f"
+    }
+  ],
+  "pairs": [
+    [
+      "3.2",
+      "7.2"
+    ],
+    [
+      "4.1",
+      "8.1"
+    ],
+    [
+      "5.1",
+      "9.1"
+    ],
+    [
+      "6.1",
+      "10.1"
+    ]
+  ],
+  "empirical_scm": null,
+  "automatic_rank": null,
+  "retaliation_claim": null
+}
