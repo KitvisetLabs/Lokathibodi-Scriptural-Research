@@ -888,3 +888,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R401: [Duka5 opening](RESEARCH_METHOD/LKL_WP05_R401_DUKA5_GANTHA_OPENING_CST.md); next26.
 
 - R402: [Duka5 Pañhā](RESEARCH_METHOD/LKL_WP05_R402_DUKA5_GANTHA_PANHA_CST.md); next51.
+
+- R403: [Duka5 support](RESEARCH_METHOD/LKL_WP05_R403_DUKA5_GANTHA_SUPPORT_CST.md); next76.
