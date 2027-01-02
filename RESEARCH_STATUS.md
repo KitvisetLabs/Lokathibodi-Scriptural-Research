@@ -850,3 +850,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R382: [Duka3 Āsavasampayutta Pañhā](RESEARCH_METHOD/LKL_WP05_R382_DUKA3_ASAVASAMPAYUTTA_PANHA_CST.md); next226.
 
 - R383: [Duka3 Āsavasampayutta temporal](RESEARCH_METHOD/LKL_WP05_R383_DUKA3_ASAVASAMPAYUTTA_TEMPORAL_CST.md); next251.
+
+- R384: [Duka3 Āsavasampayutta Atthi](RESEARCH_METHOD/LKL_WP05_R384_DUKA3_ASAVASAMPAYUTTA_ATTHI_CST.md); next276.

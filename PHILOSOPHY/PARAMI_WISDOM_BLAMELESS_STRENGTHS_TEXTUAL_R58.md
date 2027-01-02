@@ -1,0 +1,2 @@
+# R58 Paññābalasutta AN4.153 wisdom and blameless strengths
+Four strengths differ from R57: wisdom, energy, blamelessness and support/solidarity (working glosses). Only energy is shared exact category; distinguish these doctrinal lists, no financial entitlement, spiritual rank or coercion. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.153_root-pli-ms.json) CC0 where applicable. Next independent text.
