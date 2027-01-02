@@ -1,0 +1,2 @@
+# R81 แบบอย่างของสาวกสี่กลุ่ม
+AN4.176 offers two named exemplars each to monks, nuns, male and female lay followers. Textual aspirational models, not a social rating, control or entitlement to resources; preserve voluntary choice, noncoercion and dignity. [Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.176_root-pli-ms.json) blob f3c725a2a278e019d8799906b872777272168293; CC0 where applicable. Next AN4.177. Research-owner: Kanutsanan Pongpanna.

@@ -1284,3 +1284,9 @@ jobs:
 
       - name: Verify ethics R80
         run: python PHILOSOPHY/verify_PARAMI_KNOWLEDGE_CONDUCT_TEXTUAL_R80.py
+
+      - name: Verify R407 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R407_DUKA5_GANTHASAMPAYUTTA_PANHA_CST.py
+
+      - name: Verify ethics R81
+        run: python PHILOSOPHY/verify_PARAMI_ROLE_MODELS_TEXTUAL_R81.py
