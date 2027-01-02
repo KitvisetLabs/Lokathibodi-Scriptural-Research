@@ -1,0 +1,2 @@
+# R45 Vādīsutta AN4.140 meaning and wording
+Four doctrinal disputant patterns distinguish exhaustion at meaning (atthato) and wording (byañjanato). The final sentence contrasts four analytical knowledges; it is a textual statement, not empirical invincibility or entitlement. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.140_root-pli-ms.json) CC0 where applicable. Noncoercive ethical dialogue; no actual rank, wealth or retaliation. Next independent text.
