@@ -918,3 +918,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R416: [Duka8 Atthi](RESEARCH_METHOD/LKL_WP05_R416_DUKA8_NIVARANA_ATTHI_CST.md); next101.
 
 - R417: [Duka8 association](RESEARCH_METHOD/LKL_WP05_R417_DUKA8_NIVARANA_ASSOCIATION_CST.md); next126.
+
+- R418: [Duka8 Saṁsaṭṭha](RESEARCH_METHOD/LKL_WP05_R418_DUKA8_NIVARANA_SAMSATTHA_CST.md); next151.

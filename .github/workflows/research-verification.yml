@@ -1350,3 +1350,9 @@ jobs:
 
       - name: Verify ethics R91
         run: python PHILOSOPHY/verify_PARAMI_SHARED_WELFARE_TEXTUAL_R91.py
+
+      - name: Verify R418 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R418_DUKA8_NIVARANA_SAMSATTHA_CST.py
+
+      - name: Verify ethics R92
+        run: python PHILOSOPHY/verify_PARAMI_DISCERNMENT_SCOPE_TEXTUAL_R92.py
