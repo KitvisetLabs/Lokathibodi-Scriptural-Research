@@ -1166,3 +1166,9 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R412: [Ogha/Yoga combined source](RESEARCH_METHOD/LKL_WP05_R412_DUKA6_7_OGHAYOGA_CST.md); next Duka8:1.
 
 - [Ethics R86](PHILOSOPHY/PARAMI_NONATTACHMENT_TEXTUAL_R86.md)
+
+- R413: [Duka8 opening](RESEARCH_METHOD/LKL_WP05_R413_DUKA8_NIVARANA_OPENING_CST.md); next26.
+
+- [Ethics R87](PHILOSOPHY/PARAMI_NO_GUARANTEE_TEXTUAL_R87.md)
+
+- Additive G4 evidence [optional feedback coverage and no service/appeal conditionality](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4eba0332f995d2c17e785b78eb4622118067f997/research/integration/LM_STRATEGY_G4_R330_FEEDBACK_COVERAGE.md); no separate research credit.
