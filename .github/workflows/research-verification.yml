@@ -1110,3 +1110,9 @@ jobs:
 
       - name: Verify ethics R51
         run: python PHILOSOPHY/verify_PARAMI_TIMELY_LEARNING_TEXTUAL_R51.py
+
+      - name: Verify R378 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R378_DUKA3_ASAVA_CLOSURE_SASAVA_CST.py
+
+      - name: Verify ethics R52
+        run: python PHILOSOPHY/verify_PARAMI_TIMELY_LEARNING_WATER_SIMILE_TEXTUAL_R52.py

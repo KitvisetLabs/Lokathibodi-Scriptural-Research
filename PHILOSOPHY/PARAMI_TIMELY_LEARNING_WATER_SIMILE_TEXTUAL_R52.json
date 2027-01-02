@@ -1,0 +1,25 @@
+{
+  "source": [
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.147_root-pli-ms.json",
+      "blob": "770a9fa6e5c7b6d1a370f0fb82513bdcda0e0a09"
+    }
+  ],
+  "rows": [
+    "Kālena dhammassavanaṁ",
+    "kālena dhammasākacchā",
+    "kālena sammasanā",
+    "kālena vipassanā"
+  ],
+  "cascade": [
+    "pabbatakandarapadarasākhā",
+    "kusobbhe",
+    "mahāsobbhe",
+    "kunnadiyo",
+    "mahānadiyo",
+    "samuddaṁ"
+  ],
+  "empirical_scm": null,
+  "automatic_rank": null,
+  "retaliation_claim": null
+}

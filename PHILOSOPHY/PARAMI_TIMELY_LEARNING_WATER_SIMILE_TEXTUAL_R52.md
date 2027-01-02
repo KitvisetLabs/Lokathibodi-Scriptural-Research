@@ -1,0 +1,2 @@
+# R52 Dutiyakālasutta AN4.147 timely learning and water simile
+Retains R51 four practices, adds gradual doctrinal exhaustion of taints and six-stage rain-to-ocean simile. The simile is not hydrological measurement, AWG capacity, causal wealth or scientific efficacy. Research analogy: cumulative evidence remains staged with separate verified gates. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.147_root-pli-ms.json) CC0 where applicable. Next independent text.
