@@ -1,5 +1,8 @@
 # Core Philosophical Principles
 
+> **หลักนำของทั้งห้าเล่ม** [บารมีจากความสำรวม](PARAMI_FROM_BREATH_TO_LEADERSHIP_2027-01-02.md) ถ้าผู้ทดสอบมิได้ประสบเคราะห์และผู้ฝึกไม่ได้รับรางวัลเลย ผู้ฝึกยังเลือกไม่เบียดเบียนได้ไหม
+
+
 1. **Human essence beyond AI.** AI can assist research, translation, synthesis and design. The work distinguishes task performance from lived human experience, first-person awareness, contemplative practice, moral responsibility and self-discovery. This is a philosophical position, not a settled scientific verdict on machine consciousness.
 2. **Knowledge is not possession.** Knowledge belongs to shared inquiry rather than serving as a permanent identity or possession of “me”.
 3. **Non-attachment and non-harm.** “ไม่ข้อง” describes mindfulness without compulsive entanglement, retaliation or fixation. The ethical test of insight is reduced harm, not domination.
