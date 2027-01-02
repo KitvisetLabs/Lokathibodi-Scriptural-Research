@@ -1,0 +1,2 @@
+# R69 ขันติ การไม่โต้กลับ และสำรวม
+AN4.164 distinguishes reciprocal insults from nonreciprocity, sense restraint, and abandoning harmful thoughts. Ethical nonretaliation, not silence as consent, instruction to tolerate abuse, karmic punishment mechanism or rank guarantee. [Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.164_root-pli-ms.json) blob 1785f9b33fea3900a33ecfa7334035408e6105ca; CC0 where applicable. Next AN4.165. Research-owner: Kanutsanan Pongpanna.
