@@ -832,3 +832,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R373: [Duka2 closure and Duka3 opening](RESEARCH_METHOD/LKL_WP05_R373_DUKA2_CLOSURE_DUKA3_OPEN_CST.md); next Duka3:9.
 
 - R374: [Duka3 Āsava Paṭicca/Paccaya](RESEARCH_METHOD/LKL_WP05_R374_DUKA3_ASAVA_PATICCA_PACCAYA_CST.md); next33.
+
+- R375: [Duka3 Āsava Saṁsaṭṭha/Pañhā](RESEARCH_METHOD/LKL_WP05_R375_DUKA3_ASAVA_SAMSATTHA_PANHA_CST.md); next57.

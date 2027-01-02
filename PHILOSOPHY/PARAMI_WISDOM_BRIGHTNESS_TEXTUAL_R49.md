@@ -1,0 +1,2 @@
+# R49 Obhāsasutta AN4.144 wisdom brightness
+Fourth adjacent lexical pattern retains moon/sun/fire/wisdom and masculine grammar, substituting obhāsa for āloka (R48). Wisdom singled out, no measured luminosity or actual spiritual rank, wealth, sensor effect or authority. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.144_root-pli-ms.json) CC0 where applicable. Next independent source.
