@@ -1,0 +1,2 @@
+# R50 Pajjotasutta AN4.145 wisdom lamp
+Fifth adjacent lexical pattern retains moon/sun/fire/wisdom and masculine grammar, substituting pajjota for obhāsa. Wisdom singled out in the doctrine; not measurable light, material yield, sensory device, actual financial authority or rank. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.145_root-pli-ms.json) CC0 where applicable. Next independent text.
