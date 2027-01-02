@@ -1296,3 +1296,9 @@ jobs:
 
       - name: Verify ethics R82
         run: python PHILOSOPHY/verify_PARAMI_ELEMENTS_NONCLINGING_TEXTUAL_R82.py
+
+      - name: Verify R409 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R409_DUKA5_GANTHASAMPAYUTTA_DISSOCIATION_CST.py
+
+      - name: Verify ethics R83
+        run: python PHILOSOPHY/verify_PARAMI_ANALOGY_SCOPE_TEXTUAL_R83.py

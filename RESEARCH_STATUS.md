@@ -900,3 +900,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R407: [Duka5 associated Pañhā](RESEARCH_METHOD/LKL_WP05_R407_DUKA5_GANTHASAMPAYUTTA_PANHA_CST.md); next176.
 
 - R408: [Duka5 temporal](RESEARCH_METHOD/LKL_WP05_R408_DUKA5_GANTHASAMPAYUTTA_TEMPORAL_CST.md); next201.
+
+- R409: [Duka5 dissociation](RESEARCH_METHOD/LKL_WP05_R409_DUKA5_GANTHASAMPAYUTTA_DISSOCIATION_CST.md); next226.
