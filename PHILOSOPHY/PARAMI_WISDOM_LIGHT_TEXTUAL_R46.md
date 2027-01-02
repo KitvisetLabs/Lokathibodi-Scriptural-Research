@@ -1,0 +1,2 @@
+# R46 Ābhāsutta AN4.141 wisdom and light
+Four lexical categories compare moon, sun, fire and wisdom light, with wisdom singled out in the source. Ethical metaphor is not optical measurement, a detector mechanism, material yield or automatic rank. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.141_root-pli-ms.json) CC0 where applicable. Grand strategy: distinguish evidence-based technological judgment from scriptural imagery. Next AN4.142 lexical comparison.

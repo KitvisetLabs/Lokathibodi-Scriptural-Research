@@ -1074,3 +1074,9 @@ jobs:
 
       - name: Verify ethics R45
         run: python PHILOSOPHY/verify_PARAMI_DEBATE_MEANING_WORDING_TEXTUAL_R45.py
+
+      - name: Verify R372 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R372_DUKA2_LOKIYA_CLOSURE_VINNEYYA_CST.py
+
+      - name: Verify ethics R46
+        run: python PHILOSOPHY/verify_PARAMI_WISDOM_LIGHT_TEXTUAL_R46.py
