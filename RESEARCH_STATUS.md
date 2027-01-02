@@ -952,3 +952,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R433: [Duka10 dissociation and presence](RESEARCH_METHOD/LKL_WP05_R433_DUKA10_VIPPAYUTTA_ATTHI_CST.md); next101.
 
 - R434: [Duka10 Cittaduka opening](RESEARCH_METHOD/LKL_WP05_R434_DUKA10_CITTA_OPEN_CST.md); next126.
+
+- R435: [Duka10 Cittaduka Paccaya](RESEARCH_METHOD/LKL_WP05_R435_DUKA10_CITTA_PACCAYA_CST.md); next151.
