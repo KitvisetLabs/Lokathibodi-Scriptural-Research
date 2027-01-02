@@ -1230,3 +1230,9 @@ jobs:
 
       - name: Verify ethics R71
         run: python PHILOSOPHY/verify_PARAMI_PATH_QUALITY_SCOPE_TEXTUAL_R71.py
+
+      - name: Verify R398 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R398_DUKA4_SANNOJANA_COMBINED_CST.py
+
+      - name: Verify ethics R72
+        run: python PHILOSOPHY/verify_PARAMI_PATH_NARRATIVE_MOGGALLANA_TEXTUAL_R72.py

@@ -1,0 +1,2 @@
+# R72 เรื่องเล่ามหามoggallāna และวิธีปฏิบัติ
+AN4.167 narrates Sāriputta asking Moggallāna which path led to mental release, then the latter identifies difficult/quick understanding. Narrative doctrinal attribution, not a measurable speed, rank or need to suffer harm; no guarantee of outcomes. [Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.167_root-pli-ms.json) blob e032ba837182c831f9c4e7f35926e4d7822b3e28; CC0 where applicable. Next AN4.168. Research-owner: Kanutsanan Pongpanna.

@@ -878,3 +878,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R396: [Duka4 temporal](RESEARCH_METHOD/LKL_WP05_R396_DUKA4_SANNOJANASAMPAYUTTA_TEMPORAL_CST.md); next200.
 
 - R397: [Duka4 dissociation](RESEARCH_METHOD/LKL_WP05_R397_DUKA4_SANNOJANASAMPAYUTTA_DISSOCIATION_CST.md); next225.
+
+- R398: [Duka4 combined](RESEARCH_METHOD/LKL_WP05_R398_DUKA4_SANNOJANA_COMBINED_CST.md); next250.
