@@ -830,3 +830,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R372: [Duka2 Lokiya closure and Viññeyya](RESEARCH_METHOD/LKL_WP05_R372_DUKA2_LOKIYA_CLOSURE_VINNEYYA_CST.md); next419.
 
 - R373: [Duka2 closure and Duka3 opening](RESEARCH_METHOD/LKL_WP05_R373_DUKA2_CLOSURE_DUKA3_OPEN_CST.md); next Duka3:9.
+
+- R374: [Duka3 Āsava Paṭicca/Paccaya](RESEARCH_METHOD/LKL_WP05_R374_DUKA3_ASAVA_PATICCA_PACCAYA_CST.md); next33.

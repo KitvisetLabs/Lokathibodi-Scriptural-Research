@@ -1003,3 +1003,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R373: [Duka2 closure and Duka3 opening](RESEARCH_METHOD/LKL_WP05_R373_DUKA2_CLOSURE_DUKA3_OPEN_CST.md); next Duka3:9.
 
 - [Ethics R47](PHILOSOPHY/PARAMI_WISDOM_RADIANCE_TEXTUAL_R47.md)
+
+- R374: [Duka3 Āsava Paṭicca/Paccaya](RESEARCH_METHOD/LKL_WP05_R374_DUKA3_ASAVA_PATICCA_PACCAYA_CST.md); next33.
+
+- [Ethics R48](PHILOSOPHY/PARAMI_WISDOM_ILLUMINATION_TEXTUAL_R48.md)

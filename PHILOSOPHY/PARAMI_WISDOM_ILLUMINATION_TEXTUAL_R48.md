@@ -1,0 +1,2 @@
+# R48 Ālokasutta AN4.143 wisdom illumination
+Ordering of the four metaphoric categories matches AN4.141–142 while masculine āloka changes grammatical forms (cattāro vs catasso). Wisdom singled out; ethical understanding not physical optical measurement, detector efficacy, privilege or rank. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.143_root-pli-ms.json) CC0 where applicable. Next AN4.144 lexical comparison.

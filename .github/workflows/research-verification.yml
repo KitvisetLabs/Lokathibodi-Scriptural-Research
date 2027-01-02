@@ -1086,3 +1086,9 @@ jobs:
 
       - name: Verify ethics R47
         run: python PHILOSOPHY/verify_PARAMI_WISDOM_RADIANCE_TEXTUAL_R47.py
+
+      - name: Verify R374 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R374_DUKA3_ASAVA_PATICCA_PACCAYA_CST.py
+
+      - name: Verify ethics R48
+        run: python PHILOSOPHY/verify_PARAMI_WISDOM_ILLUMINATION_TEXTUAL_R48.py
