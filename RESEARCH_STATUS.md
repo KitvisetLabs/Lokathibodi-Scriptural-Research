@@ -938,3 +938,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R426: [Duka9 association](RESEARCH_METHOD/LKL_WP05_R426_DUKA9_PARAMASA_ASSOC_CST.md); next111.
 
 - R427: [Duka9 Pañhā continuation](RESEARCH_METHOD/LKL_WP05_R427_DUKA9_PARAMASA_PANHA_CONT_CST.md); next136.
+
+- R428: [Duka9 Atthi](RESEARCH_METHOD/LKL_WP05_R428_DUKA9_PARAMASA_ATTHI_CST.md); next161.

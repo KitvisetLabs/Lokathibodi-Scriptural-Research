@@ -1410,3 +1410,9 @@ jobs:
 
       - name: Verify ethics R101
         run: python PHILOSOPHY/verify_PARAMI_INNER_OUTER_CONDUCT_TEXTUAL_R101.py
+
+      - name: Verify R428 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R428_DUKA9_PARAMASA_ATTHI_CST.py
+
+      - name: Verify ethics R102
+        run: python PHILOSOPHY/verify_PARAMI_MALLIKA_NONENVY_SCOPE_TEXTUAL_R102.py
