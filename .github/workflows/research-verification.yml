@@ -1314,3 +1314,9 @@ jobs:
 
       - name: Verify ethics R85
         run: python PHILOSOPHY/verify_PARAMI_FOUR_REFERENCES_TEXTUAL_R85.py
+
+      - name: Verify R412 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R412_DUKA6_7_OGHAYOGA_CST.py
+
+      - name: Verify ethics R86
+        run: python PHILOSOPHY/verify_PARAMI_NONATTACHMENT_TEXTUAL_R86.py

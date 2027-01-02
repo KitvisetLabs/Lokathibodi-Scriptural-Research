@@ -1162,3 +1162,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R411: [Duka5 closure 251–273](RESEARCH_METHOD/LKL_WP05_R411_DUKA5_GANTHA_CLOSURE_CST.md); next source boundary CST2964.
 
 - [Ethics R85](PHILOSOPHY/PARAMI_FOUR_REFERENCES_TEXTUAL_R85.md)
+
+- R412: [Ogha/Yoga combined source](RESEARCH_METHOD/LKL_WP05_R412_DUKA6_7_OGHAYOGA_CST.md); next Duka8:1.
+
+- [Ethics R86](PHILOSOPHY/PARAMI_NONATTACHMENT_TEXTUAL_R86.md)
