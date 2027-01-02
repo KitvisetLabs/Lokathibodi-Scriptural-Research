@@ -1,0 +1,2 @@
+# R59 Satibalasutta AN4.154 mindfulness and blameless strengths
+Four strengths: mindfulness, concentration, blamelessness and support. Compared with R58, last two shared; compared with R57, first two shared after capitalization normalization. Not an aggregate spiritual rank, entitlement or wealth promise. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.154_root-pli-ms.json) CC0 where applicable. Next independent text.

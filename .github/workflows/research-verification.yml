@@ -1152,3 +1152,9 @@ jobs:
 
       - name: Verify ethics R58
         run: python PHILOSOPHY/verify_PARAMI_WISDOM_BLAMELESS_STRENGTHS_TEXTUAL_R58.py
+
+      - name: Verify R385 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R385_DUKA3_ASAVA_SASAVA_CST.py
+
+      - name: Verify ethics R59
+        run: python PHILOSOPHY/verify_PARAMI_MINDFULNESS_BLAMELESS_STRENGTHS_TEXTUAL_R59.py
