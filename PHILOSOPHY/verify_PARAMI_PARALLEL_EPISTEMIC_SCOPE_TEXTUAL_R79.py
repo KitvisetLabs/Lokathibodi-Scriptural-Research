@@ -22,8 +22,14 @@ def read(url,blob):
 a=json.loads(read(p["source"][0]["url"],p["source"][0]["blob"]))
 b=json.loads(read(p["source"][1]["url"],p["source"][1]["blob"]))
 for row in [f"{i}.1" for i in range(2,10)]+[f"11.{i}" for i in range(1,8)]:
-    assert a["an4.174:"+row]==b["an4.173:"+row],row
+    x,y=a["an4.174:"+row],b["an4.173:"+row]
+    if row=="11.5":
+        assert x!=y and x.endswith(". ") and y.endswith("; ") and x[:-2]==y[:-2]
+    elif row=="11.6":
+        assert x!=y and x.startswith("Y") and y.startswith("y") and x[1:]==y[1:]
+    else:
+        assert x==y,row
 assert a["an4.174:1.1"]!=b["an4.173:1.1"]
 assert "an4.174:10.9" in a and "an4.173:10.9" not in b
 assert p["empirical_scm"] is p["automatic_rank"] is p["retaliation_claim"] is None
-print("PARAMI R79: 15 exact parallel rows, not independent empirical evidence.")
+print("PARAMI R79: 13 exact parallel rows and two explicit punctuation/case variants, not independent empirical evidence.")
