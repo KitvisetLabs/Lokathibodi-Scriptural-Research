@@ -1,0 +1,2 @@
+# R56 Indriyasutta AN4.151 four faculties
+Faith/confidence, energy, mindfulness and concentration form this specific four-member list. Do not silently insert wisdom into the source list or use it as social rank/financial scoring. Ethical analogy: sustained careful work and attentiveness alongside evidence, not automatic authority. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.151_root-pli-ms.json) CC0 where applicable. Next independent textual study.
