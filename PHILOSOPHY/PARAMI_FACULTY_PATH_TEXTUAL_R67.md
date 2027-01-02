@@ -1,0 +1,2 @@
+# R67 อินทรีย์และวิธีปฏิบัติ
+AN4.162 elaborates four paths: intensity of greed/hatred/delusion contrasts with relative strength of five faculties, distinct criteria. Faith, effort, mindfulness, concentration and discernment named; not diagnostic, quantified pace or social superiority. [Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.162_root-pli-ms.json) blob b9d8a57b605cbc501200122437c463e8882dcf72; CC0 where applicable. Next AN4.163. Research-owner: Kanutsanan Pongpanna.

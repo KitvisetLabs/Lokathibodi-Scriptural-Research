@@ -868,3 +868,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R391: [Duka4 support](RESEARCH_METHOD/LKL_WP05_R391_DUKA4_SANNOJANA_SUPPORT_CST.md); next75.
 
 - R392: [Duka4 closure](RESEARCH_METHOD/LKL_WP05_R392_DUKA4_SANNOJANA_CLOSURE_CST.md); next100.
+
+- R393: [Duka4 associated root](RESEARCH_METHOD/LKL_WP05_R393_DUKA4_SANNOJANASAMPAYUTTA_ROOT_CST.md); next125.
