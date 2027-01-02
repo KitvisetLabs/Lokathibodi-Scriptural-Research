@@ -1,0 +1,2 @@
+# R54 Sucaritasutta AN4.149 skillful speech
+Positive counterpart to R53: truthful, nondivisive, gentle and thoughtful speech (working glosses). For research dissent, protect dignity and timely truthful correction; not compelled silence or authority. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.149_root-pli-ms.json) CC0 where applicable. No actual rank, funds or supernatural retaliation. Next independent text.

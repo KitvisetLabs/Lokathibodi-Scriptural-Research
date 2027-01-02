@@ -1122,3 +1122,9 @@ jobs:
 
       - name: Verify ethics R53
         run: python PHILOSOPHY/verify_PARAMI_SPEECH_RESTRAINT_TEXTUAL_R53.py
+
+      - name: Verify R380 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R380_DUKA3_ASAVASAMPAYUTTA_NEGATIVE_CST.py
+
+      - name: Verify ethics R54
+        run: python PHILOSOPHY/verify_PARAMI_SKILLFUL_SPEECH_TEXTUAL_R54.py
