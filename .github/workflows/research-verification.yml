@@ -1482,3 +1482,9 @@ jobs:
 
       - name: Verify ethics R113
         run: python PHILOSOPHY/verify_PARAMI_KNOWLEDGE_LABELS_COMPARISON_TEXTUAL_R113.py
+
+      - name: Verify R440 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R440_DUKA10_CETASIKA_PACCAYA_CST.py
+
+      - name: Verify ethics R114
+        run: python PHILOSOPHY/verify_PARAMI_CONDUCT_DESCRIPTION_LABELS_TEXTUAL_R114.py

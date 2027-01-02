@@ -962,3 +962,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R438: [Duka10 Cittaduka dissociation](RESEARCH_METHOD/LKL_WP05_R438_DUKA10_CITTA_VIPPAYUTTA_CST.md); next226.
 
 - R439: [Duka10 Cetasikaduka opening](RESEARCH_METHOD/LKL_WP05_R439_DUKA10_CETASIKA_OPEN_CST.md); next251.
+
+- R440: [Duka10 Cetasikaduka Paccaya](RESEARCH_METHOD/LKL_WP05_R440_DUKA10_CETASIKA_PACCAYA_CST.md); next276.
