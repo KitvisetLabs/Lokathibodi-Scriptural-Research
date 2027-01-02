@@ -942,3 +942,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R428: [Duka9 Atthi](RESEARCH_METHOD/LKL_WP05_R428_DUKA9_PARAMASA_ATTHI_CST.md); next161.
 
 - R429: [Duka9 closure](RESEARCH_METHOD/LKL_WP05_R429_DUKA9_PARAMASA_CLOSURE_CST.md); next Duka10:1.
+
+- R430: [Duka10 Mahantara](RESEARCH_METHOD/LKL_WP05_R430_DUKA10_MAHANTARA_HETU_CST.md); next26.

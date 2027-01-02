@@ -1422,3 +1422,9 @@ jobs:
 
       - name: Verify ethics R103
         run: python PHILOSOPHY/verify_PARAMI_NON_TORMENT_TEXTUAL_R103.py
+
+      - name: Verify R430 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R430_DUKA10_MAHANTARA_HETU_CST.py
+
+      - name: Verify ethics R104
+        run: python PHILOSOPHY/verify_PARAMI_CRAVING_SELF_SCOPE_TEXTUAL_R104.py
