@@ -1248,3 +1248,9 @@ jobs:
 
       - name: Verify ethics R74
         run: python PHILOSOPHY/verify_PARAMI_DOCTRINAL_TIME_SCOPE_TEXTUAL_R74.py
+
+      - name: Verify R401 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R401_DUKA5_GANTHA_OPENING_CST.py
+
+      - name: Verify ethics R75
+        run: python PHILOSOPHY/verify_PARAMI_SAMATHA_VIPASSANA_TEXTUAL_R75.py

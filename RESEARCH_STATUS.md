@@ -884,3 +884,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R399: [Duka4 combined associated](RESEARCH_METHOD/LKL_WP05_R399_DUKA4_COMBINED_ASSOCIATED_CST.md); next275.
 
 - R400: [Duka4 closure](RESEARCH_METHOD/LKL_WP05_R400_DUKA4_SANNOJANA_GOCCHAKA_CLOSURE_CST.md); next Duka5.
+
+- R401: [Duka5 opening](RESEARCH_METHOD/LKL_WP05_R401_DUKA5_GANTHA_OPENING_CST.md); next26.
