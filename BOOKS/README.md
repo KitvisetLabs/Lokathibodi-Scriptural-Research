@@ -1,5 +1,8 @@
 # Canonical Book Index
 
+> **แกนเรื่องสำคัญสูงสุดตลอด ๕ เล่ม** [จากผู้ที่เงียบได้ สู่ผู้นำที่ยอมให้ผู้อื่นเงียบ](../PHILOSOPHY/PARAMI_FROM_BREATH_TO_LEADERSHIP_2027-01-02.md) รวมฉากเสนอรายเล่ม ตั้งแต่รู้ลมหายใจ เข้าใจความข้อง เผชิญการครอบงำ ไปจนถึงวางอำนาจ คงสารบัญเดิม ๙๔ บท
+
+
 | Book | Canonical title | Chapters | Narrative function |
 |---|---|---:|---|
 | I | ปฐมกลศาสตร์แห่งจิตและสภาวธรรม | 16 | Mind, perception, breath, momentariness, contemplative states |
