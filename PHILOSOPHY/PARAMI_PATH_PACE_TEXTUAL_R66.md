@@ -1,0 +1,2 @@
+# R66 ความต่างของวิธีปฏิบัติและความเร็ว
+AN4.161 enumerates a doctrinal two-by-two of difficult/easy path and slow/quick understanding, without implying one person's dignity, wealth or status. No guarantee of outcomes or instruction to endure harm. [Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.161_root-pli-ms.json) blob cc298447a79f0a5034c54d930cfb65575e40c897; CC0 where applicable. Next AN4.162. Research-owner: Kanutsanan Pongpanna.
