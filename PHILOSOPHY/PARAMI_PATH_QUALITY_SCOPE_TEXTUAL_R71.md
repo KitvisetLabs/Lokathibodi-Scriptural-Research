@@ -1,0 +1,2 @@
+# R71 คุณลักษณะของวิธีปฏิบัติ ไม่ใช่คุณค่าของบุคคล
+AN4.166 evaluates two features of the doctrinal path separately: difficulty and slow/quick understanding. Both-deficient and both-superior refer to path features, not human dignity, legal rights, wealth, status or coercive scoring. [Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.166_root-pli-ms.json) blob 9efc5f5c81e7fd9039413d0badb3e6c10b3dedb5; CC0 where applicable. Next AN4.167. Research-owner: Kanutsanan Pongpanna.

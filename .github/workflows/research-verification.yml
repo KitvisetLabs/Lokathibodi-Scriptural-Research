@@ -1224,3 +1224,9 @@ jobs:
 
       - name: Verify ethics R70
         run: python PHILOSOPHY/verify_PARAMI_PATIENCE_SCOPE_TEXTUAL_R70.py
+
+      - name: Verify R397 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R397_DUKA4_SANNOJANASAMPAYUTTA_DISSOCIATION_CST.py
+
+      - name: Verify ethics R71
+        run: python PHILOSOPHY/verify_PARAMI_PATH_QUALITY_SCOPE_TEXTUAL_R71.py
