@@ -892,3 +892,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R403: [Duka5 support](RESEARCH_METHOD/LKL_WP05_R403_DUKA5_GANTHA_SUPPORT_CST.md); next76.
 
 - R404: [Duka5 dissociation](RESEARCH_METHOD/LKL_WP05_R404_DUKA5_GANTHA_DISSOCIATION_CST.md); next101.
+
+- R405: [Duka5 associated opening](RESEARCH_METHOD/LKL_WP05_R405_DUKA5_GANTHASAMPAYUTTA_OPENING_CST.md); next126.
