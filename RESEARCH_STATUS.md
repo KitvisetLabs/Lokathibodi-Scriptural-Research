@@ -886,3 +886,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R400: [Duka4 closure](RESEARCH_METHOD/LKL_WP05_R400_DUKA4_SANNOJANA_GOCCHAKA_CLOSURE_CST.md); next Duka5.
 
 - R401: [Duka5 opening](RESEARCH_METHOD/LKL_WP05_R401_DUKA5_GANTHA_OPENING_CST.md); next26.
+
+- R402: [Duka5 Pañhā](RESEARCH_METHOD/LKL_WP05_R402_DUKA5_GANTHA_PANHA_CST.md); next51.

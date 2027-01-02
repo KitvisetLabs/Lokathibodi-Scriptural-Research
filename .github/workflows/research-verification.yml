@@ -1254,3 +1254,9 @@ jobs:
 
       - name: Verify ethics R75
         run: python PHILOSOPHY/verify_PARAMI_SAMATHA_VIPASSANA_TEXTUAL_R75.py
+
+      - name: Verify R402 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R402_DUKA5_GANTHA_PANHA_CST.py
+
+      - name: Verify ethics R76
+        run: python PHILOSOPHY/verify_PARAMI_INTENTION_CHANNELS_TEXTUAL_R76.py
