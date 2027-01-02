@@ -1326,3 +1326,9 @@ jobs:
 
       - name: Verify ethics R87
         run: python PHILOSOPHY/verify_PARAMI_NO_GUARANTEE_TEXTUAL_R87.py
+
+      - name: Verify R414 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R414_DUKA8_NIVARANA_PACCAYA_CST.py
+
+      - name: Verify ethics R88
+        run: python PHILOSOPHY/verify_PARAMI_DISCLOSURE_DISCERNMENT_TEXTUAL_R88.py

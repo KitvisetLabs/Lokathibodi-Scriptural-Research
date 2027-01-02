@@ -910,3 +910,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R412: [Ogha/Yoga combined source](RESEARCH_METHOD/LKL_WP05_R412_DUKA6_7_OGHAYOGA_CST.md); next Duka8:1.
 
 - R413: [Duka8 opening](RESEARCH_METHOD/LKL_WP05_R413_DUKA8_NIVARANA_OPENING_CST.md); next26.
+
+- R414: [Duka8 Paccaya](RESEARCH_METHOD/LKL_WP05_R414_DUKA8_NIVARANA_PACCAYA_CST.md); next51.

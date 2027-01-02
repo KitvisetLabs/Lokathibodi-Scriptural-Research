@@ -1172,3 +1172,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - [Ethics R87](PHILOSOPHY/PARAMI_NO_GUARANTEE_TEXTUAL_R87.md)
 
 - Additive G4 evidence [optional feedback coverage and no service/appeal conditionality](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4eba0332f995d2c17e785b78eb4622118067f997/research/integration/LM_STRATEGY_G4_R330_FEEDBACK_COVERAGE.md); no separate research credit.
+
+- R414: [Duka8 Paccaya](RESEARCH_METHOD/LKL_WP05_R414_DUKA8_NIVARANA_PACCAYA_CST.md); next51.
+
+- [Ethics R88](PHILOSOPHY/PARAMI_DISCLOSURE_DISCERNMENT_TEXTUAL_R88.md)
