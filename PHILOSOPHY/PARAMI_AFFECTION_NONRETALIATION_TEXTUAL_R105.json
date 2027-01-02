@@ -1,0 +1,33 @@
+{
+  "source": [
+    {
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.200_root-pli-ms.json",
+      "blob": "9475c3713686759ebd151ad30a2422c4fc61a533"
+    }
+  ],
+  "matrix": [
+    [
+      "affection",
+      "kind",
+      "affection"
+    ],
+    [
+      "affection",
+      "unkind",
+      "aversion"
+    ],
+    [
+      "aversion",
+      "unkind",
+      "affection"
+    ],
+    [
+      "aversion",
+      "kind",
+      "aversion"
+    ]
+  ],
+  "empirical_scm": null,
+  "automatic_rank": null,
+  "retaliation_claim": null
+}

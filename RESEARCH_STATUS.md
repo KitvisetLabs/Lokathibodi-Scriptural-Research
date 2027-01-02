@@ -944,3 +944,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R429: [Duka9 closure](RESEARCH_METHOD/LKL_WP05_R429_DUKA9_PARAMASA_CLOSURE_CST.md); next Duka10:1.
 
 - R430: [Duka10 Mahantara](RESEARCH_METHOD/LKL_WP05_R430_DUKA10_MAHANTARA_HETU_CST.md); next26.
+
+- R431: [Duka10 Sārammaṇaduka](RESEARCH_METHOD/LKL_WP05_R431_DUKA10_SARAMMANA_PACCAYA_CST.md); next51.

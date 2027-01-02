@@ -1428,3 +1428,9 @@ jobs:
 
       - name: Verify ethics R104
         run: python PHILOSOPHY/verify_PARAMI_CRAVING_SELF_SCOPE_TEXTUAL_R104.py
+
+      - name: Verify R431 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R431_DUKA10_SARAMMANA_PACCAYA_CST.py
+
+      - name: Verify ethics R105
+        run: python PHILOSOPHY/verify_PARAMI_AFFECTION_NONRETALIATION_TEXTUAL_R105.py
