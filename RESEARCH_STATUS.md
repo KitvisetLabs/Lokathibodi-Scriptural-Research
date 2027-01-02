@@ -904,3 +904,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R409: [Duka5 dissociation](RESEARCH_METHOD/LKL_WP05_R409_DUKA5_GANTHASAMPAYUTTA_DISSOCIATION_CST.md); next226.
 
 - R410: [Duka5 226–250](RESEARCH_METHOD/LKL_WP05_R410_DUKA5_GANTHAGANTHANIYA_CST.md); next251.
+
+- R411: [Duka5 closure 251–273](RESEARCH_METHOD/LKL_WP05_R411_DUKA5_GANTHA_CLOSURE_CST.md); next source boundary CST2964.
