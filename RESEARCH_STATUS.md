@@ -950,3 +950,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R432: [Duka10 Saṁsaṭṭha/Pañhā](RESEARCH_METHOD/LKL_WP05_R432_DUKA10_SAMSATTHA_PANHA_CST.md); next76.
 
 - R433: [Duka10 dissociation and presence](RESEARCH_METHOD/LKL_WP05_R433_DUKA10_VIPPAYUTTA_ATTHI_CST.md); next101.
+
+- R434: [Duka10 Cittaduka opening](RESEARCH_METHOD/LKL_WP05_R434_DUKA10_CITTA_OPEN_CST.md); next126.

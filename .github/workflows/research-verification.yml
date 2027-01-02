@@ -1446,3 +1446,9 @@ jobs:
 
       - name: Verify ethics R107
         run: python PHILOSOPHY/verify_PARAMI_LEARNING_MINDFULNESS_VOLUNTARY_TEXTUAL_R107.py
+
+      - name: Verify R434 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R434_DUKA10_CITTA_OPEN_CST.py
+
+      - name: Verify ethics R108
+        run: python PHILOSOPHY/verify_PARAMI_BODY_SPEECH_RESTRAINT_TEXTUAL_R108.py
