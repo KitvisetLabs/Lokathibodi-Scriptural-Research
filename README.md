@@ -1015,3 +1015,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R376: [Duka3 Āsava predominance/temporal](RESEARCH_METHOD/LKL_WP05_R376_DUKA3_ASAVA_ADHIPATI_TEMPORAL_CST.md); next82.
 
 - [Ethics R50](PHILOSOPHY/PARAMI_WISDOM_LAMP_TEXTUAL_R50.md)
+
+- R377: [Duka3 Āsava Kamma/Atthi](RESEARCH_METHOD/LKL_WP05_R377_DUKA3_ASAVA_ATTHI_CST.md); next105.
+
+- [Ethics R51](PHILOSOPHY/PARAMI_TIMELY_LEARNING_TEXTUAL_R51.md)

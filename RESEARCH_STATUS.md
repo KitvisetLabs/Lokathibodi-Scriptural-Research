@@ -836,3 +836,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R375: [Duka3 Āsava Saṁsaṭṭha/Pañhā](RESEARCH_METHOD/LKL_WP05_R375_DUKA3_ASAVA_SAMSATTHA_PANHA_CST.md); next57.
 
 - R376: [Duka3 Āsava predominance/temporal](RESEARCH_METHOD/LKL_WP05_R376_DUKA3_ASAVA_ADHIPATI_TEMPORAL_CST.md); next82.
+
+- R377: [Duka3 Āsava Kamma/Atthi](RESEARCH_METHOD/LKL_WP05_R377_DUKA3_ASAVA_ATTHI_CST.md); next105.

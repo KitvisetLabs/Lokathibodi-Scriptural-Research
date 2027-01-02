@@ -1104,3 +1104,9 @@ jobs:
 
       - name: Verify ethics R50
         run: python PHILOSOPHY/verify_PARAMI_WISDOM_LAMP_TEXTUAL_R50.py
+
+      - name: Verify R377 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R377_DUKA3_ASAVA_ATTHI_CST.py
+
+      - name: Verify ethics R51
+        run: python PHILOSOPHY/verify_PARAMI_TIMELY_LEARNING_TEXTUAL_R51.py

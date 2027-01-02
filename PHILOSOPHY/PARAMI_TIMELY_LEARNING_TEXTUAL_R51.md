@@ -1,0 +1,2 @@
+# R51 Paṭhamakālasutta AN4.146 timely learning
+Four textual timely practices: listening to Dhamma, discussion, contemplation and insight. Ethical research analogy: learn, discuss, examine, and revisit claims; not a scientific method validation or automatic rank. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.146_root-pli-ms.json) CC0 where applicable. Next AN4.147 corresponding text.
