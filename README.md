@@ -1031,3 +1031,7 @@ For citation metadata of the original owner-led project, see [CITATION.cff](CITA
 - R380: [Duka3 Āsavasampayutta negative](RESEARCH_METHOD/LKL_WP05_R380_DUKA3_ASAVASAMPAYUTTA_NEGATIVE_CST.md); next176.
 
 - [Ethics R54](PHILOSOPHY/PARAMI_SKILLFUL_SPEECH_TEXTUAL_R54.md)
+
+- R381: [Duka3 Āsavasampayutta Paccaya](RESEARCH_METHOD/LKL_WP05_R381_DUKA3_ASAVASAMPAYUTTA_PACCAYA_CST.md); next202.
+
+- [Ethics R55](PHILOSOPHY/PARAMI_FOUR_ESSENCES_TEXTUAL_R55.md)

@@ -1,0 +1,2 @@
+# R55 Sārasutta AN4.150 four essences
+Ethics, concentration, wisdom and liberation specified as four doctrinal essences. Textual ordering not a social hierarchy, entitlement, financial promise or scoring system. Closing summary cross-references five light terms, two timely practices and two speech conduct texts previously studied. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.150_root-pli-ms.json) CC0 where applicable. Next independent text.
