@@ -1374,3 +1374,9 @@ jobs:
 
       - name: Verify ethics R95
         run: python PHILOSOPHY/verify_PARAMI_BRAHMAVIHARA_SCOPE_TEXTUAL_R95.py
+
+      - name: Verify R422 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R422_DUKA8_CLOSURE_DUKA9_OPENING_CST.py
+
+      - name: Verify ethics R96
+        run: python PHILOSOPHY/verify_PARAMI_LEARNING_RECOLLECTION_TEXTUAL_R96.py
