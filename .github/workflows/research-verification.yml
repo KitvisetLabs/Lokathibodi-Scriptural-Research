@@ -1434,3 +1434,9 @@ jobs:
 
       - name: Verify ethics R105
         run: python PHILOSOPHY/verify_PARAMI_AFFECTION_NONRETALIATION_TEXTUAL_R105.py
+
+      - name: Verify R432 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R432_DUKA10_SAMSATTHA_PANHA_CST.py
+
+      - name: Verify ethics R106
+        run: python PHILOSOPHY/verify_PARAMI_RESTRAINT_VOLUNTARY_ENCOURAGEMENT_TEXTUAL_R106.py

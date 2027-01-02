@@ -946,3 +946,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R430: [Duka10 Mahantara](RESEARCH_METHOD/LKL_WP05_R430_DUKA10_MAHANTARA_HETU_CST.md); next26.
 
 - R431: [Duka10 Sārammaṇaduka](RESEARCH_METHOD/LKL_WP05_R431_DUKA10_SARAMMANA_PACCAYA_CST.md); next51.
+
+- R432: [Duka10 Saṁsaṭṭha/Pañhā](RESEARCH_METHOD/LKL_WP05_R432_DUKA10_SAMSATTHA_PANHA_CST.md); next76.
