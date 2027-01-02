@@ -1302,3 +1302,9 @@ jobs:
 
       - name: Verify ethics R83
         run: python PHILOSOPHY/verify_PARAMI_ANALOGY_SCOPE_TEXTUAL_R83.py
+
+      - name: Verify R410 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R410_DUKA5_GANTHAGANTHANIYA_CST.py
+
+      - name: Verify ethics R84
+        run: python PHILOSOPHY/verify_PARAMI_PERCEPTION_DISCERNMENT_TEXTUAL_R84.py
