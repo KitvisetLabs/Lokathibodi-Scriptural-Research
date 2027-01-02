@@ -1,0 +1,2 @@
+# R53 Duccaritasutta AN4.148 speech restraint
+Four textual speech misconduct categories: falsehood, divisive speech, harsh speech and idle chatter (working glosses). Ethical research and disagreement without coercion or personal accusations; no compelled silence, rank or retaliation. [Primary Pali source](https://raw.githubusercontent.com/suttacentral/bilara-data/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/sutta/an/an4/an4.148_root-pli-ms.json) CC0 where applicable. Next independent positive speech comparator.

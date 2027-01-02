@@ -840,3 +840,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R377: [Duka3 Āsava Kamma/Atthi](RESEARCH_METHOD/LKL_WP05_R377_DUKA3_ASAVA_ATTHI_CST.md); next105.
 
 - R378: [Duka3 Āsava closure and Sāsava](RESEARCH_METHOD/LKL_WP05_R378_DUKA3_ASAVA_CLOSURE_SASAVA_CST.md); next127.
+
+- R379: [Duka3 Āsavasampayutta](RESEARCH_METHOD/LKL_WP05_R379_DUKA3_ASAVASAMPAYUTTA_CST.md); next152.
