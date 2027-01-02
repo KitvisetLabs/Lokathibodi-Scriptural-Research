@@ -1338,3 +1338,9 @@ jobs:
 
       - name: Verify ethics R89
         run: python PHILOSOPHY/verify_PARAMI_FEAR_NONATTACHMENT_TEXTUAL_R89.py
+
+      - name: Verify R416 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R416_DUKA8_NIVARANA_ATTHI_CST.py
+
+      - name: Verify ethics R90
+        run: python PHILOSOPHY/verify_PARAMI_NONHARM_NO_COMPARISON_TEXTUAL_R90.py

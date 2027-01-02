@@ -914,3 +914,5 @@ The bibliography distinguishes primary texts from translations, interpretive gui
 - R414: [Duka8 Paccaya](RESEARCH_METHOD/LKL_WP05_R414_DUKA8_NIVARANA_PACCAYA_CST.md); next51.
 
 - R415: [Duka8 Pañhā](RESEARCH_METHOD/LKL_WP05_R415_DUKA8_NIVARANA_PANHA_CST.md); next76.
+
+- R416: [Duka8 Atthi](RESEARCH_METHOD/LKL_WP05_R416_DUKA8_NIVARANA_ATTHI_CST.md); next101.
