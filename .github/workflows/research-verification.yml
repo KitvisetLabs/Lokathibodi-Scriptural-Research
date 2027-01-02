@@ -1404,3 +1404,9 @@ jobs:
 
       - name: Verify ethics R100
         run: python PHILOSOPHY/verify_PARAMI_DIALOGUE_EQUANIMITY_TEXTUAL_R100.py
+
+      - name: Verify R427 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R427_DUKA9_PARAMASA_PANHA_CONT_CST.py
+
+      - name: Verify ethics R101
+        run: python PHILOSOPHY/verify_PARAMI_INNER_OUTER_CONDUCT_TEXTUAL_R101.py
