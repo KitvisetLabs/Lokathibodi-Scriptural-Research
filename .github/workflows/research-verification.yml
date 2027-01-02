@@ -1386,3 +1386,9 @@ jobs:
 
       - name: Verify ethics R97
         run: python PHILOSOPHY/verify_PARAMI_LONG_OBSERVATION_TEXTUAL_R97.py
+
+      - name: Verify R424 source scope
+        run: python RESEARCH_METHOD/verify_LKL_WP05_R424_DUKA9_PARAMASA_PANHA_CST.py
+
+      - name: Verify ethics R98
+        run: python PHILOSOPHY/verify_PARAMI_VOLUNTARY_DISCERNMENT_TEXTUAL_R98.py
